@@ -3679,8 +3679,10 @@
     var tot = a + x + b || 1;
     function pezzo(cls, val, et) {
       var w = val / tot * 100;
+      // (230) il numero dal 10%: col 13% un 12% restava una barra muta
+      // (Nykobing-Brondby, 1 al 12%), e anche nelle card ci sta
       return '<i class="' + cls + '" style="flex-grow:' + w.toFixed(2) + '" title="' + et + " " + f0(val) + '%">' +
-        (w >= 13 ? f0(val) : "") + "</i>";
+        (w >= 9.5 ? f0(val) : "") + "</i>";
     }
     return '<div class="tripla' + (tema ? " " + tema : "") + '"><span class="nome">' + nome + "</span>" +
       '<div class="barre" role="img" aria-label="' + nome + ": 1 " + f0(a) + "%, X " + f0(x) + "%, 2 " + f0(b) + '%">' +
@@ -8973,18 +8975,28 @@
     if (sq && (sq.Casa || sq.Ospite)) {
       // Il campionato su ogni riga: nelle coppe le due squadre possono
       // venire da tabelle diverse (la loro lega), e va detto quale.
-      var riga = function (x) {
-        if (!x) return "<div><span>\u2013</span></div>";
+      // (230) SENZA DOPPIONI: se la riga sopra dice gia' la posizione della
+      // squadra, qui restano xG e punti attesi (Brondby: "5\u00b0 in classifica
+      // in Superliga \u00b7 23 pt" e sotto "Superligaen \u00b7 5\u00b0, 23 pt in 16").
+      // E dove FotMob non ha la squadra, niente trattino da solo.
+      var riga = function (x, giaPos) {
+        if (!x) return { html: "<div></div>", pieno: false };
         var t = [];
-        if (x.Lega) t.push(esc(String(x.Lega).replace(/^[^-]+ - /, "")));
-        if (x.Pos != null) t.push("<b>" + esc(x.Pos) + "\u00b0</b>" + (x.Pt != null ? ", " + esc(x.Pt) + " pt" +
-          (x.PG != null ? " in " + esc(x.PG) : "") : ""));
+        if (!giaPos) {
+          if (x.Lega) t.push(esc(String(x.Lega).replace(/^[^-]+ - /, "")));
+          if (x.Pos != null) t.push("<b>" + esc(x.Pos) + "\u00b0</b>" + (x.Pt != null ? ", " + esc(x.Pt) + " pt" +
+            (x.PG != null ? " in " + esc(x.PG) : "") : ""));
+        }
         if (x.xG != null && x.xGA != null) t.push("xG " + f2(num(x.xG)) + " fatti, " + f2(num(x.xGA)) + " subiti a partita");
         if (x.xPts != null) t.push("punti attesi " + esc(x.xPts));
-        return "<div><span>" + (t.join(" \u00b7 ") || "\u2013") + "</span></div>";
+        return { html: "<div><span>" + t.join(" \u00b7 ") + "</span></div>", pieno: t.length > 0 };
       };
-      h += '<div class="forme">' + riga(sq.Casa) + riga(sq.Ospite) + "</div>" +
-        '<p class="piccolo">Classifica, xG a partita e punti attesi da FotMob, nella tabella indicata riga per riga.</p>';
+      var rc = riga(sq.Casa, !!posC), ro = riga(sq.Ospite, !!posO);
+      if (rc.pieno || ro.pieno) {
+        h += '<div class="forme">' + rc.html + ro.html + "</div>" +
+          '<p class="piccolo">' + ((posC || posO) ? "xG a partita e punti attesi da FotMob, nel campionato della squadra."
+            : "Classifica, xG a partita e punti attesi da FotMob, nella tabella indicata riga per riga.") + "</p>";
+      }
     }
     return h + "</div>";
   }
@@ -9055,14 +9067,23 @@
       }
     }
     // "Aggiornato" e' l'orario di il fornitore dei dati, in UTC: qui in ora di Roma.
+    // (230) COL GIORNO: "aggiornata alle 02:30" su una partita di martedi'
+    // non diceva di quale giorno. E' l'ultima volta che Pinnacle ha mosso la
+    // quota; quando il sito l'ha letta e' un'altra cosa (Letto, ora di Roma).
     var quando = "";
     var t = /^(\d{4}-\d{2}-\d{2})[T ](\d{2}:\d{2})/.exec(String(r.Aggiornato || ""));
     if (t) {
       try {
-        quando = new Date(t[1] + "T" + t[2] + ":00Z").toLocaleTimeString("it-IT", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" });
+        var dt = new Date(t[1] + "T" + t[2] + ":00Z");
+        var giornoRoma = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Rome", year: "numeric", month: "2-digit", day: "2-digit" }).format(dt);
+        quando = etichettaData(giornoRoma).toLowerCase() + " alle " +
+          dt.toLocaleTimeString("it-IT", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" });
       } catch (e) { quando = ""; }
     }
-    h += '<p class="piccolo">Pinnacle, senza margine' + (quando ? " · aggiornata alle " + esc(quando) : "") + ".</p>";
+    var letto = /^(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2})/.exec(String(r.Letto || ""));
+    var lettoTxt = letto ? etichettaData(letto[1]).toLowerCase() + " alle " + letto[2] : "";
+    h += '<p class="piccolo">Pinnacle, senza margine' + (quando ? " · quota mossa l’ultima volta " + esc(quando) : "") +
+      (lettoTxt && lettoTxt !== quando ? " · letta dal sito " + esc(lettoTxt) : "") + ".</p>";
     return h;
   }
 
