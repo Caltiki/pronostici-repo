@@ -638,13 +638,30 @@
   "assenti": [
    "L. Reischl (ADO Den Haag)",
    "M. Waem (ADO Den Haag)",
+   "A. Alarcon (Utrecht)",
    "A. Engwanda (Utrecht)",
    "V. Jensen (Utrecht)",
    "M. Jonathans (Utrecht)",
    "N. Ohio (Utrecht)",
-   "K. Paredes (Utrecht)"
+   "K. Paredes (Utrecht)",
+   "J. van Overeem (Utrecht)"
   ],
   "assenti_peso": [
+   {
+    "nome": "A. Alarcon",
+    "squadra": "Utrecht",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 13,
+    "tit": 11,
+    "min": 839,
+    "gol": 4,
+    "ass": 1,
+    "voto": 6.79,
+    "gol_squadra": 24,
+    "partite_squadra": 14,
+    "quota_gol": 17
+   },
    {
     "nome": "M. Waem",
     "squadra": "ADO Den Haag",
@@ -658,6 +675,21 @@
     "voto": 5.87,
     "gol_squadra": 15,
     "partite_squadra": 13,
+    "quota_gol": 0
+   },
+   {
+    "nome": "J. van Overeem",
+    "squadra": "Utrecht",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 10,
+    "tit": 8,
+    "min": 788,
+    "gol": 0,
+    "ass": 2,
+    "voto": 6.06,
+    "gol_squadra": 24,
+    "partite_squadra": 14,
     "quota_gol": 0
    },
    {
@@ -714,7 +746,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "ADO Den Haag": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "K. Nikiéma",
+     "O. Raterink",
+     "P. Mulder",
+     "L. Wilhelm",
+     "M. Hokke",
+     "J. Kilo",
+     "J. Žambůrek",
+     "D. van Mieghem",
+     "E. Rottier",
+     "N. Thomas",
+     "Y. Eduardo"
+    ]
+   },
+   "Utrecht": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "V. Barkas",
+     "S. Horemans",
+     "M. Didden",
+     "N. Panagiotou",
+     "P. Kloosterboer",
+     "J. van Overeem",
+     "D. van den Berg",
+     "N. Amrabat",
+     "D. de Wit",
+     "Y. Cathline",
+     "Artem Stepanov"
+    ]
+   }
+  },
+  "partita": "ADO Den Haag - Utrecht"
  },
  "1550215": {
   "assenti": [
@@ -726,8 +793,7 @@
    "F. Parisi (Fiorentina)",
    "M. Pongracic (Fiorentina)",
    "R. Sottil (Fiorentina)",
-   "Viery (Fiorentina)",
-   "C. Inao Oulai (Fiorentina)"
+   "Viery (Fiorentina)"
   ],
   "assenti_peso": [
    {
@@ -791,21 +857,6 @@
     "quota_gol": 7
    },
    {
-    "nome": "C. Inao Oulai",
-    "squadra": "Fiorentina",
-    "tipo": "Questionable",
-    "motivo": "Personal Reasons",
-    "pres": 10,
-    "tit": 6,
-    "min": 517,
-    "gol": 0,
-    "ass": 0,
-    "voto": 6.7,
-    "gol_squadra": 23,
-    "partite_squadra": 14,
-    "quota_gol": 0
-   },
-   {
     "nome": "M. Pongracic",
     "squadra": "Fiorentina",
     "tipo": "Missing Fixture",
@@ -862,7 +913,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Back Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Udinese": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "M. Okoye",
+     "J. Abankwah",
+     "C. Kabasele",
+     "O. Solet",
+     "M. Vojvoda",
+     "S. Lovrić",
+     "J. Karlström",
+     "Oier Zarraga",
+     "H. Kamara",
+     "N. Zaniolo",
+     "J. Ekkelenkamp"
+    ]
+   },
+   "Fiorentina": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "David de Gea",
+     "Álex Jiménez",
+     "R. Drăgușin",
+     "L. Ranieri",
+     "João Mário",
+     "C. Ndour",
+     "N. Fagioli",
+     "M. Brescianini",
+     "Franco Mastantuono",
+     "Mateo Pellegrino",
+     "A. Njie"
+    ]
+   }
+  },
+  "partita": "Udinese - Fiorentina"
  },
  "1557480": {
   "assenti": [
@@ -960,13 +1046,48 @@
     "tipo": "Missing Fixture",
     "motivo": "Leg Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Everton": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "J. Pickford",
+     "J. O&apos;Brien",
+     "M. Keane",
+     "J. Branthwaite",
+     "V. Mykolenko",
+     "H. Hackney",
+     "J. Garner",
+     "T. Dibling",
+     "K. Dewsbury-Hall",
+     "J. Grealish",
+     "T. Barry"
+    ]
+   },
+   "Liverpool": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Alisson Becker",
+     "J. Frimpong",
+     "J. Jacquet",
+     "V. van Dijk",
+     "M. Kerkez",
+     "D. Szoboszlai",
+     "A. Mac Allister",
+     "B. Barcola",
+     "F. Wirtz",
+     "R. Ngumoha",
+     "A. Isak"
+    ]
+   }
+  },
+  "partita": "Everton - Liverpool"
  },
  "1563295": {
   "assenti": [
    "C. Burgess (Swansea)",
    "G. Franco (Swansea)",
-   "Ronald (Swansea)",
+   "M. Stamenic (Swansea)",
    "M. K. Yeo (Swansea)",
    "C. Chambers (Cardiff)",
    "I. Davies (Cardiff)",
@@ -989,6 +1110,21 @@
     "gol_squadra": 31,
     "partite_squadra": 19,
     "quota_gol": 3
+   },
+   {
+    "nome": "M. Stamenic",
+    "squadra": "Swansea",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 15,
+    "tit": 13,
+    "min": 1071,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.54,
+    "gol_squadra": 24,
+    "partite_squadra": 18,
+    "quota_gol": 0
    },
    {
     "nome": "G. Osho",
@@ -1051,21 +1187,6 @@
     "quota_gol": 0
    },
    {
-    "nome": "Ronald",
-    "squadra": "Swansea",
-    "tipo": "Questionable",
-    "motivo": "Hamstring Injury",
-    "pres": 6,
-    "tit": 1,
-    "min": 202,
-    "gol": 2,
-    "ass": 1,
-    "voto": 7.03,
-    "gol_squadra": 24,
-    "partite_squadra": 18,
-    "quota_gol": 8
-   },
-   {
     "nome": "D. Lawlor",
     "squadra": "Cardiff",
     "tipo": "Missing Fixture",
@@ -1101,18 +1222,101 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Swansea": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "L. Vigouroux",
+     "F. Lissah",
+     "B. Cabango",
+     "S. Welsh",
+     "J. Tymon",
+     "M. Widell",
+     "J. Fulton",
+     "S. Eustáquio",
+     "Joseph Okopu",
+     "R. Stewart",
+     "A. Idah"
+    ]
+   },
+   "Cardiff": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "N. Trott",
+     "J. Bagan",
+     "W. Fish",
+     "K. Bielik",
+     "C. Scanlon",
+     "A. Robertson",
+     "J. Colwill",
+     "O. Tanner",
+     "R. Colwill",
+     "J. Moylan",
+     "Y. Salech"
+    ]
+   }
+  },
+  "partita": "Swansea - Cardiff"
  },
  "1561454": {
   "assenti": [
    "G. Ignatov (FC Rostov)",
    "I. Zhbanov (FC Rostov)",
+   "Y. Nogueira (FC Rostov)",
+   "Douglas Augusto (FC Krasnodar)",
    "J. Boselli (FC Krasnodar)",
    "A. Khmarin (FC Krasnodar)",
    "N. Krivtsov (FC Krasnodar)",
-   "G. Lovtsov (FC Krasnodar)"
+   "G. Lovtsov (FC Krasnodar)",
+   "Jubal Junior (FC Krasnodar)"
   ],
   "assenti_peso": [
+   {
+    "nome": "Jubal Junior",
+    "squadra": "FC Krasnodar",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 15,
+    "tit": 15,
+    "min": 1305,
+    "gol": 3,
+    "ass": 0,
+    "voto": 6.98,
+    "gol_squadra": 26,
+    "partite_squadra": 16,
+    "quota_gol": 12
+   },
+   {
+    "nome": "Y. Nogueira",
+    "squadra": "FC Rostov",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 14,
+    "tit": 13,
+    "min": 1121,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.95,
+    "gol_squadra": 19,
+    "partite_squadra": 15,
+    "quota_gol": 0
+   },
+   {
+    "nome": "Douglas Augusto",
+    "squadra": "FC Krasnodar",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 12,
+    "tit": 11,
+    "min": 825,
+    "gol": 0,
+    "ass": 1,
+    "voto": 6.86,
+    "gol_squadra": 26,
+    "partite_squadra": 16,
+    "quota_gol": 0
+   },
    {
     "nome": "J. Boselli",
     "squadra": "FC Krasnodar",
@@ -1194,13 +1398,49 @@
     "tipo": "Missing Fixture",
     "motivo": "Foot Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "FC Rostov": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "A. Petrov",
+     "V. Melekhin",
+     "D. Chistyakov",
+     "O. Sako",
+     "A. Langovich",
+     "A. Mironov",
+     "D. Prokhin",
+     "K. Kuchaev",
+     "Ronaldo",
+     "T. Suleymanov",
+     "O. Olusegun"
+    ]
+   },
+   "FC Krasnodar": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "S. Agkatsev",
+     "I. Vakhania",
+     "Jubal",
+     "M. Rodríguez",
+     "L. Olaza",
+     "D. Utkin",
+     "Kevin Pina",
+     "Christian",
+     "D. Vorobjev",
+     "Batxi",
+     "J. Córdoba"
+    ]
+   }
+  },
+  "partita": "FC Rostov - FC Krasnodar"
  },
  "1570472": {
   "assenti": [
    "S. Canos (Valencia)",
    "D. Foulquier (Valencia)",
    "D. Lopez (Valencia)",
+   "R. Sato (Valencia)",
    "J. Vazquez (Valencia)",
    "A. Bretones (Osasuna)",
    "A. Catena (Osasuna)",
@@ -1269,6 +1509,21 @@
     "quota_gol": 0
    },
    {
+    "nome": "R. Sato",
+    "squadra": "Valencia",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 5,
+    "tit": 4,
+    "min": 297,
+    "gol": 0,
+    "ass": 0,
+    "voto": 3.57,
+    "gol_squadra": 8,
+    "partite_squadra": 13,
+    "quota_gol": 0
+   },
+   {
     "nome": "R. Yeboah",
     "squadra": "Osasuna",
     "tipo": "Missing Fixture",
@@ -1318,11 +1573,30 @@
    "S. Giordano (Eyüpspor)",
    "L. Pintor (Eyüpspor)",
    "T. Ulvan (Eyüpspor)",
-   "Y. Sari (Başakşehir)",
+   "O. Ba (Başakşehir)",
+   "E. Bayram (Başakşehir)",
    "A. Fayzullaev (Başakşehir)",
-   "C. Operi (Başakşehir)"
+   "H. Gureler (Başakşehir)",
+   "C. Operi (Başakşehir)",
+   "Y. Sari (Başakşehir)",
+   "O. Ergun (Başakşehir)"
   ],
   "assenti_peso": [
+   {
+    "nome": "E. Bayram",
+    "squadra": "Başakşehir",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 14,
+    "tit": 14,
+    "min": 1158,
+    "gol": 2,
+    "ass": 0,
+    "voto": 7.0,
+    "gol_squadra": 23,
+    "partite_squadra": 14,
+    "quota_gol": 9
+   },
    {
     "nome": "T. Ulvan",
     "squadra": "Eyüpspor",
@@ -1337,6 +1611,21 @@
     "gol_squadra": 3,
     "partite_squadra": 12,
     "quota_gol": 0
+   },
+   {
+    "nome": "O. Ba",
+    "squadra": "Başakşehir",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 9,
+    "tit": 8,
+    "min": 665,
+    "gol": 1,
+    "ass": 0,
+    "voto": 6.88,
+    "gol_squadra": 23,
+    "partite_squadra": 14,
+    "quota_gol": 4
    },
    {
     "nome": "S. Giordano",
@@ -1371,7 +1660,7 @@
    {
     "nome": "C. Operi",
     "squadra": "Başakşehir",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Inactive",
     "pres": 6,
     "tit": 6,
@@ -1401,7 +1690,7 @@
    {
     "nome": "A. Fayzullaev",
     "squadra": "Başakşehir",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Injury",
     "pres": 10,
     "tit": 5,
@@ -1424,6 +1713,36 @@
     "gol": 0,
     "ass": 1,
     "voto": 6.95,
+    "gol_squadra": 23,
+    "partite_squadra": 14,
+    "quota_gol": 0
+   },
+   {
+    "nome": "O. Ergun",
+    "squadra": "Başakşehir",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 7,
+    "tit": 0,
+    "min": 151,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.68,
+    "gol_squadra": 23,
+    "partite_squadra": 14,
+    "quota_gol": 0
+   },
+   {
+    "nome": "H. Gureler",
+    "squadra": "Başakşehir",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 4,
+    "tit": 0,
+    "min": 96,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.6,
     "gol_squadra": 23,
     "partite_squadra": 14,
     "quota_gol": 0
@@ -1747,13 +2066,30 @@
  "1552241": {
   "assenti": [
    "R. Bayram (Fortuna Sittard)",
+   "M. Branderhorst (Fortuna Sittard)",
    "E. Michut (Fortuna Sittard)",
    "O. Romeny (Fortuna Sittard)",
    "D. Sinkgraven (Fortuna Sittard)",
+   "L. Zeefuik (Fortuna Sittard)",
    "Y. Oukili (Fortuna Sittard)",
    "H. Petrov (Heerenveen)"
   ],
   "assenti_peso": [
+   {
+    "nome": "M. Branderhorst",
+    "squadra": "Fortuna Sittard",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 13,
+    "tit": 13,
+    "min": 1200,
+    "gol": 0,
+    "ass": 0,
+    "voto": 7.27,
+    "gol_squadra": 22,
+    "partite_squadra": 14,
+    "quota_gol": 0
+   },
    {
     "nome": "E. Michut",
     "squadra": "Fortuna Sittard",
@@ -1768,6 +2104,21 @@
     "gol_squadra": 22,
     "partite_squadra": 14,
     "quota_gol": 5
+   },
+   {
+    "nome": "L. Zeefuik",
+    "squadra": "Fortuna Sittard",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury",
+    "pres": 11,
+    "tit": 10,
+    "min": 767,
+    "gol": 4,
+    "ass": 1,
+    "voto": 6.92,
+    "gol_squadra": 22,
+    "partite_squadra": 14,
+    "quota_gol": 18
    },
    {
     "nome": "O. Romeny",
@@ -1802,7 +2153,7 @@
    {
     "nome": "H. Petrov",
     "squadra": "Heerenveen",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Inactive",
     "pres": 8,
     "tit": 1,
@@ -2190,7 +2541,6 @@
  },
  "1552829": {
   "assenti": [
-   "C. Akpa (Auxerre)",
    "A. Diousse (Auxerre)",
    "S. Fofana (Auxerre)",
    "D. Namaso (Auxerre)",
@@ -2214,21 +2564,6 @@
     "voto": 6.25,
     "gol_squadra": 26,
     "partite_squadra": 16,
-    "quota_gol": 0
-   },
-   {
-    "nome": "C. Akpa",
-    "squadra": "Auxerre",
-    "tipo": "Missing Fixture",
-    "motivo": "Inactive",
-    "pres": 10,
-    "tit": 9,
-    "min": 823,
-    "gol": 0,
-    "ass": 0,
-    "voto": 6.36,
-    "gol_squadra": 13,
-    "partite_squadra": 11,
     "quota_gol": 0
    },
    {
@@ -3395,6 +3730,7 @@
  "1557481": {
   "assenti": [
    "J. Andersen (Fulham)",
+   "O. Bobb (Fulham)",
    "B. Lecomte (Fulham)",
    "E. Smith Rowe (Fulham)",
    "J. Araujo (Bournemouth)",
@@ -3404,6 +3740,21 @@
    "E. J. Kroupi (Bournemouth)"
   ],
   "assenti_peso": [
+   {
+    "nome": "O. Bobb",
+    "squadra": "Fulham",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury",
+    "pres": 14,
+    "tit": 13,
+    "min": 964,
+    "gol": 2,
+    "ass": 1,
+    "voto": 6.95,
+    "gol_squadra": 15,
+    "partite_squadra": 14,
+    "quota_gol": 13
+   },
    {
     "nome": "B. Gannon-Doak",
     "squadra": "Bournemouth",
@@ -3802,6 +4153,7 @@
  "1561455": {
   "assenti": [
    "M. Kramaric (Krylia Sovetov)",
+   "N. Saltykov (Krylia Sovetov)",
    "L. Chavez (Dynamo)",
    "David Ricardo (Dynamo)",
    "A. Kutitsky (Dynamo)",
@@ -3854,6 +4206,21 @@
     "gol_squadra": 18,
     "partite_squadra": 15,
     "quota_gol": 17
+   },
+   {
+    "nome": "N. Saltykov",
+    "squadra": "Krylia Sovetov",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 7,
+    "tit": 5,
+    "min": 467,
+    "gol": 0,
+    "ass": 2,
+    "voto": 6.5,
+    "gol_squadra": 18,
+    "partite_squadra": 15,
+    "quota_gol": 0
    },
    {
     "nome": "L. Chavez",
@@ -3910,12 +4277,9 @@
  },
  "1549064": {
   "assenti": [
-   "A. Cornelius (FC Copenhagen)",
    "M. Madsen (FC Copenhagen)",
    "M. Mattsson (FC Copenhagen)",
    "M. Nasnas (FC Copenhagen)",
-   "D. Ramaj (FC Copenhagen)",
-   "A. Sorensen (FC Copenhagen)",
    "N. Bakker (FC Midtjylland)",
    "D. Castillo (FC Midtjylland)",
    "Junior Brumado (FC Midtjylland)",
@@ -3938,36 +4302,6 @@
     "quota_gol": 8
    },
    {
-    "nome": "D. Ramaj",
-    "squadra": "FC Copenhagen",
-    "tipo": "Missing Fixture",
-    "motivo": "Inactive",
-    "pres": 15,
-    "tit": 15,
-    "min": 1278,
-    "gol": 0,
-    "ass": 0,
-    "voto": 6.88,
-    "gol_squadra": 50,
-    "partite_squadra": 24,
-    "quota_gol": 0
-   },
-   {
-    "nome": "A. Sorensen",
-    "squadra": "FC Copenhagen",
-    "tipo": "Missing Fixture",
-    "motivo": "Inactive",
-    "pres": 14,
-    "tit": 13,
-    "min": 1127,
-    "gol": 1,
-    "ass": 0,
-    "voto": 6.97,
-    "gol_squadra": 50,
-    "partite_squadra": 24,
-    "quota_gol": 2
-   },
-   {
     "nome": "D. Castillo",
     "squadra": "FC Midtjylland",
     "tipo": "Missing Fixture",
@@ -3981,21 +4315,6 @@
     "gol_squadra": 43,
     "partite_squadra": 22,
     "quota_gol": 5
-   },
-   {
-    "nome": "A. Cornelius",
-    "squadra": "FC Copenhagen",
-    "tipo": "Missing Fixture",
-    "motivo": "Inactive",
-    "pres": 17,
-    "tit": 13,
-    "min": 1008,
-    "gol": 7,
-    "ass": 2,
-    "voto": 6.8,
-    "gol_squadra": 50,
-    "partite_squadra": 24,
-    "quota_gol": 14
    },
    {
     "nome": "N. Bakker",
@@ -4688,7 +5007,6 @@
  "1552836": {
   "assenti": [
    "R. Messali (Toulouse)",
-   "R. Nicolaisen (Toulouse)",
    "C. Cresswell (Rennes)",
    "V. Rongier (Rennes)",
    "A. Thomasson (Rennes)",
@@ -4770,21 +5088,6 @@
     "gol_squadra": 26,
     "partite_squadra": 16,
     "quota_gol": 12
-   },
-   {
-    "nome": "R. Nicolaisen",
-    "squadra": "Toulouse",
-    "tipo": "Questionable",
-    "motivo": "Injury",
-    "pres": 8,
-    "tit": 8,
-    "min": 714,
-    "gol": 0,
-    "ass": 1,
-    "voto": 6.96,
-    "gol_squadra": 16,
-    "partite_squadra": 11,
-    "quota_gol": 0
    },
    {
     "nome": "R. Messali",
@@ -5049,13 +5352,31 @@
  "1561456": {
   "assenti": [
    "C. Ramirez (Lokomotiv)",
-   "H. Mrezigue (Dinamo Makhachkala)"
+   "G. Dzhikiya (Lokomotiv)",
+   "A. Silyanov (Lokomotiv)",
+   "H. Mrezigue (Dinamo Makhachkala)",
+   "A. Sandrachuk (Dinamo Makhachkala)"
   ],
   "assenti_peso": [
    {
+    "nome": "A. Silyanov",
+    "squadra": "Lokomotiv",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 13,
+    "tit": 13,
+    "min": 1170,
+    "gol": 1,
+    "ass": 1,
+    "voto": 6.65,
+    "gol_squadra": 17,
+    "partite_squadra": 15,
+    "quota_gol": 6
+   },
+   {
     "nome": "H. Mrezigue",
     "squadra": "Dinamo Makhachkala",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Inactive",
     "pres": 13,
     "tit": 13,
@@ -5068,9 +5389,39 @@
     "quota_gol": 6
    },
    {
-    "nome": "C. Ramirez",
+    "nome": "A. Sandrachuk",
+    "squadra": "Dinamo Makhachkala",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 10,
+    "tit": 4,
+    "min": 342,
+    "gol": 1,
+    "ass": 0,
+    "voto": 6.39,
+    "gol_squadra": 17,
+    "partite_squadra": 15,
+    "quota_gol": 6
+   },
+   {
+    "nome": "G. Dzhikiya",
     "squadra": "Lokomotiv",
     "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 5,
+    "tit": 3,
+    "min": 248,
+    "gol": 0,
+    "ass": 0,
+    "voto": 3.84,
+    "gol_squadra": 17,
+    "partite_squadra": 15,
+    "quota_gol": 0
+   },
+   {
+    "nome": "C. Ramirez",
+    "squadra": "Lokomotiv",
+    "tipo": "Missing Fixture",
     "motivo": "Ankle Injury"
    }
   ]
@@ -5976,8 +6327,8 @@
  "1552239": {
   "assenti": [
    "B. Nuytinck (NEC Nijmegen)",
-   "P. Sandler (NEC Nijmegen)",
    "P. Schuurs (NEC Nijmegen)",
+   "P. Sandler (NEC Nijmegen)",
    "M. Bruns (Twente)",
    "K. Kurowski (Twente)",
    "F. Thorvaldsen (Twente)",
@@ -6033,7 +6384,7 @@
    {
     "nome": "P. Schuurs",
     "squadra": "NEC Nijmegen",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Injury",
     "pres": 12,
     "tit": 7,
@@ -6048,7 +6399,7 @@
    {
     "nome": "P. Sandler",
     "squadra": "NEC Nijmegen",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Inactive",
     "pres": 8,
     "tit": 4,
@@ -6109,50 +6460,16 @@
  },
  "1550209": {
   "assenti": [
-   "M. Caqueret (Como)",
    "M. Kean (Como)",
    "J. Rodriguez (Como)",
-   "J. Addai (Como)",
-   "A. Diao (Como)",
    "K. Grabara (Juventus)",
    "M. Locatelli (Juventus)",
    "A. Milik (Juventus)",
    "K. Thuram (Juventus)",
    "K. Yildiz (Juventus)",
-   "J. Ekhator (Juventus)",
    "N. Gonzalez (Juventus)"
   ],
   "assenti_peso": [
-   {
-    "nome": "M. Caqueret",
-    "squadra": "Como",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury",
-    "pres": 12,
-    "tit": 5,
-    "min": 545,
-    "gol": 0,
-    "ass": 2,
-    "voto": 6.69,
-    "gol_squadra": 40,
-    "partite_squadra": 17,
-    "quota_gol": 0
-   },
-   {
-    "nome": "A. Diao",
-    "squadra": "Como",
-    "tipo": "Questionable",
-    "motivo": "Thigh Injury",
-    "pres": 8,
-    "tit": 7,
-    "min": 536,
-    "gol": 4,
-    "ass": 1,
-    "voto": 7.29,
-    "gol_squadra": 40,
-    "partite_squadra": 17,
-    "quota_gol": 10
-   },
    {
     "nome": "N. Gonzalez",
     "squadra": "Juventus",
@@ -6214,21 +6531,6 @@
     "quota_gol": 0
    },
    {
-    "nome": "J. Ekhator",
-    "squadra": "Juventus",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury",
-    "pres": 3,
-    "tit": 1,
-    "min": 90,
-    "gol": 1,
-    "ass": 0,
-    "voto": 5.61,
-    "gol_squadra": 34,
-    "partite_squadra": 17,
-    "quota_gol": 3
-   },
-   {
     "nome": "K. Grabara",
     "squadra": "Juventus",
     "tipo": "Missing Fixture",
@@ -6240,21 +6542,6 @@
     "ass": 1,
     "voto": 7.5,
     "gol_squadra": 34,
-    "partite_squadra": 17,
-    "quota_gol": 0
-   },
-   {
-    "nome": "J. Addai",
-    "squadra": "Como",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury",
-    "pres": 3,
-    "tit": 0,
-    "min": 75,
-    "gol": 0,
-    "ass": 0,
-    "voto": 6.74,
-    "gol_squadra": 40,
     "partite_squadra": 17,
     "quota_gol": 0
    },
@@ -6309,6 +6596,7 @@
   "assenti": [
    "M. Bidstrup (Lyon)",
    "L. Diarra (Lyon)",
+   "J. Duranville (Lyon)",
    "C. Mata (Lyon)",
    "T. Morton (Lyon)",
    "M. Ouedraogo (Lyon)",
@@ -6457,6 +6745,21 @@
     "gol_squadra": 27,
     "partite_squadra": 20,
     "quota_gol": 7
+   },
+   {
+    "nome": "J. Duranville",
+    "squadra": "Lyon",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 9,
+    "tit": 5,
+    "min": 365,
+    "gol": 0,
+    "ass": 0,
+    "voto": 5.98,
+    "gol_squadra": 27,
+    "partite_squadra": 20,
+    "quota_gol": 0
    },
    {
     "nome": "M. Ouedraogo",
@@ -6877,9 +7180,7 @@
    "Wallisson (Mirassol)",
    "Alesson (Mirassol)",
    "Claudinho (Atletico Paranaense)",
-   "C. Teran (Atletico Paranaense)",
-   "L. Esquivel (Atletico Paranaense)",
-   "K. A. Calderon Vargas (Atletico Paranaense)"
+   "C. Teran (Atletico Paranaense)"
   ],
   "assenti_peso": [
    {
@@ -6896,21 +7197,6 @@
     "gol_squadra": 55,
     "partite_squadra": 49,
     "quota_gol": 2
-   },
-   {
-    "nome": "L. Esquivel",
-    "squadra": "Atletico Paranaense",
-    "tipo": "Questionable",
-    "motivo": "Injury",
-    "pres": 28,
-    "tit": 27,
-    "min": 2300,
-    "gol": 2,
-    "ass": 5,
-    "voto": 7.33,
-    "gol_squadra": 57,
-    "partite_squadra": 41,
-    "quota_gol": 4
    },
    {
     "nome": "C. Teran",
@@ -6941,21 +7227,6 @@
     "gol_squadra": 55,
     "partite_squadra": 49,
     "quota_gol": 5
-   },
-   {
-    "nome": "K. A. Calderon Vargas",
-    "squadra": "Atletico Paranaense",
-    "tipo": "Questionable",
-    "motivo": "Injury",
-    "pres": 13,
-    "tit": 5,
-    "min": 637,
-    "gol": 4,
-    "ass": 3,
-    "voto": 7.25,
-    "gol_squadra": 57,
-    "partite_squadra": 41,
-    "quota_gol": 7
    },
    {
     "nome": "Wallisson",
@@ -7577,5 +7848,671 @@
    }
   },
   "partita": "Pendikspor - Iğdır FK"
+ },
+ "1565538": {
+  "titolari": {
+   "Epitsentr Dunayivtsi": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "N. Fedotov",
+     "I. Kyryukhantsev",
+     "S. Repaj",
+     "Nil Coch",
+     "S. Grygorashchuk",
+     "Y. Zaporozhets",
+     "A. Kozak",
+     "A. Lipovuz",
+     "D. Vashchenko",
+     "O. Klymets",
+     "V. Sydun"
+    ]
+   },
+   "LNZ Cherkasy": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "D. Ledvii",
+     "V. Roman",
+     "B. Slyubyk",
+     "N. Muravskyi",
+     "O. Drambaev",
+     "R. Didyk",
+     "D. Kuzyk",
+     "A. Ryabov",
+     "A. Yakubu",
+     "H. Pasich",
+     "P. Yade"
+    ]
+   }
+  },
+  "partita": "Epitsentr Dunayivtsi - LNZ Cherkasy"
+ },
+ "1565540": {
+  "titolari": {
+   "Kryvbas KR": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "O. Kemkin",
+     "João Machado",
+     "Oleksii Tovarnytskyi",
+     "Jimmy Mpanzu",
+     "Thiago Isabel Nascimento Borges",
+     "D. Pidgurskyi",
+     "A. Herbert",
+     "R. Nawi",
+     "Y. Shevchenko",
+     "Oleksandr Kamenskyi",
+     "Assane Seck"
+    ]
+   },
+   "Veres Rivne": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "V. Gorokh",
+     "K. Stamoulis",
+     "K. Cipot",
+     "S. Vovchenko",
+     "Pavlo Bagriy",
+     "L. Pomba",
+     "R. Baran",
+     "I. Kharatin",
+     "André Gonçalves",
+     "V. Sharay",
+     "Alagie Wally"
+    ]
+   }
+  },
+  "partita": "Kryvbas KR - Veres Rivne"
+ },
+ "1577604": {
+  "titolari": {
+   "Leningradets": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Kuznetsov",
+     "R. Kudryavtsev",
+     "S. Nikolaev",
+     "N. Kalugin",
+     "E. Botaka-Yoboma",
+     "E. Zarypbekov",
+     "K. Morozov",
+     "A. Makarov",
+     "M. Bachinskiy",
+     "Olivier Kenfack",
+     "D. Yakovlev"
+    ]
+   },
+   "Volga Ulyanovsk": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "E. Baburin",
+     "A. Bykov",
+     "O. Krasilnichenko",
+     "K. Ibragimov",
+     "M. Dziov",
+     "A. Kostin",
+     "R. Shagiakhmetov",
+     "A. Nikitin",
+     "K. Folmer",
+     "Aleksandr Saplinov",
+     "A. Khashkulov"
+    ]
+   }
+  },
+  "partita": "Leningradets - Volga Ulyanovsk"
+ },
+ "1576545": {
+  "titolari": {
+   "Penafiel": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "Miguel Oliveira",
+     "Jaime Sánchez",
+     "Adrián Pica",
+     "Cláudio Silva",
+     "Martim Alberto",
+     "Àlex Carbonell",
+     "Gonçalo Negrão",
+     "João Pinto",
+     "Francisco Varela",
+     "Max Svensson",
+     "Ricardo Schutte"
+    ]
+   },
+   "Benfica B": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Diogo Ferreira",
+     "D. Soares",
+     "João Carvalho Fonseca",
+     "Gabriel Indio",
+     "J. Neto",
+     "Tiago Freitas",
+     "Martim Maria Ferreira",
+     "Gonçalo Carvalho Moreira",
+     "Tiago Rodrigues",
+     "Francisco Silva",
+     "O. Tome"
+    ]
+   }
+  },
+  "partita": "Penafiel - Benfica B"
+ },
+ "1598090": {
+  "titolari": {
+   "Sukhothai FC": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "K. Saensuk",
+     "S. Logarwit",
+     "S. Promsupa",
+     "Cláudio",
+     "Jirawat Thongsaengphrao",
+     "Murilo de Souza Felisberto",
+     "Alberto Moreira·Gouvea",
+     "Gustavo Apis Pascoal De Farias",
+     "Barreto",
+     "Rhuan da Silveira Castro",
+     "Nathan Palafoz"
+    ]
+   },
+   "Bangkok United": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "P. Khammai",
+     "J. Beresford",
+     "Philipe Maia",
+     "Everton",
+     "Lee Ki-Je",
+     "W. Pomphan",
+     "A. Cáceres",
+     "P. A-nan",
+     "Marc Cardona",
+     "Willian Popp",
+     "K. Khamyok"
+    ]
+   }
+  },
+  "partita": "Sukhothai FC - Bangkok United"
+ },
+ "1577611": {
+  "titolari": {
+   "Veles": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "I. Kuptsov",
+     "A. Bezchasnyuk",
+     "K. Pliev",
+     "A. Koloskov",
+     "K. Skvortsov",
+     "A. Shubin",
+     "I. Melikov",
+     "D. Kuchugura",
+     "K. Korolkov",
+     "V. Galkin",
+     "K. Giraev"
+    ]
+   },
+   "FC UFA": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "A. Belenov",
+     "D. Kutin",
+     "A. Evdokimov",
+     "I. Agapov",
+     "A. Davlitgereev",
+     "D. Lipovoy",
+     "Z. Tarba",
+     "S. Isaev",
+     "M. Yakuev",
+     "M. Ageyan",
+     "D. Ortíz"
+    ]
+   }
+  },
+  "partita": "Veles - FC UFA"
+ },
+ "1551152": {
+  "titolari": {
+   "Arda Kardzhali": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Gospodinov",
+     "V. Popov",
+     "M. Paskalev",
+     "Adama Ardile Traoré",
+     "D. Velkovski",
+     "L. Kotev",
+     "V. Velev",
+     "S. Kovachev",
+     "B. Karagaren",
+     "S. Ivanov",
+     "P. Bachev"
+    ]
+   },
+   "CSKA 1948": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "P. Marinov",
+     "H. Cuellar",
+     "B. Benamar",
+     "D. Medina",
+     "Emerson",
+     "M. Zemzemi",
+     "danilo terasenko",
+     "O. Gašević",
+     "J. Meyer",
+     "B. Sobrero",
+     "Elias Franco"
+    ]
+   }
+  },
+  "partita": "Arda Kardzhali - CSKA 1948"
+ },
+ "1598084": {
+  "titolari": {
+   "Ayutthaya FC": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Warut Mekmusik",
+     "Atsadawut  Changthong",
+     "Diogo Brito",
+     "Hwang Hyun-Soo",
+     "W. Jamnongwat",
+     "C. Karin",
+     "K. Palić",
+     "Sanrawat Dechmitr",
+     "Lucas Dias",
+     "Willen Mota",
+     "Caíque Lemes"
+    ]
+   },
+   "Rayong FC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "W. Ganthong",
+     "S. Romphopak",
+     "H. Katano",
+     "Mayron Marques",
+     "Thanawat Pimyotha",
+     "João Afonso",
+     "Natcha Promsomboon",
+     "P. Kaminthong",
+     "P. Phothep",
+     "João Felipe",
+     "C. Pombubpha"
+    ]
+   }
+  },
+  "partita": "Ayutthaya FC - Rayong FC"
+ },
+ "1642202": {
+  "titolari": {
+   "Goa": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Bob Jackson",
+     "Konsam Akash Singh",
+     "Sandesh Jhingan",
+     "Alex Zalaya",
+     "Ronney Willson Kharbudon",
+     "Alex Vallejo",
+     "Haobam Tomba Singh",
+     "Muhammed Nemil Vailiyattil",
+     "Prachit Vishwas",
+     "Kc Malsawmsanga",
+     "Chiki"
+    ]
+   },
+   "Kerala Blasters": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Amrinder Singh",
+     "Amey Ranawade",
+     "James Bolton",
+     "Naocha Huidrom Singh",
+     "Aiban Dohling",
+     "Nebojša Kosović",
+     "Freddy Lallawmawma",
+     "Sreekuttan MS",
+     "Adrián Luna",
+     "Mohammed Sanan K",
+     "Fallou Ndiaye"
+    ]
+   }
+  },
+  "partita": "Goa - Kerala Blasters"
+ },
+ "1577605": {
+  "titolari": {
+   "FK Neftekhimik": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Ismagilov",
+     "M. Sukhoruchenko",
+     "P. Platonov",
+     "A. Kakhidze",
+     "N. Pechenkin",
+     "E. Mukba",
+     "A. Teshkin",
+     "N. Vasilyev",
+     "D. Sukhomlinov",
+     "L. Sharifullin",
+     "I. Mashukov"
+    ]
+   },
+   "Nizhny Novgorod": {
+    "modulo": "3-4-1-2",
+    "titolari": [
+     "I. Imamov",
+     "V. Aleksandrov",
+     "G. Shilnikov",
+     "Y. Gudkov",
+     "A. Timofeev",
+     "N. Kalinskiy",
+     "N. Ermakov",
+     "I. Bober",
+     "M. Maiga",
+     "V. Sarveli",
+     "V. Ignatenko"
+    ]
+   }
+  },
+  "partita": "FK Neftekhimik - Nizhny Novgorod"
+ },
+ "1598088": {
+  "titolari": {
+   "Port FC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "M. Falkesgaard",
+     "S. Bureerat",
+     "P. Akkratum",
+     "M. Bihr",
+     "C. Otton",
+     "S. Boonlha",
+     "P. Chamrasamee",
+     "Jude Jacob Soonsup-Bell",
+     "W. Kanitsribumphen",
+     "Bruno",
+     "T. Poeiphimai"
+    ]
+   },
+   "Prachuap": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "W. Srathongjan",
+     "J. Phasukihan",
+     "Airton",
+     "Bernardo Vilar",
+     "Lucas",
+     "K. Thawornsak",
+     "Saharat Kanyaroj",
+     "Tailson",
+     "J. Nyholm",
+     "R. Tachikawa",
+     "Édgar Méndez"
+    ]
+   }
+  },
+  "partita": "Port FC - Prachuap"
+ },
+ "1577606": {
+  "titolari": {
+   "Rotor Volgograd": {
+    "modulo": "",
+    "titolari": [
+     "N. Chagrov",
+     "T. Ayupov",
+     "E. Danilkin",
+     "A. Eldarushev",
+     "A. Khityaev",
+     "A. Khokhlachev",
+     "A. Kleshchenko",
+     "I. Manelov",
+     "N. Pokidyshev",
+     "N. Poyarkov",
+     "A. Simonyan"
+    ]
+   },
+   "KAMAZ": {
+    "modulo": "",
+    "titolari": [
+     "E. Zamerets",
+     "R. Akbashev",
+     "R. Zashchepkin",
+     "M. Uridia",
+     "M. Sultonov",
+     "A. Sukhanov",
+     "R. Ayukin",
+     "M. Burko",
+     "M. Laykin",
+     "R. Manuylov",
+     "A. Popov"
+    ]
+   }
+  },
+  "partita": "Rotor Volgograd - KAMAZ"
+ },
+ "1560086": {
+  "titolari": {
+   "Slavia Praha": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "J. Markovič",
+     "T. Holeš",
+     "D. Zima",
+     "A. N&apos;Guessan",
+     "S. Isife",
+     "W. Nowak",
+     "M. Sadílek",
+     "D. Jurásek",
+     "E. Ayaosi",
+     "M. E. Suleiman",
+     "Pavel Kacor"
+    ]
+   },
+   "Baník Ostrava": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "V. Budinský",
+     "M. Frydrych",
+     "R. Nogha",
+     "J. Míček",
+     "A. Bewene",
+     "J. Boula",
+     "D. Planka",
+     "Rhodri Smith",
+     "Artúr Musák",
+     "F. Kubala",
+     "V. Skrkon"
+    ]
+   }
+  },
+  "partita": "Slavia Praha - Baník Ostrava"
+ },
+ "1576248": {
+  "titolari": {
+   "1. FC Magdeburg": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "D. Reimann",
+     "P. Nadjombe",
+     "T. Müller",
+     "A. MacNulty",
+     "A. Nollenberger",
+     "L. Hyryläinen",
+     "F. Chávez",
+     "M. Kwarteng",
+     "E. Iyoha",
+     "M. Żukowski",
+     "B. Atik"
+    ]
+   },
+   "Energie Cottbus": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "M. Lotka",
+     "H. Rorig",
+     "D. Pelivan",
+     "T. Campulka",
+     "C. Kinsombi",
+     "L. Bittencourt",
+     "Lukas Michelbrink",
+     "T. Ciğerci",
+     "J. Boziaris",
+     "M. Hannemann",
+     "Dmytro Bohdanov"
+    ]
+   }
+  },
+  "partita": "1. FC Magdeburg - Energie Cottbus"
+ },
+ "1576243": {
+  "titolari": {
+   "Eintracht Braunschweig": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "R. Hoffmann",
+     "M. Aydın",
+     "K. Ehlers",
+     "T. Wagner",
+     "F. Di Michele Sanchez",
+     "F. Flick",
+     "N. Katterbach",
+     "A. Opoku",
+     "R. Heußer",
+     "Yann Sturm",
+     "M. Entrup"
+    ]
+   },
+   "VfL Wolfsburg": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "T. Wellenreuther",
+     "S. Kumbedi",
+     "H. Wahl",
+     "Y. Gerhardt",
+     "J. Mæhle",
+     "Vinicius Souza",
+     "M. Arnold",
+     "A. Bernhardsson",
+     "M. Damar",
+     "F. Reese",
+     "R. Glatzel"
+    ]
+   }
+  },
+  "partita": "Eintracht Braunschweig - VfL Wolfsburg"
+ },
+ "1584091": {
+  "titolari": {
+   "FC Viktoria Köln": {
+    "modulo": "3-2-4-1",
+    "titolari": [
+     "A. Schulz",
+     "M. Sponsel",
+     "T. Eisenhuth",
+     "Tim Kloss",
+     "T. Duman",
+     "Niklas Swider",
+     "P. Fallmann",
+     "N. Castelle",
+     "L. Wolf",
+     "Y. Tonye",
+     "D. Otto"
+    ]
+   },
+   "Fortuna Köln": {
+    "modulo": "4-3-1-2",
+    "titolari": [
+     "B. Zich",
+     "D. Savic",
+     "David Haider Kamm Al-Azzawe",
+     "Seymour Funger",
+     "R. Afamefuna",
+     "T. Geerkens",
+     "Bennit Bröger",
+     "J. Michelbrink",
+     "C. Harenbrock",
+     "E. Wirtz",
+     "Romeo Aigbekaen"
+    ]
+   }
+  },
+  "partita": "FC Viktoria Köln - Fortuna Köln"
+ },
+ "1576244": {
+  "titolari": {
+   "SpVgg Greuther Fürth": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Florian Hellstern",
+     "J. Dehm",
+     "J. Heuer",
+     "Hendry Aron Blank",
+     "G. Itter",
+     "S. Appelkamp",
+     "P. Will",
+     "F. Klaus",
+     "Ole Pohlmann",
+     "A. Keller",
+     "D. Srbeny"
+    ]
+   },
+   "Arminia Bielefeld": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "J. Kersken",
+     "M. Bauer",
+     "S. Russo",
+     "M. Großer",
+     "H. Koudossou",
+     "L. Jensen",
+     "M. Wörl",
+     "A. Sicker",
+     "M. Momuluh",
+     "J. Grodowski",
+     "J. Rochelt"
+    ]
+   }
+  },
+  "partita": "SpVgg Greuther Fürth - Arminia Bielefeld"
+ },
+ "1558696": {
+  "titolari": {
+   "St. Truiden": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "L. Kokubo",
+     "R. Vanwesemael",
+     "S. Taniguchi",
+     "V. Musliu",
+     "J. Pupe",
+     "A. Sissako",
+     "N. Ishiwatari",
+     "N. Mbuku",
+     "K. Matsuzawa",
+     "I. Sebaoui",
+     "S. Baždar"
+    ]
+   },
+   "Genk": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "L. Kiaba Mounganga",
+     "J. Kongolo",
+     "C. Ravych",
+     "J. Kayembe",
+     "K. Amaro",
+     "B. Heynen",
+     "B. Tahirović",
+     "Noah Adedeji-Sternberg",
+     "J. Ito",
+     "R. Durosinmi",
+     "D. Heymans"
+    ]
+   }
+  },
+  "partita": "St. Truiden - Genk"
  }
 }
