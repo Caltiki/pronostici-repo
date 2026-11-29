@@ -627,7 +627,8 @@
   "Sel": "1X + Over 1.5",
   "Prob": 79.4,
   "Equa": 1.26,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-05",
@@ -713,8 +714,7 @@
   "Sel": "1",
   "Prob": 78.4,
   "Equa": 1.28,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2026-12-05",
@@ -7826,27 +7826,6 @@
   "Sel": "Under",
   "Prob": 20.1,
   "Equa": 4.99,
-  "Rif_Book": "Pinnacle"
- },
- {
-  "Data": "2026-12-05",
-  "Ora": "13:30",
-  "Campionato": "England: Championship",
-  "Partita": "Middlesbrough - Derby County",
-  "Casa": "Middlesbrough",
-  "Ospite": "Derby County",
-  "Linea_OU": 3.25,
-  "Gol_attesi": 3.33,
-  "Margine": 5.0,
-  "Movimento": null,
-  "Principale": "si",
-  "Schedina": "si",
-  "Fonte": "OddsAPI",
-  "Gruppo": "1X2",
-  "Mercato": "1X2",
-  "Sel": "X",
-  "Prob": 13.6,
-  "Equa": 7.35,
   "Rif_Book": "Pinnacle"
  }
 ]
