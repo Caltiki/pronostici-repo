@@ -462,7 +462,42 @@
     "partite_squadra": 15,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "FC Orenburg": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "B. Ovsyannikov",
+     "M. Sivis",
+     "J. Palacios",
+     "A. Tataev",
+     "E. Tsenov",
+     "E. Nazarenko",
+     "E. Bolotov",
+     "J. Thompson",
+     "D. Puebla",
+     "D. Rybchinskiy",
+     "G. Guzina"
+    ]
+   },
+   "Rodina Moskva": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "S. Volkov",
+     "Igor Silva",
+     "Rodrigo Becão",
+     "A. Meshchaninov",
+     "D. Machado",
+     "Iker Pozo",
+     "L. Musaev",
+     "A. Egorychev",
+     "A. Maksimenko",
+     "G. Onugkha",
+     "S. Bakaev"
+    ]
+   }
+  },
+  "partita": "FC Orenburg - Rodina Moskva"
  },
  "1584477": {
   "assenti": [
@@ -562,7 +597,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Hamstring Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Çorum FK": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Marcos Felipe",
+     "Alexandre Penetra",
+     "S. Saatçı",
+     "Ç. Söyüncü",
+     "A. Borza",
+     "C. Ünder",
+     "Y. Ramadani",
+     "M. Diomandé",
+     "A. Kyziridis",
+     "Ermin Mahmić",
+     "C. Ramírez"
+    ]
+   },
+   "Kocaelispor": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "S. Öztaşdelen",
+     "U. Yıldız",
+     "M. Maglica",
+     "A. Dijksteel",
+     "R. Rivas",
+     "T. Bingöl",
+     "B. Kutlu",
+     "Mahamadou Susoho Sissoho",
+     "Gonçalo Santos Sousa",
+     "D. Agyei",
+     "M. Baku"
+    ]
+   }
+  },
+  "partita": "Çorum FK - Kocaelispor"
  },
  "1552235": {
   "assenti": [
@@ -7359,5 +7429,153 @@
    }
   },
   "partita": "Incheon United - Gangwon FC"
+ },
+ "1526043": {
+  "titolari": {
+   "Neman": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "N. Matysyuk",
+     "A. Vasiljev",
+     "I. Sadovnichiy",
+     "S. Jimoh",
+     "Y. Pantea",
+     "D. Lisakovich",
+     "M. Kozlov",
+     "O. Evdokimov",
+     "P. Savitskiy",
+     "D. Spătaru",
+     "S. Pushnyakov"
+    ]
+   },
+   "FC Gomel": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "S. Kleshchuk",
+     "D. Shaykhtdinov",
+     "G. Kukushkin",
+     "A. Gavrilovich",
+     "V. Martinkevich",
+     "K. Danilin",
+     "D. Silinskiy",
+     "V. Sotnikov",
+     "R. Adeola",
+     "K. Leonovich",
+     "T. Simanenka"
+    ]
+   }
+  },
+  "partita": "Neman - FC Gomel"
+ },
+ "1526044": {
+  "titolari": {
+   "Slavia Mozyr": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "E. Abramovich",
+     "Y. Kuznetsov",
+     "A. Shemruk",
+     "D. Fedorenko",
+     "O. Batyshchev",
+     "K. Chernook",
+     "A. Antilevskiy",
+     "N. Melnikov",
+     "A. Dzhigero",
+     "T. Lutsevich",
+     "A. Derzhinskiy"
+    ]
+   },
+   "Dinamo Brest": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "I. Malashchitskiy",
+     "E. Khralenkov",
+     "E. Kortsov",
+     "R. Yuzepchuk",
+     "N. Stepanov",
+     "D. Kovalevich",
+     "D. Grechikho",
+     "I. Zenkov",
+     "V. Lyakh",
+     "Ž. Popović",
+     "K. Glushchenkov"
+    ]
+   }
+  },
+  "partita": "Slavia Mozyr - Dinamo Brest"
+ },
+ "1526046": {
+  "titolari": {
+   "Torpedo Zhodino": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "M. Maslennikov",
+     "D. Zhulpa",
+     "Z. Baranok",
+     "V. Melko",
+     "A. Bykov",
+     "K. Premudrov",
+     "N. Korzun",
+     "V. Pobudey",
+     "T. Sharkovskiy",
+     "A. Frantsuzov",
+     "A. Lomovitskiy"
+    ]
+   },
+   "Baranovichi": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "D. Shapko",
+     "N. Ryabykh",
+     "S. Kendysh",
+     "Kirill Muzychenko",
+     "T. Tkachev",
+     "T. Pukhov",
+     "E. Lapun",
+     "F. Lebedev",
+     "V. Potorocha",
+     "M. Artyukh",
+     "Z. Gitselev"
+    ]
+   }
+  },
+  "partita": "Torpedo Zhodino - Baranovichi"
+ },
+ "1585844": {
+  "titolari": {
+   "Pendikspor": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "E. Dadük",
+     "K. Kalafat",
+     "T. İnce",
+     "V. Soldo",
+     "S. Abifade",
+     "M. Özdemir",
+     "D. Hrelja",
+     "B. Karadeniz",
+     "H. Yeşil",
+     "E. Pekdemir",
+     "Thuram"
+    ]
+   },
+   "Iğdır FK": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "J. Szumski",
+     "S. Asan",
+     "A. Ãztürk",
+     "L. Kouagba",
+     "S. Gönül",
+     "D. Erdoğan",
+     "F. Afena-Gyan",
+     "G. Kaya",
+     "G. Crociata",
+     "S. Gürler",
+     "A. Çolak"
+    ]
+   }
+  },
+  "partita": "Pendikspor - Iğdır FK"
  }
 }
