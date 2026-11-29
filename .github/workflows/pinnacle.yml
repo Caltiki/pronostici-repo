@@ -135,7 +135,27 @@ jobs:
             echo "::warning::apifootball_predizioni.py non e' nel repository: passo saltato."
             exit 0
           fi
+          # (29/11) SOLO SE AVANZA. apifootball.py scrive in apifootball_pro.json
+          # quante richieste restano SOPRA la scorta per le quote Pinnacle fino
+          # all'ultimo giro (scorta.margine). Un giro di pronostici ne usa fino
+          # a 350: sotto i 400 di margine si salta, e le partite le prende un
+          # giro dopo o il mattino seguente.
+          MARGINE=$(python3 -c "import json;print(int((json.load(open('ghdata/apifootball_pro.json')).get('scorta') or {}).get('margine') or 0))" 2>/dev/null || echo 0)
+          if [ "${MARGINE}" -lt 400 ]; then
+            echo "Pronostici saltati: sopra la scorta per Pinnacle restano ${MARGINE} richieste (servono 400)."
+            exit 0
+          fi
           python apifootball_predizioni.py --dati ghdata
+
+      # (29/11) LE RICHIESTE RIMASTE A FINE GIRO, da /status (non costa):
+      # il giro dopo misura da qui quanto usano gli altri sulla stessa chiave
+      # (il ponte dei live, i giri di Statarea) e lo tiene nella scorta.
+      - name: Richieste rimaste a fine giro
+        if: steps.pinnacle.outcome == 'success'
+        continue-on-error: true
+        env:
+          APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
+        run: python apifootball.py restanti --dati ghdata
 
       - name: Pubblica i file Pinnacle sul repository pubblico
         if: steps.pinnacle.outcome == 'success'
