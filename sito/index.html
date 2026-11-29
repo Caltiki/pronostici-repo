@@ -11129,10 +11129,11 @@
         leggiUrl(BASE + "calendario_" + d + ".json?t=" + t, "calendario_" + d),
         leggi("partite_api_" + d + ".json").catch(function () { return {}; }),
         d >= oggi() ? leggi("scheda_" + d + ".json").catch(function () { return null; }) : null,
-        d <= oggi() ? leggiUrl(BASE + "statistiche_" + d + ".json?t=" + t, "statistiche_" + d).catch(function () { return null; }) : null
+        d <= oggi() ? leggiUrl(BASE + "statistiche_" + d + ".json?t=" + t, "statistiche_" + d).catch(function () { return null; }) : null,
+        caricaFinite(d)
       ]).then(function (b) {
         if (stato.sez !== "cal" || CAL.data !== d) return;
-        var lista = Array.isArray(b[0]) ? b[0] : [], mappa = b[1] && typeof b[1] === "object" ? b[1] : {};
+        var lista = sistemaStati(Array.isArray(b[0]) ? b[0] : [], d, b[4]), mappa = b[1] && typeof b[1] === "object" ? b[1] : {};
         CAL.stat = b[3] && typeof b[3] === "object" ? b[3] : {};
         var sito = {};
         for (var k in mappa) sito[String(mappa[k])] = true;
@@ -11194,6 +11195,35 @@
     }
     return sito;
   }
+  // (230) LE PARTITE "IN CORSO" DA ORE. Il calendario si rifa' a ogni giro
+  // Pinnacle; quando le richieste del giorno finiscono (sabato 28 e domenica
+  // 29 dalle 17-18) resta fermo con gli stati del pomeriggio, e Pyunik-Ararat
+  // delle 16 alle 21 aveva ancora la pillola rossa "0-0". Qui, per le
+  // partite che il calendario da' in corso: se il ponte dei live ha il
+  // risultato finale (/finite) si usa quello; se no, passate 2 ore e mezza
+  // dal via (3 e mezza con supplementari o rigori) la partita e' "finita,
+  // risultato in arrivo", col punteggio letto per ultimo solo nel titolo.
+  function minutiRoma() {
+    try {
+      var p = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Rome", hour: "2-digit", minute: "2-digit", hour12: false }).format(new Date()).split(":");
+      return (parseInt(p[0], 10) % 24) * 60 + parseInt(p[1], 10);
+    } catch (e) { var t = new Date(); return t.getHours() * 60 + t.getMinutes(); }
+  }
+  function sistemaStati(lista, d, fin) {
+    var ora = minutiRoma(), o = oggi();
+    (lista || []).forEach(function (x) {
+      if (!x || !IN_CORSO[String(x.stato || "").toUpperCase()]) return;
+      var f = fin && fin[String(x.id)];
+      if (f && String(f.stato || "").toUpperCase() === "FT" && f.gc != null && f.go != null) {
+        x.stato = "FT"; x.gc = f.gc; x.go = f.go; return;
+      }
+      var m = /^(\d{1,2}):(\d{2})/.exec(String(x.ora || ""));
+      var lungo = ["ET", "BT", "P"].indexOf(String(x.stato).toUpperCase()) >= 0 ? 210 : 150;
+      var passati = d < o ? 9999 : (d === o && m ? ora - (parseInt(m[1], 10) * 60 + parseInt(m[2], 10)) : 0);
+      if (passati > lungo) { x.statoLetto = x.stato; x.stato = "FIN?"; }
+    });
+    return lista;
+  }
   function statoCal(x, segno) {
     var vivo = DATI_LIVE && DATI_LIVE[x.id] && IN_CORSO[DATI_LIVE[x.id].stato] ? DATI_LIVE[x.id] : null;
     if (vivo) return { vivo: true, html: pillolaLive(vivo) };
@@ -11206,6 +11236,7 @@
       return { html: risHtml(g, es, es ? (es === "presa" ? "segno dell'Elo uscito" : "segno dell'Elo non uscito") : "risultato finale", "lv-ris-mini") };
     }
     if (IN_CORSO[st]) return { vivo: true, html: '<span class="live">' + esc(g || "in corso") + "</span>" };
+    if (st === "FIN?") return { html: '<span class="pill" title="' + esc("Il calendario non e' stato ancora aggiornato" + (g ? ": ultimo punteggio letto " + g : "")) + '">finita \u00b7 risultato in arrivo</span>' };
     if (st === "PST") return { html: '<span class="pill">rinviata</span>' };
     if (st === "CANC" || st === "ABD") return { html: '<span class="pill">annullata</span>' };
     return { html: "" };
@@ -11554,10 +11585,11 @@
       return Promise.all([
         leggiUrl(BASE + "calendario_" + d + ".json?t=" + t, "calendario_" + d),
         leggi("partite_api_" + d + ".json").catch(function () { return {}; }),
-        leggi("scheda_" + d + ".json").catch(function () { return null; })
+        leggi("scheda_" + d + ".json").catch(function () { return null; }),
+        caricaFinite(d)
       ]).then(function (b) {
         if (stato.sez !== "elo" || ELO.vista !== "partite" || ELO.data !== d) return;
-        var lista = Array.isArray(b[0]) ? b[0] : [], sito = {};
+        var lista = sistemaStati(Array.isArray(b[0]) ? b[0] : [], d, b[3]), sito = {};
         for (var k in (b[1] || {})) sito[String(b[1][k])] = true;
         // (137) "Tutto su questa partita": stesso aggancio del Calendario
         linkSchede(sito, b[1] || {}, b[2], d);
