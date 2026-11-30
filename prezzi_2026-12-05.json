@@ -715,8 +715,7 @@
   "Sel": "1X + Over 1.5",
   "Prob": 79.4,
   "Equa": 1.26,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2026-12-05",
@@ -780,7 +779,8 @@
   "Sel": "1",
   "Prob": 78.4,
   "Equa": 1.28,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-05",
@@ -972,8 +972,7 @@
   "Sel": "1X + Over 1.5",
   "Prob": 75.0,
   "Equa": 1.33,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2026-12-05",
@@ -1080,8 +1079,7 @@
   "Sel": "X2 + Over 1.5",
   "Prob": 74.3,
   "Equa": 1.35,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2026-12-05",
@@ -1144,7 +1142,8 @@
   "Sel": "1X + Over 1.5",
   "Prob": 73.4,
   "Equa": 1.36,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-05",
@@ -1249,7 +1248,8 @@
   "Sel": "1",
   "Prob": 72.5,
   "Equa": 1.38,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-05",
@@ -1334,7 +1334,8 @@
   "Sel": "1X + Over 1.5",
   "Prob": 71.7,
   "Equa": 1.39,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-05",
@@ -1460,8 +1461,7 @@
   "Sel": "1",
   "Prob": 69.5,
   "Equa": 1.44,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2026-12-05",
@@ -1587,7 +1587,8 @@
   "Sel": "2",
   "Prob": 68.4,
   "Equa": 1.46,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-05",
@@ -1882,8 +1883,7 @@
   "Sel": "1",
   "Prob": 66.5,
   "Equa": 1.5,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2026-12-05",
@@ -8845,14 +8845,14 @@
  },
  {
   "Data": "2026-12-05",
-  "Ora": "20:45",
-  "Campionato": "France: Ligue 1",
-  "Partita": "Paris FC - Le Mans FC",
-  "Casa": "Paris FC",
-  "Ospite": "Le Mans FC",
+  "Ora": "15:00",
+  "Campionato": "Italy: Serie A",
+  "Partita": "Monza - Como",
+  "Casa": "Monza",
+  "Ospite": "Como",
   "Linea_OU": 3.0,
   "Gol_attesi": 3.16,
-  "Margine": 3.6,
+  "Margine": 3.7,
   "Movimento": null,
   "Principale": "si",
   "Schedina": "si",
@@ -8860,20 +8860,20 @@
   "Gruppo": "1X2",
   "Mercato": "1X2",
   "Sel": "X",
-  "Prob": 19.7,
-  "Equa": 5.08,
+  "Prob": 20.0,
+  "Equa": 5.0,
   "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2026-12-05",
   "Ora": "20:45",
-  "Campionato": "France: Ligue 1",
-  "Partita": "RC Lens - Le Havre",
-  "Casa": "RC Lens",
-  "Ospite": "Le Havre",
+  "Campionato": "Italy: Serie A",
+  "Partita": "Napoli - Lecce",
+  "Casa": "Napoli",
+  "Ospite": "Lecce",
   "Linea_OU": 3.0,
   "Gol_attesi": 3.16,
-  "Margine": 3.4,
+  "Margine": 3.7,
   "Movimento": null,
   "Principale": "si",
   "Schedina": "si",
@@ -8881,8 +8881,8 @@
   "Gruppo": "1X2",
   "Mercato": "1X2",
   "Sel": "X",
-  "Prob": 18.1,
-  "Equa": 5.52,
+  "Prob": 16.9,
+  "Equa": 5.92,
   "Rif_Book": "Pinnacle"
  },
  {
@@ -8925,6 +8925,27 @@
   "Sel": "X",
   "Prob": 14.0,
   "Equa": 7.14,
+  "Rif_Book": "Pinnacle"
+ },
+ {
+  "Data": "2026-12-05",
+  "Ora": "13:30",
+  "Campionato": "England: Championship",
+  "Partita": "Middlesbrough - Derby County",
+  "Casa": "Middlesbrough",
+  "Ospite": "Derby County",
+  "Linea_OU": 3.25,
+  "Gol_attesi": 3.33,
+  "Margine": 5.0,
+  "Movimento": null,
+  "Principale": "si",
+  "Schedina": "si",
+  "Fonte": "OddsAPI",
+  "Gruppo": "1X2",
+  "Mercato": "1X2",
+  "Sel": "X",
+  "Prob": 13.6,
+  "Equa": 7.35,
   "Rif_Book": "Pinnacle"
  }
 ]

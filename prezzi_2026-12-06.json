@@ -592,8 +592,7 @@
   "Sel": "1X + Over 1.5",
   "Prob": 68.4,
   "Equa": 1.46,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2026-12-06",
@@ -1316,7 +1315,8 @@
   "Sel": "1",
   "Prob": 61.0,
   "Equa": 1.64,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-06",
@@ -4739,6 +4739,27 @@
   "Sel": "Under",
   "Prob": 22.5,
   "Equa": 4.44,
+  "Rif_Book": "Pinnacle"
+ },
+ {
+  "Data": "2026-12-06",
+  "Ora": "21:00",
+  "Campionato": "Spain: Laliga",
+  "Partita": "Atlético Madrid - Real Betis",
+  "Casa": "Atlético Madrid",
+  "Ospite": "Real Betis",
+  "Linea_OU": 3.0,
+  "Gol_attesi": 3.16,
+  "Margine": 3.8,
+  "Movimento": null,
+  "Principale": "si",
+  "Schedina": "si",
+  "Fonte": "OddsAPI",
+  "Gruppo": "1X2",
+  "Mercato": "1X2",
+  "Sel": "X",
+  "Prob": 20.9,
+  "Equa": 4.78,
   "Rif_Book": "Pinnacle"
  },
  {
