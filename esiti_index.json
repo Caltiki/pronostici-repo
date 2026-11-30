@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30 07:24",
+ "aggiornato": "2026-11-30 13:24",
  "date": [
   "2026-11-16",
   "2026-11-17",
@@ -117,16 +117,16 @@
    "righe": 3770
   },
   "2026-11-30": {
-   "presa": 57,
-   "sbagliata": 38,
+   "presa": 56,
+   "sbagliata": 40,
    "rimborso": 0,
-   "attesa": 400,
-   "righe": 495
+   "attesa": 534,
+   "righe": 630
   }
  },
  "taratura": {
   "totale": {
-   "righe": 28992,
+   "righe": 28993,
    "partite": 3495,
    "prevista": 54.3,
    "uscita": 54.6,
@@ -135,71 +135,71 @@
   },
   "fasce": [
    {
-    "righe": 4933,
-    "partite": 2920,
+    "righe": 4934,
+    "partite": 2922,
     "prevista": 37.4,
-    "uscita": 36.7,
+    "uscita": 36.6,
     "scarto": -0.8,
     "errore_std": 0.7,
     "fascia": "35-40%"
    },
    {
-    "righe": 3823,
-    "partite": 2412,
+    "righe": 3824,
+    "partite": 2414,
     "prevista": 42.3,
-    "uscita": 44.4,
-    "scarto": 2.1,
+    "uscita": 44.5,
+    "scarto": 2.2,
     "errore_std": 0.8,
     "fascia": "40-45%"
    },
    {
-    "righe": 2755,
-    "partite": 2019,
+    "righe": 2753,
+    "partite": 2020,
     "prevista": 47.3,
     "uscita": 47.0,
-    "scarto": -0.3,
+    "scarto": -0.4,
     "errore_std": 1.0,
     "fascia": "45-50%"
    },
    {
-    "righe": 4544,
-    "partite": 2596,
+    "righe": 4547,
+    "partite": 2597,
     "prevista": 52.4,
-    "uscita": 52.4,
-    "scarto": -0.0,
+    "uscita": 52.5,
+    "scarto": 0.0,
     "errore_std": 0.7,
     "fascia": "50-55%"
    },
    {
-    "righe": 3734,
+    "righe": 3731,
     "partite": 2431,
     "prevista": 57.4,
-    "uscita": 56.8,
-    "scarto": -0.6,
+    "uscita": 56.7,
+    "scarto": -0.7,
     "errore_std": 0.8,
     "fascia": "55-60%"
    },
    {
-    "righe": 2654,
-    "partite": 1808,
+    "righe": 2653,
+    "partite": 1809,
     "prevista": 62.2,
-    "uscita": 62.8,
+    "uscita": 62.9,
     "scarto": 0.7,
     "errore_std": 0.9,
     "fascia": "60-65%"
    },
    {
-    "righe": 1848,
-    "partite": 1409,
+    "righe": 1849,
+    "partite": 1411,
     "prevista": 67.3,
-    "uscita": 70.2,
-    "scarto": 2.9,
+    "uscita": 70.3,
+    "scarto": 3.0,
     "errore_std": 1.1,
     "fascia": "65-70%"
    },
    {
     "righe": 1369,
-    "partite": 1139,
+    "partite": 1138,
     "prevista": 72.3,
     "uscita": 73.7,
     "scarto": 1.4,
@@ -207,10 +207,10 @@
     "fascia": "70-75%"
    },
    {
-    "righe": 1560,
-    "partite": 1429,
+    "righe": 1561,
+    "partite": 1430,
     "prevista": 77.8,
-    "uscita": 75.9,
+    "uscita": 75.8,
     "scarto": -1.9,
     "errore_std": 1.1,
     "fascia": "75-80%"
@@ -254,7 +254,7 @@
   ],
   "gruppi": [
    {
-    "righe": 14695,
+    "righe": 14696,
     "partite": 3351,
     "prevista": 47.5,
     "uscita": 48.1,
@@ -283,16 +283,16 @@
    {
     "righe": 3580,
     "partite": 3494,
-    "prevista": 57.3,
+    "prevista": 57.2,
     "uscita": 55.3,
-    "scarto": -1.9,
+    "scarto": -2.0,
     "errore_std": 0.8,
     "nome": "Gol NoGol"
    }
   ],
   "fonti": [
    {
-    "righe": 24289,
+    "righe": 24290,
     "partite": 2862,
     "prevista": 54.2,
     "uscita": 54.7,
