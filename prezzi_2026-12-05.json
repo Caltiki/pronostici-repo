@@ -634,28 +634,6 @@
   "Data": "2026-12-05",
   "Ora": "16:00",
   "Campionato": "England: Championship",
-  "Partita": "Portsmouth - West Bromwich Albion",
-  "Casa": "Portsmouth",
-  "Ospite": "West Bromwich Albion",
-  "Linea_OU": 2.25,
-  "Gol_attesi": 2.33,
-  "Margine": 4.7,
-  "Movimento": null,
-  "Principale": "si",
-  "Schedina": "si",
-  "Fonte": "OddsAPI",
-  "Gruppo": "Under Over",
-  "Mercato": "OU 3.5",
-  "Sel": "Under",
-  "Prob": 79.3,
-  "Equa": 1.26,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
- },
- {
-  "Data": "2026-12-05",
-  "Ora": "16:00",
-  "Campionato": "England: Championship",
   "Partita": "Stoke City - Queens Park Rangers",
   "Casa": "Stoke City",
   "Ospite": "Queens Park Rangers",
@@ -1155,8 +1133,7 @@
   "Mercato": "Esito + Gol",
   "Sel": "1X + Over 1.5",
   "Prob": 72.2,
-  "Equa": 1.38,
-  "InSchedina": "si"
+  "Equa": 1.38
  },
  {
   "Data": "2026-12-05",
@@ -1594,7 +1571,8 @@
   "Mercato": "1X2",
   "Sel": "1",
   "Prob": 67.4,
-  "Equa": 1.48
+  "Equa": 1.48,
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-05",
@@ -1761,7 +1739,8 @@
   "Sel": "X2 + Under 4.5",
   "Prob": 66.1,
   "Equa": 1.51,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-05",
@@ -7827,5 +7806,25 @@
   "Prob": 20.1,
   "Equa": 4.99,
   "Rif_Book": "Pinnacle"
+ },
+ {
+  "Data": "2026-12-05",
+  "Ora": "16:00",
+  "Campionato": "England: Premier League",
+  "Partita": "Bournemouth - Hull",
+  "Casa": "Bournemouth",
+  "Ospite": "Hull",
+  "Linea_OU": 3.0,
+  "Gol_attesi": 3.16,
+  "Margine": 1.5,
+  "Movimento": 0.0,
+  "Principale": "si",
+  "Schedina": "si",
+  "Fonte": "AsianOdds",
+  "Gruppo": "1X2",
+  "Mercato": "1X2",
+  "Sel": "X",
+  "Prob": 19.6,
+  "Equa": 5.1
  }
 ]
