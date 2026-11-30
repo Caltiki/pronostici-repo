@@ -1,145 +1,428 @@
 [
  {
-  "Casa": "Boca Juniors",
-  "Ospite": "Gimnasia",
-  "Ora": "00:30",
+  "Casa": "CD Guadalajara",
+  "Ospite": "Pachuca",
+  "Ora": "02:07",
   "Data": "2026-11-30",
-  "Lega": "Argentine Primera Division",
+  "Lega": "Liga MX",
   "Giornata": "",
-  "P1": 59.53,
-  "PX": 24.09,
-  "P2": 16.41,
-  "P_GG": 44.52,
-  "P_NG": 55.48,
-  "P_O15": 70.61,
-  "P_U15": 29.39,
-  "P_O25": 45.26,
-  "P_U25": 54.74,
-  "P_O35": 23.23,
-  "P_U35": 76.77,
-  "P_O45": 13.35,
-  "P_U45": 86.65,
-  "PT1": 40.85,
-  "PTX": 45.56,
-  "PT2": 13.59,
-  "P_Primo_Casa": 63.89,
-  "P_Nessun_Gol": 8.05,
-  "P_Primo_Ospite": 28.06,
-  "Esatto": "1-0",
-  "P_Esatto": 15.25,
+  "P1": 57.33,
+  "PX": 22.24,
+  "P2": 20.43,
+  "P_GG": 58.48,
+  "P_NG": 41.52,
+  "P_O15": 81.15,
+  "P_U15": 18.85,
+  "P_O25": 59.45,
+  "P_U25": 40.55,
+  "P_O35": 36.26,
+  "P_U35": 63.74,
+  "P_O45": 22.38,
+  "P_U45": 77.62,
+  "PT1": 47.74,
+  "PTX": 34.5,
+  "PT2": 17.76,
+  "P_Primo_Casa": 65.39,
+  "P_Nessun_Gol": 4.55,
+  "P_Primo_Ospite": 30.06,
+  "Esatto": "2-1",
+  "P_Esatto": 10.57,
   "Esatti": {
    "casa": [
     [
+     "2-1",
+     10.57
+    ],
+    [
      "1-0",
-     15.25
+     9.58
     ],
     [
      "2-0",
-     11.69
-    ],
-    [
-     "2-1",
-     10.08
-    ],
-    [
-     "3-0",
-     6.73
+     8.65
     ],
     [
      "3-1",
-     5.0
+     6.32
+    ],
+    [
+     "3-0",
+     5.8
     ],
     [
      "3-2",
-     2.2
+     3.76
     ],
     [
      "Other",
-     8.59
+     12.65
     ]
    ],
    "pareggio": [
     [
      "1-1",
-     11.47
-    ],
-    [
-     "0-0",
-     8.05
+     10.55
     ],
     [
      "2-2",
-     3.81
+     5.58
+    ],
+    [
+     "0-0",
+     4.55
+    ],
+    [
+     "3-3",
+     1.37
     ],
     [
      "Other",
-     0.11
+     0.2
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     5.7
+    ],
+    [
+     "0-1",
+     4.73
+    ],
+    [
+     "0-2",
+     2.49
+    ],
+    [
+     "2-3",
+     2.13
+    ],
+    [
+     "1-3",
+     1.98
+    ],
+    [
+     "0-3",
+     1.13
+    ],
+    [
+     "Other",
+     2.27
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 65.5,
+   "equal_8": 10.16,
+   "under_8": 24.34,
+   "over_9": 54.51,
+   "equal_9": 10.99,
+   "under_9": 34.5,
+   "over_10.5": 43.58,
+   "under_10.5": 56.42
+  },
+  "Linee_Casa": {
+   "over_1.5": 57.03,
+   "under_1.5": 42.97,
+   "over_2.5": 30.1,
+   "under_2.5": 69.9,
+   "over_3.5": 12.85,
+   "under_3.5": 87.15
+  },
+  "Linee_Ospite": {
+   "over_0.5": 58.78,
+   "under_0.5": 41.22,
+   "over_1.5": 26.61,
+   "under_1.5": 73.39,
+   "over_2.5": 9.08,
+   "under_2.5": 90.92,
+   "over_3.5": 2.47,
+   "under_3.5": 97.53
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Nov 30, 2026 1.07am",
+  "Url": "https://www.sportsmole.co.uk/football/liga-mx/guadalajara-vs-pachuca_game_263523.html",
+  "Url_Preview": "",
+  "Id": "263523"
+ },
+ {
+  "Casa": "Cruz Azul",
+  "Ospite": "Club Leon",
+  "Ora": "04:00",
+  "Data": "2026-11-30",
+  "Lega": "Liga MX",
+  "Giornata": "",
+  "P1": 52.33,
+  "PX": 23.49,
+  "P2": 24.18,
+  "P_GG": 60.36,
+  "P_NG": 39.64,
+  "P_O15": 81.78,
+  "P_U15": 18.22,
+  "P_O25": 60.57,
+  "P_U25": 39.43,
+  "P_O35": 37.06,
+  "P_U35": 62.94,
+  "P_O45": 22.64,
+  "P_U45": 77.36,
+  "PT1": 41.34,
+  "PTX": 39.04,
+  "PT2": 19.62,
+  "P_Primo_Casa": 60.22,
+  "P_Nessun_Gol": 4.61,
+  "P_Primo_Ospite": 35.17,
+  "Esatto": "1-1",
+  "P_Esatto": 10.63,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     10.47
+    ],
+    [
+     "1-0",
+     8.4
+    ],
+    [
+     "2-0",
+     7.56
+    ],
+    [
+     "3-1",
+     5.8
+    ],
+    [
+     "3-0",
+     5.0
+    ],
+    [
+     "3-2",
+     3.7
+    ],
+    [
+     "Other",
+     11.41
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.63
+    ],
+    [
+     "2-2",
+     6.18
+    ],
+    [
+     "0-0",
+     4.61
+    ],
+    [
+     "3-3",
+     1.68
+    ],
+    [
+     "Other",
+     0.38
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     6.58
+    ],
+    [
+     "0-1",
+     5.21
+    ],
+    [
+     "0-2",
+     3.02
+    ],
+    [
+     "2-3",
+     2.5
+    ],
+    [
+     "1-3",
+     2.43
+    ],
+    [
+     "0-3",
+     1.47
+    ],
+    [
+     "Other",
+     2.97
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 66.3,
+   "equal_8": 10.02,
+   "under_8": 23.68,
+   "over_9": 55.38,
+   "equal_9": 10.92,
+   "under_9": 33.7,
+   "over_10.5": 44.44,
+   "under_10.5": 55.56
+  },
+  "Linee_Casa": {
+   "over_1.5": 54.68,
+   "under_1.5": 45.32,
+   "over_2.5": 27.97,
+   "under_2.5": 72.03,
+   "over_3.5": 11.79,
+   "under_3.5": 88.21
+  },
+  "Linee_Ospite": {
+   "over_0.5": 63.02,
+   "under_0.5": 36.98,
+   "over_1.5": 30.91,
+   "under_1.5": 69.09,
+   "over_2.5": 11.43,
+   "under_2.5": 88.57,
+   "over_3.5": 3.35,
+   "under_3.5": 96.65
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Nov 30, 2026 3.00am",
+  "Url": "https://www.sportsmole.co.uk/football/liga-mx/cruz-azul-vs-club-leon_game_263522.html",
+  "Url_Preview": "",
+  "Id": "263522"
+ },
+ {
+  "Casa": "Kudrivka",
+  "Ospite": "Metalist Kharkiv",
+  "Ora": "12:00",
+  "Data": "2026-11-30",
+  "Lega": "Ukrainian Premier League",
+  "Giornata": "Gameweek 14",
+  "P1": 10.66,
+  "PX": 20.27,
+  "P2": 69.07,
+  "P_GG": 45.99,
+  "P_NG": 54.01,
+  "P_O15": 76.78,
+  "P_U15": 23.22,
+  "P_O25": 53.67,
+  "P_U25": 46.33,
+  "P_O35": 31.5,
+  "P_U35": 68.45,
+  "P_O45": 20.71,
+  "P_U45": 79.29,
+  "PT1": 13.56,
+  "PTX": 38.91,
+  "PT2": 47.53,
+  "P_Primo_Casa": 22.63,
+  "P_Nessun_Gol": 6.62,
+  "P_Primo_Ospite": 70.75,
+  "Esatto": "0-1",
+  "P_Esatto": 12.72,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     3.89
+    ],
+    [
+     "2-1",
+     3.02
+    ],
+    [
+     "2-0",
+     1.59
+    ],
+    [
+     "Other",
+     0.53
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     9.0
+    ],
+    [
+     "0-0",
+     6.62
+    ],
+    [
+     "2-2",
+     3.78
+    ],
+    [
+     "Other",
+     0.13
     ]
    ],
    "ospite": [
     [
      "0-1",
-     6.13
-    ],
-    [
-     "1-2",
-     4.48
+     12.72
     ],
     [
      "0-2",
-     2.19
+     12.51
+    ],
+    [
+     "1-2",
+     10.0
+    ],
+    [
+     "0-3",
+     8.87
     ],
     [
      "1-3",
-     1.07
+     6.38
     ],
     [
      "2-3",
-     1.04
+     2.85
     ],
     [
      "Other",
-     0.77
+     15.75
     ]
    ]
   },
   "Corner": {
-   "over_8": 58.08,
-   "equal_8": 10.65,
-   "under_8": 31.27,
-   "over_9": 47.2,
-   "equal_9": 10.88,
-   "under_9": 41.92,
-   "over_10.5": 36.93,
-   "under_10.5": 63.07
+   "over_8": 56.2,
+   "equal_8": 12.97,
+   "under_8": 30.83,
+   "over_9": 43.04,
+   "equal_9": 13.16,
+   "under_9": 43.8,
+   "over_10.5": 31.02,
+   "under_10.5": 68.98
   },
   "Linee_Casa": {
-   "over_1.5": 49.89,
-   "under_1.5": 50.11,
-   "over_2.5": 23.27,
-   "under_2.5": 76.73,
-   "over_3.5": 8.7,
-   "under_3.5": 91.3
+   "over_1.5": 14.27,
+   "under_1.5": 85.73,
+   "over_2.5": 3.03,
+   "under_2.5": 96.97,
+   "over_3.5": 0.66,
+   "under_3.5": 99.34
   },
   "Linee_Ospite": {
-   "over_0.5": 49.73,
-   "under_0.5": 50.27,
-   "over_1.5": 17.05,
-   "under_1.5": 82.95,
-   "over_2.5": 4.37,
-   "under_2.5": 95.63,
-   "over_3.5": 0.88,
-   "under_3.5": 99.12
+   "over_0.5": 87.1,
+   "under_0.5": 12.9,
+   "over_1.5": 61.72,
+   "under_1.5": 38.28,
+   "over_2.5": 34.71,
+   "under_2.5": 65.29,
+   "over_3.5": 15.88,
+   "under_3.5": 84.12
   },
   "WeSay": "",
   "WeSay_Segno": "",
-  "Ora_Sito": "Nov 29, 2026 11.30pm",
-  "Url": "https://www.sportsmole.co.uk/football/argentina-primera-division/boca-juniors-vs-gimnasia_game_271266.html",
+  "Ora_Sito": "Nov 30, 2026 11.00am",
+  "Url": "https://www.sportsmole.co.uk/football/ukrainian-premier-league/kudrivka-vs-metalist-kharkiv_game_263513.html",
   "Url_Preview": "",
-  "Id": "271266",
-  "Gol_Casa": 0,
-  "Gol_Ospite": 0,
-  "Risultato_Da": "Betimate"
+  "Id": "263513"
  },
  {
   "Casa": "Goztepe SK",
@@ -287,6 +570,288 @@
   "Url": "https://www.sportsmole.co.uk/football/super-lig/goztepe-sk-vs-trabzonspor_game_263769.html",
   "Url_Preview": "https://www.sportsmole.co.uk/football/goztepe-sk/preview/goztepe-sk-vs-trabzonspor-prediction-team-news-lineups_610081.html",
   "Id": "263769"
+ },
+ {
+  "Casa": "Shakhtar Donetsk",
+  "Ospite": "Bukovyna",
+  "Ora": "17:00",
+  "Data": "2026-11-30",
+  "Lega": "Ukrainian Premier League",
+  "Giornata": "Gameweek 14",
+  "P1": 50.65,
+  "PX": 26.34,
+  "P2": 23.01,
+  "P_GG": 51.71,
+  "P_NG": 48.29,
+  "P_O15": 73.41,
+  "P_U15": 26.59,
+  "P_O25": 49.0,
+  "P_U25": 51.0,
+  "P_O35": 26.62,
+  "P_U35": 73.38,
+  "P_O45": 14.78,
+  "P_U45": 85.22,
+  "PT1": 40.21,
+  "PTX": 40.81,
+  "PT2": 18.98,
+  "P_Primo_Casa": 60.29,
+  "P_Nessun_Gol": 7.85,
+  "P_Primo_Ospite": 31.86,
+  "Esatto": "1-1",
+  "P_Esatto": 12.37,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     11.55
+    ],
+    [
+     "2-1",
+     10.09
+    ],
+    [
+     "2-0",
+     8.79
+    ],
+    [
+     "3-0",
+     4.97
+    ],
+    [
+     "3-1",
+     4.97
+    ],
+    [
+     "3-2",
+     3.04
+    ],
+    [
+     "Other",
+     7.23
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.37
+    ],
+    [
+     "0-0",
+     7.85
+    ],
+    [
+     "2-2",
+     4.93
+    ],
+    [
+     "3-3",
+     1.08
+    ],
+    [
+     "Other",
+     0.1
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     7.16
+    ],
+    [
+     "1-2",
+     6.13
+    ],
+    [
+     "0-2",
+     3.27
+    ],
+    [
+     "1-3",
+     1.92
+    ],
+    [
+     "2-3",
+     1.42
+    ],
+    [
+     "0-3",
+     1.19
+    ],
+    [
+     "Other",
+     1.91
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 59.58,
+   "equal_8": 10.62,
+   "under_8": 29.8,
+   "over_9": 48.6,
+   "equal_9": 10.98,
+   "under_9": 40.42,
+   "over_10.5": 38.12,
+   "under_10.5": 61.88
+  },
+  "Linee_Casa": {
+   "over_1.5": 46.62,
+   "under_1.5": 53.38,
+   "over_2.5": 21.39,
+   "under_2.5": 78.61,
+   "over_3.5": 7.33,
+   "under_3.5": 92.67
+  },
+  "Linee_Ospite": {
+   "over_0.5": 59.58,
+   "under_0.5": 40.42,
+   "over_1.5": 24.99,
+   "under_1.5": 75.01,
+   "over_2.5": 7.62,
+   "under_2.5": 92.38,
+   "over_3.5": 2.01,
+   "under_3.5": 97.99
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Nov 30, 2026 4.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/ukrainian-premier-league/shakhtar-donetsk-vs-bukovyna_game_263517.html",
+  "Url_Preview": "",
+  "Id": "263517"
+ },
+ {
+  "Casa": "Fakel",
+  "Ospite": "Spartak Moscow",
+  "Ora": "17:30",
+  "Data": "2026-11-30",
+  "Lega": "Russian Premier League",
+  "Giornata": "Gameweek 16",
+  "P1": 16.47,
+  "PX": 24.35,
+  "P2": 59.18,
+  "P_GG": 42.75,
+  "P_NG": 57.25,
+  "P_O15": 68.88,
+  "P_U15": 31.12,
+  "P_O25": 42.97,
+  "P_U25": 57.03,
+  "P_O35": 22.46,
+  "P_U35": 77.54,
+  "P_O45": 13.0,
+  "P_U45": 87.0,
+  "PT1": 17.09,
+  "PTX": 42.46,
+  "PT2": 40.45,
+  "P_Primo_Casa": 27.27,
+  "P_Nessun_Gol": 9.39,
+  "P_Primo_Ospite": 63.34,
+  "Esatto": "0-1",
+  "P_Esatto": 15.3,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     6.44
+    ],
+    [
+     "2-1",
+     4.1
+    ],
+    [
+     "2-0",
+     2.56
+    ],
+    [
+     "3-1",
+     1.1
+    ],
+    [
+     "Other",
+     0.74
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.93
+    ],
+    [
+     "0-0",
+     9.39
+    ],
+    [
+     "2-2",
+     3.5
+    ],
+    [
+     "Other",
+     0.01
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     15.3
+    ],
+    [
+     "0-2",
+     12.41
+    ],
+    [
+     "1-2",
+     9.53
+    ],
+    [
+     "0-3",
+     6.26
+    ],
+    [
+     "1-3",
+     4.87
+    ],
+    [
+     "2-3",
+     2.09
+    ],
+    [
+     "Other",
+     8.72
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 51.99,
+   "equal_8": 12.11,
+   "under_8": 35.9,
+   "over_9": 40.2,
+   "equal_9": 11.8,
+   "under_9": 48.01,
+   "over_10.5": 29.66,
+   "under_10.5": 70.34
+  },
+  "Linee_Casa": {
+   "over_1.5": 16.16,
+   "under_1.5": 83.84,
+   "over_2.5": 3.91,
+   "under_2.5": 96.09,
+   "over_3.5": 0.75,
+   "under_3.5": 99.25
+  },
+  "Linee_Ospite": {
+   "over_0.5": 80.26,
+   "under_0.5": 19.74,
+   "over_1.5": 48.83,
+   "under_1.5": 51.17,
+   "over_2.5": 22.48,
+   "under_2.5": 77.52,
+   "over_3.5": 8.73,
+   "under_3.5": 91.27
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Nov 30, 2026 4.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/russian-premier-league/fakel-vs-spartak-moscow_game_263770.html",
+  "Url_Preview": "",
+  "Id": "263770"
  },
  {
   "Casa": "Lecce",
@@ -581,6 +1146,590 @@
   "Url": "https://www.sportsmole.co.uk/football/super-lig/besiktas-vs-galatasaray_game_263775.html",
   "Url_Preview": "https://www.sportsmole.co.uk/football/besiktas/preview/besiktas-vs-galatasaray-prediction-team-news-lineups_610079.html",
   "Id": "263775"
+ },
+ {
+  "Casa": "Korona Kielce",
+  "Ospite": "KS Cracovia",
+  "Ora": "19:00",
+  "Data": "2026-11-30",
+  "Lega": "Polish Ekstraklasa",
+  "Giornata": "Gameweek 16",
+  "P1": 50.84,
+  "PX": 25.48,
+  "P2": 23.63,
+  "P_GG": 54.71,
+  "P_NG": 45.29,
+  "P_O15": 75.82,
+  "P_U15": 24.18,
+  "P_O25": 51.7,
+  "P_U25": 48.3,
+  "P_O35": 28.66,
+  "P_U35": 71.34,
+  "P_O45": 16.1,
+  "P_U45": 83.9,
+  "PT1": 35.87,
+  "PTX": 42.51,
+  "PT2": 21.62,
+  "P_Primo_Casa": 56.22,
+  "P_Nessun_Gol": 6.66,
+  "P_Primo_Ospite": 37.12,
+  "Esatto": "1-1",
+  "P_Esatto": 12.13,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     10.86
+    ],
+    [
+     "1-0",
+     10.77
+    ],
+    [
+     "2-0",
+     8.55
+    ],
+    [
+     "3-1",
+     5.19
+    ],
+    [
+     "3-0",
+     4.62
+    ],
+    [
+     "3-2",
+     3.1
+    ],
+    [
+     "Other",
+     7.74
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.13
+    ],
+    [
+     "0-0",
+     6.66
+    ],
+    [
+     "2-2",
+     5.27
+    ],
+    [
+     "3-3",
+     1.18
+    ],
+    [
+     "Other",
+     0.25
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     6.7
+    ],
+    [
+     "1-2",
+     6.25
+    ],
+    [
+     "0-2",
+     3.45
+    ],
+    [
+     "1-3",
+     2.1
+    ],
+    [
+     "2-3",
+     1.72
+    ],
+    [
+     "0-3",
+     1.3
+    ],
+    [
+     "Other",
+     2.11
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 70.2,
+   "equal_8": 9.74,
+   "under_8": 20.06,
+   "over_9": 59.2,
+   "equal_9": 11.0,
+   "under_9": 29.8,
+   "over_10.5": 47.85,
+   "under_10.5": 52.15
+  },
+  "Linee_Casa": {
+   "over_1.5": 48.48,
+   "under_1.5": 51.52,
+   "over_2.5": 22.08,
+   "under_2.5": 77.92,
+   "over_3.5": 7.99,
+   "under_3.5": 92.01
+  },
+  "Linee_Ospite": {
+   "over_0.5": 61.61,
+   "under_0.5": 38.39,
+   "over_1.5": 26.73,
+   "under_1.5": 73.27,
+   "over_2.5": 8.66,
+   "under_2.5": 91.34,
+   "over_3.5": 2.36,
+   "under_3.5": 97.64
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Nov 30, 2026 6.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/polish-ekstraklasa/korona-kielce-vs-ks-cracovia_game_263774.html",
+  "Url_Preview": "",
+  "Id": "263774"
+ },
+ {
+  "Casa": "Universitatea Craiova",
+  "Ospite": "Dinamo Bucharest",
+  "Ora": "19:00",
+  "Data": "2026-11-30",
+  "Lega": "Romanian SuperLiga",
+  "Giornata": "Gameweek 17",
+  "P1": 44.64,
+  "PX": 27.5,
+  "P2": 27.85,
+  "P_GG": 53.78,
+  "P_NG": 46.22,
+  "P_O15": 74.57,
+  "P_U15": 25.43,
+  "P_O25": 49.47,
+  "P_U25": 50.53,
+  "P_O35": 28.22,
+  "P_U35": 71.78,
+  "P_O45": 15.48,
+  "P_U45": 84.52,
+  "PT1": 33.21,
+  "PTX": 42.9,
+  "PT2": 23.89,
+  "P_Primo_Casa": 51.34,
+  "P_Nessun_Gol": 7.77,
+  "P_Primo_Ospite": 40.89,
+  "Esatto": "1-1",
+  "P_Esatto": 12.49,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     10.09
+    ],
+    [
+     "2-1",
+     9.6
+    ],
+    [
+     "2-0",
+     8.24
+    ],
+    [
+     "3-1",
+     4.43
+    ],
+    [
+     "3-0",
+     3.58
+    ],
+    [
+     "3-2",
+     2.47
+    ],
+    [
+     "Other",
+     6.24
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.49
+    ],
+    [
+     "0-0",
+     7.77
+    ],
+    [
+     "2-2",
+     5.67
+    ],
+    [
+     "3-3",
+     1.26
+    ],
+    [
+     "Other",
+     0.3
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     7.56
+    ],
+    [
+     "1-2",
+     6.5
+    ],
+    [
+     "0-2",
+     4.37
+    ],
+    [
+     "1-3",
+     2.64
+    ],
+    [
+     "2-3",
+     2.26
+    ],
+    [
+     "0-3",
+     1.57
+    ],
+    [
+     "Other",
+     2.95
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 51.2,
+   "equal_8": 11.26,
+   "under_8": 37.55,
+   "over_9": 40.28,
+   "equal_9": 10.92,
+   "under_9": 48.8,
+   "over_10.5": 30.5,
+   "under_10.5": 69.5
+  },
+  "Linee_Casa": {
+   "over_1.5": 44.05,
+   "under_1.5": 55.95,
+   "over_2.5": 18.28,
+   "under_2.5": 81.72,
+   "over_3.5": 6.54,
+   "under_3.5": 93.46
+  },
+  "Linee_Ospite": {
+   "over_0.5": 64.07,
+   "under_0.5": 35.93,
+   "over_1.5": 29.99,
+   "under_1.5": 70.01,
+   "over_2.5": 10.98,
+   "under_2.5": 89.02,
+   "over_3.5": 3.25,
+   "under_3.5": 96.75
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Nov 30, 2026 6.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/romanian-superliga/cs-u-craiova-vs-dinamo-bucharest_game_263505.html",
+  "Url_Preview": "",
+  "Id": "263505"
+ },
+ {
+  "Casa": "Catanzaro",
+  "Ospite": "Avellino",
+  "Ora": "20:30",
+  "Data": "2026-11-30",
+  "Lega": "Serie B",
+  "Giornata": "Gameweek 14",
+  "P1": 43.59,
+  "PX": 27.67,
+  "P2": 28.74,
+  "P_GG": 53.28,
+  "P_NG": 46.72,
+  "P_O15": 72.81,
+  "P_U15": 27.19,
+  "P_O25": 47.85,
+  "P_U25": 52.15,
+  "P_O35": 25.83,
+  "P_U35": 74.17,
+  "P_O45": 13.88,
+  "P_U45": 86.12,
+  "PT1": 32.99,
+  "PTX": 46.64,
+  "PT2": 20.37,
+  "P_Primo_Casa": 55.09,
+  "P_Nessun_Gol": 8.12,
+  "P_Primo_Ospite": 36.79,
+  "Esatto": "1-1",
+  "P_Esatto": 12.84,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     10.85
+    ],
+    [
+     "2-1",
+     9.44
+    ],
+    [
+     "2-0",
+     7.46
+    ],
+    [
+     "3-1",
+     4.02
+    ],
+    [
+     "3-0",
+     3.62
+    ],
+    [
+     "3-2",
+     2.58
+    ],
+    [
+     "Other",
+     5.63
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.84
+    ],
+    [
+     "0-0",
+     8.12
+    ],
+    [
+     "2-2",
+     5.46
+    ],
+    [
+     "3-3",
+     1.07
+    ],
+    [
+     "Other",
+     0.19
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     8.25
+    ],
+    [
+     "1-2",
+     7.21
+    ],
+    [
+     "0-2",
+     4.63
+    ],
+    [
+     "1-3",
+     2.49
+    ],
+    [
+     "2-3",
+     1.93
+    ],
+    [
+     "0-3",
+     1.76
+    ],
+    [
+     "Other",
+     2.48
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 56.9,
+   "equal_8": 11.78,
+   "under_8": 31.32,
+   "over_9": 44.99,
+   "equal_9": 11.91,
+   "under_9": 43.1,
+   "over_10.5": 33.98,
+   "under_10.5": 66.02
+  },
+  "Linee_Casa": {
+   "over_1.5": 41.4,
+   "under_1.5": 58.6,
+   "over_2.5": 17.11,
+   "under_2.5": 82.89,
+   "over_3.5": 5.82,
+   "under_3.5": 94.18
+  },
+  "Linee_Ospite": {
+   "over_0.5": 64.35,
+   "under_0.5": 35.65,
+   "over_1.5": 29.8,
+   "under_1.5": 70.2,
+   "over_2.5": 9.92,
+   "under_2.5": 90.08,
+   "over_3.5": 2.67,
+   "under_3.5": 97.33
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Nov 30, 2026 7.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/serie-b/catanzaro-vs-avellino_game_263776.html",
+  "Url_Preview": "",
+  "Id": "263776"
+ },
+ {
+  "Casa": "Real Oviedo",
+  "Ospite": "Celta de Vigo II",
+  "Ora": "20:30",
+  "Data": "2026-11-30",
+  "Lega": "Segunda Division",
+  "Giornata": "Gameweek 16",
+  "P1": 53.78,
+  "PX": 24.26,
+  "P2": 21.96,
+  "P_GG": 53.54,
+  "P_NG": 46.46,
+  "P_O15": 75.52,
+  "P_U15": 24.48,
+  "P_O25": 51.79,
+  "P_U25": 48.21,
+  "P_O35": 29.04,
+  "P_U35": 70.96,
+  "P_O45": 16.59,
+  "P_U45": 83.41,
+  "PT1": 38.89,
+  "PTX": 42.71,
+  "PT2": 18.4,
+  "P_Primo_Casa": 61.71,
+  "P_Nessun_Gol": 6.54,
+  "P_Primo_Ospite": 31.75,
+  "Esatto": "1-0",
+  "P_Esatto": 11.56,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     11.56
+    ],
+    [
+     "2-1",
+     10.39
+    ],
+    [
+     "2-0",
+     9.2
+    ],
+    [
+     "3-1",
+     5.43
+    ],
+    [
+     "3-0",
+     5.25
+    ],
+    [
+     "3-2",
+     3.06
+    ],
+    [
+     "Other",
+     8.9
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.46
+    ],
+    [
+     "0-0",
+     6.54
+    ],
+    [
+     "2-2",
+     5.17
+    ],
+    [
+     "Other",
+     0.1
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     6.37
+    ],
+    [
+     "1-2",
+     5.98
+    ],
+    [
+     "0-2",
+     3.07
+    ],
+    [
+     "1-3",
+     1.85
+    ],
+    [
+     "2-3",
+     1.68
+    ],
+    [
+     "0-3",
+     1.13
+    ],
+    [
+     "Other",
+     1.87
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 62.29,
+   "equal_8": 11.58,
+   "under_8": 26.13,
+   "over_9": 50.02,
+   "equal_9": 12.27,
+   "under_9": 37.71,
+   "over_10.5": 38.22,
+   "under_10.5": 61.78
+  },
+  "Linee_Casa": {
+   "over_1.5": 50.16,
+   "under_1.5": 49.84,
+   "over_2.5": 23.72,
+   "under_2.5": 76.28,
+   "over_3.5": 9.0,
+   "under_3.5": 91.0
+  },
+  "Linee_Ospite": {
+   "over_0.5": 58.54,
+   "under_0.5": 41.46,
+   "over_1.5": 24.89,
+   "under_1.5": 75.11,
+   "over_2.5": 7.61,
+   "under_2.5": 92.39,
+   "over_3.5": 1.97,
+   "under_3.5": 98.03
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Nov 30, 2026 7.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/segunda-division/real-oviedo-vs-celta-de-vigo-ii_game_263661.html",
+  "Url_Preview": "",
+  "Id": "263661"
  },
  {
   "Casa": "Cagliari",
