@@ -908,14 +908,14 @@ ID_API,Data,Ora,Lega,Casa,Ospite,Q1,QX,Q2,P1 Shin,PX Shin,P2 Shin,Margine,OU,P O
 1555212,2026-11-30,18:00,Israel Liga Leumit,Hapoel Afula,Bnei Yehuda,4.65,3.88,1.54,17.9,22.0,60.1,12.2,2.75,51.4,Marathonbet,2026-11-30 14:07,si
 1555214,2026-11-30,18:00,Israel Liga Leumit,Hapoel Rishon LeZion,Ironi Modi'in,1.44,4.4,5.0,64.5,19.1,16.5,12.2,3.5,42.9,Betfair,2026-11-30 14:07,si
 1555215,2026-11-30,18:00,Israel Liga Leumit,Hapoel Ra'anana,Ashdod,3.5,3.75,1.8,25.2,23.3,51.5,10.8,2.5,58.9,Betfair,2026-11-30 14:07,si
-1550212,2026-11-30,18:30,Italy Serie A,Lecce,Atalanta,3.56,3.52,1.84,24.7,25.0,50.3,10.8,3.0,47.7,SBO,2026-11-30 14:07,
-1598761,2026-11-30,18:30,Portugal Liga Revelação U23,Sporting CP U23,Portimonense U23,1.42,3.76,4.84,63.3,21.2,15.6,17.7,3.0,47.3,SBO,2026-11-30 09:07,
-1494815,2026-11-30,19:00,Norway Eliteserien,Lillestrom,Ham-Kam,1.57,4.02,4.54,59.5,21.6,18.9,10.6,3.0,52.9,SBO,2026-11-30 15:07,
-1549066,2026-11-30,19:00,Denmark Superliga,Odense,FC Nordsjaelland,3.36,3.66,1.86,26.3,24.0,49.7,10.8,3.25,48.2,SBO,2026-11-30 14:07,
-1553238,2026-11-30,19:00,Poland Ekstraklasa,Korona Kielce,Cracovia Krakow,2.09,3.21,3.1,43.8,27.6,28.6,11.3,2.5,52.3,SBO,2026-11-30 14:07,
-1555554,2026-11-30,19:00,Israel Ligat Ha'al,Maccabi Netanya,Hapoel Beer Sheva,2.36,3.17,2.26,36.2,25.8,38.0,18.2,3.0,50.0,SBO,2026-11-30 14:07,
-1565318,2026-11-30,19:00,Romania Liga I,Universitatea Craiova,Dinamo Bucuresti,1.85,3.5,4.0,51.2,26.2,22.7,7.6,2.5,46.1,Betfair,2026-11-30 14:07,
-1576539,2026-11-30,19:00,Portugal Segunda Liga,Academica,Torreense,2.4,2.95,2.4,35.8,28.4,35.8,17.2,2.5,48.7,SBO,2026-11-30 07:07,
+1550212,2026-11-30,18:30,Italy Serie A,Lecce,Atalanta,3.56,3.52,1.84,24.7,25.0,50.3,10.8,3.0,47.7,SBO,2026-11-30 14:07,si
+1598761,2026-11-30,18:30,Portugal Liga Revelação U23,Sporting CP U23,Portimonense U23,1.42,3.76,4.84,63.3,21.2,15.6,17.7,3.0,47.3,SBO,2026-11-30 09:07,si
+1494815,2026-11-30,19:00,Norway Eliteserien,Lillestrom,Ham-Kam,1.57,4.02,4.54,59.5,21.6,18.9,10.6,3.0,52.9,SBO,2026-11-30 15:07,si
+1549066,2026-11-30,19:00,Denmark Superliga,Odense,FC Nordsjaelland,3.36,3.66,1.86,26.3,24.0,49.7,10.8,3.25,48.2,SBO,2026-11-30 14:07,si
+1553238,2026-11-30,19:00,Poland Ekstraklasa,Korona Kielce,Cracovia Krakow,2.09,3.21,3.1,43.8,27.6,28.6,11.3,2.5,52.3,SBO,2026-11-30 14:07,si
+1555554,2026-11-30,19:00,Israel Ligat Ha'al,Maccabi Netanya,Hapoel Beer Sheva,2.36,3.17,2.26,36.2,25.8,38.0,18.2,3.0,50.0,SBO,2026-11-30 14:07,si
+1565318,2026-11-30,19:00,Romania Liga I,Universitatea Craiova,Dinamo Bucuresti,1.85,3.5,4.0,51.2,26.2,22.7,7.6,2.5,46.1,Betfair,2026-11-30 14:07,si
+1576539,2026-11-30,19:00,Portugal Segunda Liga,Academica,Torreense,2.4,2.95,2.4,35.8,28.4,35.8,17.2,2.5,48.7,SBO,2026-11-30 07:07,si
 1571906,2026-11-30,20:15,Hungary NB II,Kecskeméti TE,Soroksar,1.48,3.92,5.25,62.7,21.8,15.6,12.1,2.75,50.0,Marathonbet,2026-11-30 14:07,
 1570045,2026-11-30,20:30,Spain Segunda División,Oviedo,Celta de Vigo II,1.51,3.96,5.32,62.1,22.1,15.8,10.3,2.75,50.3,SBO,2026-11-30 14:07,
 1550208,2026-11-30,20:45,Italy Serie A,Cagliari,AC Milan,4.26,3.4,1.73,20.3,26.0,53.7,10.7,2.5,48.7,SBO,2026-11-30 14:07,
@@ -923,6 +923,22 @@ ID_API,Data,Ora,Lega,Casa,Ospite,Q1,QX,Q2,P1 Shin,PX Shin,P2 Shin,Margine,OU,P O
 1570467,2026-11-30,21:00,Spain La Liga,Espanyol,Getafe,1.94,3.02,3.79,47.5,29.5,23.0,11.0,2.0,52.6,SBO,2026-11-30 14:07,
 1575547,2026-11-30,21:15,Portugal Primeira Liga,Benfica,Famalicao,1.16,6.47,11.56,81.6,12.4,6.0,10.3,3.25,50.0,SBO,2026-11-30 07:07,
 1575548,2026-11-30,21:15,Portugal Primeira Liga,Casa Pia,SC Braga,6.38,3.95,1.44,12.8,22.1,65.2,10.4,2.5,48.4,SBO,2026-11-30 07:07,
-1652984,2026-11-30,23:00,Brazil Copa Fares Lopes,Vila Real,Tirol/CEFAT,2.63,3.2,2.33,33.9,27.4,38.7,12.2,2.5,48.2,Marathonbet,2026-11-30 18:08,
-1653345,2026-11-30,23:05,Jamaica Premier League,Waterhouse,Molynes United,1.25,5.0,8.5,74.9,16.5,8.6,11.8,3.5,47.4,Betfair,2026-11-30 18:08,
+1652984,2026-11-30,23:00,Brazil Copa Fares Lopes,Vila Real,Tirol/CEFAT,2.63,3.2,2.33,33.9,27.4,38.7,12.2,2.5,48.2,Marathonbet,2026-11-30 19:08,
+1653345,2026-11-30,23:05,Jamaica Premier League,Waterhouse,Molynes United,1.25,5.0,8.5,74.9,16.5,8.6,11.8,3.5,47.4,Betfair,2026-11-30 19:08,
+1605143,2026-12-01,11:00,Armenia First League,BKMA II,Ararat-Armenia II,1.11,6.65,14.0,84.5,11.4,4.1,12.3,3.0,53.1,1xBet,2026-11-30 19:08,
+1605175,2026-12-01,12:00,Armenia First League,Olympia Yerevan,Ararat II,1.13,6.65,11.8,83.0,11.5,5.4,12.0,3.5,45.9,1xBet,2026-11-30 19:08,
+1551500,2026-12-01,13:00,Macedonia First League,Bregalnica Štip,Sileks,3.12,3.24,2.03,28.1,27.0,44.9,12.2,2.5,47.6,Marathonbet,2026-11-30 19:08,
+1554235,2026-12-01,13:00,Serbia Prva Liga,Metalac GM,FK Vozdovac,2.51,3.04,2.54,35.7,29.0,35.3,12.1,2.25,50.8,Marathonbet,2026-11-30 19:08,
+1595860,2026-12-01,14:00,Germany U19 Bundesliga,Viktoria Köln U19,Alemannia Aachen U19,1.26,5.87,6.88,74.6,13.9,11.5,10.9,4.0,51.1,1xBet,2026-11-30 19:08,
+1607227,2026-12-01,15:15,Qatar Second Division,Al Shamal II,UMM Salal,17.75,6.15,1.11,2.9,12.5,84.6,12.0,3.0,49.2,Marathonbet,2026-11-30 19:08,
 1509224,2026-12-01,16:00,Georgia Erovnuli Liga,FC Iberia 1999,Dinamo Batumi,2.34,3.25,2.58,38.5,26.9,34.6,12.3,2.5,51.0,Marathonbet,2026-11-30 07:07,
+1621639,2026-12-01,17:00,Israel Liga Alef,Hapoel Azor,Dimona,3.28,3.28,1.95,26.6,26.6,46.8,12.3,2.5,47.6,Marathonbet,2026-11-30 19:08,
+1606568,2026-12-01,17:30,Qatar Second Division,Al-Khor,Muaither SC,1.68,3.8,3.78,54.8,22.5,22.7,12.3,3.0,52.3,Marathonbet,2026-11-30 19:08,
+1622667,2026-12-01,17:35,Kuwait Premier League,Al Kuwait,Al Salmiyah,1.33,4.5,6.75,70.0,18.5,11.4,12.2,3.25,49.2,Marathonbet,2026-11-30 19:08,
+1596047,2026-12-01,20:45,England Non League Premier - Isthmian,Chatham Town,St Albans City,2.12,3.72,2.62,42.8,23.1,34.1,12.2,3.0,49.2,Marathonbet,2026-11-30 19:08,
+1596070,2026-12-01,20:45,England Non League Premier - Isthmian,Cheshunt,Dartford,3.55,3.62,1.77,24.3,23.8,51.8,12.3,2.75,51.8,Marathonbet,2026-11-30 19:08,
+1596115,2026-12-01,20:45,England Non League Premier - Isthmian,Leatherhead,Eastbourne Borough,2.51,3.55,2.26,35.7,24.4,40.0,12.3,3.0,47.7,Marathonbet,2026-11-30 19:08,
+1596516,2026-12-01,20:45,England Non League Premier - Northern,Warrington Town,Bury,3.42,3.78,1.77,25.4,22.7,51.9,12.2,3.0,50.3,Marathonbet,2026-11-30 19:08,
+1597002,2026-12-01,20:45,England Non League Premier - Southern Central,Alvechurch,Hitchin Town,1.44,3.98,5.65,64.4,21.4,14.2,12.3,3.0,47.7,Marathonbet,2026-11-30 19:08,
+1597004,2026-12-01,20:45,England Non League Premier - Southern Central,Bishop's Stortford,Stourbridge,2.58,3.58,2.2,34.7,24.2,41.2,12.1,3.0,49.2,Marathonbet,2026-11-30 19:08,
+1597398,2026-12-01,20:45,England Non League Premier - Southern South,Berkhamsted,Basingstoke Town,1.7,3.75,3.76,54.2,22.9,22.9,12.1,3.0,49.2,Marathonbet,2026-11-30 19:08,
