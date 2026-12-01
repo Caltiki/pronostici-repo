@@ -1,13 +1,13 @@
 {
  "medio": {
   "copertura": {
-   "1": 30691,
-   "2": 4646,
-   "3": 2816,
-   "4": 1400,
+   "1": 30690,
+   "2": 4645,
+   "3": 2815,
+   "4": 1401,
    "5": 610
   },
-  "totale": 40163,
+  "totale": 40161,
   "brier": 0.5764,
   "brier_clima": 0.6396,
   "fonti": [
@@ -25,13 +25,13 @@
    },
    {
     "nome": "ratingbet",
-    "partite": 2526,
-    "brier": 0.5676,
-    "brier_media": 0.5729
+    "partite": 2525,
+    "brier": 0.5675,
+    "brier_media": 0.5728
    },
    {
     "nome": "soccersite",
-    "partite": 7170,
+    "partite": 7169,
     "brier": 0.5872,
     "brier_media": 0.5787
    },
@@ -64,10 +64,10 @@
     },
     {
      "fonte": "Pinnacle",
-     "partite": 4360,
+     "partite": 4359,
      "diff": 0.0124,
      "es": 0.0018,
-     "t": 6.83
+     "t": 6.82
     },
     {
      "fonte": "altri book",
@@ -78,15 +78,15 @@
     },
     {
      "fonte": "FootyMetrics",
-     "partite": 69,
-     "diff": -0.0043,
-     "es": 0.0219,
-     "t": -0.2
+     "partite": 70,
+     "diff": -0.0033,
+     "es": 0.0216,
+     "t": -0.15
     }
    ]
   }
  },
- "aggiornato": "2026-12-01 05:02",
+ "aggiornato": "2026-12-01 08:03",
  "accordo": {
   "totale": 3685,
   "prende": {
