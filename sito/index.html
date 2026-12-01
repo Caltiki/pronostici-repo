@@ -525,6 +525,24 @@
   }
   .pbar::after { top: -4px; bottom: -4px; }
   .hb .t::after { top: -3px; bottom: -3px; }
+  /* (232) la ricerca */
+  .cerca-box input[type="search"] { width: 100%; font: inherit; font-size: 1.05rem; padding: 12px 14px; border-radius: 12px;
+    border: 1px solid var(--bordo); background: var(--carta); color: var(--testo); margin: 6px 0 4px; }
+  .cerca-sq { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0; }
+  .cerca-sq .chip-link { display: inline-flex; align-items: center; gap: 4px; text-decoration: none; }
+  .cerca-giorno { margin: 16px 2px 6px; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--tenue); }
+  .cerca-riga { display: grid; grid-template-columns: 44px 1fr auto; gap: 8px; align-items: center; text-decoration: none; color: inherit;
+    padding: 10px 12px; margin-bottom: 6px; border: 1px solid var(--bordo); border-radius: var(--raggio); background: var(--scheda); }
+  .cerca-riga:hover { border-color: var(--evidenza); }
+  .cerca-riga.senza-link:hover { border-color: var(--bordo); }
+  .cerca-riga .m { color: var(--tenue); font-variant-numeric: tabular-nums; font-size: .82rem; }
+  .cerca-riga .c { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+  .cerca-riga .c small { color: var(--tenue); font-size: .72rem; }
+  .cerca-riga .p { font-weight: 600; }
+  .cerca-riga .dove { display: flex; flex-wrap: wrap; gap: 4px; }
+  .cerca-riga .r { text-align: right; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+  .cerca-riga .r b { font-variant-numeric: tabular-nums; }
+  .cerca-riga .r i { font-style: normal; font-size: .72rem; color: var(--evidenza); white-space: nowrap; }
   /* (231) chip e riquadri che filtrano */
   .chip-lega, .pill-marg { cursor: pointer; }
   .chip-lega:hover, .pill-marg:hover { filter: brightness(.95); text-decoration: underline; text-underline-offset: 2px; }
@@ -1981,6 +1999,12 @@
         <path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/>
       </svg>
     </button>
+    <!-- (232) la ricerca di una squadra in tutte le pagine e in tutti i giorni -->
+    <button type="button" class="casa" data-sez="cerca" aria-label="Cerca una squadra" title="Cerca una squadra">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/>
+      </svg>
+    </button>
     <button data-sez="prezzi">Pronostici</button>
     <button data-sez="live" class="due">Partite<br>live</button>
     <button data-sez="cal">Calendario</button>
@@ -2414,6 +2438,11 @@
       return;
     }
     if (p[0] === "best") { stato.sez = "prezzi"; return; }
+    if (p[0] === "cerca") {
+      stato.sez = "cerca";
+      try { CERCA.q = decodeURIComponent(p[1] || ""); } catch (e) { CERCA.q = p[1] || ""; }
+      return;
+    }
     if (p[0] === "giocate") { stato.sez = "giocate"; return; }
     if (p[0] === "live") { stato.sez = "live"; return; }
     if (p[0] === "camp") {
@@ -2461,6 +2490,8 @@
       h += "/" + (CAMP.lega || "") + "/" + (CAMP.squadra ? "squadra/" + CAMP.squadra : CAMP.scheda);
     } else if (stato.sez === "elo") {
       h += "/" + ELO.vista + (ELO.vista === "partite" && ELO.data ? "/" + ELO.data : "");
+    } else if (stato.sez === "cerca") {
+      h += "/" + encodeURIComponent(CERCA.q || "");
     } else if (stato.sez === "best" || stato.sez === "giocate" || stato.sez === "live") {
       // una pagina sola, senza giornata: tiene sempre oggi e i giorni dopo
     } else if (stato.sez === "xg") {
@@ -2699,6 +2730,7 @@
     if (stato.sez === "xg") return disegnaXG();
     if (stato.sez === "best") return disegnaBest();
     if (stato.sez === "giocate") return disegnaGiocate();
+    if (stato.sez === "cerca") return disegnaCerca();
     if (stato.sez === "live") return disegnaPartiteLive();
     if (stato.sez === "cal") return disegnaCalendario();
     if (stato.sez === "camp") return disegnaCampionati();
@@ -10956,6 +10988,217 @@
   }
   function esito3(f, s) { return f > s ? "V" : f === s ? "N" : "P"; }
   function cl(x) { return x == null ? "" : x > 0.05 ? "piu" : x < -0.05 ? "meno" : ""; }
+
+  // ------------------------------------------------------------- CERCA
+  // (232) UNA SQUADRA IN TUTTO IL SITO, IN TUTTI I GIORNI. L'indice si fa
+  // la prima volta che si apre la ricerca, giorno per giorno (oggi e i
+  // giorni dopo per primi, poi quelli passati), con:
+  //   - scheda_<data>.json: le partite del sito (Pronostici, Mercato,
+  //     Consenso, Gol attesi), col link alla loro scheda; la scheda tiene
+  //     anche i 7 giorni passati, col risultato;
+  //   - calendario_<data>.json: tutte le altre partite del giorno, che il
+  //     sito non segue, col link al Calendario di quel giorno;
+  //   - campionati_index.json: le squadre dei campionati della sezione
+  //     Campionati, col link alla loro pagina.
+  // partite_api_<data>.json dice quali partite del calendario sono gia'
+  // fra quelle del sito (stessi nomi della tabella "alias" delle schede),
+  // cosi' una partita compare una volta sola.
+  var CERCA = { q: "", indice: null, pronto: null };
+  var PRE_SCHEDA = ["prezzi", "consensusmedio", "asianodds", "poisson", "consensus", "fpnet"];
+  function normCerca(t) { return senzaAccenti(String(t || "")).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(); }
+  function caricaIndiceCerca(avanza) {
+    if (CERCA.pronto) return CERCA.pronto;
+    var idx = CERCA.indice = { partite: [], squadre: [], fatti: 0, totali: 0, date: [] };
+    var t = Math.floor(Date.now() / 600000);
+    CERCA.pronto = Promise.all([
+      leggi("scheda_index.json").catch(function () { return null; }),
+      indiceCalendario().catch(function () { return null; }),
+      leggi("campionati_index.json").catch(function () { return null; }),
+      caricaLoghi().catch(function () { return null; })
+    ]).then(function (a) {
+      ((a[2] && a[2].campionati) || []).forEach(function (l) {
+        for (var id in (l.sq || {})) idx.squadre.push({ nome: l.sq[id], n: normCerca(l.sq[id]), lega: l.nome || "", href: "#camp/" + l.id + "/squadra/" + id });
+      });
+      var dS = (a[0] && a[0].date) || [], dC = (a[1] && a[1].date) || [], tutte = {};
+      dS.forEach(function (d) { tutte[d] = (tutte[d] || 0) | 1; });
+      dC.forEach(function (d) { tutte[d] = (tutte[d] || 0) | 2; });
+      var o = oggi(), ds = Object.keys(tutte);
+      var ord = ds.filter(function (d) { return d >= o; }).sort().concat(ds.filter(function (d) { return d < o; }).sort().reverse());
+      idx.totali = ord.length; idx.date = ord.slice().sort();
+      var coda = ord.slice();
+      function giorno(d) {
+        var f = tutte[d];
+        return Promise.all([
+          f & 1 ? leggi("scheda_" + d + ".json").catch(function () { return null; }) : null,
+          f & 2 ? leggiUrl(BASE + "calendario_" + d + ".json?t=" + t, "calendario_" + d).catch(function () { return null; }) : null,
+          f & 2 ? leggi("partite_api_" + d + ".json").catch(function () { return null; }) : null
+        ]).then(function (b) {
+          var sch = b[0], cal = Array.isArray(b[1]) ? b[1] : [], mappa = b[2] && typeof b[2] === "object" ? b[2] : {};
+          var al = sch && sch.alias ? sch.alias : {}, link = {}, rango = {}, gia = {};
+          for (var k in al) {
+            var pre = k.split("|")[0], r = PRE_SCHEDA.indexOf(pre);
+            if (r < 0) r = 99;
+            if (rango[al[k]] == null || r < rango[al[k]]) { rango[al[k]] = r; link[al[k]] = k; }
+          }
+          // le partite del calendario che sono gia' del sito (stessi nomi della tabella alias)
+          var apiSito = {};
+          for (var k2 in mappa) for (var j = 0; j < PRE_SCHEDA.length; j++) {
+            if (al[PRE_SCHEDA[j] + "|" + k2] != null) { apiSito[String(mappa[k2])] = al[PRE_SCHEDA[j] + "|" + k2]; break; }
+          }
+          var perId = {};
+          cal.forEach(function (x) { if (x && x.id != null) perId[String(x.id)] = x; });
+          var calDi = {};
+          for (var ai in apiSito) calDi[apiSito[ai]] = perId[ai];
+          ((sch && sch.partite) || []).forEach(function (q) {
+            var dove = [];
+            if (q.Prezzi) dove.push("Pronostici");
+            if (q.Mercato) dove.push("Mercato");
+            if (q.Consenso && q.Consenso.length) dove.push("Consenso");
+            if (q.Poisson) dove.push("Gol attesi");
+            var R = q.Risultato, c = calDi[q.id];
+            var ris = R && R.Gol_Casa != null && R.Gol_Ospite != null ? R.Gol_Casa + "\u2013" + R.Gol_Ospite :
+              c && FINITE_CAL[String(c.stato || "").toUpperCase()] && c.gc != null ? c.gc + "\u2013" + c.go : "";
+            idx.partite.push({ d: d, ora: q.Ora || "", lega: q.Lega || "", casa: q.Casa, ospite: q.Ospite, ris: ris,
+              n: normCerca(q.Casa) + " | " + normCerca(q.Ospite), dove: dove,
+              href: link[q.id] ? "#scheda/" + d + "/" + encodeURIComponent(link[q.id]) : (f & 2 ? "#cal/" + d : "") });
+          });
+          // LA STESSA PARTITA SCRITTA IN DUE MODI ("Friedberg - Hummetroth" nel
+          // calendario, "Turk Gucu Friedberg - SV 1960 Hummetroth" nella
+          // scheda): stesso giorno e una parola di almeno 4 lettere in comune
+          // sia nella squadra di casa sia in quella ospite. Vale anche fra
+          // due righe della scheda, se una delle due non ha la sua pagina.
+          var parole = function (t) { return normCerca(t).split(" ").filter(function (w) { return w.length >= 4; }); };
+          var comune = function (a, b) { return a.some(function (w) { return b.indexOf(w) >= 0; }); };
+          var conPagina = idx.partite.filter(function (y) { return y.d === d && !y.cal && y.href.indexOf("#scheda/") === 0; })
+            .map(function (y) { return { c: parole(y.casa), o: parole(y.ospite) }; });
+          idx.partite = idx.partite.filter(function (y) {
+            if (y.d !== d || y.cal || y.href.indexOf("#scheda/") === 0) return true;
+            var c = parole(y.casa), o = parole(y.ospite);
+            return !conPagina.some(function (z) { return comune(c, z.c) && comune(o, z.o); });
+          });
+          var delGiorno = idx.partite.filter(function (y) { return y.d === d && !y.cal; }).map(function (y) {
+            return { y: y, c: parole(y.casa), o: parole(y.ospite) };
+          });
+          cal.forEach(function (x) {
+            if (!x || apiSito[String(x.id)] != null) return;
+            var pc = parole(x.casa), po = parole(x.ospite), doppia = null;
+            for (var z = 0; z < delGiorno.length; z++) {
+              if (comune(pc, delGiorno[z].c) && comune(po, delGiorno[z].o)) { doppia = delGiorno[z].y; break; }
+            }
+            var st = String(x.stato || "").toUpperCase();
+            if (doppia) {
+              if (!doppia.ris && FINITE_CAL[st] && x.gc != null) doppia.ris = x.gc + "\u2013" + x.go;
+              return;
+            }
+            idx.partite.push({ d: d, ora: x.ora || "", lega: x.lega || "", casa: x.casa, ospite: x.ospite,
+              ris: FINITE_CAL[st] && x.gc != null ? x.gc + "\u2013" + x.go : (st === "PST" ? "rinviata" : ""),
+              n: normCerca(x.casa) + " | " + normCerca(x.ospite), dove: [], ic: x.ic, io: x.io,
+              href: "#cal/" + d, cal: true });
+          });
+        }).catch(function () { /* il giorno manca: si va avanti */ }).then(function () {
+          idx.fatti++;
+          if (avanza) avanza();
+        });
+      }
+      function prossimo() { var d = coda.shift(); return d ? giorno(d).then(prossimo) : Promise.resolve(); }
+      return Promise.all([prossimo(), prossimo(), prossimo()]);
+    });
+    return CERCA.pronto;
+  }
+  function risultatiCerca() {
+    var $r = document.getElementById("cerca-ris"), $s = document.getElementById("cerca-stato");
+    if (!$r) return;
+    var idx = CERCA.indice, q = normCerca(CERCA.q);
+    if ($s && idx) {
+      var pr = idx.date.length ? " (dal " + idx.date[0].slice(8, 10) + "/" + idx.date[0].slice(5, 7) + " al " +
+        idx.date[idx.date.length - 1].slice(8, 10) + "/" + idx.date[idx.date.length - 1].slice(5, 7) + ")" : "";
+      $s.textContent = idx.fatti < idx.totali ? "Cerco nei giorni disponibili\u2026 " + idx.fatti + " su " + idx.totali
+        : "Tutti i giorni disponibili: " + idx.totali + pr + ".";
+    }
+    if (q.length < 3) {
+      $r.innerHTML = '<p class="conta">Scrivi almeno tre lettere del nome della squadra.</p>';
+      return;
+    }
+    if (!idx) return;
+    // dall'inizio di una parola: "napoli" trova Napoli, non Anapolis
+    var qq = " " + q;
+    var sq = idx.squadre.filter(function (x) { return (" " + x.n).indexOf(qq) >= 0; }).slice(0, 12);
+    var trov = idx.partite.filter(function (x) { return (" " + x.n).indexOf(qq) >= 0; });
+    var o = oggi();
+    trov.sort(function (a, b) {
+      var fa = a.d >= o, fb = b.d >= o;
+      if (fa !== fb) return fa ? -1 : 1;
+      if (a.d !== b.d) return fa ? (a.d < b.d ? -1 : 1) : (a.d > b.d ? -1 : 1);
+      return a.ora < b.ora ? -1 : a.ora > b.ora ? 1 : 0;
+    });
+    var h = "";
+    if (sq.length) {
+      h += '<div class="scheda"><h3>Squadre</h3><div class="cerca-sq">' + sq.map(function (x) {
+        return '<a class="chip chip-link" href="' + esc(x.href) + '">' + logo(x.nome, false, x.lega) + esc(x.nome) +
+          ' <span class="piccolo">\u00b7 ' + esc(x.lega) + "</span> \u2192</a>";
+      }).join("") + '</div><p class="piccolo">La pagina della squadra nella sezione Campionati: classifica, forma, statistiche.</p></div>';
+    }
+    if (!trov.length) {
+      h += '<p class="conta">Nessuna partita con \u201c' + esc(CERCA.q.trim()) + '\u201d' +
+        (idx.fatti < idx.totali ? " finora: sto ancora cercando negli altri giorni." : " nei giorni disponibili.") + "</p>";
+      $r.innerHTML = h;
+      return;
+    }
+    var MAX = 150, mostra = trov.slice(0, MAX), dPrima = null;
+    h += '<p class="conta">' + trov.length + (trov.length === 1 ? " partita" : " partite") +
+      (trov.length > MAX ? ", le prime " + MAX : "") + ": prima oggi e i giorni dopo, poi quelli passati.</p>" + '<div class="cerca-lista">';
+    var ieri = giornoRoma(-1);
+    mostra.forEach(function (x) {
+      var aScheda = x.href.indexOf("#scheda/") === 0;
+      // il Calendario del sito si apre da ieri in avanti: per i giorni prima, niente link
+      var conLink = aScheda || (!!x.href && x.d >= ieri);
+      if (x.d !== dPrima) {
+        dPrima = x.d;
+        h += '<h4 class="cerca-giorno">' + esc(etichettaData(x.d)) + (etichettaData(x.d).length < 8 ? " \u00b7 " + esc(x.d.slice(8, 10) + "/" + x.d.slice(5, 7)) : "") + "</h4>";
+      }
+      h += (conLink ? '<a class="cerca-riga" href="' + esc(x.href) + '"' + (!aScheda ? ' data-cal-cerca="' + esc(x.casa) + '"' : "") + ">"
+        : '<div class="cerca-riga senza-link">') +
+        '<span class="m">' + esc(x.ora) + "</span>" +
+        '<span class="c"><small>' + esc(x.lega) + "</small>" +
+        '<span class="p">' + (x.cal ? logoId(x.casa, x.ic, false, x.lega) : logo(x.casa, false, x.lega)) + esc(x.casa) + " \u2013 " +
+        (x.cal ? logoId(x.ospite, x.io, false, x.lega) : logo(x.ospite, false, x.lega)) + esc(x.ospite) + "</span>" +
+        (x.dove.length ? '<span class="dove">' + x.dove.map(function (v) { return '<span class="chip">' + esc(v) + "</span>"; }).join("") + "</span>"
+          : '<span class="dove"><span class="chip">' + (x.cal ? "solo Calendario" : "senza scheda") + "</span></span>") + "</span>" +
+        '<span class="r">' + (x.ris ? "<b>" + esc(x.ris) + "</b>" : "") + (conLink ? "<i>" + (aScheda ? "scheda" : "calendario") + " \u2192</i>" : "") + "</span>" +
+        (conLink ? "</a>" : "</div>");
+    });
+    $r.innerHTML = h + "</div>";
+  }
+  function disegnaCerca() {
+    document.getElementById("aggiornato").textContent = "Cerca una squadra";
+    $cont.innerHTML = '<div class="scheda cerca-box"><h3>Cerca una squadra</h3>' +
+      '<input type="search" id="cerca-glob" placeholder="Nome della squadra" value="' + esc(CERCA.q) + '" autocomplete="off" enterkeyhint="search">' +
+      '<p class="piccolo" id="cerca-stato">Preparo la ricerca\u2026</p>' +
+      '<p class="piccolo">In tutte le partite del sito (Pronostici, Mercato, Consenso, Gol attesi) e del Calendario, in tutti i giorni disponibili, compresi gli ultimi passati col risultato.</p></div>' +
+      '<div id="cerca-ris"></div>';
+    var c = document.getElementById("cerca-glob"), tm = null;
+    c.addEventListener("input", function () {
+      clearTimeout(tm);
+      tm = setTimeout(function () {
+        CERCA.q = c.value;
+        try { history.replaceState(null, "", "#cerca/" + encodeURIComponent(CERCA.q.trim())); } catch (e) { /* niente */ }
+        risultatiCerca();
+      }, 200);
+    });
+    if (!CERCA.q) { try { c.focus(); } catch (e) { /* niente */ } }
+    var ultimo = 0;
+    caricaIndiceCerca(function () {
+      if (stato.sez !== "cerca") return;
+      var ora = Date.now();
+      if (ora - ultimo > 400 || CERCA.indice.fatti === CERCA.indice.totali) { ultimo = ora; risultatiCerca(); }
+    }).then(function () { if (stato.sez === "cerca") risultatiCerca(); });
+    risultatiCerca();
+  }
+  // dal risultato "solo Calendario": il Calendario si apre gia' filtrato su quella squadra
+  document.addEventListener("click", function (ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest("a[data-cal-cerca]") : null;
+    if (a) { CAL.cerca = a.getAttribute("data-cal-cerca") || ""; CAL.filtro = "tutte"; }
+  }, true);
 
   // ------------------------------------------------------------- avvio
 
