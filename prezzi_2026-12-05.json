@@ -2611,7 +2611,8 @@
   "Mercato": "Esito + Gol",
   "Sel": "1X + Under 4.5",
   "Prob": 75.5,
-  "Equa": 1.32
+  "Equa": 1.32,
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-05",
@@ -3395,8 +3396,7 @@
   "Mercato": "Esito + Gol",
   "Sel": "1X + Under 4.5",
   "Prob": 72.4,
-  "Equa": 1.38,
-  "InSchedina": "si"
+  "Equa": 1.38
  },
  {
   "Data": "2026-12-05",
@@ -4457,8 +4457,7 @@
   "Mercato": "1X2",
   "Sel": "1",
   "Prob": 67.6,
-  "Equa": 1.48,
-  "InSchedina": "si"
+  "Equa": 1.48
  },
  {
   "Data": "2026-12-05",
@@ -5088,7 +5087,8 @@
   "Mercato": "1X2",
   "Sel": "1",
   "Prob": 65.9,
-  "Equa": 1.52
+  "Equa": 1.52,
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-05",
@@ -27592,26 +27592,6 @@
  },
  {
   "Data": "2026-12-05",
-  "Ora": "12:00",
-  "Campionato": "Ukraine Premier League",
-  "Partita": "Karpaty - Obolon'-Brovar",
-  "Casa": "Karpaty",
-  "Ospite": "Obolon'-Brovar",
-  "Linea_OU": "",
-  "Gol_attesi": 2.68,
-  "Margine": 4.1,
-  "Movimento": null,
-  "Principale": "",
-  "Schedina": "si",
-  "Fonte": "FootyMetrics",
-  "Gruppo": "1X2",
-  "Mercato": "1X2",
-  "Sel": "X",
-  "Prob": 21.8,
-  "Equa": 4.58
- },
- {
-  "Data": "2026-12-05",
   "Ora": "06:00",
   "Campionato": "Japan J1 League",
   "Partita": "Urawa Reds - Nagoya Grampus",
@@ -27712,6 +27692,26 @@
   "Prob": 20.1,
   "Equa": 4.99,
   "Rif_Book": "Pinnacle"
+ },
+ {
+  "Data": "2026-12-05",
+  "Ora": "18:00",
+  "Campionato": "Czech Republic Chance Liga",
+  "Partita": "Sparta Praha - Mladá Boleslav",
+  "Casa": "Sparta Praha",
+  "Ospite": "Mladá Boleslav",
+  "Linea_OU": "",
+  "Gol_attesi": 3.17,
+  "Margine": 3.2,
+  "Movimento": null,
+  "Principale": "",
+  "Schedina": "si",
+  "Fonte": "FootyMetrics",
+  "Gruppo": "1X2",
+  "Mercato": "1X2",
+  "Sel": "X",
+  "Prob": 19.4,
+  "Equa": 5.16
  },
  {
   "Data": "2026-12-05",
