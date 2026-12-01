@@ -525,6 +525,11 @@
   }
   .pbar::after { top: -4px; bottom: -4px; }
   .hb .t::after { top: -3px; bottom: -3px; }
+  /* (231) chip e riquadri che filtrano */
+  .chip-lega, .pill-marg { cursor: pointer; }
+  .chip-lega:hover, .pill-marg:hover { filter: brightness(.95); text-decoration: underline; text-underline-offset: 2px; }
+  .filtro-attivo { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .filtro-attivo .link-btn { background: none; border: 0; padding: 0; color: var(--evidenza); font: inherit; text-decoration: underline; cursor: pointer; }
   .chip {
     font-size: .68rem; padding: 2px 6px;
     border: 1px solid var(--bordo); border-radius: 5px; font-weight: 500;
@@ -1383,13 +1388,14 @@
   }
   :root[data-theme="light"] .riga .spunta { background: rgba(15,23,42,.018); }
   /* Riquadri prese / sbagliate come pulsanti di filtro. */
-  .riepilogo button.filtro-esito {
+  .riepilogo button.filtro-esito, .riepilogo a.filtro-esito {
     font: inherit; text-align: left; cursor: pointer; color: inherit;
     background: var(--carta); border: 1px solid var(--bordo); border-radius: var(--raggio);
     padding: 10px 12px; box-shadow: var(--ombra); min-width: 0;
   }
-  .riepilogo button.filtro-esito b { display: block; }
-  .riepilogo button.filtro-esito span { display: block; }
+  .riepilogo button.filtro-esito b, .riepilogo a.filtro-esito b { display: block; }
+  .riepilogo a.filtro-esito { text-decoration: none; display: block; }
+  .riepilogo button.filtro-esito span, .riepilogo a.filtro-esito span { display: block; }
   .riepilogo button.filtro-esito.attivo { border-color: var(--evidenza); box-shadow: 0 0 0 1px var(--evidenza), var(--ombra); }
   .riepilogo button.filtro-esito:disabled { cursor: default; }
   /* LIVE: il punteggio della partita in corso, accanto ai nomi. */
@@ -2993,9 +2999,18 @@
       var secchiF = passano.filter(segnoSecco);
       if (secchiF.length) passano = secchiF; else stato.secchi = false;
     }
+    // (231) il riquadro (o il chip margine) toccato: vale per questa sezione,
+    // vista e giornata; se non resta nessuna riga si spegne da solo
+    var baseTess = passano;
+    if (TF && (TF.sez !== sez || TF.vista !== vista || TF.data !== data)) TF = null;
+    if (TF) {
+      var fT = filtroT(TF.k), tfR = fT ? passano.filter(fT) : [];
+      if (tfR.length) passano = tfR; else TF = null;
+    }
     var q = stato.cerca.toLowerCase();
     var visibili = q ? passano.filter(function (r) { return testoCerca(r).indexOf(q) >= 0; }) : passano;
     visibili = ordina(sez, visibili.slice());
+    var visRiep = TF ? (q ? baseTess.filter(function (r) { return testoCerca(r).indexOf(q) >= 0; }) : baseTess) : visibili;
 
     var $r = document.getElementById("righe");
     if (!$r) return;
@@ -3035,7 +3050,8 @@
     var conta = visibili.length === tutte.length
       ? visibili.length + " righe"
       : visibili.length + " righe su " + tutte.length;
-    var html = SEZ[sez].riepilogo(visibili) + tessereEsito(sez, visibili) + caloFiltroHtml(sez, visibili) +
+    var html = SEZ[sez].riepilogo(visRiep) + tessereEsito(sez, visibili) + caloFiltroHtml(sez, visibili) +
+      (TF ? '<p class="conta filtro-attivo">Solo: <b>' + esc(TF.et) + '</b> \u00b7 <button type="button" class="link-btn" data-tf-via="1">mostra tutte</button></p>' : "") +
       (sez === "prezzi" && vista === "schedina" ? costruttoreHtml(passano) : "") +
       '<p class="conta">' + conta + SEZ[sez].nota + "</p><div class=\"lista\">" +
       mostrate.map(function (r, i) {
@@ -3303,10 +3319,10 @@
             '<div class="alto"><span>' + esc(r0.Ora || "") + "</span>" +
             (r0.Fonte === "Pinnacle" ? '<span class="timbro-pin" title="Prezzi da Pinnacle">Pinnacle</span>' : "") +
             (gol ? risHtml(gol, null, "risultato finale") : "") +
-            (r0.Campionato ? '<span class="chip">' + esc(r0.Campionato) + "</span>" : "") +
+            (r0.Campionato ? '<span class="chip chip-lega" data-lega="' + esc(r0.Campionato) + '" title="Tocca: solo le partite di questo campionato">' + esc(r0.Campionato) + "</span>" : "") +
             (eAltroBook(r0.Fonte) ? '<span class="chip" title="Pinnacle non quota questa partita: prezzo da ' + esc(r0.Fonte) + '">quota ' + esc(r0.Fonte) + "</span>" : "") +
             chipFonte(r0) +
-            (fidM ? '<span class="pill ' + fidM[0] + '" title="' + esc(fidM[1]) + '">margine ' + f1(num(r0.Margine)) + "%</span>" : "") +
+            (fidM ? '<span class="pill pill-marg ' + fidM[0] + '" data-marg="' + fidM[0] + '" title="' + esc(fidM[1]) + ' \u00b7 tocca: solo queste">margine ' + f1(num(r0.Margine)) + "%</span>" : "") +
             pillConsenso(g.filter(function (x) { return x._cons; })[0]) + "</div>" +
             '<div class="partita">' + partitaHtml(r0.Casa, r0.Ospite, r0.Partita, campiRiga(r0)) + "</div>" + PROB_CARTA + sqHtml(r0) +
                 (inSch ? '<div class="sel"><b>In schedina:</b> <span class="q-n' + (eVerde(num(inSch.Prob)) ? " verde" : "") + '">' + esc(etichettaSel(inSch)) + " · " + f0(num(inSch.Prob)) + "%</span></div>" : "") +
@@ -3332,7 +3348,7 @@
           // (171) l'1X2 aggiornato col ponte dopo l'ultimo calcolo dei prezzi
           (function () { var f = g.filter(function (x) { return x._fresca; })[0]; return f ? '<span class="pill fresca" title="1X2 aggiornato con la quota Pinnacle">\u21bb ' + esc(f._fresca) + "</span>" : ""; })() +
           (gol ? risHtml(gol, ep, ep ? titoloEp : "risultato finale") : "") +
-          (r0.Campionato ? '<span class="chip">' + esc(r0.Campionato) + "</span>" : "") +
+          (r0.Campionato ? '<span class="chip chip-lega" data-lega="' + esc(r0.Campionato) + '" title="Tocca: solo le partite di questo campionato">' + esc(r0.Campionato) + "</span>" : "") +
           chipFonte(r0) +
           pillConsenso(g.filter(function (x) { return x._cons; })[0]) +
           (eAltroBook(r0.Fonte) ? '<span class="chip" title="Pinnacle non quota questa partita: prezzo da ' + esc(r0.Fonte) + '">quota ' + esc(r0.Fonte) + "</span>" : "") + "</div>" +
@@ -3540,11 +3556,74 @@
       " del pronostico di questa pagina. Tocca \u2713 o \u2717 per vedere solo quelle. " +
       "Un giorno solo \u00e8 quasi tutto caso." + LINK_STORICO + "</p>";
   }
+  // (231) I RIQUADRI CHE FILTRANO. Una voce [numero, etichetta, chiave,
+  // condizione] diventa un pulsante: toccandolo restano solo le righe per
+  // cui la condizione e' vera, ritoccandolo si torna a tutte. I numeri dei
+  // riquadri restano quelli di tutta la vista (vedi disegnaRighe, TF).
+  var TF = null, FILTRI_T = {};
   function tessere(voci) {
     return '<div class="riepilogo">' + voci.map(function (v) {
+      // un riquadro che porta a un'altra pagina: [numero, etichetta, "#pagina"]
+      if (typeof v[2] === "string" && v[2].charAt(0) === "#") {
+        return '<a class="filtro-esito" href="' + esc(v[2]) + '"><b>' + v[0] + "</b><span>" + v[1] + " \u2192</span></a>";
+      }
+      if (v[2] && typeof v[3] === "function" && SEZ[stato.sez]) {
+        FILTRI_T[v[2]] = v[3];
+        var on = !!(TF && TF.sez === stato.sez && TF.k === v[2]);
+        var zero = String(v[0]).trim() === "0";
+        return '<button type="button" class="filtro-esito' + (on ? " attivo" : "") + '" data-tf="' + esc(v[2]) +
+          '" data-tf-et="' + esc(String(v[1]).replace(/<[^>]+>/g, "")) + '"' + (zero && !on ? " disabled" : "") +
+          ' aria-pressed="' + (on ? "true" : "false") + '"><b>' + v[0] + "</b><span>" + v[1] +
+          (on ? " \u00b7 mostra tutte" : "") + "</span></button>";
+      }
       return "<div><b>" + v[0] + "</b><span>" + v[1] + "</span></div>";
     }).join("") + "</div>";
   }
+  // (231) il filtro del chip MARGINE: stessa classe di margine della riga
+  var ET_MARG = { stretto: "margine stretto", medio: "margine medio (fino al 5%)", largo: "margine largo (5% o pi\u00f9)" };
+  function filtroT(k) {
+    var m = /^marg:(stretto|medio|largo)$/.exec(k || "");
+    if (m) return function (r) { var f = fiducia(num(r.Margine), r.Fonte); return !!f && f[0] === m[1]; };
+    return FILTRI_T[k] || null;
+  }
+  // (231) I TOCCHI SU RIQUADRI, CHIP DEL CAMPIONATO E CHIP MARGINE, per
+  // tutte le pagine: un ascoltatore solo, che passa prima del <summary>
+  // (toccare il chip non apre e chiude la riga).
+  document.addEventListener("click", function (ev) {
+    var t = ev.target && ev.target.closest ? ev.target.closest("[data-tf], [data-tf-via], .pill-marg, .chip-lega") : null;
+    if (!t || !$cont || !$cont.contains(t)) return;
+    var sez = stato.sez;
+    if (t.classList.contains("chip-lega")) {
+      // il campionato nella casella di ricerca della pagina; ritoccato, si toglie
+      var c = document.getElementById("cerca") || document.getElementById("cerca-cal") || document.getElementById("cerca-elo");
+      if (!c) return;
+      ev.preventDefault(); ev.stopPropagation();
+      var lega = t.getAttribute("data-lega") || "";
+      c.value = c.value.trim() === lega ? "" : lega;
+      c.dispatchEvent(new Event("input", { bubbles: true }));
+      try { c.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) { /* vecchi browser */ }
+      return;
+    }
+    if (!SEZ[sez] || !ultime || ultime.sez !== sez) return;
+    var k, et;
+    if (t.hasAttribute("data-tf-via")) {
+      TF = null;
+    } else {
+      if (t.disabled) return;
+      if (t.classList.contains("pill-marg")) {
+        ev.preventDefault(); ev.stopPropagation();
+        var cl = t.getAttribute("data-marg");
+        k = "marg:" + cl; et = ET_MARG[cl] || "margine";
+      } else {
+        k = t.getAttribute("data-tf"); et = t.getAttribute("data-tf-et") || "";
+      }
+      TF = TF && TF.sez === sez && TF.k === k ? null : { sez: sez, k: k, et: et, vista: stato.vista[sez], data: ultime.data };
+    }
+    stato.limite = PASSO;
+    ridisegnaRighe();
+    var r = document.getElementById("righe");
+    if (r && r.getBoundingClientRect().top < 0) { try { r.scrollIntoView({ block: "start" }); } catch (e) { /* niente */ } }
+  }, true);
 
   // Le mediane e non le medie: una quota a 9.00 sposterebbe la media di
   // tutta la lista, la mediana resta dov'e' la riga tipica.
@@ -3649,7 +3728,7 @@
     var sc = mediana(conM.map(function (r) { return Math.abs(num(r.Scarto)); }));
     return tessere([
       [String(v.length), "partite"],
-      [String(multi), "con due fonti o più"],
+      [String(multi), "con due fonti o più", "cm2", function (r) { return (num(r.Fonti) || 0) >= 2; }],
       [sc == null ? "-" : sc.toFixed(1), "scarto tipico dal mercato, in punti"]
     ]) +
       (stato.fonteCm && fuoriMedia(stato.fonteCm)
@@ -4701,7 +4780,7 @@
       // DA DOVE VIENE LA QUOTA (112), accanto al margine: e' il margine di
       // quel book. "più book" = la migliore fra piu' bookmaker.
       fonteQuotaHtml(r.Fonte, r) +
-      (fid ? '<span class="pill ' + fid[0] + '">margine ' + f1(marg) + "%</span>" : "") +
+      (fid ? '<span class="pill pill-marg ' + fid[0] + '" data-marg="' + fid[0] + '" title="' + esc(fid[1]) + ' \u00b7 tocca: solo queste">margine ' + f1(marg) + "%</span>" : "") +
       (r._fresca ? '<span class="pill fresca" title="Quota Pinnacle aggiornata">\u21bb ' + esc(r._fresca) + "</span>" : "") +
       "</div>" +
       '<div class="partita">' + partitaHtml(r.Casa, r.Ospite, r.Partita, campiRiga(r)) + "</div>" + PROB_CARTA +
@@ -6031,7 +6110,7 @@
     }
     return tessere([
       [String(v.length), "partite"],
-      [String(conM.length), "col prezzo del mercato"],
+      [String(conM.length), "col prezzo del mercato", "poM", function (r) { return num(r.M_P1) != null; }],
       [sc == null ? "-" : sc.toFixed(1), "scarto tipico sul segno, in punti"]
     ]) + conta + legenda();
   }
@@ -6131,7 +6210,7 @@
     var mg = mediana(v.map(function (r) { var o = num(r.Overround); return o == null ? null : o - 100; }));
     return tessere([
       [String(v.length), "partite"],
-      [String(v.filter(function (r) { return r._fav > 60; }).length), "con favorita sopra il 60%"],
+      [String(v.filter(function (r) { return r._fav > 60; }).length), "con favorita sopra il 60%", "wd60", function (r) { return r._fav > 60; }],
       [mg == null ? "-" : mg.toFixed(1) + "%", "margine mediano del book"]
     ]);
   }
@@ -6152,7 +6231,7 @@
       "<details><summary>" +
       '<span class="segno">' + esc(seg || "?") + "</span>" +
       '<div class="corpo">' +
-      '<div class="alto">' + (r.Lega ? '<span class="chip">' + esc(r.Lega) + "</span>" : "") +
+      '<div class="alto">' + (r.Lega ? '<span class="chip chip-lega" data-lega="' + esc(r.Lega) + '" title="Tocca: solo le partite di questo campionato">' + esc(r.Lega) + "</span>" : "") +
         (r.Esito ? "<span><b>uscito " + esc(r.Esito) + "</b></span>" : "") + "</div>" +
       '<div class="partita">' + partitaHtml(r.Casa, r.Ospite, "", campiRiga(r)) + "</div>" +
       (q[0] != null ? '<div class="sel">quote ' + q.map(f2).join(" · ") + "</div>" : "") +
@@ -6193,7 +6272,7 @@
     var attesi = fin.reduce(function (a, r) { return a + r._fav; }, 0);
     return tessere([
       [String(v.length), "partite"],
-      [String(ws.length), "con il We say della redazione"],
+      [String(ws.length), "con il We say della redazione", "smws", function (r) { return !!String(r.WeSay || "").trim(); }],
       [ws.length ? Math.round(100 * stessi / ws.length) + "%" : "-", "We say sullo stesso segno del modello"]
     ]);
   }
@@ -6258,7 +6337,7 @@
       '<span class="segno">' + esc(seg || "?") + "</span>" +
       '<div class="corpo">' +
       '<div class="alto">' + (r.Ora ? "<span><b>" + esc(r.Ora) + "</b></span>" : "") + golHtml(r) + esitoSm(r) +
-        (r.Lega ? '<span class="chip">' + esc(r.Lega) + "</span>" : "") + "</div>" +
+        (r.Lega ? '<span class="chip chip-lega" data-lega="' + esc(r.Lega) + '" title="Tocca: solo le partite di questo campionato">' + esc(r.Lega) + "</span>" : "") + "</div>" +
       '<div class="partita">' + partitaHtml(r.Casa, r.Ospite, "", campiRiga(r)) + "</div>" +
       (sel.length ? '<div class="sel">' + sel.join(" · ") + "</div>" : "") +
       tripla("Sports Mole", p1, px, p2) +
@@ -6409,7 +6488,7 @@
       '<span class="segno">' + esc(r.Tip || "?") + "</span>" +
       '<div class="corpo">' +
       '<div class="alto">' + (r.Ora ? "<span><b>" + esc(r.Ora) + "</b></span>" : "") + golHtml(r) + pill +
-        (r.Lega ? '<span class="chip">' + esc(r.Lega) + "</span>" : "") + "</div>" +
+        (r.Lega ? '<span class="chip chip-lega" data-lega="' + esc(r.Lega) + '" title="Tocca: solo le partite di questo campionato">' + esc(r.Lega) + "</span>" : "") + "</div>" +
       '<div class="partita">' + partitaHtml(r.Casa, r.Ospite, "", campiRiga(r)) + "</div>" +
       '<div class="sel">' + sel.join(" \u00b7 ") + "</div>" +
       tripla("Quote senza margine", num(r.P1), num(r.PX), num(r.P2)) +
@@ -6456,7 +6535,7 @@
     var attesi = fin.reduce(function (a, r) { return a + r._fav; }, 0);
     return tessere([
       [String(v.length), "partite"],
-      [String(sch), "con la scheda"],
+      [String(sch), "con la scheda", "fpsch", function (r) { return !!r.Scheda; }],
       [mm == null ? "-" : f1(mm) + "%", "margine mediano 1X2"]
     ]) +
     (tr.length === 3
@@ -6550,7 +6629,7 @@
       '<span class="segno">' + esc(seg || "?") + "</span>" +
       '<div class="corpo">' +
       '<div class="alto">' + (r.Ora ? "<span><b>" + esc(r.Ora) + "</b></span>" : "") + golHtml(r) + esitoSm(r) + segni +
-        (r.Lega ? '<span class="chip">' + esc(r.Lega) + "</span>" : "") + "</div>" +
+        (r.Lega ? '<span class="chip chip-lega" data-lega="' + esc(r.Lega) + '" title="Tocca: solo le partite di questo campionato">' + esc(r.Lega) + "</span>" : "") + "</div>" +
       '<div class="partita">' + partitaHtml(r.Casa, r.Ospite, "", campiRiga(r)) + "</div>" +
       (riga2.length ? '<div class="sel">' + riga2.join(" · ") + "</div>" : "") +
       tripla("Probabilità del sito", num(r.P1), num(r.PX), num(r.P2)) +
@@ -6775,8 +6854,9 @@
     var ce = mi && mi.con_elo ? mi.con_elo : null;
     var h = tessere([
       [String(v.length), v.length === 1 ? "partita" : "partite"],
-      [String(v.filter(function (r) { return r._modGap != null && Math.abs(r._modGap) >= MOD_SCARTO; }).length), "lontane " + MOD_SCARTO + "+ punti da Pinnacle"],
-      [String(v.filter(function (r) { return !r._p; }).length), "senza Pinnacle"]
+      [String(v.filter(function (r) { return r._modGap != null && Math.abs(r._modGap) >= MOD_SCARTO; }).length), "lontane " + MOD_SCARTO + "+ punti da Pinnacle",
+        "molont", function (r) { return r._modGap != null && Math.abs(r._modGap) >= MOD_SCARTO; }],
+      [String(v.filter(function (r) { return !r._p; }).length), "senza Pinnacle", "mosenza", function (r) { return !r._p; }]
     ]);
     if (mi && mi.partite) {
       h += '<p class="piccolo">La misura dal vivo, sulle ' + mi.partite + " partite gi\u00e0 giocate con la chiusura di Pinnacle (Brier, pi\u00f9 basso = meglio): " +
@@ -6808,7 +6888,7 @@
       '<span class="segno' + (vista === "lontane" ? " mosso" : "") + '">' + esc(vista === "lontane" && r._modSeg ? r._modSeg : top) + "</span>" +
       '<div class="corpo">' +
       '<div class="alto">' + (r.Ora ? "<span><b>" + esc(r.Ora) + "</b></span>" : "") + golHtml(r) +
-        (r.Lega ? '<span class="chip">' + esc(r.Lega) + "</span>" : "") +
+        (r.Lega ? '<span class="chip chip-lega" data-lega="' + esc(r.Lega) + '" title="Tocca: solo le partite di questo campionato">' + esc(r.Lega) + "</span>" : "") +
         '<span class="pill ' + (M.f === "alta" ? "stretto" : M.f === "media" ? "medio" : "largo") + '">fiducia ' + esc(M.f || "bassa") + "</span>" +
         (r._p ? "" : '<span class="pill">senza Pinnacle</span>') + "</div>" +
       '<div class="partita">' + partitaHtmlId(r.Casa, r.Ospite, r.ID_Casa, r.ID_Ospite, r.Lega) + "</div>" +
@@ -6879,7 +6959,8 @@
       var sc = mediana(v.map(function (r) { return r._aoGap == null ? null : Math.abs(r._aoGap); }));
       return tessere([
         [String(v.length), v.length === 1 ? "partita con tutti e due" : "partite con tutti e due"],
-        [String(v.filter(function (r) { return Math.abs(r._aoGap) >= AO_SCARTO; }).length), "lontane " + AO_SCARTO + " punti o pi\u00f9"],
+        [String(v.filter(function (r) { return Math.abs(r._aoGap) >= AO_SCARTO; }).length), "lontane " + AO_SCARTO + " punti o pi\u00f9",
+          "aolont", function (r) { return r._aoGap != null && Math.abs(r._aoGap) >= AO_SCARTO; }],
         [sc == null ? "-" : f1(sc), "scarto mediano, in punti"]
       ]);
     }
@@ -6887,8 +6968,9 @@
       var nMod = PIN_MOD_N[stato.data.pin];
       return tessere([
         [String(v.length), v.length === 1 ? "partita lontana da Pinnacle" : "partite lontane da Pinnacle"],
-        [nMod == null ? "-" : String(nMod), "partite Pinnacle col modello, in tutto"],
-        [String(v.filter(function (r) { return r._mod && r._mod.f === "alta"; }).length), "di queste con fiducia alta"]
+        [nMod == null ? "-" : String(nMod), "partite Pinnacle col modello, in tutto", "#modello"],
+        [String(v.filter(function (r) { return r._mod && r._mod.f === "alta"; }).length), "di queste con fiducia alta",
+          "pmalta", function (r) { return !!(r._mod && r._mod.f === "alta"); }]
       ]);
     }
     var mosse = v.filter(function (r) { return r.Mov >= 2; });
@@ -6896,7 +6978,8 @@
     var marg = mediana(v.map(function (r) { return num(r.Margine); }));
     return tessere([
       [String(v.length), "partite in questa vista"],
-      [String(mosse.length) + (forti.length ? " / " + forti.length : ""), "mosse di 2 punti" + (forti.length ? " / di 4 o più" : "")],
+      [String(mosse.length) + (forti.length ? " / " + forti.length : ""), "mosse di 2 punti" + (forti.length ? " / di 4 o più" : ""),
+        "pmosse", function (r) { return r.Mov >= 2; }],
       [marg == null ? "-" : f1(marg) + "%", "margine mediano"]
     ]);
   }
@@ -7018,7 +7101,7 @@
       '<span class="segno mosso">' + esc(top ? top.s : "?") + "</span>" +
       '<div class="corpo">' +
       '<div class="alto">' + (r.Ora ? "<span><b>" + esc(r.Ora) + "</b></span>" : "") +
-        (r.Lega ? '<span class="chip">' + esc(r.Lega) + "</span>" : "") +
+        (r.Lega ? '<span class="chip chip-lega" data-lega="' + esc(r.Lega) + '" title="Tocca: solo le partite di questo campionato">' + esc(r.Lega) + "</span>" : "") +
         (r._form && r._form.titolari ? '<span class="pill stretto">formazioni</span>' : "") + "</div>" +
       '<div class="partita">' + partitaHtmlId(r.Casa, r.Ospite, r.ID_Casa, r.ID_Ospite, campiRiga(r)) + "</div>" +
       esiti + "</div>" +
@@ -7058,8 +7141,8 @@
         esc((mosse ? r._segnoMov : stato.vista.pin === "modello" && r._modSeg ? r._modSeg : stato.vista.pin === "sharp" && r._aoSeg ? r._aoSeg : top) || r.Segno || "?") + "</span>" +
       '<div class="corpo">' +
       '<div class="alto">' + (r.Ora ? "<span><b>" + esc(r.Ora) + "</b></span>" : "") + golHtml(r) +
-        (r.Lega ? '<span class="chip">' + esc(r.Lega) + "</span>" : "") +
-        (fid ? '<span class="pill ' + fid[0] + '">margine ' + f1(num(r.Margine)) + "%</span>" : "") +
+        (r.Lega ? '<span class="chip chip-lega" data-lega="' + esc(r.Lega) + '" title="Tocca: solo le partite di questo campionato">' + esc(r.Lega) + "</span>" : "") +
+        (fid ? '<span class="pill pill-marg ' + fid[0] + '" data-marg="' + fid[0] + '" title="' + esc(fid[1]) + ' \u00b7 tocca: solo queste">margine ' + f1(num(r.Margine)) + "%</span>" : "") +
         (r._aoGap != null && Math.abs(r._aoGap) >= AO_SCARTO ? '<span class="pill largo">105 lontano ' + f0(Math.abs(r._aoGap)) + " punti</span>" : "") +
         (r._form && r._form.titolari ? '<span class="pill stretto">formazioni</span>' : "") +
         (r._form && r._form.assenti && r._form.assenti.length ? '<span class="pill largo">' + r._form.assenti.length + " assenti</span>" : "") + "</div>" +
@@ -7286,7 +7369,7 @@
     var mg = mediana(v.map(function (r) { return num(r.Margine); }));
     return tessere([
       [String(v.length), "partite"],
-      [String(v.filter(function (r) { return mkTiene(r, "mov"); }).length), "con movimento notevole"],
+      [String(v.filter(function (r) { return mkTiene(r, "mov"); }).length), "con movimento notevole", "aomov", function (r) { return mkTiene(r, "mov"); }],
       [mg == null ? "-" : mg.toFixed(1) + "%", "margine mediano"]
     ]) + legenda();
   }
@@ -8145,7 +8228,7 @@
       '<span class="segno">' + esc(esito || "?") + "</span>" +
       '<div class="corpo">' +
       '<div class="alto"><span>' + esc(r.Ora || "") + "</span>" + fonteQuotaHtml(r.Fonte, r) +
-      (fid ? '<span class="pill ' + fid[0] + '">margine ' + f1(marg) + "%</span>" : "") + "</div>" +
+      (fid ? '<span class="pill pill-marg ' + fid[0] + '" data-marg="' + fid[0] + '" title="' + esc(fid[1]) + ' \u00b7 tocca: solo queste">margine ' + f1(marg) + "%</span>" : "") + "</div>" +
       '<div class="partita">' + partitaHtml(r.Casa, r.Ospite, "", campiRiga(r)) + "</div>" +
       '<div class="sel">' + sel + (r._quota ? " · quota book " + qv(r._quota) : "") + "</div>" +
       '<div class="pbar"><i style="width:' + Math.min(100, prob * 100) + '%"></i></div>' +
@@ -8288,7 +8371,7 @@
     return '<div class="riga"><details><summary>' +
       '<span class="segno">' + esc(p.Esito) + "</span>" +
       '<div class="corpo">' +
-      '<div class="alto"><span>' + esc(p.Ora || "") + "</span>" + (p.Lega ? '<span class="chip">' + esc(p.Lega) + "</span>" : "") + "</div>" +
+      '<div class="alto"><span>' + esc(p.Ora || "") + "</span>" + (p.Lega ? '<span class="chip chip-lega" data-lega="' + esc(p.Lega) + '" title="Tocca: solo le partite di questo campionato">' + esc(p.Lega) + "</span>" : "") + "</div>" +
       '<div class="partita">' + partitaHtml(p.Casa, p.Ospite, "", campiRiga(p)) + "</div>" +
       '<div class="pron-lista">' + prons.map(pillPron).join("") + "</div>" +
       (m ? tripla("mercato", m.P1, m.PX, m.P2) : "") +
@@ -11671,7 +11754,7 @@
       return '<div class="riga"><details><summary>' +
         '<span class="segno">' + esc(segno) + "</span>" +
         '<div class="corpo"><div class="alto">' + (x.ora ? "<span><b>" + esc(x.ora) + "</b></span>" : "") +
-          (x.lega ? '<span class="chip">' + esc(x.lega) + "</span>" : "") + (r.pin ? timbroPin(r.pin) : "") + (st.html ? " " + st.html : "") + "</div>" +
+          (x.lega ? '<span class="chip chip-lega" data-lega="' + esc(x.lega) + '" title="Tocca: solo le partite di questo campionato">' + esc(x.lega) + "</span>" : "") + (r.pin ? timbroPin(r.pin) : "") + (st.html ? " " + st.html : "") + "</div>" +
           '<div class="partita">' + partitaHtmlId(x.casa, x.ospite, x.ic, x.io, x.lega) + "</div>" +
           (r.c && r.o ? '<div class="sel">Elo ' + evCoppia(r.c.elo, r.o.elo, " – ") + " (" + scartoElo(r.c.elo, r.o.elo) + ")" +
             (r.sc && Math.abs(r.sc.v) >= 5 ? ' · <span class="' + (r.sc.v > 0 ? "mv-su" : "mv-giu") + '">' + "1X2"[r.sc.i] + " " + (r.sc.v > 0 ? "+" : "−") + f0(Math.abs(r.sc.v)) + " vs Pinnacle</span>" : "") + "</div>" : "") +
