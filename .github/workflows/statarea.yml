@@ -2434,7 +2434,7 @@ jobs:
           # erano proprio i due che vale la pena aspettare.
           for _pat, _nome, _cap in (
                   ("output/PoissonXG_*.xlsx", "Poisson dagli xG",
-                   "Poisson dagli xG {} - lambda dagli xG di Understat, senza "
+                   "Poisson dagli xG {} - lambda dagli xG delle squadre (FotMob, Understat quando c'e', altrimenti i dati del sito), senza "
                    "guardare le quote. Le colonne M_ sono il mercato, solo per "
                    "confronto. Foglio Diagnostica: le partite escluse e perche'."),
                   ("output/PrezziEqui_*.xlsx", "Prezzi equi",
