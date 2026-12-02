@@ -4,34 +4,34 @@
    "1": 30844,
    "2": 4681,
    "3": 2856,
-   "4": 1423,
+   "4": 1424,
    "5": 643
   },
-  "totale": 40447,
+  "totale": 40448,
   "brier": 0.5763,
   "brier_clima": 0.6396,
   "fonti": [
    {
     "nome": "betimate",
-    "partite": 38975,
+    "partite": 38976,
     "brier": 0.5769,
     "brier_media": 0.5757
    },
    {
     "nome": "footymetrics",
-    "partite": 4031,
+    "partite": 4032,
     "brier": 0.6007,
     "brier_media": 0.5906
    },
    {
     "nome": "ratingbet",
-    "partite": 2590,
+    "partite": 2591,
     "brier": 0.5673,
-    "brier_media": 0.5726
+    "brier_media": 0.5727
    },
    {
     "nome": "soccersite",
-    "partite": 7291,
+    "partite": 7292,
     "brier": 0.587,
     "brier_media": 0.5785
    },
@@ -43,7 +43,7 @@
    }
   ],
   "mercato": {
-   "partite": 9552,
+   "partite": 9553,
    "poche": false,
    "brier": 0.5834,
    "brier_mercato": 0.5702,
@@ -78,45 +78,45 @@
     },
     {
      "fonte": "FootyMetrics",
-     "partite": 70,
+     "partite": 71,
      "diff": -0.0037,
-     "es": 0.0215,
-     "t": -0.17
+     "es": 0.0212,
+     "t": -0.18
     }
    ]
   }
  },
- "aggiornato": "2026-12-02 14:49",
+ "aggiornato": "2026-12-02 17:12",
  "accordo": {
-  "totale": 3728,
+  "totale": 3731,
   "prende": {
    "statarea": {
-    "prese": 1551,
-    "su": 2766,
+    "prese": 1552,
+    "su": 2767,
     "pct": 56.1
    },
    "webpronostici": {
     "prese": 824,
-    "su": 1511,
+    "su": 1512,
     "pct": 54.5
    },
    "consensus": {
-    "prese": 1725,
-    "su": 3233,
+    "prese": 1726,
+    "su": 3235,
     "pct": 53.4
    }
   },
   "mercato": {
-   "partite": 2594,
+   "partite": 2597,
    "poche": false,
-   "brier": 0.5754,
-   "brier_mercato": 0.5626,
-   "diff": 0.0128,
+   "brier": 0.5753,
+   "brier_mercato": 0.5624,
+   "diff": 0.013,
    "es": 0.0024,
-   "t": 5.23,
+   "t": 5.3,
    "ic": [
-    0.008,
-    0.0176
+    0.0082,
+    0.0177
    ],
    "per_fonte": [
     {
@@ -128,10 +128,10 @@
     },
     {
      "fonte": "Pinnacle",
-     "partite": 1105,
-     "diff": 0.0136,
+     "partite": 1108,
+     "diff": 0.014,
      "es": 0.0037,
-     "t": 3.68
+     "t": 3.79
     },
     {
      "fonte": "altri book",
@@ -151,9 +151,9 @@
   },
   "favorito_mercato": 55.8,
   "testa_a_testa": {
-   "partite": 2241,
+   "partite": 2243,
    "consensus": 55.1,
-   "mercato": 57.7
+   "mercato": 57.8
   }
  }
 }
