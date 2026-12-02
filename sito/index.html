@@ -2467,7 +2467,14 @@
       return;
     }
     if (p[0] === "fp" || p[0] === "sure") p = ["prezzi"];
+    // (233) LA HOME NON HA INDIRIZZO: tornando li' (da una scheda aperta
+    // dai Pronostici) l'indirizzo e' vuoto. Prima la sezione restava
+    // "scheda", qui sotto si cercava SEZ.scheda che non esiste e il sito si
+    // fermava con un errore: "Indietro" sembrava non fare niente, e
+    // ritoccandolo si usciva dal sito.
+    if (!p[0]) { stato.sez = "prezzi"; stato.vista.prezzi = "partite"; return; }
     if (SEZ[p[0]] || p[0] === "fonti") stato.sez = p[0];
+    if (!SEZ[stato.sez] && stato.sez !== "fonti") { stato.sez = "prezzi"; return; }
     if (stato.sez === "fonti") {
       FONTI.vista = p[1] === "partite" ? "partite" : "riepilogo";
       if (/^\d{4}-\d{2}-\d{2}$/.test(p[2] || "")) FONTI.data = p[2];
@@ -8739,7 +8746,7 @@
 
   // "interna": la scheda si e' aperta da una riga del sito, quindi
   // "Indietro" torna li'. Aperta da un indirizzo salvato, porta alla home.
-  var SCHEDA = { data: null, chiave: null, interna: false };
+  var SCHEDA = { data: null, chiave: null, interna: false, da: null };
   var ritorno = null, daClic = false;
 
   // (217) la voce della scheda per la stessa partita, coi nomi scritti
@@ -9473,8 +9480,15 @@
   function collegaIndietro() {
     var b = document.getElementById("indietro");
     if (b) b.addEventListener("click", function () {
-      if (SCHEDA.interna) history.back();
-      else vaiHome();
+      var d = SCHEDA.da;
+      if (!d) { vaiHome(); return; }       // scheda aperta da un indirizzo salvato
+      // (233) si torna alla pagina di prima sostituendo la scheda nella
+      // cronologia: niente history.back, il sito non si chiude mai
+      SCHEDA.da = null;
+      try { history.replaceState(null, "", d.hash || (location.pathname + location.search)); } catch (e) { /* niente */ }
+      if (!ritorno) ritorno = { y: d.y, alias: null };
+      leggiHash();
+      disegna();
     });
   }
   // ASSENTI E FORMAZIONI (99), gli stessi delle card dei Pronostici:
@@ -11191,7 +11205,11 @@
       if (stato.sez !== "cerca") return;
       var ora = Date.now();
       if (ora - ultimo > 400 || CERCA.indice.fatti === CERCA.indice.totali) { ultimo = ora; risultatiCerca(); }
-    }).then(function () { if (stato.sez === "cerca") risultatiCerca(); });
+    }).then(function () {
+      if (stato.sez !== "cerca") return;
+      risultatiCerca();
+      if (ritorno) { var r = ritorno; ritorno = null; window.scrollTo({ top: r.y, behavior: "instant" }); }
+    });
     risultatiCerca();
   }
   // dal risultato "solo Calendario": il Calendario si apre gia' filtrato su quella squadra
@@ -11213,7 +11231,22 @@
       disegna();
     });
   });
-  window.addEventListener("hashchange", function () { leggiHash(); disegna(); });
+  // (233) LA PAGINA DA CUI SI APRE UNA SCHEDA, per "Indietro": l'indirizzo
+  // e il punto della pagina. Non si usa piu' la cronologia del browser
+  // (history.back): se la scheda era la prima pagina della scheda del
+  // browser, o nell'app sul desktop, history.back chiudeva il sito o non
+  // faceva niente; e dalle pagine che non segnavano il clic (la ricerca,
+  // l'Elo...) "Indietro" portava alla home.
+  window.addEventListener("hashchange", function (e) {
+    var eraScheda = stato.sez === "scheda", y = window.scrollY, prima = "";
+    try { prima = new URL(e.oldURL).hash; } catch (er) { prima = ""; }
+    leggiHash();
+    if (stato.sez === "scheda" && !eraScheda) {
+      SCHEDA.da = { hash: prima, y: y };
+      if (!ritorno) ritorno = { y: y, alias: null };
+    }
+    disegna();
+  });
   document.getElementById("giocate-btn").addEventListener("click", function () {
     stato.sez = "giocate"; window.scrollTo(0, 0); disegna();
   });
@@ -11235,7 +11268,7 @@
     stato.secchi = false;
     stato.limite = PASSO;
     FONTI.vista = "riepilogo"; FONTI.data = null; FONTI.fonte = "";
-    SCHEDA.interna = false; ritorno = null;
+    SCHEDA.interna = false; SCHEDA.da = null; ritorno = null;
     window.scrollTo(0, 0);
     disegna();
   }
