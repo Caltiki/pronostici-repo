@@ -594,26 +594,10 @@
  "1557494": {
   "assenti": [
    "A. Semenyo (Manchester City)",
-   "R. Cherki (Manchester City)",
    "J. Bogle (Leeds)",
    "M. Joseph (Leeds)"
   ],
   "assenti_peso": [
-   {
-    "nome": "R. Cherki",
-    "squadra": "Manchester City",
-    "tipo": "Questionable",
-    "motivo": "Coach's Decision",
-    "pres": 18,
-    "tit": 14,
-    "min": 1131,
-    "gol": 8,
-    "ass": 3,
-    "voto": 6.95,
-    "gol_squadra": 44,
-    "partite_squadra": 18,
-    "quota_gol": 18
-   },
    {
     "nome": "J. Bogle",
     "squadra": "Leeds",
@@ -1106,9 +1090,7 @@
    "M. Rashford (Manchester United)",
    "B. Sesko (Manchester United)",
    "M. Ugarte (Manchester United)",
-   "N. Mazraoui (Manchester United)",
-   "Joelinton (Newcastle)",
-   "M. Fernandez-Pardo (Newcastle)"
+   "N. Mazraoui (Manchester United)"
   ],
   "assenti_peso": [
    {
@@ -1197,36 +1179,6 @@
     "gol": 0,
     "ass": 0,
     "voto": 5.73,
-    "gol_squadra": 21,
-    "partite_squadra": 15,
-    "quota_gol": 0
-   },
-   {
-    "nome": "M. Fernandez-Pardo",
-    "squadra": "Newcastle",
-    "tipo": "Questionable",
-    "motivo": "Injury",
-    "pres": 7,
-    "tit": 4,
-    "min": 345,
-    "gol": 0,
-    "ass": 0,
-    "voto": 5.73,
-    "gol_squadra": 21,
-    "partite_squadra": 15,
-    "quota_gol": 0
-   },
-   {
-    "nome": "Joelinton",
-    "squadra": "Newcastle",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury",
-    "pres": 5,
-    "tit": 3,
-    "min": 325,
-    "gol": 0,
-    "ass": 0,
-    "voto": 6.41,
     "gol_squadra": 21,
     "partite_squadra": 15,
     "quota_gol": 0
@@ -1483,5 +1435,116 @@
    }
   },
   "partita": "Jeonbuk Motors - Gamba Osaka"
+ },
+ "1565435": {
+  "titolari": {
+   "Dynamo Kyiv": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "H. Bushchan",
+     "O. Sych",
+     "T. Kędziora",
+     "A. Thiare",
+     "T. Mykhavko",
+     "V. Brazhko",
+     "N. Voloshyn",
+     "O. Pikhalyonok",
+     "M. Mykhaylenko",
+     "S. Ogundana",
+     "E. Guerrero"
+    ]
+   },
+   "Livyi Bereh": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "D. Ignatenko",
+     "O. Sokolov",
+     "I. Kovalenko",
+     "V. Bondarenko",
+     "Sidney Silva Santos",
+     "O. Kryvoruchko",
+     "A. Chelyadin",
+     "N. Vorobchak",
+     "V. Voloshyn",
+     "I. Kvasnytsya",
+     "Diego"
+    ]
+   }
+  },
+  "partita": "Dynamo Kyiv - Livyi Bereh"
+ },
+ "1635113": {
+  "titolari": {
+   "BSK Banja Luka": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "Srđan Modić",
+     "Domagoj Čulina",
+     "Zoran Kvržić",
+     "Diouf Cherif Atab",
+     "Aleksandar Subić",
+     "Boro Erić",
+     "Denis Dizdarevic",
+     "Ognjen Radošević",
+     "Juraj Ljubić",
+     "David Čavić",
+     "Stefan Marčetić"
+    ]
+   },
+   "Siroki Brijeg": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Ivan Puljić",
+     "Matej Hrkać",
+     "Bartul Markovina",
+     "Niko Vukančić",
+     "Ivan Krstanovic",
+     "Luka Romac",
+     "Robert Marijanović",
+     "Ivan Kraljević",
+     "Marko Matić",
+     "Mario Mourelo",
+     "Filip Matić"
+    ]
+   }
+  },
+  "partita": "BSK Banja Luka - Siroki Brijeg"
+ },
+ "1629998": {
+  "titolari": {
+   "Port FC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "M. Falkesgaard",
+     "S. Bureerat",
+     "E. Sviatchenko",
+     "Marcel Scalese",
+     "C. Otton",
+     "N. Shimura",
+     "P. Chamrasamee",
+     "Lucas Tocantins",
+     "B. Phala",
+     "Kaká Mendes",
+     "Issam Al Sabhi"
+    ]
+   },
+   "Kashima": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "T. Hayakawa",
+     "H. Matsumoto",
+     "N. Ueda",
+     "I. Sekigawa",
+     "Y. Okawa",
+     "A. Čavrić",
+     "G. Shibasaki",
+     "Matheus Bueno",
+     "H. Hayashu",
+     "H. Tokuda",
+     "M. Yoshida"
+    ]
+   }
+  },
+  "partita": "Port FC - Kashima"
  }
 }
