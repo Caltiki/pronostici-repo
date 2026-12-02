@@ -10193,8 +10193,14 @@
   // po' piu' alto di FotMob: sono due modelli diversi di gol attesi.
   // Il sito non ricalcola niente: xG e xGA a partita sono quelli dei file.
 
-  var XG = { lega: "", fonte: "", ordine: "diff", cerca: "", dati: null };
+  var XG = { lega: "", fonte: "", ordine: "diff", cerca: "", dati: null, usFermo: "" };
   var XG_GIORNI = 7;
+  // (234) UNDERSTAT FERMO. Dal 1/11 understat.com e' in manutenzione ("We
+  // will come back soon") e xg_index.json non si aggiorna piu'. Se l'ultima
+  // lettura ha piu' di US_FERMO_GIORNI giorni Understat non si offre come
+  // fonte: tutti i campionati da FotMob, con una riga che lo dice. Quando
+  // Understat riparte, torna da solo.
+  var US_FERMO_GIORNI = 10;
   var US_IN_FM = { "Serie A": "Italia - Serie A", "EPL": "Inghilterra - Premier League",
     "La Liga": "Spagna - LaLiga", "Bundesliga": "Germania - Bundesliga", "Ligue 1": "Francia - Ligue 1" };
   var XG_ORDINI = [["diff", "Per differenza"], ["xg", "Per xG fatti"], ["xga", "Per xG subiti"],
@@ -10209,6 +10215,8 @@
       .then(function (ix) {
         var fd = ((ix[0] && ix[0].date) || []).slice().sort().reverse().slice(0, XG_GIORNI);
         var ud = ((ix[1] && ix[1].date) || []).slice().sort().reverse().slice(0, 1);
+        var agg = String((ix[1] && (ix[1].updated || ix[1].aggiornato)) || ud[0] || "").slice(0, 10);
+        if (agg && agg < giornoRoma(-US_FERMO_GIORNI)) { XG.usFermo = agg; ud = []; }
         return Promise.all([
           Promise.all(fd.map(function (d) {
             return leggi("fotmobxg_" + d + ".json").then(function (j) { return [d, j]; }).catch(nessuno);
@@ -10375,6 +10383,8 @@
       esc(etichettaData(T.data).toLowerCase() === "oggi" ? "oggi" : "il " + etichettaData(T.data)) +
       " · " + sq.length + " squadre · partite giocate da " + Math.min.apply(null, pg) + " a " + Math.max.apply(null, pg) +
       (L.fotmob && L.understat ? ". Le due fonti usano modelli diversi: Understat di solito un po' più alto." : ".") +
+      (XG.usFermo ? " Understat \u00e8 fermo dal " + esc(XG.usFermo.slice(8, 10) + "/" + XG.usFermo.slice(5, 7)) +
+        " (il sito \u00e8 in manutenzione): tutti i campionati vengono da FotMob." : "") +
       (sq.some(function (v) { return v.xpts != null; }) ? " xPTS: i punti che la squadra avrebbe in classifica secondo gli xG di ogni partita, sulla stagione." : "") +
       (sq.some(function (v) { return v.pts != null; }) ? " Pt: i punti veri in classifica, in verde se sono pi\u00f9 degli xPTS, in rosso se sono meno." : "") +
       "</p>";
