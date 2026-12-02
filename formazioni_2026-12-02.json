@@ -129,7 +129,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
    }
-  ]
+  ],
+  "titolari": {
+   "Real Sociedad": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Álex Remiro",
+     "Héctor Fort",
+     "Jon Martín",
+     "M. Sarr",
+     "Aihen Muñoz",
+     "Beñat Turrientes",
+     "Carlos Soler",
+     "Pablo Marín",
+     "L. Sučić",
+     "J. Ochieng",
+     "Mikel Oyarzabal"
+    ]
+   },
+   "Real Madrid": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "T. Courtois",
+     "F. Valverde",
+     "A. Rüdiger",
+     "D. Huijsen",
+     "Marc Cucurella",
+     "A. Tchouaméni",
+     "E. Camavinga",
+     "Y. Diomande",
+     "A. Güler",
+     "Vinícius Júnior",
+     "Kylian Mbappé"
+    ]
+   }
+  },
+  "partita": "Real Sociedad - Real Madrid"
  },
  "1557490": {
   "assenti": [
@@ -284,6 +319,7 @@
  "1557492": {
   "assenti": [
    "J. Gelhardt (Hull City)",
+   "C. Hughes (Hull City)",
    "T. Iroegbunam (Hull City)",
    "E. Matazo (Hull City)",
    "H. Morita (Hull City)",
@@ -384,6 +420,12 @@
     "quota_gol": 0
    },
    {
+    "nome": "C. Hughes",
+    "squadra": "Hull City",
+    "tipo": "Missing Fixture",
+    "motivo": "Lacking Match Fitness"
+   },
+   {
     "nome": "E. Matazo",
     "squadra": "Hull City",
     "tipo": "Missing Fixture",
@@ -402,9 +444,9 @@
    "C. Bradley (Liverpool)",
    "H. Ekitike (Liverpool)",
    "C. Gakpo (Liverpool)",
+   "R. Gravenberch (Liverpool)",
    "G. Leoni (Liverpool)",
    "A. Nallo (Liverpool)",
-   "R. Gravenberch (Liverpool)",
    "D. Ballard (Sunderland)",
    "B. Brobbey (Sunderland)",
    "H. Diarra (Sunderland)",
@@ -493,7 +535,7 @@
    {
     "nome": "R. Gravenberch",
     "squadra": "Liverpool",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Heel Injury",
     "pres": 12,
     "tit": 7,
@@ -1805,5 +1847,227 @@
    }
   },
   "partita": "Slovan Liberec - Baník Ostrava"
+ },
+ "1651665": {
+  "titolari": {
+   "AD Ceuta FC": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Pedro López",
+     "Toni Abad",
+     "Albert Caparrós",
+     "Adrián Lapeña",
+     "Redru",
+     "Alejandro Camacho",
+     "Marino Illescas",
+     "Kuki Zalazar",
+     "Gabriel Okoro",
+     "Omar Sadik",
+     "Cedric Teguia"
+    ]
+   },
+   "Cadiz": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Jokin Ezkieta",
+     "Juan Díaz",
+     "Bojan Kovačević",
+     "Javi Castro",
+     "Sergio Arribas",
+     "Jandro Orellana",
+     "Marc-Olivier Doué",
+     "Aimen Moueffek",
+     "Efe Ugiagbe",
+     "Gonzalo Petit",
+     "Javi Ontiveros"
+    ]
+   }
+  },
+  "partita": "AD Ceuta FC - Cadiz"
+ },
+ "1648195": {
+  "titolari": {
+   "Heerenveen": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Bernt Klaverboer",
+     "Mats Egbring",
+     "Sam Kersten",
+     "Hristiyan Petrov",
+     "Vasilios Zagaritis",
+     "Dirk Wanner Proper",
+     "Luca Oyen",
+     "Marcus Linday",
+     "Jacob Trenskow",
+     "Dylan Vente",
+     "Marko Farji"
+    ]
+   },
+   "De Treffers": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "Petar Stoskovic",
+     "Migiel Zeller",
+     "Jari van Ginkel",
+     "Jorn Hekkert",
+     "Jorn van Hedel",
+     "Steven van der Heijden",
+     "Jim van der Logt",
+     "Ruben van Strien",
+     "Bas Brussaard",
+     "Tim Waterink",
+     "Sebastiaan van Bakel"
+    ]
+   }
+  },
+  "partita": "Heerenveen - De Treffers"
+ },
+ "1576531": {
+  "titolari": {
+   "Benfica B": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "D. Ferreira",
+     "diego coelho",
+     "Rui Silva",
+     "João Carvalho Fonseca",
+     "João Capucho",
+     "Tiago Freitas",
+     "Rafael Quintas",
+     "Gonçalo Carvalho Moreira",
+     "F. Coletta",
+     "A. Cabral",
+     "P. Edokpolor"
+    ]
+   },
+   "AVS": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Dani Rebollo",
+     "Matheus Pivô",
+     "Bernardo Conde",
+     "Davi Schuindt",
+     "L. Rivas",
+     "F. Almeida",
+     "Roni",
+     "Hiago Santos",
+     "Rafael Genuino",
+     "Rodrigo Pinho",
+     "Guilherme Neiva"
+    ]
+   }
+  },
+  "partita": "Benfica B - AVS"
+ },
+ "1651674": {
+  "titolari": {
+   "Portugalete": {
+    "modulo": "5-4-1",
+    "titolari": [
+     "Ibón González",
+     "Anartz Amilibia",
+     "Unai Lechosa",
+     "Ander González",
+     "Gorka Tapiador",
+     "Iñaki Recio",
+     "Aimar Barrera",
+     "Iker Llamazares",
+     "Oier Erdozia",
+     "Gorka Crespo",
+     "Imanol Aranburu"
+    ]
+   },
+   "Deportivo La Coruna": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Álvaro Ferllo",
+     "Ximo Navarro",
+     "Lucas Noubi",
+     "Arnau Comas",
+     "Angeliño",
+     "Adama Traoré",
+     "Riki Rodríguez",
+     "Diego Villares",
+     "Jonathan Asp Jensen",
+     "Luismi Cruz",
+     "Zakaria Eddahchouri"
+    ]
+   }
+  },
+  "partita": "Portugalete - Deportivo La Coruna"
+ },
+ "1651679": {
+  "titolari": {
+   "Sant Andreu": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Iñaki Álvarez",
+     "Javi Gómez",
+     "Andreu Hernández",
+     "Carlos Blanco",
+     "Emilio Lucas",
+     "Marc Delgado",
+     "Pau Darbra",
+     "Sergi Serrano",
+     "Jeremy de León",
+     "Carles Garrido",
+     "Pablo Agudín"
+    ]
+   },
+   "Eibar": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Luis López",
+     "Sergio Cubero",
+     "Jair Amador",
+     "Markel Arana",
+     "Lucas Núñez",
+     "Oier Llorente",
+     "Lander Olaetxea",
+     "Eric Pérez",
+     "Pejiño",
+     "Iván Gil",
+     "Jon Bautista"
+    ]
+   }
+  },
+  "partita": "Sant Andreu - Eibar"
+ },
+ "1555561": {
+  "titolari": {
+   "Maccabi Haifa": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "O. Niron",
+     "J. Bataille",
+     "N. Lonwijk",
+     "Tsunami",
+     "K. Saief",
+     "E. Azoulay",
+     "A. Muhammad",
+     "Pedro Brazão",
+     "C. Don",
+     "Y. Levi",
+     "A. Novaković"
+    ]
+   },
+   "Beitar Jerusalem": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Miguel Silva",
+     "N. Antwi",
+     "B. Carabalí",
+     "L. Gadrani",
+     "T. Muzi",
+     "B. Enow",
+     "Alexis Serna",
+     "D. Worko",
+     "T. Yosefi",
+     "S. Weissman",
+     "E. Ansah"
+    ]
+   }
+  },
+  "partita": "Maccabi Haifa - Beitar Jerusalem"
  }
 }
