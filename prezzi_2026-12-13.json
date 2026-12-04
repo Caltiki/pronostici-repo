@@ -1160,8 +1160,7 @@
   "Sel": "X2 + Over 1.5",
   "Prob": 61.8,
   "Equa": 1.62,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2026-12-13",
@@ -1309,7 +1308,8 @@
   "Sel": "Over",
   "Prob": 61.2,
   "Equa": 1.64,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-13",
@@ -3703,6 +3703,27 @@
   "Sel": "1X + Over 1.5",
   "Prob": 38.8,
   "Equa": 2.58,
+  "Rif_Book": "Pinnacle"
+ },
+ {
+  "Data": "2026-12-13",
+  "Ora": "12:30",
+  "Campionato": "Italy: Serie A",
+  "Partita": "Lazio - AS Roma",
+  "Casa": "Lazio",
+  "Ospite": "AS Roma",
+  "Linea_OU": 3.0,
+  "Gol_attesi": 3.16,
+  "Margine": 4.8,
+  "Movimento": null,
+  "Principale": "si",
+  "Schedina": "si",
+  "Fonte": "OddsAPI",
+  "Gruppo": "Under Over",
+  "Mercato": "OU 2.5",
+  "Sel": "Under",
+  "Prob": 38.8,
+  "Equa": 2.57,
   "Rif_Book": "Pinnacle"
  },
  {
