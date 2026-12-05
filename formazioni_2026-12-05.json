@@ -81,7 +81,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Western Sydney Wanderers": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "L. Thomas",
+     "P. Madanha",
+     "G. Ferreyra",
+     "N. Barrie",
+     "J. Carluccio",
+     "A. Thurgate",
+     "Dylan Scicluna",
+     "N. Milanovic",
+     "M. Di Pizio",
+     "A. Hammond",
+     "B. Borello"
+    ]
+   },
+   "Perth Glory": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "D. Solsky",
+     "T. Kuzamba",
+     "L. Jackson",
+     "C. Deng",
+     "S. Sutton",
+     "Lucas Scicluna",
+     "Giovanni De Abreu",
+     "W. Freney",
+     "J. Kucharski",
+     "S. Despotovski",
+     "P. Jacobsz"
+    ]
+   }
+  },
+  "partita": "Western Sydney Wanderers - Perth Glory"
  },
  "1561460": {
   "assenti": [
@@ -199,7 +234,42 @@
     "partite_squadra": 16,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Akron": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "V. Gudiev",
+     "V. Bardybakhin",
+     "João Escoval",
+     "M. Bokoev",
+     "R. Fernández",
+     "K. Hovhannisyan",
+     "K. Khosonov",
+     "S. Lončar",
+     "D. Pestryakov",
+     "A. Shumanskiy",
+     "Gilson Benchimol"
+    ]
+   },
+   "FC Orenburg": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "B. Ovsyannikov",
+     "M. Sivis",
+     "J. Palacios",
+     "A. Tataev",
+     "A. Lukashov",
+     "R. Kul",
+     "E. Bolotov",
+     "J. Thompson",
+     "Renat Golybin",
+     "D. Rybchinskiy",
+     "G. Guzina"
+    ]
+   }
+  },
+  "partita": "Akron - FC Orenburg"
  },
  "1584491": {
   "assenti": [
@@ -301,7 +371,42 @@
     "partite_squadra": 13,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Konyaspor": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "B. Güngördü",
+     "A. Oğuz",
+     "R. Baniya",
+     "U. Yazğılı",
+     "A. Masuaku",
+     "R.Tóth",
+     "M. İbrahimoğlu",
+     "D. Türüç",
+     "E. Destan",
+     "J. Dompé",
+     "J. Muleka"
+    ]
+   },
+   "Gaziantep FK": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "A. Dadakdeniz",
+     "M. Abena",
+     "A. Kızıldağ",
+     "E. Sarıkaya",
+     "U. Meleke",
+     "O. Özçiçek",
+     "D. Sorescu",
+     "V. Gidado",
+     "D. Camara",
+     "K. Kozłowski",
+     "H. Dervişoğlu"
+    ]
+   }
+  },
+  "partita": "Konyaspor - Gaziantep FK"
  },
  "1561464": {
   "assenti": [
@@ -7030,5 +7135,79 @@
    }
   },
   "partita": "V-varen Nagasaki - Shimizu S-pulse"
+ },
+ "1509235": {
+  "titolari": {
+   "FC Iberia 1999": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "G. Makaridze",
+     "P. Cancar",
+     "A. Amisulashvili",
+     "V. Selimović",
+     "J. Jinjolava",
+     "N. Dadiani",
+     "G. Kutsia",
+     "I. Alhassan",
+     "Z. Natchkebia",
+     "N. Sikharulashvili",
+     "Lucas Brune"
+    ]
+   },
+   "Rustavi": {
+    "modulo": "5-3-2",
+    "titolari": [
+     "P. Beruashvili",
+     "S. Andghuladze",
+     "David",
+     "I. Iakobidze",
+     "V. Patsatsia",
+     "N. Chikovani",
+     "K. Kakashvili",
+     "K. S. Abdul",
+     "D. Ubilava",
+     "Jean",
+     "L. Parkadze"
+    ]
+   }
+  },
+  "partita": "FC Iberia 1999 - Rustavi"
+ },
+ "1509237": {
+  "titolari": {
+   "Torpedo Kutaisi": {
+    "modulo": "4-3-1-2",
+    "titolari": [
+     "O. Goshadze",
+     "L. Kuprava",
+     "D. Bukia",
+     "M. Šimić",
+     "M. Stamatov",
+     "Felipe Pires",
+     "V. Mamuchashvili",
+     "N. Lominadze",
+     "D. Skorup",
+     "D. Deisadze",
+     "K. Andrić"
+    ]
+   },
+   "Dinamo Batumi": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "N. Kalichava",
+     "I. Turitsov",
+     "M. Kobakhidze",
+     "D. Carlson",
+     "N. Kalandarishvili",
+     "U. Mara",
+     "S. Altunashvili",
+     "T. Kirkitadze",
+     "A. Eshetiye",
+     "L. Tsulukidze",
+     "D. Mandrîcenco"
+    ]
+   }
+  },
+  "partita": "Torpedo Kutaisi - Dinamo Batumi"
  }
 }

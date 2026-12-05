@@ -3470,12 +3470,34 @@
     27.2,
     49.8,
     "09:07"
+   ],
+   "1554239": [
+    55.5,
+    25.0,
+    19.5,
+    "11:07"
+   ],
+   "1554329": [
+    59.1,
+    23.9,
+    17.1,
+    "11:07"
+   ],
+   "1653492": [
+    38.2,
+    28.5,
+    33.3,
+    "11:07"
    ]
   }
  },
  "avvisati": {
   "data": "2026-12-05",
-  "id": []
+  "id": [
+   "1640895",
+   "1571648",
+   "1571650"
+  ]
  },
  "infortuni": "2026-12-05 07:07",
  "mercati_visti": [
@@ -3611,22 +3633,22 @@
  "esempio_giocatore": "{\"player\": {\"id\": 178, \"name\": \"Lucas Moura\", \"firstname\": \"Lucas\", \"lastname\": \"Rodrigues Moura da Silva\", \"age\": 33, \"birth\": {\"date\": \"1992-08-13\", \"place\": \"São Paulo\", \"country\": \"Brazil\"}, \"nationality\": \"Brazil\", \"height\": \"172\", \"weight\": \"72\", \"injured\": false, \"photo\": \"https://media.api-sports.io/football/players/178.png\"}, \"statistics\": [{\"team\": {\"id\": 126, \"name\": \"Sao Paulo\", \"logo\": \"https://media.api-sports.io/football/teams/126.png\"}, \"league\": {\"id\": 475, \"name\": \"Paulista - A1\", \"country\": \"Brazil\", \"logo\": \"https://media.api-sports.io/football/leagues/475.png\", \"flag\": \"https://media.api-sports.io/flags/br.svg\", \"season\": 2026}, \"games\": {\"appearences\": 9, \"lineups\": 7, \"minutes\": 604, \"number\": 7, \"position\": \"Attacker\", \"rating\": \"6.78\", \"captain\": false}, \"substitutes\": {\"in\": 2, \"out\": 7, \"bench\": 2}, \"shots\": {\"total\": 6, \"on\": 5}, \"goals\": {\"total\": 2, \"conceded\": 0, \"assists\": 0, \"saves\": null}, \"passes\": {\"total\": 159, \"key\": 9, \"accuracy\": null}, \"tackles\": {\"total\": 7, \"blocks\": null, \"interceptions\": 2}, \"duels\": {\"total\": 80, \"won\": 34}, \"dribbles\": {\"attempts\": 16, \"success\": 8, \"past\": null}, \"fouls\": {\"drawn\": 11, \"committed\": 4}, \"cards\": {\"yellow\": 1, \"yellowred\": 0, \"red\": 0}, \"penalty\": {\"won\": null, \"commited\": null, \"scored\": 0, \"missed\": 0, \"saved\": null}}, {\"team\": {\"id\": 126, \"name\": \"Sao Paulo\", \"logo\": \"https://media.api-sports.io/football/teams/126.png\"}, \"league\": {\"id\": 71, \"name\": \"Serie A\", \"country\": \"Brazil\", \"logo\": \"https://media.api-sports.io/football/leagues/71.png\", \"flag\": \"https://media.api-sports.io/flags/br.svg\", \"season\": 2026}, \"games\": {\"appearences\": 13, \"lineups\": 6, \"minutes\": 623, \"number\": 7, \"position\": \"Attacker\", \"rating\": \"6.76\", \"captain\": false}, \"substitutes\": {\"in\": 7, \"out\": 5, \"bench\": 7}, \"shots\": {\"total\": 12, \"on\": 7}, \"goals\": {\"total\": 2, \"conceded\": 0, \"assists\": 1, \"saves\": 0}, \"passes\": {\"total\": 220, \"key\": 9, \"accuracy\": 75}, \"tackles\": {\"total\": 9, \"blocks\": 0, \"interceptions\": 1}, \"duels\": {\"total\": 86, \"won\": 39}, \"dribbles\": {\"attempts\": 11, \"success\": 6, \"past\": null}, \"fouls\": {\"drawn\": 14, \"committed\": 9}, \"cards\": {\"yellow\": 1, \"yellowred\": 0, \"red\": 0}, \"penalty\": {\"won\": 0, \"commited\": 0, \"scored\": 1, \"missed\": 0, \"saved\": null}}]}",
  "costo_giro": {
   "data": "2026-12-05",
-  "oggi": 62,
+  "oggi": 64,
   "pieno": 37
  },
  "consumo_altri": {
   "data": "2026-12-05",
-  "per_ora": 137,
-  "fine_restanti": 5065,
-  "fine_ora": "2026-12-05 09:13"
+  "per_ora": 199,
+  "fine_restanti": 4677,
+  "fine_ora": "2026-12-05 11:09"
  },
  "scorta": {
-  "ora": "2026-12-05 09:07",
-  "scorta": 4413,
-  "restanti": 5568,
-  "giri_rimasti": 12,
+  "ora": "2026-12-05 11:07",
+  "scorta": 4826,
+  "restanti": 4619,
+  "giri_rimasti": 11,
   "pieni_rimasti": 3,
-  "restanti_fine": 5243,
-  "margine": 652
+  "restanti_fine": 4668,
+  "margine": -149
  }
 }
