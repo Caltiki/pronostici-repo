@@ -1,79 +1,810 @@
 [
  {
-  "Casa": "Rennes",
-  "Ospite": "Brest",
-  "Ora": "17:15",
+  "Casa": "BB Erzurumspor",
+  "Ospite": "Kocaelispor",
+  "Ora": "11:30",
   "Data": "2026-12-06",
-  "Lega": "Ligue 1",
-  "Giornata": "Gameweek 13",
-  "P1": 52.11,
-  "PX": 24.48,
-  "P2": 23.37,
-  "P_GG": 53.07,
-  "P_NG": 46.93,
-  "P_O15": 75.52,
-  "P_U15": 24.48,
-  "P_O25": 52.07,
-  "P_U25": 47.93,
-  "P_O35": 30.32,
-  "P_U35": 69.68,
-  "P_O45": 17.77,
-  "P_U45": 82.23,
-  "PT1": 40.84,
-  "PTX": 38.42,
-  "PT2": 20.74,
-  "P_Primo_Casa": 58.69,
-  "P_Nessun_Gol": 6.73,
-  "P_Primo_Ospite": 34.58,
+  "Lega": "Turkish Super Lig",
+  "Giornata": "Gameweek 14",
+  "P1": 42.67,
+  "PX": 26.34,
+  "P2": 30.99,
+  "P_GG": 53.2,
+  "P_NG": 46.8,
+  "P_O15": 74.83,
+  "P_U15": 25.17,
+  "P_O25": 50.51,
+  "P_U25": 49.49,
+  "P_O35": 28.26,
+  "P_U35": 71.74,
+  "P_O45": 15.72,
+  "P_U45": 84.28,
+  "PT1": 35.31,
+  "PTX": 43.26,
+  "PT2": 21.44,
+  "P_Primo_Casa": 57.63,
+  "P_Nessun_Gol": 7.26,
+  "P_Primo_Ospite": 35.11,
   "Esatto": "1-1",
-  "P_Esatto": 11.21,
+  "P_Esatto": 12.24,
   "Esatti": {
    "casa": [
     [
      "1-0",
-     11.17
+     10.0
     ],
     [
      "2-1",
-     9.49
+     9.08
     ],
     [
      "2-0",
-     8.83
+     7.35
     ],
     [
      "3-1",
-     5.23
+     4.17
     ],
     [
      "3-0",
-     5.17
+     3.58
     ],
     [
      "3-2",
-     3.04
+     2.52
     ],
     [
      "Other",
-     9.19
+     5.98
     ]
    ],
    "pareggio": [
     [
      "1-1",
-     11.21
+     12.24
     ],
     [
      "0-0",
-     6.73
+     7.26
     ],
     [
      "2-2",
-     5.17
+     5.45
     ],
     [
      "3-3",
-     1.21
+     1.17
+    ],
+    [
+     "Other",
+     0.22
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     7.93
+    ],
+    [
+     "1-2",
+     7.47
+    ],
+    [
+     "0-2",
+     4.72
+    ],
+    [
+     "1-3",
+     2.93
+    ],
+    [
+     "2-3",
+     2.26
+    ],
+    [
+     "0-3",
+     2.12
+    ],
+    [
+     "Other",
+     3.57
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 46.04,
+   "equal_8": 12.09,
+   "under_8": 41.88,
+   "over_9": 34.81,
+   "equal_9": 11.22,
+   "under_9": 53.97,
+   "over_10.5": 25.22,
+   "under_10.5": 74.78
+  },
+  "Linee_Casa": {
+   "over_1.5": 41.78,
+   "under_1.5": 58.22,
+   "over_2.5": 17.64,
+   "under_2.5": 82.36,
+   "over_3.5": 6.2,
+   "under_3.5": 93.8
+  },
+  "Linee_Ospite": {
+   "over_0.5": 65.85,
+   "under_0.5": 34.15,
+   "over_1.5": 32.43,
+   "under_1.5": 67.57,
+   "over_2.5": 12.27,
+   "under_2.5": 87.73,
+   "over_3.5": 3.79,
+   "under_3.5": 96.21
+  },
+  "WeSay": "0-1",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 6, 2026 10.30am",
+  "Url": "https://www.sportsmole.co.uk/football/super-lig/bb-erzurumspor-vs-kocaelispor_game_264061.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/bb-erzurumspor/preview/bb-erzurumspor-vs-kocaelispor-prediction-team-news-lineups_610505.html",
+  "Id": "264061"
+ },
+ {
+  "Casa": "Heerenveen",
+  "Ospite": "Cambuur",
+  "Ora": "12:15",
+  "Data": "2026-12-06",
+  "Lega": "Eredivisie",
+  "Giornata": "Gameweek 15",
+  "P1": 44.42,
+  "PX": 23.91,
+  "P2": 31.63,
+  "P_GG": 63.8,
+  "P_NG": 36.2,
+  "P_O15": 82.48,
+  "P_U15": 17.52,
+  "P_O25": 62.61,
+  "P_U25": 37.39,
+  "P_O35": 41.22,
+  "P_U35": 58.78,
+  "P_O45": 25.95,
+  "P_U45": 74.05,
+  "PT1": 33.63,
+  "PTX": 38.73,
+  "PT2": 27.64,
+  "P_Primo_Casa": 53.37,
+  "P_Nessun_Gol": 4.56,
+  "P_Primo_Ospite": 42.07,
+  "Esatto": "1-1",
+  "P_Esatto": 9.9,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     8.64
+    ],
+    [
+     "1-0",
+     7.23
+    ],
+    [
+     "2-0",
+     6.09
+    ],
+    [
+     "3-1",
+     5.02
+    ],
+    [
+     "3-2",
+     4.03
+    ],
+    [
+     "3-0",
+     3.67
+    ],
+    [
+     "Other",
+     9.75
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     9.9
+    ],
+    [
+     "2-2",
+     6.73
+    ],
+    [
+     "0-0",
+     4.56
+    ],
+    [
+     "3-3",
+     2.1
+    ],
+    [
+     "Other",
+     0.62
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.25
+    ],
+    [
+     "0-1",
+     5.7
+    ],
+    [
+     "0-2",
+     3.88
+    ],
+    [
+     "1-3",
+     3.52
+    ],
+    [
+     "2-3",
+     3.28
+    ],
+    [
+     "0-3",
+     1.83
+    ],
+    [
+     "Other",
+     6.17
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 62.37,
+   "equal_8": 10.68,
+   "under_8": 26.95,
+   "over_9": 51.1,
+   "equal_9": 11.28,
+   "under_9": 37.63,
+   "over_10.5": 40.15,
+   "under_10.5": 59.85
+  },
+  "Linee_Casa": {
+   "over_1.5": 49.93,
+   "under_1.5": 50.07,
+   "over_2.5": 25.19,
+   "under_2.5": 74.81,
+   "over_3.5": 10.37,
+   "under_3.5": 89.63
+  },
+  "Linee_Ospite": {
+   "over_0.5": 68.67,
+   "under_0.5": 31.33,
+   "over_1.5": 39.41,
+   "under_1.5": 60.59,
+   "over_2.5": 17.52,
+   "under_2.5": 82.48,
+   "over_3.5": 6.79,
+   "under_3.5": 93.21
+  },
+  "WeSay": "3-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 6, 2026 11.15am",
+  "Url": "https://www.sportsmole.co.uk/football/eredivisie/heerenveen-vs-cambuur_game_264062.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/heerenveen/preview/heerenveen-vs-cambuur-prediction-team-news-lineups_610499.html",
+  "Id": "264062"
+ },
+ {
+  "Casa": "Genoa",
+  "Ospite": "Torino",
+  "Ora": "12:30",
+  "Data": "2026-12-06",
+  "Lega": "Serie A",
+  "Giornata": "Gameweek 14",
+  "P1": 43.19,
+  "PX": 25.62,
+  "P2": 31.22,
+  "P_GG": 56.75,
+  "P_NG": 43.25,
+  "P_O15": 75.72,
+  "P_U15": 24.28,
+  "P_O25": 52.1,
+  "P_U25": 47.9,
+  "P_O35": 30.21,
+  "P_U35": 69.79,
+  "P_O45": 17.03,
+  "P_U45": 82.97,
+  "PT1": 29.94,
+  "PTX": 45.76,
+  "PT2": 24.3,
+  "P_Primo_Casa": 50.24,
+  "P_Nessun_Gol": 6.65,
+  "P_Primo_Ospite": 43.11,
+  "Esatto": "1-1",
+  "P_Esatto": 11.92,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     9.85
+    ],
+    [
+     "2-1",
+     9.16
+    ],
+    [
+     "2-0",
+     6.88
+    ],
+    [
+     "3-1",
+     4.43
+    ],
+    [
+     "3-0",
+     3.27
+    ],
+    [
+     "3-2",
+     3.06
+    ],
+    [
+     "Other",
+     6.55
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.92
+    ],
+    [
+     "0-0",
+     6.65
+    ],
+    [
+     "2-2",
+     5.78
+    ],
+    [
+     "3-3",
+     1.16
+    ],
+    [
+     "Other",
+     0.11
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     7.83
+    ],
+    [
+     "1-2",
+     7.69
+    ],
+    [
+     "0-2",
+     4.81
+    ],
+    [
+     "1-3",
+     2.98
+    ],
+    [
+     "2-3",
+     2.4
+    ],
+    [
+     "0-3",
+     1.77
+    ],
+    [
+     "Other",
+     3.75
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 56.69,
+   "equal_8": 12.37,
+   "under_8": 30.94,
+   "over_9": 44.16,
+   "equal_9": 12.54,
+   "under_9": 43.31,
+   "over_10.5": 32.62,
+   "under_10.5": 67.38
+  },
+  "Linee_Casa": {
+   "over_1.5": 42.8,
+   "under_1.5": 57.2,
+   "over_2.5": 18.58,
+   "under_2.5": 81.42,
+   "over_3.5": 6.66,
+   "under_3.5": 93.34
+  },
+  "Linee_Ospite": {
+   "over_0.5": 66.85,
+   "under_0.5": 33.15,
+   "over_1.5": 33.51,
+   "under_1.5": 66.49,
+   "over_2.5": 12.17,
+   "under_2.5": 87.83,
+   "over_3.5": 3.86,
+   "under_3.5": 96.14
+  },
+  "WeSay": "2-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 6, 2026 11.30am",
+  "Url": "https://www.sportsmole.co.uk/football/serie-a/genoa-vs-torino_game_264064.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/genoa/preview/genoa-vs-torino-prediction-team-news-lineups_610502.html",
+  "Id": "264064"
+ },
+ {
+  "Casa": "Burnley",
+  "Ospite": "Preston North End",
+  "Ora": "13:00",
+  "Data": "2026-12-06",
+  "Lega": "Championship",
+  "Giornata": "Gameweek 19",
+  "P1": 46.03,
+  "PX": 26.39,
+  "P2": 27.62,
+  "P_GG": 52.14,
+  "P_NG": 47.86,
+  "P_O15": 73.66,
+  "P_U15": 26.34,
+  "P_O25": 49.4,
+  "P_U25": 50.6,
+  "P_O35": 27.07,
+  "P_U35": 72.93,
+  "P_O45": 15.27,
+  "P_U45": 84.73,
+  "PT1": 35.78,
+  "PTX": 41.22,
+  "PT2": 23.0,
+  "P_Primo_Casa": 56.52,
+  "P_Nessun_Gol": 7.78,
+  "P_Primo_Ospite": 35.7,
+  "Esatto": "1-1",
+  "P_Esatto": 12.31,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     10.82
+    ],
+    [
+     "2-1",
+     9.32
+    ],
+    [
+     "2-0",
+     7.69
+    ],
+    [
+     "3-1",
+     4.46
+    ],
+    [
+     "3-0",
+     4.13
+    ],
+    [
+     "3-2",
+     2.61
+    ],
+    [
+     "Other",
+     6.99
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.31
+    ],
+    [
+     "0-0",
+     7.78
+    ],
+    [
+     "2-2",
+     5.01
+    ],
+    [
+     "3-3",
+     1.09
+    ],
+    [
+     "Other",
+     0.2
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     7.77
+    ],
+    [
+     "1-2",
+     7.1
+    ],
+    [
+     "0-2",
+     4.26
+    ],
+    [
+     "1-3",
+     2.33
+    ],
+    [
+     "2-3",
+     1.88
+    ],
+    [
+     "0-3",
+     1.78
+    ],
+    [
+     "Other",
+     2.5
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 70.95,
+   "equal_8": 9.53,
+   "under_8": 19.52,
+   "over_9": 60.14,
+   "equal_9": 10.81,
+   "under_9": 29.05,
+   "over_10.5": 48.92,
+   "under_10.5": 51.08
+  },
+  "Linee_Casa": {
+   "over_1.5": 43.38,
+   "under_1.5": 56.62,
+   "over_2.5": 19.48,
+   "under_2.5": 80.52,
+   "over_3.5": 7.19,
+   "under_3.5": 92.81
+  },
+  "Linee_Ospite": {
+   "over_0.5": 62.62,
+   "under_0.5": 37.38,
+   "over_1.5": 28.76,
+   "under_1.5": 71.24,
+   "over_2.5": 9.78,
+   "under_2.5": 90.22,
+   "over_3.5": 2.7,
+   "under_3.5": 97.3
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 6, 2026 12.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/championship/burnley-vs-preston-north-end_game_264067.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/burnley/preview/burnley-vs-preston-prediction-team-news-lineups_610455.html",
+  "Id": "264067"
+ },
+ {
+  "Casa": "Salisbury",
+  "Ospite": "Blackpool",
+  "Ora": "13:15",
+  "Data": "2026-12-06",
+  "Lega": "FA Cup - 2nd Round",
+  "Giornata": "",
+  "P1": 45.83,
+  "PX": 21.96,
+  "P2": 32.2,
+  "P_GG": 55.52,
+  "P_NG": 44.48,
+  "P_O15": 82.19,
+  "P_U15": 17.81,
+  "P_O25": 61.26,
+  "P_U25": 38.74,
+  "P_O35": 37.95,
+  "P_U35": 62.05,
+  "P_O45": 24.1,
+  "P_U45": 75.9,
+  "PT1": 37.37,
+  "PTX": 38.44,
+  "PT2": 24.18,
+  "P_Primo_Casa": 51.87,
+  "P_Nessun_Gol": 4.39,
+  "P_Primo_Ospite": 43.74,
+  "Esatto": "1-1",
+  "P_Esatto": 9.92,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     8.39
+    ],
+    [
+     "1-0",
+     7.29
+    ],
+    [
+     "2-0",
+     6.79
+    ],
+    [
+     "3-1",
+     4.66
+    ],
+    [
+     "3-0",
+     4.58
+    ],
+    [
+     "3-2",
+     2.75
+    ],
+    [
+     "Other",
+     11.37
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     9.92
+    ],
+    [
+     "2-2",
+     5.83
+    ],
+    [
+     "0-0",
+     4.39
+    ],
+    [
+     "3-3",
+     1.43
+    ],
+    [
+     "Other",
+     0.4
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.41
+    ],
+    [
+     "0-1",
+     6.13
+    ],
+    [
+     "0-2",
+     4.21
+    ],
+    [
+     "1-3",
+     3.37
+    ],
+    [
+     "2-3",
+     3.14
+    ],
+    [
+     "0-3",
+     2.93
+    ],
+    [
+     "Other",
+     5.01
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 67.68,
+   "equal_8": 9.61,
+   "under_8": 22.71,
+   "over_9": 57.15,
+   "equal_9": 10.53,
+   "under_9": 32.32,
+   "over_10.5": 46.5,
+   "under_10.5": 53.5
+  },
+  "Linee_Casa": {
+   "over_1.5": 49.34,
+   "under_1.5": 50.66,
+   "over_2.5": 25.19,
+   "under_2.5": 74.81,
+   "over_3.5": 11.77,
+   "under_3.5": 88.23
+  },
+  "Linee_Ospite": {
+   "over_0.5": 65.58,
+   "under_0.5": 34.42,
+   "over_1.5": 36.48,
+   "under_1.5": 63.52,
+   "over_2.5": 16.28,
+   "under_2.5": 83.72,
+   "over_3.5": 5.41,
+   "under_3.5": 94.59
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 6, 2026 12.15pm",
+  "Url": "https://www.sportsmole.co.uk/football/fa-cup/salisbury-vs-blackpool_game_270029.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/salisbury/fa-cup/preview/salisbury-vs-blackpool-prediction-team-news-lineups_610509.html",
+  "Id": "270029"
+ },
+ {
+  "Casa": "Besiktas",
+  "Ospite": "Samsunspor",
+  "Ora": "14:00",
+  "Data": "2026-12-06",
+  "Lega": "Turkish Super Lig",
+  "Giornata": "Gameweek 14",
+  "P1": 65.52,
+  "PX": 20.69,
+  "P2": 13.79,
+  "P_GG": 49.0,
+  "P_NG": 51.0,
+  "P_O15": 77.98,
+  "P_U15": 22.02,
+  "P_O25": 55.37,
+  "P_U25": 44.63,
+  "P_O35": 32.96,
+  "P_U35": 67.04,
+  "P_O45": 21.2,
+  "P_U45": 78.8,
+  "PT1": 51.88,
+  "PTX": 33.03,
+  "PT2": 15.09,
+  "P_Primo_Casa": 65.94,
+  "P_Nessun_Gol": 5.99,
+  "P_Primo_Ospite": 28.07,
+  "Esatto": "1-0",
+  "P_Esatto": 11.83,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     11.83
+    ],
+    [
+     "2-0",
+     11.52
+    ],
+    [
+     "2-1",
+     9.96
+    ],
+    [
+     "3-0",
+     8.04
+    ],
+    [
+     "3-1",
+     6.37
+    ],
+    [
+     "3-2",
+     2.77
+    ],
+    [
+     "Other",
+     15.03
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     9.37
+    ],
+    [
+     "0-0",
+     5.99
+    ],
+    [
+     "2-2",
+     4.29
     ],
     [
      "Other",
@@ -83,23 +814,456 @@
    "ospite": [
     [
      "0-1",
-     6.54
+     4.19
     ],
     [
      "1-2",
-     5.94
+     3.77
     ],
     [
      "0-2",
-     3.4
-    ],
-    [
-     "1-3",
-     2.15
+     1.73
     ],
     [
      "2-3",
-     1.88
+     1.3
+    ],
+    [
+     "1-3",
+     1.1
+    ],
+    [
+     "Other",
+     1.07
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 55.7,
+   "equal_8": 10.89,
+   "under_8": 33.42,
+   "over_9": 44.78,
+   "equal_9": 10.92,
+   "under_9": 44.3,
+   "over_10.5": 34.65,
+   "under_10.5": 65.35
+  },
+  "Linee_Casa": {
+   "over_1.5": 60.31,
+   "under_1.5": 39.69,
+   "over_2.5": 33.24,
+   "under_2.5": 66.76,
+   "over_3.5": 15.19,
+   "under_3.5": 84.81
+  },
+  "Linee_Ospite": {
+   "over_0.5": 47.58,
+   "under_0.5": 52.42,
+   "over_1.5": 17.69,
+   "under_1.5": 82.31,
+   "over_2.5": 5.13,
+   "under_2.5": 94.87,
+   "over_3.5": 1.23,
+   "under_3.5": 98.77
+  },
+  "WeSay": "3-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 6, 2026 1.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/super-lig/besiktas-vs-samsunspor_game_264075.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/besiktas/preview/besiktas-vs-samsunspor-prediction-team-news-lineups_610506.html",
+  "Id": "264075"
+ },
+ {
+  "Casa": "Genclerbirligi",
+  "Ospite": "Eyupspor",
+  "Ora": "14:00",
+  "Data": "2026-12-06",
+  "Lega": "Turkish Super Lig",
+  "Giornata": "Gameweek 14",
+  "P1": 58.98,
+  "PX": 22.09,
+  "P2": 18.96,
+  "P_GG": 52.73,
+  "P_NG": 47.27,
+  "P_O15": 78.77,
+  "P_U15": 21.23,
+  "P_O25": 56.94,
+  "P_U25": 43.06,
+  "P_O35": 34.28,
+  "P_U35": 65.72,
+  "P_O45": 21.37,
+  "P_U45": 78.63,
+  "PT1": 43.79,
+  "PTX": 38.9,
+  "PT2": 17.31,
+  "P_Primo_Casa": 64.37,
+  "P_Nessun_Gol": 5.92,
+  "P_Primo_Ospite": 29.71,
+  "Esatto": "1-0",
+  "P_Esatto": 10.31,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     10.31
+    ],
+    [
+     "2-0",
+     9.68
+    ],
+    [
+     "2-1",
+     9.54
+    ],
+    [
+     "3-0",
+     6.46
+    ],
+    [
+     "3-1",
+     6.18
+    ],
+    [
+     "3-2",
+     2.94
+    ],
+    [
+     "Other",
+     13.87
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     9.78
+    ],
+    [
+     "0-0",
+     5.92
+    ],
+    [
+     "2-2",
+     5.07
+    ],
+    [
+     "3-3",
+     1.06
+    ],
+    [
+     "Other",
+     0.26
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     5.62
+    ],
+    [
+     "0-1",
+     5.02
+    ],
+    [
+     "0-2",
+     2.38
+    ],
+    [
+     "1-3",
+     1.65
+    ],
+    [
+     "2-3",
+     1.57
+    ],
+    [
+     "0-3",
+     1.04
+    ],
+    [
+     "Other",
+     1.67
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 58.66,
+   "equal_8": 10.53,
+   "under_8": 30.81,
+   "over_9": 47.86,
+   "equal_9": 10.8,
+   "under_9": 41.34,
+   "over_10.5": 37.6,
+   "under_10.5": 62.4
+  },
+  "Linee_Casa": {
+   "over_1.5": 56.63,
+   "under_1.5": 43.37,
+   "over_2.5": 30.77,
+   "under_2.5": 69.23,
+   "over_3.5": 14.13,
+   "under_3.5": 85.87
+  },
+  "Linee_Ospite": {
+   "over_0.5": 53.78,
+   "under_0.5": 46.22,
+   "over_1.5": 23.26,
+   "under_1.5": 76.74,
+   "over_2.5": 7.25,
+   "under_2.5": 92.75,
+   "over_3.5": 1.93,
+   "under_3.5": 98.07
+  },
+  "WeSay": "2-0",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 6, 2026 1.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/super-lig/genclerbirligi-vs-eyupspor_game_264076.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/genclerbirligi/preview/genclerbirligi-vs-eyupspor-prediction-team-news-lineups_610508.html",
+  "Id": "264076"
+ },
+ {
+  "Casa": "Osasuna",
+  "Ospite": "Elche",
+  "Ora": "14:00",
+  "Data": "2026-12-06",
+  "Lega": "La Liga",
+  "Giornata": "Gameweek 15",
+  "P1": 43.88,
+  "PX": 26.71,
+  "P2": 29.41,
+  "P_GG": 49.18,
+  "P_NG": 50.82,
+  "P_O15": 69.76,
+  "P_U15": 30.24,
+  "P_O25": 44.94,
+  "P_U25": 55.06,
+  "P_O35": 23.4,
+  "P_U35": 76.6,
+  "P_O45": 12.3,
+  "P_U45": 87.7,
+  "PT1": 29.57,
+  "PTX": 43.09,
+  "PT2": 27.34,
+  "P_Primo_Casa": 49.82,
+  "P_Nessun_Gol": 9.0,
+  "P_Primo_Ospite": 41.18,
+  "Esatto": "1-0",
+  "P_Esatto": 12.29,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     12.29
+    ],
+    [
+     "2-1",
+     8.81
+    ],
+    [
+     "2-0",
+     7.96
+    ],
+    [
+     "3-1",
+     3.88
+    ],
+    [
+     "3-0",
+     3.87
+    ],
+    [
+     "3-2",
+     2.29
+    ],
+    [
+     "Other",
+     4.77
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.22
+    ],
+    [
+     "0-0",
+     9.0
+    ],
+    [
+     "2-2",
+     4.7
+    ],
+    [
+     "Other",
+     0.02
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     8.94
+    ],
+    [
+     "1-2",
+     6.94
+    ],
+    [
+     "0-2",
+     4.65
+    ],
+    [
+     "1-3",
+     2.51
+    ],
+    [
+     "0-3",
+     1.92
+    ],
+    [
+     "2-3",
+     1.69
+    ],
+    [
+     "Other",
+     2.77
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 54.48,
+   "equal_8": 12.08,
+   "under_8": 33.44,
+   "over_9": 42.49,
+   "equal_9": 11.99,
+   "under_9": 45.52,
+   "over_10.5": 31.6,
+   "under_10.5": 68.4
+  },
+  "Linee_Casa": {
+   "over_1.5": 38.75,
+   "under_1.5": 61.25,
+   "over_2.5": 15.59,
+   "under_2.5": 84.41,
+   "over_3.5": 4.79,
+   "under_3.5": 95.21
+  },
+  "Linee_Ospite": {
+   "over_0.5": 62.1,
+   "under_0.5": 37.9,
+   "over_1.5": 28.25,
+   "under_1.5": 71.75,
+   "over_2.5": 9.67,
+   "under_2.5": 90.33,
+   "over_3.5": 2.79,
+   "under_3.5": 97.21
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 6, 2026 1.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/la-liga/osasuna-vs-elche_game_264037.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-elche-prediction-team-news-lineups_610561.html",
+  "Id": "264037"
+ },
+ {
+  "Casa": "Ajax",
+  "Ospite": "FC Utrecht",
+  "Ora": "14:30",
+  "Data": "2026-12-06",
+  "Lega": "Eredivisie",
+  "Giornata": "Gameweek 15",
+  "P1": 62.71,
+  "PX": 19.31,
+  "P2": 18.01,
+  "P_GG": 62.56,
+  "P_NG": 37.44,
+  "P_O15": 86.61,
+  "P_U15": 13.39,
+  "P_O25": 69.29,
+  "P_U25": 30.71,
+  "P_O35": 47.07,
+  "P_U35": 52.93,
+  "P_O45": 32.7,
+  "P_U45": 67.3,
+  "PT1": 55.65,
+  "PTX": 30.28,
+  "PT2": 14.06,
+  "P_Primo_Casa": 72.43,
+  "P_Nessun_Gol": 3.14,
+  "P_Primo_Ospite": 24.43,
+  "Esatto": "2-1",
+  "P_Esatto": 9.68,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     9.68
+    ],
+    [
+     "2-0",
+     7.23
+    ],
+    [
+     "1-0",
+     6.91
+    ],
+    [
+     "3-1",
+     6.61
+    ],
+    [
+     "3-0",
+     6.33
+    ],
+    [
+     "3-2",
+     3.88
+    ],
+    [
+     "Other",
+     22.07
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     8.06
+    ],
+    [
+     "2-2",
+     5.99
+    ],
+    [
+     "0-0",
+     3.14
+    ],
+    [
+     "3-3",
+     1.68
+    ],
+    [
+     "Other",
+     0.45
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     5.05
+    ],
+    [
+     "0-1",
+     3.38
+    ],
+    [
+     "0-2",
+     2.03
+    ],
+    [
+     "2-3",
+     1.99
+    ],
+    [
+     "1-3",
+     1.77
     ],
     [
      "0-3",
@@ -107,37 +1271,2091 @@
     ],
     [
      "Other",
-     2.29
+     2.63
     ]
    ]
   },
   "Corner": {
-   "over_8": 63.06,
-   "equal_8": 10.39,
-   "under_8": 26.54,
-   "over_9": 52.04,
-   "equal_9": 11.03,
-   "under_9": 36.94,
-   "over_10.5": 41.25,
-   "under_10.5": 58.75
+   "over_8": 70.19,
+   "equal_8": 8.9,
+   "under_8": 20.9,
+   "over_9": 60.2,
+   "equal_9": 9.99,
+   "under_9": 29.81,
+   "over_10.5": 49.82,
+   "under_10.5": 50.17
   },
   "Linee_Casa": {
-   "over_1.5": 49.37,
-   "under_1.5": 50.63,
-   "over_2.5": 24.0,
-   "under_2.5": 76.0,
-   "over_3.5": 9.35,
-   "under_3.5": 90.65
+   "over_1.5": 65.91,
+   "under_1.5": 34.09,
+   "over_2.5": 41.02,
+   "under_2.5": 58.98,
+   "over_3.5": 22.52,
+   "under_3.5": 77.48
   },
   "Linee_Ospite": {
-   "over_0.5": 58.87,
-   "under_0.5": 41.13,
-   "over_1.5": 26.4,
-   "under_1.5": 73.6,
-   "over_2.5": 8.85,
-   "under_2.5": 91.15,
-   "over_3.5": 2.45,
-   "under_3.5": 97.55
+   "over_0.5": 54.36,
+   "under_0.5": 45.64,
+   "over_1.5": 26.63,
+   "under_1.5": 73.37,
+   "over_2.5": 9.68,
+   "under_2.5": 90.32,
+   "over_3.5": 3.08,
+   "under_3.5": 96.92
+  },
+  "WeSay": "3-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 6, 2026 1.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/eredivisie/ajax-vs-fc-utrecht_game_264080.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/ajax/preview/ajax-vs-utrecht-prediction-team-news-lineups_610564.html",
+  "Id": "264080"
+ },
+ {
+  "Casa": "Go Ahead Eagles",
+  "Ospite": "FC Twente",
+  "Ora": "14:30",
+  "Data": "2026-12-06",
+  "Lega": "Eredivisie",
+  "Giornata": "Gameweek 15",
+  "P1": 27.33,
+  "PX": 23.75,
+  "P2": 48.92,
+  "P_GG": 58.67,
+  "P_NG": 41.33,
+  "P_O15": 79.59,
+  "P_U15": 20.41,
+  "P_O25": 59.01,
+  "P_U25": 40.99,
+  "P_O35": 37.76,
+  "P_U35": 62.24,
+  "P_O45": 23.81,
+  "P_U45": 76.19,
+  "PT1": 27.01,
+  "PTX": 36.4,
+  "PT2": 36.59,
+  "P_Primo_Casa": 42.08,
+  "P_Nessun_Gol": 5.69,
+  "P_Primo_Ospite": 52.23,
+  "Esatto": "1-1",
+  "P_Esatto": 9.83,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     6.38
+    ],
+    [
+     "1-0",
+     5.92
+    ],
+    [
+     "2-0",
+     3.56
+    ],
+    [
+     "3-1",
+     2.84
+    ],
+    [
+     "3-2",
+     2.54
+    ],
+    [
+     "3-0",
+     1.65
+    ],
+    [
+     "Other",
+     4.42
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     9.83
+    ],
+    [
+     "2-2",
+     5.94
+    ],
+    [
+     "0-0",
+     5.69
+    ],
+    [
+     "3-3",
+     1.84
+    ],
+    [
+     "Other",
+     0.45
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     9.19
+    ],
+    [
+     "0-1",
+     8.79
+    ],
+    [
+     "0-2",
+     7.2
+    ],
+    [
+     "1-3",
+     5.15
+    ],
+    [
+     "0-3",
+     4.04
+    ],
+    [
+     "2-3",
+     3.84
+    ],
+    [
+     "Other",
+     10.72
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 66.21,
+   "equal_8": 9.68,
+   "under_8": 24.11,
+   "over_9": 55.68,
+   "equal_9": 10.53,
+   "under_9": 33.79,
+   "over_10.5": 45.1,
+   "under_10.5": 54.9
+  },
+  "Linee_Casa": {
+   "over_1.5": 33.46,
+   "under_1.5": 66.54,
+   "over_2.5": 13.74,
+   "under_2.5": 86.26,
+   "over_3.5": 4.87,
+   "under_3.5": 95.13
+  },
+  "Linee_Ospite": {
+   "over_0.5": 78.75,
+   "under_0.5": 21.25,
+   "over_1.5": 50.91,
+   "under_1.5": 49.09,
+   "over_2.5": 26.04,
+   "under_2.5": 73.96,
+   "over_3.5": 11.17,
+   "under_3.5": 88.83
+  },
+  "WeSay": "0-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 6, 2026 1.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/eredivisie/go-ahead-eagles-vs-fc-twente_game_264079.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/go-ahead-eagles/preview/go-ahead-eagles-vs-fc-twente-prediction-team-news-lineups_610573.html",
+  "Id": "264079"
+ },
+ {
+  "Casa": "Everton",
+  "Ospite": "Fulham",
+  "Ora": "15:00",
+  "Data": "2026-12-06",
+  "Lega": "Premier League",
+  "Giornata": "Gameweek 14",
+  "P1": 39.49,
+  "PX": 28.0,
+  "P2": 32.49,
+  "P_GG": 50.32,
+  "P_NG": 49.68,
+  "P_O15": 69.69,
+  "P_U15": 30.31,
+  "P_O25": 44.54,
+  "P_U25": 55.46,
+  "P_O35": 24.05,
+  "P_U35": 75.95,
+  "P_O45": 12.67,
+  "P_U45": 87.33,
+  "PT1": 28.2,
+  "PTX": 45.25,
+  "PT2": 26.54,
+  "P_Primo_Casa": 45.3,
+  "P_Nessun_Gol": 9.25,
+  "P_Primo_Ospite": 45.45,
+  "Esatto": "1-1",
+  "P_Esatto": 12.69,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     11.52
+    ],
+    [
+     "2-1",
+     8.14
+    ],
+    [
+     "2-0",
+     7.14
+    ],
+    [
+     "3-1",
+     3.4
+    ],
+    [
+     "3-0",
+     2.94
+    ],
+    [
+     "3-2",
+     2.22
+    ],
+    [
+     "Other",
+     4.12
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.69
+    ],
+    [
+     "0-0",
+     9.25
+    ],
+    [
+     "2-2",
+     5.06
+    ],
+    [
+     "Other",
+     0.07
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     9.48
+    ],
+    [
+     "1-2",
+     7.35
+    ],
+    [
+     "0-2",
+     5.34
+    ],
+    [
+     "1-3",
+     2.9
+    ],
+    [
+     "2-3",
+     2.1
+    ],
+    [
+     "0-3",
+     2.06
+    ],
+    [
+     "Other",
+     3.25
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 59.66,
+   "equal_8": 11.42,
+   "under_8": 28.91,
+   "over_9": 47.84,
+   "equal_9": 11.82,
+   "under_9": 40.34,
+   "over_10.5": 36.64,
+   "under_10.5": 63.36
+  },
+  "Linee_Casa": {
+   "over_1.5": 36.1,
+   "under_1.5": 63.9,
+   "over_2.5": 13.66,
+   "under_2.5": 86.34,
+   "over_3.5": 4.19,
+   "under_3.5": 95.81
+  },
+  "Linee_Ospite": {
+   "over_0.5": 64.97,
+   "under_0.5": 35.03,
+   "over_1.5": 31.26,
+   "under_1.5": 68.74,
+   "over_2.5": 11.29,
+   "under_2.5": 88.71,
+   "over_3.5": 3.32,
+   "under_3.5": 96.68
+  },
+  "WeSay": "2-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 6, 2026 2.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/premier-league/everton-vs-fulham_game_264089.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/everton/preview/everton-vs-fulham-prediction-team-news-lineups_610516.html",
+  "Id": "264089"
+ },
+ {
+  "Casa": "Lazio",
+  "Ospite": "Atalanta BC",
+  "Ora": "15:00",
+  "Data": "2026-12-06",
+  "Lega": "Serie A",
+  "Giornata": "Gameweek 14",
+  "P1": 46.85,
+  "PX": 24.14,
+  "P2": 29.04,
+  "P_GG": 60.7,
+  "P_NG": 39.3,
+  "P_O15": 80.9,
+  "P_U15": 19.1,
+  "P_O25": 59.33,
+  "P_U25": 40.67,
+  "P_O35": 36.63,
+  "P_U35": 63.37,
+  "P_O45": 21.77,
+  "P_U45": 78.23,
+  "PT1": 38.92,
+  "PTX": 39.1,
+  "PT2": 21.98,
+  "P_Primo_Casa": 59.66,
+  "P_Nessun_Gol": 4.86,
+  "P_Primo_Ospite": 35.48,
+  "Esatto": "1-1",
+  "P_Esatto": 10.71,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     9.51
+    ],
+    [
+     "1-0",
+     8.31
+    ],
+    [
+     "2-0",
+     6.9
+    ],
+    [
+     "3-1",
+     5.13
+    ],
+    [
+     "3-0",
+     4.11
+    ],
+    [
+     "3-2",
+     3.74
+    ],
+    [
+     "Other",
+     9.16
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.71
+    ],
+    [
+     "2-2",
+     6.61
+    ],
+    [
+     "0-0",
+     4.86
+    ],
+    [
+     "3-3",
+     1.66
+    ],
+    [
+     "Other",
+     0.3
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.27
+    ],
+    [
+     "0-1",
+     5.97
+    ],
+    [
+     "0-2",
+     3.95
+    ],
+    [
+     "1-3",
+     3.12
+    ],
+    [
+     "2-3",
+     2.76
+    ],
+    [
+     "0-3",
+     1.82
+    ],
+    [
+     "Other",
+     4.15
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 60.73,
+   "equal_8": 10.94,
+   "under_8": 28.33,
+   "over_9": 49.34,
+   "equal_9": 11.39,
+   "under_9": 39.27,
+   "over_10.5": 38.42,
+   "under_10.5": 61.58
+  },
+  "Linee_Casa": {
+   "over_1.5": 49.88,
+   "under_1.5": 50.12,
+   "over_2.5": 24.1,
+   "under_2.5": 75.9,
+   "over_3.5": 9.46,
+   "under_3.5": 90.54
+  },
+  "Linee_Ospite": {
+   "over_0.5": 66.7,
+   "under_0.5": 33.3,
+   "over_1.5": 35.38,
+   "under_1.5": 64.62,
+   "over_2.5": 13.81,
+   "under_2.5": 86.19,
+   "over_3.5": 4.45,
+   "under_3.5": 95.55
+  },
+  "WeSay": "2-2",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 6, 2026 2.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/serie-a/lazio-vs-atalanta-bc_game_264086.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/lazio/preview/lazio-vs-atalanta-prediction-team-news-lineups_610518.html",
+  "Id": "264086"
+ },
+ {
+  "Casa": "Newcastle United",
+  "Ospite": "Sunderland",
+  "Ora": "15:00",
+  "Data": "2026-12-06",
+  "Lega": "Premier League",
+  "Giornata": "Gameweek 14",
+  "P1": 46.2,
+  "PX": 25.99,
+  "P2": 27.81,
+  "P_GG": 54.37,
+  "P_NG": 45.63,
+  "P_O15": 74.64,
+  "P_U15": 25.36,
+  "P_O25": 50.84,
+  "P_U25": 49.16,
+  "P_O35": 28.81,
+  "P_U35": 71.19,
+  "P_O45": 16.17,
+  "P_U45": 83.83,
+  "PT1": 34.6,
+  "PTX": 41.63,
+  "PT2": 23.76,
+  "P_Primo_Casa": 53.39,
+  "P_Nessun_Gol": 7.38,
+  "P_Primo_Ospite": 39.23,
+  "Esatto": "1-1",
+  "P_Esatto": 11.83,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     10.64
+    ],
+    [
+     "2-1",
+     9.5
+    ],
+    [
+     "2-0",
+     7.73
+    ],
+    [
+     "3-1",
+     4.58
+    ],
+    [
+     "3-0",
+     3.97
+    ],
+    [
+     "3-2",
+     2.88
+    ],
+    [
+     "Other",
+     6.9
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.83
+    ],
+    [
+     "0-0",
+     7.38
+    ],
+    [
+     "2-2",
+     5.45
+    ],
+    [
+     "3-3",
+     1.17
+    ],
+    [
+     "Other",
+     0.16
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     7.35
+    ],
+    [
+     "1-2",
+     6.86
+    ],
+    [
+     "0-2",
+     4.23
+    ],
+    [
+     "1-3",
+     2.62
+    ],
+    [
+     "2-3",
+     2.11
+    ],
+    [
+     "0-3",
+     1.7
+    ],
+    [
+     "Other",
+     2.95
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 63.32,
+   "equal_8": 10.98,
+   "under_8": 25.7,
+   "over_9": 51.62,
+   "equal_9": 11.71,
+   "under_9": 36.68,
+   "over_10.5": 40.2,
+   "under_10.5": 59.8
+  },
+  "Linee_Casa": {
+   "over_1.5": 44.45,
+   "under_1.5": 55.55,
+   "over_2.5": 19.66,
+   "under_2.5": 80.34,
+   "over_3.5": 7.06,
+   "under_3.5": 92.94
+  },
+  "Linee_Ospite": {
+   "over_0.5": 63.39,
+   "under_0.5": 36.61,
+   "over_1.5": 30.13,
+   "under_1.5": 69.87,
+   "over_2.5": 10.71,
+   "under_2.5": 89.29,
+   "over_3.5": 3.11,
+   "under_3.5": 96.89
+  },
+  "WeSay": "2-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 6, 2026 2.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/premier-league/newcastle-united-vs-sunderland_game_264088.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-sunderland-prediction-team-news-lineups_610519.html",
+  "Id": "264088"
+ },
+ {
+  "Casa": "Troyes",
+  "Ospite": "Lyon",
+  "Ora": "15:00",
+  "Data": "2026-12-06",
+  "Lega": "Ligue 1",
+  "Giornata": "Gameweek 13",
+  "P1": 46.52,
+  "PX": 25.12,
+  "P2": 28.39,
+  "P_GG": 55.07,
+  "P_NG": 44.93,
+  "P_O15": 76.15,
+  "P_U15": 23.85,
+  "P_O25": 52.77,
+  "P_U25": 47.2,
+  "P_O35": 30.36,
+  "P_U35": 69.64,
+  "P_O45": 17.11,
+  "P_U45": 82.89,
+  "PT1": 36.16,
+  "PTX": 40.79,
+  "PT2": 23.06,
+  "P_Primo_Casa": 55.89,
+  "P_Nessun_Gol": 6.47,
+  "P_Primo_Ospite": 37.64,
+  "Esatto": "1-1",
+  "P_Esatto": 11.65,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     10.2
+    ],
+    [
+     "2-1",
+     9.57
+    ],
+    [
+     "2-0",
+     7.55
+    ],
+    [
+     "3-1",
+     4.92
+    ],
+    [
+     "3-0",
+     4.08
+    ],
+    [
+     "3-2",
+     2.95
+    ],
+    [
+     "Other",
+     7.26
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.65
+    ],
+    [
+     "0-0",
+     6.47
+    ],
+    [
+     "2-2",
+     5.58
+    ],
+    [
+     "3-3",
+     1.25
+    ],
+    [
+     "Other",
+     0.16
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     7.21
+    ],
+    [
+     "1-2",
+     7.06
+    ],
+    [
+     "0-2",
+     4.19
+    ],
+    [
+     "1-3",
+     2.74
+    ],
+    [
+     "2-3",
+     2.24
+    ],
+    [
+     "0-3",
+     1.7
+    ],
+    [
+     "Other",
+     3.25
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 53.47,
+   "equal_8": 11.32,
+   "under_8": 35.21,
+   "over_9": 42.31,
+   "equal_9": 11.16,
+   "under_9": 46.53,
+   "over_10.5": 32.16,
+   "under_10.5": 67.84
+  },
+  "Linee_Casa": {
+   "over_1.5": 45.56,
+   "under_1.5": 54.44,
+   "over_2.5": 20.62,
+   "under_2.5": 79.38,
+   "over_3.5": 7.42,
+   "under_3.5": 92.58
+  },
+  "Linee_Ospite": {
+   "over_0.5": 64.47,
+   "under_0.5": 35.53,
+   "over_1.5": 31.12,
+   "under_1.5": 68.88,
+   "over_2.5": 11.34,
+   "under_2.5": 88.66,
+   "over_3.5": 3.41,
+   "under_3.5": 96.59
+  },
+  "WeSay": "0-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 6, 2026 2.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/ligue-1/troyes-vs-lyon_game_264087.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/troyes/preview/troyes-vs-lyon-prediction-team-news-lineups_610569.html",
+  "Id": "264087"
+ },
+ {
+  "Casa": "Fylde",
+  "Ospite": "Luton Town",
+  "Ora": "15:30",
+  "Data": "2026-12-06",
+  "Lega": "FA Cup - 2nd Round",
+  "Giornata": "",
+  "P1": 28.78,
+  "PX": 19.74,
+  "P2": 51.48,
+  "P_GG": 62.45,
+  "P_NG": 37.55,
+  "P_O15": 85.7,
+  "P_U15": 14.3,
+  "P_O25": 68.3,
+  "P_U25": 31.7,
+  "P_O35": 46.82,
+  "P_U35": 53.18,
+  "P_O45": 30.98,
+  "P_U45": 69.02,
+  "PT1": 26.55,
+  "PTX": 36.6,
+  "PT2": 36.85,
+  "P_Primo_Casa": 39.72,
+  "P_Nessun_Gol": 3.11,
+  "P_Primo_Ospite": 57.17,
+  "Esatto": "1-2",
+  "P_Esatto": 9.53,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     5.88
+    ],
+    [
+     "1-0",
+     4.65
+    ],
+    [
+     "3-1",
+     3.46
+    ],
+    [
+     "3-2",
+     3.13
+    ],
+    [
+     "2-0",
+     3.1
+    ],
+    [
+     "3-0",
+     1.86
+    ],
+    [
+     "Other",
+     6.7
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     7.7
+    ],
+    [
+     "2-2",
+     6.3
+    ],
+    [
+     "0-0",
+     3.11
+    ],
+    [
+     "3-3",
+     2.13
+    ],
+    [
+     "Other",
+     0.49
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     9.53
+    ],
+    [
+     "0-2",
+     6.6
+    ],
+    [
+     "0-1",
+     6.54
+    ],
+    [
+     "1-3",
+     6.09
+    ],
+    [
+     "2-3",
+     4.65
+    ],
+    [
+     "0-3",
+     4.2
+    ],
+    [
+     "Other",
+     13.88
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 62.24,
+   "equal_8": 11.18,
+   "under_8": 26.58,
+   "over_9": 50.44,
+   "equal_9": 11.8,
+   "under_9": 37.76,
+   "over_10.5": 39.04,
+   "under_10.5": 60.96
+  },
+  "Linee_Casa": {
+   "over_1.5": 37.7,
+   "under_1.5": 62.3,
+   "over_2.5": 17.77,
+   "under_2.5": 82.23,
+   "over_3.5": 7.19,
+   "under_3.5": 92.81
+  },
+  "Linee_Ospite": {
+   "over_0.5": 80.58,
+   "under_0.5": 19.42,
+   "over_1.5": 57.0,
+   "under_1.5": 43.0,
+   "over_2.5": 31.44,
+   "under_2.5": 68.56,
+   "over_3.5": 14.37,
+   "under_3.5": 85.63
+  },
+  "WeSay": "0-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 6, 2026 2.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/fa-cup/fylde-vs-luton-town_game_270030.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/fylde/fa-cup/preview/fylde-vs-luton-prediction-team-news-lineups_610574.html",
+  "Id": "270030"
+ },
+ {
+  "Casa": "Schalke 04",
+  "Ospite": "Borussia Dortmund",
+  "Ora": "15:30",
+  "Data": "2026-12-06",
+  "Lega": "Bundesliga",
+  "Giornata": "Gameweek 12",
+  "P1": 22.24,
+  "PX": 24.79,
+  "P2": 52.97,
+  "P_GG": 49.17,
+  "P_NG": 50.83,
+  "P_O15": 74.23,
+  "P_U15": 25.77,
+  "P_O25": 49.83,
+  "P_U25": 50.17,
+  "P_O35": 28.58,
+  "P_U35": 71.42,
+  "P_O45": 17.0,
+  "P_U45": 83.0,
+  "PT1": 22.88,
+  "PTX": 40.18,
+  "PT2": 36.94,
+  "P_Primo_Casa": 36.59,
+  "P_Nessun_Gol": 7.56,
+  "P_Primo_Ospite": 55.85,
+  "Esatto": "0-1",
+  "P_Esatto": 11.75,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     6.47
+    ],
+    [
+     "2-1",
+     5.62
+    ],
+    [
+     "2-0",
+     3.23
+    ],
+    [
+     "3-1",
+     1.9
+    ],
+    [
+     "3-2",
+     1.81
+    ],
+    [
+     "3-0",
+     1.12
+    ],
+    [
+     "Other",
+     2.1
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.18
+    ],
+    [
+     "0-0",
+     7.56
+    ],
+    [
+     "2-2",
+     4.64
+    ],
+    [
+     "3-3",
+     1.13
+    ],
+    [
+     "Other",
+     0.29
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     11.75
+    ],
+    [
+     "0-2",
+     10.0
+    ],
+    [
+     "1-2",
+     9.32
+    ],
+    [
+     "0-3",
+     5.19
+    ],
+    [
+     "1-3",
+     5.03
+    ],
+    [
+     "2-3",
+     2.72
+    ],
+    [
+     "Other",
+     8.95
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 61.08,
+   "equal_8": 10.71,
+   "under_8": 28.21,
+   "over_9": 49.91,
+   "equal_9": 11.18,
+   "under_9": 38.92,
+   "over_10.5": 39.16,
+   "under_10.5": 60.84
+  },
+  "Linee_Casa": {
+   "over_1.5": 24.56,
+   "under_1.5": 75.44,
+   "over_2.5": 8.35,
+   "under_2.5": 91.65,
+   "over_3.5": 2.39,
+   "under_3.5": 97.61
+  },
+  "Linee_Ospite": {
+   "over_0.5": 79.53,
+   "under_0.5": 20.47,
+   "over_1.5": 49.08,
+   "under_1.5": 50.92,
+   "over_2.5": 23.31,
+   "under_2.5": 76.69,
+   "over_3.5": 9.24,
+   "under_3.5": 90.76
+  },
+  "WeSay": "0-3",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 6, 2026 2.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/bundesliga/schalke-04-vs-borussia-dortmund_game_264095.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/schalke-04/bundesliga-title-race/preview/schalke-vs-dortmund-prediction-team-news-lineups_610545.html",
+  "Id": "264095"
+ },
+ {
+  "Casa": "Athletic Bilbao",
+  "Ospite": "Real Madrid",
+  "Ora": "16:15",
+  "Data": "2026-12-06",
+  "Lega": "La Liga",
+  "Giornata": "Gameweek 15",
+  "P1": 22.69,
+  "PX": 21.98,
+  "P2": 55.29,
+  "P_GG": 57.95,
+  "P_NG": 42.05,
+  "P_O15": 81.74,
+  "P_U15": 18.26,
+  "P_O25": 60.66,
+  "P_U25": 39.34,
+  "P_O35": 38.6,
+  "P_U35": 61.4,
+  "P_O45": 24.38,
+  "P_U45": 75.62,
+  "PT1": 24.27,
+  "PTX": 39.73,
+  "PT2": 36.0,
+  "P_Primo_Casa": 40.5,
+  "P_Nessun_Gol": 4.82,
+  "P_Primo_Ospite": 54.68,
+  "Esatto": "1-1",
+  "P_Esatto": 9.77,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     5.88
+    ],
+    [
+     "1-0",
+     4.97
+    ],
+    [
+     "2-0",
+     2.94
+    ],
+    [
+     "3-1",
+     2.54
+    ],
+    [
+     "3-2",
+     2.23
+    ],
+    [
+     "3-0",
+     1.19
+    ],
+    [
+     "Other",
+     2.94
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     9.77
+    ],
+    [
+     "2-2",
+     5.64
+    ],
+    [
+     "0-0",
+     4.82
+    ],
+    [
+     "3-3",
+     1.43
+    ],
+    [
+     "Other",
+     0.32
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     9.66
+    ],
+    [
+     "0-1",
+     8.42
+    ],
+    [
+     "0-2",
+     8.37
+    ],
+    [
+     "1-3",
+     6.04
+    ],
+    [
+     "0-3",
+     5.33
+    ],
+    [
+     "2-3",
+     4.07
+    ],
+    [
+     "Other",
+     13.39
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 64.27,
+   "equal_8": 10.72,
+   "under_8": 25.01,
+   "over_9": 52.77,
+   "equal_9": 11.5,
+   "under_9": 35.73,
+   "over_10.5": 41.47,
+   "under_10.5": 58.53
+  },
+  "Linee_Casa": {
+   "over_1.5": 29.18,
+   "under_1.5": 70.82,
+   "over_2.5": 10.65,
+   "under_2.5": 89.35,
+   "over_3.5": 3.26,
+   "under_3.5": 96.74
+  },
+  "Linee_Ospite": {
+   "over_0.5": 83.09,
+   "under_0.5": 16.91,
+   "over_1.5": 56.48,
+   "under_1.5": 43.52,
+   "over_2.5": 30.58,
+   "under_2.5": 69.42,
+   "over_3.5": 13.71,
+   "under_3.5": 86.29
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 6, 2026 3.15pm",
+  "Url": "https://www.sportsmole.co.uk/football/la-liga/athletic-bilbao-vs-real-madrid_game_264041.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/real-madrid/preview/athletic-bilbao-vs-real-madrid-prediction-team-news-lineups_610510.html",
+  "Id": "264041"
+ },
+ {
+  "Casa": "Crewe Alexandra",
+  "Ospite": "Plymouth Argyle",
+  "Ora": "16:15",
+  "Data": "2026-12-06",
+  "Lega": "FA Cup - 2nd Round",
+  "Giornata": "",
+  "P1": 26.58,
+  "PX": 21.74,
+  "P2": 51.67,
+  "P_GG": 59.28,
+  "P_NG": 40.72,
+  "P_O15": 81.26,
+  "P_U15": 18.74,
+  "P_O25": 60.23,
+  "P_U25": 39.77,
+  "P_O35": 38.37,
+  "P_U35": 61.63,
+  "P_O45": 23.66,
+  "P_U45": 76.34,
+  "PT1": 23.82,
+  "PTX": 38.68,
+  "PT2": 37.5,
+  "P_Primo_Casa": 39.79,
+  "P_Nessun_Gol": 4.64,
+  "P_Primo_Ospite": 55.57,
+  "Esatto": "1-2",
+  "P_Esatto": 9.75,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     6.21
+    ],
+    [
+     "1-0",
+     5.72
+    ],
+    [
+     "2-0",
+     3.59
+    ],
+    [
+     "3-1",
+     3.01
+    ],
+    [
+     "3-2",
+     2.59
+    ],
+    [
+     "3-0",
+     1.6
+    ],
+    [
+     "Other",
+     3.86
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     9.64
+    ],
+    [
+     "2-2",
+     5.73
+    ],
+    [
+     "0-0",
+     4.64
+    ],
+    [
+     "3-3",
+     1.5
+    ],
+    [
+     "Other",
+     0.23
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     9.75
+    ],
+    [
+     "0-1",
+     8.36
+    ],
+    [
+     "0-2",
+     7.82
+    ],
+    [
+     "1-3",
+     5.96
+    ],
+    [
+     "0-3",
+     4.29
+    ],
+    [
+     "2-3",
+     3.92
+    ],
+    [
+     "Other",
+     11.56
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 68.7,
+   "equal_8": 9.16,
+   "under_8": 22.15,
+   "over_9": 58.54,
+   "equal_9": 10.15,
+   "under_9": 31.3,
+   "over_10.5": 48.12,
+   "under_10.5": 51.88
+  },
+  "Linee_Casa": {
+   "over_1.5": 32.24,
+   "under_1.5": 67.76,
+   "over_2.5": 12.79,
+   "under_2.5": 87.21,
+   "over_3.5": 4.09,
+   "under_3.5": 95.91
+  },
+  "Linee_Ospite": {
+   "over_0.5": 80.57,
+   "under_0.5": 19.43,
+   "over_1.5": 53.35,
+   "under_1.5": 46.65,
+   "over_2.5": 27.46,
+   "under_2.5": 72.54,
+   "over_3.5": 11.79,
+   "under_3.5": 88.21
+  },
+  "WeSay": "1-3",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 6, 2026 3.15pm",
+  "Url": "https://www.sportsmole.co.uk/football/fa-cup/crewe-alexandra-vs-plymouth-argyle_game_270031.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/crewe-alexandra/fa-cup/preview/crewe-vs-plymouth-prediction-team-news-lineups_610570.html",
+  "Id": "270031"
+ },
+ {
+  "Casa": "Estrela Amadora",
+  "Ospite": "Gil Vicente",
+  "Ora": "16:30",
+  "Data": "2026-12-06",
+  "Lega": "Primeira Liga",
+  "Giornata": "Gameweek 13",
+  "P1": 33.03,
+  "PX": 26.85,
+  "P2": 40.12,
+  "P_GG": 54.51,
+  "P_NG": 45.49,
+  "P_O15": 74.21,
+  "P_U15": 25.79,
+  "P_O25": 49.32,
+  "P_U25": 50.68,
+  "P_O35": 27.54,
+  "P_U35": 72.46,
+  "P_O45": 14.86,
+  "P_U45": 85.14,
+  "PT1": 25.42,
+  "PTX": 46.61,
+  "PT2": 27.98,
+  "P_Primo_Casa": 45.99,
+  "P_Nessun_Gol": 7.34,
+  "P_Primo_Ospite": 46.67,
+  "Esatto": "1-1",
+  "P_Esatto": 12.68,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     8.76
+    ],
+    [
+     "2-1",
+     7.76
+    ],
+    [
+     "2-0",
+     5.38
+    ],
+    [
+     "3-1",
+     3.12
+    ],
+    [
+     "3-2",
+     2.42
+    ],
+    [
+     "3-0",
+     2.16
+    ],
+    [
+     "Other",
+     3.43
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.68
+    ],
+    [
+     "0-0",
+     7.34
+    ],
+    [
+     "2-2",
+     5.61
+    ],
+    [
+     "3-3",
+     1.09
+    ],
+    [
+     "Other",
+     0.14
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     9.71
+    ],
+    [
+     "1-2",
+     8.92
+    ],
+    [
+     "0-2",
+     6.82
+    ],
+    [
+     "1-3",
+     3.96
+    ],
+    [
+     "0-3",
+     2.94
+    ],
+    [
+     "2-3",
+     2.58
+    ],
+    [
+     "Other",
+     5.2
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 58.44,
+   "equal_8": 11.13,
+   "under_8": 30.43,
+   "over_9": 47.05,
+   "equal_9": 11.39,
+   "under_9": 41.56,
+   "over_10.5": 36.32,
+   "under_10.5": 63.68
+  },
+  "Linee_Casa": {
+   "over_1.5": 33.69,
+   "under_1.5": 66.31,
+   "over_2.5": 12.36,
+   "under_2.5": 87.64,
+   "over_3.5": 3.57,
+   "under_3.5": 96.43
+  },
+  "Linee_Ospite": {
+   "over_0.5": 72.95,
+   "under_0.5": 27.05,
+   "over_1.5": 39.68,
+   "under_1.5": 60.32,
+   "over_2.5": 15.91,
+   "under_2.5": 84.09,
+   "over_3.5": 5.34,
+   "under_3.5": 94.66
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 6, 2026 3.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/primeira-liga/estrela-amadora-vs-gil-vicente_game_264100.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/estrela-amadora/preview/estrela-amadora-vs-gil-vicente-prediction-team-news-lineups_610557.html",
+  "Id": "264100"
+ },
+ {
+  "Casa": "Rio Ave",
+  "Ospite": "Casa Pia",
+  "Ora": "16:30",
+  "Data": "2026-12-06",
+  "Lega": "Primeira Liga",
+  "Giornata": "Gameweek 13",
+  "P1": 28.75,
+  "PX": 26.4,
+  "P2": 44.81,
+  "P_GG": 52.79,
+  "P_NG": 47.21,
+  "P_O15": 74.33,
+  "P_U15": 25.67,
+  "P_O25": 50.41,
+  "P_U25": 49.59,
+  "P_O35": 27.62,
+  "P_U35": 72.38,
+  "P_O45": 15.25,
+  "P_U45": 84.75,
+  "PT1": 22.14,
+  "PTX": 44.57,
+  "PT2": 33.29,
+  "P_Primo_Casa": 39.07,
+  "P_Nessun_Gol": 7.4,
+  "P_Primo_Ospite": 53.53,
+  "Esatto": "1-1",
+  "P_Esatto": 12.01,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     7.7
+    ],
+    [
+     "2-1",
+     7.21
+    ],
+    [
+     "2-0",
+     4.38
+    ],
+    [
+     "3-1",
+     2.57
+    ],
+    [
+     "3-0",
+     2.06
+    ],
+    [
+     "3-2",
+     2.03
+    ],
+    [
+     "Other",
+     2.79
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.01
+    ],
+    [
+     "0-0",
+     7.4
+    ],
+    [
+     "2-2",
+     5.4
+    ],
+    [
+     "3-3",
+     1.25
+    ],
+    [
+     "Other",
+     0.34
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     10.5
+    ],
+    [
+     "1-2",
+     9.42
+    ],
+    [
+     "0-2",
+     7.56
+    ],
+    [
+     "1-3",
+     4.38
+    ],
+    [
+     "0-3",
+     4.09
+    ],
+    [
+     "2-3",
+     2.55
+    ],
+    [
+     "Other",
+     6.29
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 62.02,
+   "equal_8": 11.73,
+   "under_8": 26.25,
+   "over_9": 49.58,
+   "equal_9": 12.43,
+   "under_9": 37.98,
+   "over_10.5": 37.64,
+   "under_10.5": 62.36
+  },
+  "Linee_Casa": {
+   "over_1.5": 30.58,
+   "under_1.5": 69.42,
+   "over_2.5": 11.04,
+   "under_2.5": 88.96,
+   "over_3.5": 3.13,
+   "under_3.5": 96.87
+  },
+  "Linee_Ospite": {
+   "over_0.5": 75.6,
+   "under_0.5": 24.4,
+   "over_1.5": 43.31,
+   "under_1.5": 56.69,
+   "over_2.5": 18.9,
+   "under_2.5": 81.1,
+   "over_3.5": 6.63,
+   "under_3.5": 93.37
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 6, 2026 3.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/primeira-liga/rio-ave-vs-casa-pia_game_264099.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/rio-ave/preview/rio-ave-vs-casa-pia-prediction-team-news-lineups_610558.html",
+  "Id": "264099"
+ },
+ {
+  "Casa": "ADO Den Haag",
+  "Ospite": "SBV Excelsior",
+  "Ora": "16:45",
+  "Data": "2026-12-06",
+  "Lega": "Eredivisie",
+  "Giornata": "Gameweek 15",
+  "P1": 45.82,
+  "PX": 23.06,
+  "P2": 31.12,
+  "P_GG": 62.86,
+  "P_NG": 37.14,
+  "P_O15": 83.74,
+  "P_U15": 16.26,
+  "P_O25": 63.86,
+  "P_U25": 36.14,
+  "P_O35": 42.13,
+  "P_U35": 57.87,
+  "P_O45": 26.39,
+  "P_U45": 73.61,
+  "PT1": 39.29,
+  "PTX": 36.32,
+  "PT2": 24.4,
+  "P_Primo_Casa": 56.8,
+  "P_Nessun_Gol": 4.02,
+  "P_Primo_Ospite": 39.18,
+  "Esatto": "1-1",
+  "P_Esatto": 9.86,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     8.71
+    ],
+    [
+     "1-0",
+     6.94
+    ],
+    [
+     "2-0",
+     5.92
+    ],
+    [
+     "3-1",
+     5.26
+    ],
+    [
+     "3-2",
+     4.05
+    ],
+    [
+     "3-0",
+     3.75
+    ],
+    [
+     "Other",
+     11.19
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     9.86
+    ],
+    [
+     "2-2",
+     6.96
+    ],
+    [
+     "0-0",
+     4.02
+    ],
+    [
+     "3-3",
+     1.86
+    ],
+    [
+     "Other",
+     0.36
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.31
+    ],
+    [
+     "0-1",
+     5.31
+    ],
+    [
+     "0-2",
+     4.08
+    ],
+    [
+     "1-3",
+     3.52
+    ],
+    [
+     "2-3",
+     3.07
+    ],
+    [
+     "0-3",
+     1.98
+    ],
+    [
+     "Other",
+     5.86
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 65.93,
+   "equal_8": 10.23,
+   "under_8": 23.84,
+   "over_9": 54.82,
+   "equal_9": 11.12,
+   "under_9": 34.07,
+   "over_10.5": 43.73,
+   "under_10.5": 56.27
+  },
+  "Linee_Casa": {
+   "over_1.5": 51.13,
+   "under_1.5": 48.87,
+   "over_2.5": 26.47,
+   "under_2.5": 73.53,
+   "over_3.5": 11.55,
+   "under_3.5": 88.45
+  },
+  "Linee_Ospite": {
+   "over_0.5": 68.19,
+   "under_0.5": 31.81,
+   "over_1.5": 39.05,
+   "under_1.5": 60.95,
+   "over_2.5": 16.65,
+   "under_2.5": 83.35,
+   "over_3.5": 6.22,
+   "under_3.5": 93.78
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 6, 2026 3.45pm",
+  "Url": "https://www.sportsmole.co.uk/football/eredivisie/ado-den-haag-vs-sbv-excelsior_game_264102.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/ado-den-haag/preview/ado-den-haag-vs-excelsior-prediction-team-news-lineups_610572.html",
+  "Id": "264102"
+ },
+ {
+  "Casa": "Trabzonspor",
+  "Ospite": "Çorum Belediyespor",
+  "Ora": "17:00",
+  "Data": "2026-12-06",
+  "Lega": "Turkish Super Lig",
+  "Giornata": "Gameweek 14",
+  "P1": 54.12,
+  "PX": 22.88,
+  "P2": 22.97,
+  "P_GG": 59.68,
+  "P_NG": 40.32,
+  "P_O15": 81.65,
+  "P_U15": 18.35,
+  "P_O25": 60.54,
+  "P_U25": 39.46,
+  "P_O35": 37.74,
+  "P_U35": 62.26,
+  "P_O45": 23.19,
+  "P_U45": 76.81,
+  "PT1": 37.96,
+  "PTX": 40.14,
+  "PT2": 21.9,
+  "P_Primo_Casa": 58.71,
+  "P_Nessun_Gol": 4.54,
+  "P_Primo_Ospite": 36.75,
+  "Esatto": "2-1",
+  "P_Esatto": 10.54,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     10.54
+    ],
+    [
+     "1-0",
+     8.61
+    ],
+    [
+     "2-0",
+     7.86
+    ],
+    [
+     "3-1",
+     6.07
+    ],
+    [
+     "3-0",
+     5.22
+    ],
+    [
+     "3-2",
+     3.84
+    ],
+    [
+     "Other",
+     11.97
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.27
+    ],
+    [
+     "2-2",
+     6.0
+    ],
+    [
+     "0-0",
+     4.54
+    ],
+    [
+     "3-3",
+     1.66
+    ],
+    [
+     "Other",
+     0.41
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     5.93
+    ],
+    [
+     "0-1",
+     5.15
+    ],
+    [
+     "0-2",
+     2.99
+    ],
+    [
+     "1-3",
+     2.47
+    ],
+    [
+     "2-3",
+     2.29
+    ],
+    [
+     "0-3",
+     1.11
+    ],
+    [
+     "Other",
+     3.02
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 52.28,
+   "equal_8": 11.48,
+   "under_8": 36.24,
+   "over_9": 41.07,
+   "equal_9": 11.21,
+   "under_9": 47.72,
+   "over_10.5": 30.98,
+   "under_10.5": 69.02
+  },
+  "Linee_Casa": {
+   "over_1.5": 55.86,
+   "under_1.5": 44.14,
+   "over_2.5": 29.17,
+   "under_2.5": 70.83,
+   "over_3.5": 12.38,
+   "under_3.5": 87.62
+  },
+  "Linee_Ospite": {
+   "over_0.5": 61.75,
+   "under_0.5": 38.25,
+   "over_1.5": 29.72,
+   "under_1.5": 70.28,
+   "over_2.5": 10.96,
+   "under_2.5": 89.04,
+   "over_3.5": 3.43,
+   "under_3.5": 96.57
+  },
+  "WeSay": "3-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 6, 2026 4.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/super-lig/trabzonspor-vs-orum-belediyespor_game_264109.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/trabzonspor/preview/trabzonspor-vs-orum-belediyespor-prediction-team-news-lineups_610507.html",
+  "Id": "264109"
+ },
+ {
+  "Casa": "Rennes",
+  "Ospite": "Brest",
+  "Ora": "17:15",
+  "Data": "2026-12-06",
+  "Lega": "Ligue 1",
+  "Giornata": "Gameweek 13",
+  "P1": 51.87,
+  "PX": 24.44,
+  "P2": 23.63,
+  "P_GG": 52.46,
+  "P_NG": 47.54,
+  "P_O15": 75.35,
+  "P_U15": 24.65,
+  "P_O25": 52.02,
+  "P_U25": 47.98,
+  "P_O35": 29.85,
+  "P_U35": 70.15,
+  "P_O45": 17.42,
+  "P_U45": 82.58,
+  "PT1": 40.65,
+  "PTX": 38.98,
+  "PT2": 20.38,
+  "P_Primo_Casa": 58.93,
+  "P_Nessun_Gol": 6.86,
+  "P_Primo_Ospite": 34.21,
+  "Esatto": "1-0",
+  "P_Esatto": 11.14,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     11.14
+    ],
+    [
+     "2-1",
+     9.63
+    ],
+    [
+     "2-0",
+     8.79
+    ],
+    [
+     "3-0",
+     5.21
+    ],
+    [
+     "3-1",
+     5.18
+    ],
+    [
+     "3-2",
+     2.93
+    ],
+    [
+     "Other",
+     8.99
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.1
+    ],
+    [
+     "0-0",
+     6.86
+    ],
+    [
+     "2-2",
+     5.13
+    ],
+    [
+     "3-3",
+     1.18
+    ],
+    [
+     "Other",
+     0.17
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     6.6
+    ],
+    [
+     "1-2",
+     6.03
+    ],
+    [
+     "0-2",
+     3.43
+    ],
+    [
+     "1-3",
+     2.13
+    ],
+    [
+     "2-3",
+     1.88
+    ],
+    [
+     "0-3",
+     1.3
+    ],
+    [
+     "Other",
+     2.27
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 62.84,
+   "equal_8": 10.7,
+   "under_8": 26.47,
+   "over_9": 51.51,
+   "equal_9": 11.33,
+   "under_9": 37.16,
+   "over_10.5": 40.49,
+   "under_10.5": 59.51
+  },
+  "Linee_Casa": {
+   "over_1.5": 49.09,
+   "under_1.5": 50.91,
+   "over_2.5": 23.66,
+   "under_2.5": 76.34,
+   "over_3.5": 9.16,
+   "under_3.5": 90.84
+  },
+  "Linee_Ospite": {
+   "over_0.5": 58.96,
+   "under_0.5": 41.04,
+   "over_1.5": 26.45,
+   "under_1.5": 73.55,
+   "over_2.5": 8.93,
+   "under_2.5": 91.07,
+   "over_3.5": 2.44,
+   "under_3.5": 97.56
   },
   "WeSay": "1-1",
   "WeSay_Segno": "X",
@@ -147,84 +3365,934 @@
   "Id": "264110"
  },
  {
+  "Casa": "Tottenham Hotspur",
+  "Ospite": "Arsenal",
+  "Ora": "17:30",
+  "Data": "2026-12-06",
+  "Lega": "Premier League",
+  "Giornata": "Gameweek 14",
+  "P1": 25.42,
+  "PX": 25.27,
+  "P2": 49.27,
+  "P_GG": 50.64,
+  "P_NG": 49.36,
+  "P_O15": 73.72,
+  "P_U15": 26.28,
+  "P_O25": 48.95,
+  "P_U25": 51.05,
+  "P_O35": 27.25,
+  "P_U35": 72.75,
+  "P_O45": 15.46,
+  "P_U45": 84.54,
+  "PT1": 26.66,
+  "PTX": 40.95,
+  "PT2": 32.4,
+  "P_Primo_Casa": 40.35,
+  "P_Nessun_Gol": 7.58,
+  "P_Primo_Ospite": 52.07,
+  "Esatto": "0-1",
+  "P_Esatto": 11.84,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     6.82
+    ],
+    [
+     "2-1",
+     6.24
+    ],
+    [
+     "2-0",
+     3.88
+    ],
+    [
+     "3-1",
+     2.24
+    ],
+    [
+     "3-2",
+     1.75
+    ],
+    [
+     "3-0",
+     1.59
+    ],
+    [
+     "Other",
+     2.9
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.48
+    ],
+    [
+     "0-0",
+     7.58
+    ],
+    [
+     "2-2",
+     5.09
+    ],
+    [
+     "3-3",
+     1.0
+    ],
+    [
+     "Other",
+     0.12
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     11.84
+    ],
+    [
+     "0-2",
+     9.42
+    ],
+    [
+     "1-2",
+     9.06
+    ],
+    [
+     "0-3",
+     4.81
+    ],
+    [
+     "1-3",
+     4.45
+    ],
+    [
+     "2-3",
+     2.64
+    ],
+    [
+     "Other",
+     7.05
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 61.08,
+   "equal_8": 10.63,
+   "under_8": 28.29,
+   "over_9": 49.96,
+   "equal_9": 11.11,
+   "under_9": 38.92,
+   "over_10.5": 39.26,
+   "under_10.5": 60.74
+  },
+  "Linee_Casa": {
+   "over_1.5": 27.45,
+   "under_1.5": 72.55,
+   "over_2.5": 9.6,
+   "under_2.5": 90.4,
+   "over_3.5": 3.02,
+   "under_3.5": 96.98
+  },
+  "Linee_Ospite": {
+   "over_0.5": 77.19,
+   "under_0.5": 22.81,
+   "over_1.5": 45.39,
+   "under_1.5": 54.61,
+   "over_2.5": 20.07,
+   "under_2.5": 79.93,
+   "over_3.5": 7.17,
+   "under_3.5": 92.83
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 6, 2026 4.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/premier-league/spurs-vs-arsenal_game_264113.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/spurs/north-london-derby/preview/spurs-vs-arsenal-prediction-team-news-lineups_610554.html",
+  "Id": "264113"
+ },
+ {
+  "Casa": "Juventus",
+  "Ospite": "Udinese",
+  "Ora": "18:00",
+  "Data": "2026-12-06",
+  "Lega": "Serie A",
+  "Giornata": "Gameweek 14",
+  "P1": 64.95,
+  "PX": 21.4,
+  "P2": 13.65,
+  "P_GG": 47.84,
+  "P_NG": 52.16,
+  "P_O15": 74.71,
+  "P_U15": 25.29,
+  "P_O25": 50.09,
+  "P_U25": 49.91,
+  "P_O35": 28.03,
+  "P_U35": 71.97,
+  "P_O45": 17.48,
+  "P_U45": 82.52,
+  "PT1": 50.02,
+  "PTX": 36.31,
+  "PT2": 13.67,
+  "P_Primo_Casa": 69.67,
+  "P_Nessun_Gol": 6.98,
+  "P_Primo_Ospite": 23.35,
+  "Esatto": "1-0",
+  "P_Esatto": 13.19,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     13.19
+    ],
+    [
+     "2-0",
+     12.47
+    ],
+    [
+     "2-1",
+     10.44
+    ],
+    [
+     "3-0",
+     7.47
+    ],
+    [
+     "3-1",
+     5.9
+    ],
+    [
+     "3-2",
+     2.79
+    ],
+    [
+     "Other",
+     12.69
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.1
+    ],
+    [
+     "0-0",
+     6.98
+    ],
+    [
+     "2-2",
+     3.81
+    ],
+    [
+     "Other",
+     0.01
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     5.14
+    ],
+    [
+     "1-2",
+     3.75
+    ],
+    [
+     "0-2",
+     2.04
+    ],
+    [
+     "Other",
+     0.63
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 57.21,
+   "equal_8": 11.22,
+   "under_8": 31.57,
+   "over_9": 45.82,
+   "equal_9": 11.38,
+   "under_9": 42.79,
+   "over_10.5": 35.2,
+   "under_10.5": 64.8
+  },
+  "Linee_Casa": {
+   "over_1.5": 56.94,
+   "under_1.5": 43.06,
+   "over_2.5": 29.38,
+   "under_2.5": 70.62,
+   "over_3.5": 12.7,
+   "under_3.5": 87.3
+  },
+  "Linee_Ospite": {
+   "over_0.5": 47.22,
+   "under_0.5": 52.78,
+   "over_1.5": 15.64,
+   "under_1.5": 84.36,
+   "over_2.5": 3.25,
+   "under_2.5": 96.75,
+   "over_3.5": 0.64,
+   "under_3.5": 99.36
+  },
+  "WeSay": "2-0",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 6, 2026 5.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/serie-a/juventus-vs-udinese_game_264116.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/juventus/preview/juventus-vs-udinese-prediction-team-news-lineups_610538.html",
+  "Id": "264116"
+ },
+ {
+  "Casa": "Getafe",
+  "Ospite": "Valencia",
+  "Ora": "18:30",
+  "Data": "2026-12-06",
+  "Lega": "La Liga",
+  "Giornata": "Gameweek 15",
+  "P1": 26.17,
+  "PX": 26.25,
+  "P2": 47.58,
+  "P_GG": 45.91,
+  "P_NG": 54.09,
+  "P_O15": 69.97,
+  "P_U15": 30.03,
+  "P_O25": 44.55,
+  "P_U25": 55.45,
+  "P_O35": 23.32,
+  "P_U35": 76.68,
+  "P_O45": 12.47,
+  "P_U45": 87.53,
+  "PT1": 17.32,
+  "PTX": 46.35,
+  "PT2": 36.33,
+  "P_Primo_Casa": 33.42,
+  "P_Nessun_Gol": 8.99,
+  "P_Primo_Ospite": 57.59,
+  "Esatto": "0-1",
+  "P_Esatto": 12.53,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     8.5
+    ],
+    [
+     "2-1",
+     6.16
+    ],
+    [
+     "2-0",
+     4.29
+    ],
+    [
+     "3-1",
+     2.2
+    ],
+    [
+     "3-0",
+     1.58
+    ],
+    [
+     "3-2",
+     1.47
+    ],
+    [
+     "Other",
+     1.96
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.84
+    ],
+    [
+     "0-0",
+     8.99
+    ],
+    [
+     "2-2",
+     4.55
+    ],
+    [
+     "Other",
+     0.12
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     12.53
+    ],
+    [
+     "0-2",
+     9.3
+    ],
+    [
+     "1-2",
+     9.04
+    ],
+    [
+     "0-3",
+     4.44
+    ],
+    [
+     "1-3",
+     4.1
+    ],
+    [
+     "2-3",
+     2.15
+    ],
+    [
+     "Other",
+     6.03
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 55.97,
+   "equal_8": 11.35,
+   "under_8": 32.68,
+   "over_9": 44.57,
+   "equal_9": 11.4,
+   "under_9": 44.03,
+   "over_10.5": 34.04,
+   "under_10.5": 65.96
+  },
+  "Linee_Casa": {
+   "over_1.5": 25.22,
+   "under_1.5": 74.78,
+   "over_2.5": 8.07,
+   "under_2.5": 91.93,
+   "over_3.5": 2.08,
+   "under_3.5": 97.92
+  },
+  "Linee_Ospite": {
+   "over_0.5": 74.67,
+   "under_0.5": 25.33,
+   "over_1.5": 41.94,
+   "under_1.5": 58.06,
+   "over_2.5": 17.58,
+   "under_2.5": 82.42,
+   "over_3.5": 6.15,
+   "under_3.5": 93.85
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 6, 2026 5.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/la-liga/getafe-vs-valencia_game_264038.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/getafe/preview/getafe-vs-valencia-prediction-team-news-lineups_610563.html",
+  "Id": "264038"
+ },
+ {
+  "Casa": "Plymouth Parkway",
+  "Ospite": "Barnet",
+  "Ora": "18:30",
+  "Data": "2026-12-06",
+  "Lega": "FA Cup - 2nd Round",
+  "Giornata": "",
+  "P1": 30.14,
+  "PX": 23.26,
+  "P2": 46.59,
+  "P_GG": 54.39,
+  "P_NG": 45.61,
+  "P_O15": 77.87,
+  "P_U15": 22.13,
+  "P_O25": 55.08,
+  "P_U25": 44.92,
+  "P_O35": 32.77,
+  "P_U35": 67.23,
+  "P_O45": 19.69,
+  "P_U45": 80.31,
+  "PT1": 26.22,
+  "PTX": 38.87,
+  "PT2": 34.91,
+  "P_Primo_Casa": 39.89,
+  "P_Nessun_Gol": 6.12,
+  "P_Primo_Ospite": 53.99,
+  "Esatto": "1-1",
+  "P_Esatto": 10.4,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     7.09
+    ],
+    [
+     "2-1",
+     6.86
+    ],
+    [
+     "2-0",
+     4.11
+    ],
+    [
+     "3-1",
+     3.19
+    ],
+    [
+     "3-2",
+     2.4
+    ],
+    [
+     "3-0",
+     2.21
+    ],
+    [
+     "Other",
+     4.28
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.4
+    ],
+    [
+     "0-0",
+     6.12
+    ],
+    [
+     "2-2",
+     5.19
+    ],
+    [
+     "3-3",
+     1.26
+    ],
+    [
+     "Other",
+     0.3
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     8.95
+    ],
+    [
+     "0-1",
+     8.92
+    ],
+    [
+     "0-2",
+     8.28
+    ],
+    [
+     "1-3",
+     4.7
+    ],
+    [
+     "0-3",
+     4.29
+    ],
+    [
+     "2-3",
+     3.25
+    ],
+    [
+     "Other",
+     8.2
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 66.07,
+   "equal_8": 9.86,
+   "under_8": 24.06,
+   "over_9": 55.37,
+   "equal_9": 10.7,
+   "under_9": 33.93,
+   "over_10.5": 44.65,
+   "under_10.5": 55.35
+  },
+  "Linee_Casa": {
+   "over_1.5": 33.05,
+   "under_1.5": 66.95,
+   "over_2.5": 13.64,
+   "under_2.5": 86.36,
+   "over_3.5": 4.58,
+   "under_3.5": 95.42
+  },
+  "Linee_Ospite": {
+   "over_0.5": 76.19,
+   "under_0.5": 23.81,
+   "over_1.5": 46.82,
+   "under_1.5": 53.18,
+   "over_2.5": 22.0,
+   "under_2.5": 78.0,
+   "over_3.5": 8.5,
+   "under_3.5": 91.5
+  },
+  "WeSay": "1-3",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 6, 2026 5.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/fa-cup/plymouth-parkway-vs-barnet_game_270032.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/plymouth-parkway/preview/plymouth-p-vs-barnet-prediction-team-news-lineups_610523.html",
+  "Id": "270032"
+ },
+ {
+  "Casa": "Estoril Praia",
+  "Ospite": "Vitoria de Guimaraes",
+  "Ora": "19:00",
+  "Data": "2026-12-06",
+  "Lega": "Primeira Liga",
+  "Giornata": "Gameweek 13",
+  "P1": 38.15,
+  "PX": 26.62,
+  "P2": 35.23,
+  "P_GG": 54.84,
+  "P_NG": 45.16,
+  "P_O15": 75.15,
+  "P_U15": 24.85,
+  "P_O25": 51.23,
+  "P_U25": 48.77,
+  "P_O35": 28.8,
+  "P_U35": 71.2,
+  "P_O45": 15.9,
+  "P_U45": 84.1,
+  "PT1": 29.12,
+  "PTX": 43.62,
+  "PT2": 27.26,
+  "P_Primo_Casa": 47.5,
+  "P_Nessun_Gol": 7.39,
+  "P_Primo_Ospite": 45.11,
+  "Esatto": "1-1",
+  "P_Esatto": 12.06,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     9.08
+    ],
+    [
+     "2-1",
+     8.87
+    ],
+    [
+     "2-0",
+     6.2
+    ],
+    [
+     "3-1",
+     3.7
+    ],
+    [
+     "3-0",
+     2.84
+    ],
+    [
+     "3-2",
+     2.49
+    ],
+    [
+     "Other",
+     4.97
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.06
+    ],
+    [
+     "0-0",
+     7.39
+    ],
+    [
+     "2-2",
+     5.69
+    ],
+    [
+     "3-3",
+     1.25
+    ],
+    [
+     "Other",
+     0.23
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     8.39
+    ],
+    [
+     "1-2",
+     8.1
+    ],
+    [
+     "0-2",
+     5.65
+    ],
+    [
+     "1-3",
+     3.51
+    ],
+    [
+     "0-3",
+     2.63
+    ],
+    [
+     "2-3",
+     2.51
+    ],
+    [
+     "Other",
+     4.45
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 56.18,
+   "equal_8": 11.41,
+   "under_8": 32.41,
+   "over_9": 44.7,
+   "equal_9": 11.47,
+   "under_9": 43.82,
+   "over_10.5": 34.1,
+   "under_10.5": 65.9
+  },
+  "Linee_Casa": {
+   "over_1.5": 38.75,
+   "under_1.5": 61.25,
+   "over_2.5": 15.48,
+   "under_2.5": 84.52,
+   "over_3.5": 5.2,
+   "under_3.5": 94.8
+  },
+  "Linee_Ospite": {
+   "over_0.5": 69.53,
+   "under_0.5": 30.47,
+   "over_1.5": 36.51,
+   "under_1.5": 63.49,
+   "over_2.5": 14.58,
+   "under_2.5": 85.42,
+   "over_3.5": 4.68,
+   "under_3.5": 95.32
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 6, 2026 6.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/primeira-liga/estoril-praia-vs-vitoria-de-guimaraes_game_264121.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-guimaraes-prediction-team-news-lineups_610559.html",
+  "Id": "264121"
+ },
+ {
+  "Casa": "AC Milan",
+  "Ospite": "Parma",
+  "Ora": "20:45",
+  "Data": "2026-12-06",
+  "Lega": "Serie A",
+  "Giornata": "Gameweek 14",
+  "P1": 70.8,
+  "PX": 16.75,
+  "P2": 12.47,
+  "P_GG": 52.41,
+  "P_NG": 47.59,
+  "P_O15": 82.95,
+  "P_U15": 17.05,
+  "P_O25": 62.79,
+  "P_U25": 37.21,
+  "P_O35": 40.6,
+  "P_U35": 59.4,
+  "P_O45": 28.76,
+  "P_U45": 71.24,
+  "PT1": 57.74,
+  "PTX": 31.96,
+  "PT2": 10.3,
+  "P_Primo_Casa": 76.19,
+  "P_Nessun_Gol": 4.16,
+  "P_Primo_Ospite": 19.65,
+  "Esatto": "2-0",
+  "P_Esatto": 10.56,
+  "Esatti": {
+   "casa": [
+    [
+     "2-0",
+     10.56
+    ],
+    [
+     "1-0",
+     9.34
+    ],
+    [
+     "2-1",
+     9.23
+    ],
+    [
+     "3-0",
+     8.6
+    ],
+    [
+     "3-1",
+     7.03
+    ],
+    [
+     "3-2",
+     3.01
+    ],
+    [
+     "Other",
+     23.04
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     7.95
+    ],
+    [
+     "0-0",
+     4.16
+    ],
+    [
+     "2-2",
+     3.94
+    ],
+    [
+     "Other",
+     0.01
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     3.72
+    ],
+    [
+     "0-1",
+     3.57
+    ],
+    [
+     "0-2",
+     1.64
+    ],
+    [
+     "2-3",
+     1.05
+    ],
+    [
+     "Other",
+     0.95
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 58.7,
+   "equal_8": 10.7,
+   "under_8": 30.6,
+   "over_9": 47.72,
+   "equal_9": 10.98,
+   "under_9": 41.3,
+   "over_10.5": 37.31,
+   "under_10.5": 62.69
+  },
+  "Linee_Casa": {
+   "over_1.5": 67.17,
+   "under_1.5": 32.83,
+   "over_2.5": 42.39,
+   "under_2.5": 57.61,
+   "over_3.5": 23.05,
+   "under_3.5": 76.95
+  },
+  "Linee_Ospite": {
+   "over_0.5": 44.32,
+   "under_0.5": 55.68,
+   "over_1.5": 16.54,
+   "under_1.5": 83.46,
+   "over_2.5": 4.23,
+   "under_2.5": 95.77,
+   "over_3.5": 0.96,
+   "under_3.5": 99.04
+  },
+  "WeSay": "3-0",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 6, 2026 7.45pm",
+  "Url": "https://www.sportsmole.co.uk/football/serie-a/ac-milan-vs-parma_game_264125.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/ac-milan/preview/ac-milan-vs-parma-prediction-team-news-lineups_610512.html",
+  "Id": "264125"
+ },
+ {
   "Casa": "Marseille",
   "Ospite": "Nice",
   "Ora": "20:45",
   "Data": "2026-12-06",
   "Lega": "Ligue 1",
   "Giornata": "Gameweek 13",
-  "P1": 51.86,
-  "PX": 22.8,
-  "P2": 25.33,
-  "P_GG": 61.45,
-  "P_NG": 38.55,
-  "P_O15": 82.29,
-  "P_U15": 17.71,
-  "P_O25": 61.53,
-  "P_U25": 38.47,
-  "P_O35": 39.25,
-  "P_U35": 60.75,
-  "P_O45": 24.31,
-  "P_U45": 75.69,
-  "PT1": 40.26,
-  "PTX": 38.94,
-  "PT2": 20.8,
-  "P_Primo_Casa": 60.2,
-  "P_Nessun_Gol": 4.5,
-  "P_Primo_Ospite": 35.3,
+  "P1": 52.0,
+  "PX": 22.7,
+  "P2": 25.3,
+  "P_GG": 61.06,
+  "P_NG": 38.94,
+  "P_O15": 82.02,
+  "P_U15": 17.98,
+  "P_O25": 61.11,
+  "P_U25": 38.89,
+  "P_O35": 38.72,
+  "P_U35": 61.28,
+  "P_O45": 23.94,
+  "P_U45": 76.06,
+  "PT1": 41.06,
+  "PTX": 38.82,
+  "PT2": 20.13,
+  "P_Primo_Casa": 60.54,
+  "P_Nessun_Gol": 4.56,
+  "P_Primo_Ospite": 34.9,
   "Esatto": "1-1",
-  "P_Esatto": 10.05,
+  "P_Esatto": 10.1,
   "Esatti": {
    "casa": [
     [
      "2-1",
-     9.78
+     9.9
     ],
     [
      "1-0",
-     8.17
+     8.26
     ],
     [
      "2-0",
-     7.43
+     7.51
     ],
     [
      "3-1",
-     5.91
+     5.92
     ],
     [
      "3-0",
-     4.64
+     4.67
     ],
     [
      "3-2",
-     3.92
+     3.85
     ],
     [
      "Other",
-     12.02
+     11.89
     ]
    ],
    "pareggio": [
     [
      "1-1",
-     10.05
+     10.1
     ],
     [
      "2-2",
-     6.27
+     6.14
     ],
     [
      "0-0",
-     4.5
+     4.56
     ],
     [
      "3-3",
-     1.65
+     1.61
     ],
     [
      "Other",
-     0.33
+     0.28
     ]
    ],
    "ospite": [
@@ -234,57 +4302,57 @@
     ],
     [
      "0-1",
-     5.06
+     5.14
     ],
     [
      "0-2",
-     3.26
+     3.31
     ],
     [
      "1-3",
-     2.78
+     2.71
     ],
     [
      "2-3",
-     2.68
+     2.65
     ],
     [
      "0-3",
-     1.45
+     1.41
     ],
     [
      "Other",
-     3.71
+     3.66
     ]
    ]
   },
   "Corner": {
-   "over_8": 51.11,
-   "equal_8": 12.05,
-   "under_8": 36.85,
-   "over_9": 39.45,
-   "equal_9": 11.65,
-   "under_9": 48.89,
-   "over_10.5": 29.11,
-   "under_10.5": 70.89
+   "over_8": 53.2,
+   "equal_8": 11.83,
+   "under_8": 34.97,
+   "over_9": 41.57,
+   "equal_9": 11.63,
+   "under_9": 46.8,
+   "over_10.5": 31.06,
+   "under_10.5": 68.94
   },
   "Linee_Casa": {
-   "over_1.5": 54.63,
-   "under_1.5": 45.37,
-   "over_2.5": 28.47,
-   "under_2.5": 71.53,
-   "over_3.5": 12.35,
-   "under_3.5": 87.65
+   "over_1.5": 54.42,
+   "under_1.5": 45.58,
+   "over_2.5": 28.22,
+   "under_2.5": 71.78,
+   "over_3.5": 12.17,
+   "under_3.5": 87.83
   },
   "Linee_Ospite": {
-   "over_0.5": 63.26,
-   "under_0.5": 36.74,
-   "over_1.5": 32.46,
-   "under_1.5": 67.54,
-   "over_2.5": 12.6,
-   "under_2.5": 87.4,
-   "over_3.5": 4.04,
-   "under_3.5": 95.96
+   "over_0.5": 63.09,
+   "under_0.5": 36.91,
+   "over_1.5": 32.03,
+   "under_1.5": 67.97,
+   "over_2.5": 12.32,
+   "under_2.5": 87.68,
+   "over_3.5": 3.94,
+   "under_3.5": 96.06
   },
   "WeSay": "2-2",
   "WeSay_Segno": "X",
@@ -292,5 +4360,295 @@
   "Url": "https://www.sportsmole.co.uk/football/ligue-1/marseille-vs-nice_game_264126.html",
   "Url_Preview": "https://www.sportsmole.co.uk/football/marseille/preview/marseille-vs-nice-prediction-team-news-lineups_610489.html",
   "Id": "264126"
+ },
+ {
+  "Casa": "Atletico Madrid",
+  "Ospite": "Real Betis",
+  "Ora": "21:00",
+  "Data": "2026-12-06",
+  "Lega": "La Liga",
+  "Giornata": "Gameweek 15",
+  "P1": 44.37,
+  "PX": 23.07,
+  "P2": 32.56,
+  "P_GG": 50.55,
+  "P_NG": 49.45,
+  "P_O15": 75.76,
+  "P_U15": 24.24,
+  "P_O25": 52.21,
+  "P_U25": 47.79,
+  "P_O35": 29.95,
+  "P_U35": 70.01,
+  "P_O45": 17.99,
+  "P_U45": 82.01,
+  "PT1": 28.76,
+  "PTX": 40.99,
+  "PT2": 30.25,
+  "P_Primo_Casa": 45.8,
+  "P_Nessun_Gol": 6.85,
+  "P_Primo_Ospite": 47.35,
+  "Esatto": "1-0",
+  "P_Esatto": 10.54,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     10.54
+    ],
+    [
+     "2-0",
+     8.46
+    ],
+    [
+     "2-1",
+     8.21
+    ],
+    [
+     "3-0",
+     4.58
+    ],
+    [
+     "3-1",
+     3.78
+    ],
+    [
+     "3-2",
+     2.34
+    ],
+    [
+     "Other",
+     6.47
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.32
+    ],
+    [
+     "0-0",
+     6.85
+    ],
+    [
+     "2-2",
+     4.66
+    ],
+    [
+     "3-3",
+     1.07
+    ],
+    [
+     "Other",
+     0.17
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.11
+    ],
+    [
+     "0-1",
+     6.86
+    ],
+    [
+     "0-2",
+     4.76
+    ],
+    [
+     "1-3",
+     3.53
+    ],
+    [
+     "2-3",
+     2.73
+    ],
+    [
+     "0-3",
+     2.36
+    ],
+    [
+     "Other",
+     5.21
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 50.28,
+   "equal_8": 11.78,
+   "under_8": 37.93,
+   "over_9": 38.96,
+   "equal_9": 11.33,
+   "under_9": 49.72,
+   "over_10.5": 28.93,
+   "under_10.5": 71.07
+  },
+  "Linee_Casa": {
+   "over_1.5": 42.47,
+   "under_1.5": 57.53,
+   "over_2.5": 18.41,
+   "under_2.5": 81.59,
+   "over_3.5": 6.64,
+   "under_3.5": 93.36
+  },
+  "Linee_Ospite": {
+   "over_0.5": 63.11,
+   "under_0.5": 36.89,
+   "over_1.5": 33.94,
+   "under_1.5": 66.06,
+   "over_2.5": 15.07,
+   "under_2.5": 84.93,
+   "over_3.5": 5.38,
+   "under_3.5": 94.62
+  },
+  "WeSay": "2-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 6, 2026 8.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/la-liga/atletico-madrid-vs-betis_game_264040.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/atletico-madrid/race-for-the-la-liga-title/preview/atletico-vs-betis-prediction-team-news-lineups_610568.html",
+  "Id": "264040"
+ },
+ {
+  "Casa": "Famalicao",
+  "Ospite": "Academico de Viseu",
+  "Ora": "21:30",
+  "Data": "2026-12-06",
+  "Lega": "Primeira Liga",
+  "Giornata": "Gameweek 13",
+  "P1": 46.75,
+  "PX": 26.61,
+  "P2": 26.64,
+  "P_GG": 50.39,
+  "P_NG": 49.61,
+  "P_O15": 71.5,
+  "P_U15": 28.5,
+  "P_O25": 46.61,
+  "P_U25": 53.39,
+  "P_O35": 24.82,
+  "P_U35": 75.15,
+  "P_O45": 13.22,
+  "P_U45": 86.78,
+  "PT1": 36.44,
+  "PTX": 44.01,
+  "PT2": 19.55,
+  "P_Primo_Casa": 57.66,
+  "P_Nessun_Gol": 8.27,
+  "P_Primo_Ospite": 34.07,
+  "Esatto": "1-1",
+  "P_Esatto": 12.51,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     12.05
+    ],
+    [
+     "2-1",
+     9.6
+    ],
+    [
+     "2-0",
+     8.26
+    ],
+    [
+     "3-1",
+     4.39
+    ],
+    [
+     "3-0",
+     4.15
+    ],
+    [
+     "3-2",
+     2.55
+    ],
+    [
+     "Other",
+     5.76
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.51
+    ],
+    [
+     "0-0",
+     8.27
+    ],
+    [
+     "2-2",
+     4.91
+    ],
+    [
+     "Other",
+     0.07
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     8.17
+    ],
+    [
+     "1-2",
+     6.53
+    ],
+    [
+     "0-2",
+     4.12
+    ],
+    [
+     "1-3",
+     2.29
+    ],
+    [
+     "2-3",
+     1.67
+    ],
+    [
+     "0-3",
+     1.52
+    ],
+    [
+     "Other",
+     2.34
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 54.75,
+   "equal_8": 12.06,
+   "under_8": 33.2,
+   "over_9": 42.74,
+   "equal_9": 12.01,
+   "under_9": 45.25,
+   "over_10.5": 31.8,
+   "under_10.5": 68.2
+  },
+  "Linee_Casa": {
+   "over_1.5": 42.19,
+   "under_1.5": 57.81,
+   "over_2.5": 17.75,
+   "under_2.5": 82.25,
+   "over_3.5": 5.83,
+   "under_3.5": 94.17
+  },
+  "Linee_Ospite": {
+   "over_0.5": 61.5,
+   "under_0.5": 38.5,
+   "over_1.5": 26.83,
+   "under_1.5": 73.17,
+   "over_2.5": 8.72,
+   "under_2.5": 91.28,
+   "over_3.5": 2.41,
+   "under_3.5": 97.59
+  },
+  "WeSay": "1-0",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 6, 2026 8.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/primeira-liga/famalicao-vs-academico-de-viseu_game_264127.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/famalicao/preview/famalicao-vs-viseu-prediction-team-news-lineups_610560.html",
+  "Id": "264127"
  }
 ]
