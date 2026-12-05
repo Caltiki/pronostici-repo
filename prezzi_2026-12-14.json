@@ -186,7 +186,7 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "X2 + Over 1.5",
-  "Prob": 65.7,
+  "Prob": 65.6,
   "Equa": 1.52,
   "Rif_Book": "Pinnacle"
  },
@@ -207,7 +207,7 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "X2 + Under 4.5",
-  "Prob": 65.7,
+  "Prob": 65.6,
   "Equa": 1.52,
   "Rif_Book": "Pinnacle"
  },
@@ -438,8 +438,8 @@
   "Gruppo": "1X2",
   "Mercato": "1X2",
   "Sel": "2",
-  "Prob": 57.2,
-  "Equa": 1.75,
+  "Prob": 56.5,
+  "Equa": 1.77,
   "Rif_Book": "Pinnacle"
  },
  {
@@ -585,7 +585,7 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "2 + Over 1.5",
-  "Prob": 49.1,
+  "Prob": 49.0,
   "Equa": 2.04,
   "Rif_Book": "Pinnacle"
  },
@@ -627,7 +627,7 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "X2 + Over 2.5",
-  "Prob": 45.9,
+  "Prob": 45.8,
   "Equa": 2.18,
   "Rif_Book": "Pinnacle"
  },
@@ -816,8 +816,8 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "2 + Over 2.5",
-  "Prob": 39.5,
-  "Equa": 2.53,
+  "Prob": 39.4,
+  "Equa": 2.54,
   "Rif_Book": "Pinnacle"
  },
  {
@@ -839,6 +839,27 @@
   "Sel": "X2 + Over 1.5",
   "Prob": 36.4,
   "Equa": 2.75,
+  "Rif_Book": "Pinnacle"
+ },
+ {
+  "Data": "2026-12-14",
+  "Ora": "21:00",
+  "Campionato": "England: Premier League",
+  "Partita": "Hull City - Tottenham Hotspur",
+  "Casa": "Hull City",
+  "Ospite": "Tottenham Hotspur",
+  "Linea_OU": 2.75,
+  "Gol_attesi": 2.99,
+  "Margine": 5.1,
+  "Movimento": null,
+  "Principale": "si",
+  "Schedina": "si",
+  "Fonte": "OddsAPI",
+  "Gruppo": "Combo",
+  "Mercato": "Esito + Gol",
+  "Sel": "1X + Under 4.5",
+  "Prob": 36.4,
+  "Equa": 2.74,
   "Rif_Book": "Pinnacle"
  },
  {
@@ -878,30 +899,9 @@
   "Fonte": "OddsAPI",
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
-  "Sel": "1X + Under 4.5",
-  "Prob": 36.3,
-  "Equa": 2.75,
-  "Rif_Book": "Pinnacle"
- },
- {
-  "Data": "2026-12-14",
-  "Ora": "21:00",
-  "Campionato": "England: Premier League",
-  "Partita": "Hull City - Tottenham Hotspur",
-  "Casa": "Hull City",
-  "Ospite": "Tottenham Hotspur",
-  "Linea_OU": 2.75,
-  "Gol_attesi": 2.99,
-  "Margine": 5.1,
-  "Movimento": null,
-  "Principale": "si",
-  "Schedina": "si",
-  "Fonte": "OddsAPI",
-  "Gruppo": "Combo",
-  "Mercato": "Esito + Gol",
   "Sel": "X2 + NoGol",
-  "Prob": 35.7,
-  "Equa": 2.8,
+  "Prob": 35.6,
+  "Equa": 2.81,
   "Rif_Book": "Pinnacle"
  },
  {
