@@ -5734,7 +5734,42 @@
     "partite_squadra": 18,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "AC Milan": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "M. Maignan",
+     "F. Tomori",
+     "K. De Winter",
+     "S. Bocoum",
+     "Diego Moreira",
+     "L. Modrić",
+     "Y. Musah",
+     "D. Bartesaghi",
+     "A. Rabiot",
+     "C. Pulišić",
+     "Gonçalo Ramos"
+    ]
+   },
+   "Parma": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "G. Daffara",
+     "Diego Carlos",
+     "M. Troilo",
+     "A. N&apos;Diaye",
+     "E. Del Prato",
+     "C. Ordoñez",
+     "H. Nicolussi",
+     "M. Keita",
+     "E. Valeri",
+     "N. Elphege",
+     "S. Lontani"
+    ]
+   }
+  },
+  "partita": "AC Milan - Parma"
  },
  "1552839": {
   "assenti": [
@@ -5834,7 +5869,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Leg Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Marseille": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "J. de Lange",
+     "T. Weah",
+     "C. Egan-Riley",
+     "N. Aguerd",
+     "U. Garcia",
+     "T. Nnadi",
+     "P. Højbjerg",
+     "A. Harit",
+     "H. Abdelli",
+     "Igor Paixão",
+     "A. Gouiri"
+    ]
+   },
+   "Nice": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "Y. Diouf",
+     "A. Seidu",
+     "Y. Ndayishimiye",
+     "Mohamed Abdelmonem",
+     "J. Clauss",
+     "H. Boudaoui",
+     "A. Witsel",
+     "N. Nkounkou",
+     "G. Hein",
+     "M. Amoura",
+     "E. Wahi"
+    ]
+   }
+  },
+  "partita": "Marseille - Nice"
  },
  "1570475": {
   "assenti": [
@@ -5920,7 +5990,42 @@
     "partite_squadra": 20,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Atletico Madrid": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "J. Oblak",
+     "M. Llorente",
+     "Marc Pubill",
+     "D. Hancko",
+     "Dani MartÃ­nez",
+     "G. Simeone",
+     "J. Cardoso",
+     "Pablo Barrios",
+     "Álex Baena",
+     "J. David",
+     "Lee Kang-In"
+    ]
+   },
+   "Real Betis": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Álvaro Vallés",
+     "Héctor Bellerín",
+     "Marc Bartra",
+     "Natan",
+     "Fran García",
+     "N. Deossa",
+     "Marc Roca",
+     "Pablo Fornals",
+     "Isco",
+     "A. Ezzalzouli",
+     "C. Hernández"
+    ]
+   }
+  },
+  "partita": "Atletico Madrid - Real Betis"
  },
  "1653975": {
   "assenti": [
@@ -9781,5 +9886,153 @@
    }
   },
   "partita": "Tecnico Universitario - Orense SC"
+ },
+ "1652891": {
+  "titolari": {
+   "Bolívar": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "C. Lampe",
+     "Jesús Sagredo",
+     "F. Mena",
+     "X. Arreaga",
+     "L. Paz",
+     "D. Romero",
+     "E. Vaca",
+     "R. Matheus",
+     "P. Rodríguez",
+     "D. Asprilla",
+     "B. Arce"
+    ]
+   },
+   "Aurora": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "R. Cordano",
+     "S. Altamirano",
+     "D. Barro",
+     "I. Vidaurre",
+     "M. Ortiz",
+     "A. Amarilla",
+     "J. Torrico",
+     "H. Sánchez",
+     "J. Sánchez",
+     "L. Viviani",
+     "R. Ramallo"
+    ]
+   }
+  },
+  "partita": "Bolívar - Aurora"
+ },
+ "1651752": {
+  "titolari": {
+   "FUS Rabat": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Ayoub Lakred",
+     "Faraji Karmoune",
+     "Fernando Chamboco",
+     "Amine El Msane",
+     "Anderson Cruz",
+     "Abdessamad Mahir",
+     "Anas Serrhat",
+     "Issam Naji",
+     "Amine Souane",
+     "Mountassir Lahtimi",
+     "Ismail Moutaraji"
+    ]
+   },
+   "Ittihad Tanger": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "Badreddine Abyir",
+     "Bilal El Ouadghiri",
+     "Mohamed Saoud",
+     "Anas Lamrabat",
+     "Reda El Meliani",
+     "Babacar Sarr",
+     "Hamza El Moudene",
+     "Soufyan Ahannach",
+     "Abdel Hamid Maali",
+     "Mohamed El Arouch",
+     "Ibrahima Dieng"
+    ]
+   }
+  },
+  "partita": "FUS Rabat - Ittihad Tanger"
+ },
+ "1652892": {
+  "titolari": {
+   "Guabirá": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "J. Araúz",
+     "S. Gil",
+     "C. Áñez",
+     "J. Barro",
+     "J. Flores",
+     "L. Ursino",
+     "Thiago Ribeiro",
+     "D. Da Silva",
+     "Rafinha",
+     "Yuto Baigorria",
+     "S. Garzón"
+    ]
+   },
+   "ABB": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "J. Cuellar",
+     "D. Valda",
+     "J. Riascos",
+     "O. Preciado",
+     "Andrés Guillermo",
+     "P. Vaca",
+     "A. Bejarano",
+     "L. Figueroa",
+     "E. Paniagua",
+     "G. Rea",
+     "Felipe Fajardo Juan"
+    ]
+   }
+  },
+  "partita": "Guabirá - ABB"
+ },
+ "1575558": {
+  "titolari": {
+   "Famalicao": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "L. Carević",
+     "Rodrigo Pinheiro",
+     "Víctor Rofino",
+     "F. van Breemen",
+     "Pedro Francisco",
+     "T. van de Looi",
+     "Paulo Moreira",
+     "Gil Dias",
+     "Pedro Santos",
+     "Óscar Aranda",
+     "G. Koutsias"
+    ]
+   },
+   "Academico Viseu": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Ewerton",
+     "Robinho",
+     "N. Michelis",
+     "H. Gambor",
+     "G. Costa",
+     "S. Messeguem",
+     "Luís Silva",
+     "Nils Mortimer",
+     "C. Kahraman",
+     "João Guilherme",
+     "André Clóvis"
+    ]
+   }
+  },
+  "partita": "Famalicao - Academico Viseu"
  }
 }
