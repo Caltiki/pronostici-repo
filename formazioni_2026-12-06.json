@@ -106,7 +106,6 @@
  "1593713": {
   "assenti": [
    "V. Campuzano (Sydney)",
-   "J. Hollman (Sydney)",
    "T. Sekine (Sydney)",
    "A. Walatee (Sydney)",
    "J. Inserra (Melbourne Victory)"
@@ -140,21 +139,6 @@
     "voto": 6.35,
     "gol_squadra": 12,
     "partite_squadra": 11,
-    "quota_gol": 0
-   },
-   {
-    "nome": "J. Hollman",
-    "squadra": "Sydney",
-    "tipo": "Missing Fixture",
-    "motivo": "Hamstring Injury",
-    "pres": 1,
-    "tit": 1,
-    "min": 80,
-    "gol": 0,
-    "ass": 0,
-    "voto": 7.2,
-    "gol_squadra": 7,
-    "partite_squadra": 5,
     "quota_gol": 0
    },
    {
@@ -208,6 +192,7 @@
  },
  "1584487": {
   "assenti": [
+   "F. Ebosele (Erzurumspor FK)",
    "N. Mujakic (Erzurumspor FK)",
    "M. Haidara (Kocaelispor)",
    "A. Jovanovic (Kocaelispor)",
@@ -292,6 +277,21 @@
     "quota_gol": 6
    },
    {
+    "nome": "F. Ebosele",
+    "squadra": "Erzurumspor FK",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 8,
+    "tit": 1,
+    "min": 184,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.59,
+    "gol_squadra": 10,
+    "partite_squadra": 13,
+    "quota_gol": 0
+   },
+   {
     "nome": "A. Jovanovic",
     "squadra": "Kocaelispor",
     "tipo": "Missing Fixture",
@@ -336,10 +336,58 @@
  },
  "1552247": {
   "assenti": [
+   "M. Willemsen (Heerenveen)",
    "J. Amofa (Cambuur)",
-   "S. Vink (Cambuur)"
+   "S. Vink (Cambuur)",
+   "M. Costarelli (Cambuur)",
+   "I. Hamache (Cambuur)"
   ],
   "assenti_peso": [
+   {
+    "nome": "M. Willemsen",
+    "squadra": "Heerenveen",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 13,
+    "tit": 13,
+    "min": 1166,
+    "gol": 1,
+    "ass": 0,
+    "voto": 7.03,
+    "gol_squadra": 33,
+    "partite_squadra": 16,
+    "quota_gol": 3
+   },
+   {
+    "nome": "I. Hamache",
+    "squadra": "Cambuur",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 15,
+    "tit": 14,
+    "min": 1147,
+    "gol": 7,
+    "ass": 4,
+    "voto": 7.33,
+    "gol_squadra": 33,
+    "partite_squadra": 16,
+    "quota_gol": 21
+   },
+   {
+    "nome": "M. Costarelli",
+    "squadra": "Cambuur",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 15,
+    "tit": 13,
+    "min": 1071,
+    "gol": 1,
+    "ass": 3,
+    "voto": 6.55,
+    "gol_squadra": 33,
+    "partite_squadra": 16,
+    "quota_gol": 3
+   },
    {
     "nome": "J. Amofa",
     "squadra": "Cambuur",
@@ -370,7 +418,42 @@
     "partite_squadra": 16,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Heerenveen": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "B. Klaverboer",
+     "O. Braude",
+     "S. Kersten",
+     "M. Hilgers",
+     "V. Zagaritis",
+     "M. Linday",
+     "N. Courtens",
+     "J. Trenskow",
+     "L. Smans",
+     "R. Meerveld",
+     "D. Vente"
+    ]
+   },
+   "Cambuur": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "T. Jansen",
+     "D. Bouah",
+     "I. Baouf",
+     "B. van Duijl",
+     "M. Costarelli",
+     "N. Souren",
+     "M. Maertens",
+     "J. Çeka",
+     "R. El Arguioui",
+     "I. Hamache",
+     "N. Binder"
+    ]
+   }
+  },
+  "partita": "Heerenveen - Cambuur"
  },
  "1550221": {
   "assenti": [
@@ -470,7 +553,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Shoulder Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Genoa": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "J. Bijlow",
+     "K. Ehizibue",
+     "A. Marcandalli",
+     "J. Vásquez",
+     "M. Ellertsson",
+     "M. Frendrup",
+     "D. Sow",
+     "M. Mitaj",
+     "Junior Messias",
+     "H. Traorè",
+     "M. Osmajić"
+    ]
+   },
+   "Torino": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "Lucas Perri",
+     "P. Comuzzo",
+     "Saúl Coco",
+     "G. Gineitis",
+     "N. Patterson",
+     "N. Vlašić",
+     "R. Mandragora",
+     "C. Casadei",
+     "N. Fortini",
+     "C. Adams",
+     "G. Simeone"
+    ]
+   }
+  },
+  "partita": "Genoa - Torino"
  },
  "1561462": {
   "assenti": [
@@ -588,7 +706,42 @@
     "partite_squadra": 16,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Fakel": {
+    "modulo": "5-3-2",
+    "titolari": [
+     "D. Frolkin",
+     "A. Kovalev",
+     "A. Gabaraev",
+     "Clayton",
+     "M. Bardachev",
+     "H. El Mahasni",
+     "A. Sutormin",
+     "R. Netfullin",
+     "A. Bagamaev",
+     "B. Pusi",
+     "N. Giorgobiani"
+    ]
+   },
+   "FC Rostov": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "A. Petrov",
+     "V. Melekhin",
+     "D. Chistyakov",
+     "O. Sako",
+     "A. Langovich",
+     "A. Mironov",
+     "D. Prokhin",
+     "K. Kuchaev",
+     "Ronaldo",
+     "T. Suleymanov",
+     "O. Olusegun"
+    ]
+   }
+  },
+  "partita": "Fakel - FC Rostov"
  },
  "1563301": {
   "assenti": [
@@ -807,7 +960,42 @@
     "partite_squadra": 18,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Burnley": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "M. Weiß",
+     "K. Walker",
+     "A. Ahmedhodžić",
+     "H. Ekdal",
+     "Lucas Pires",
+     "J. Cullen",
+     "R. Hatate",
+     "L. Ramazani",
+     "J. Laurent",
+     "J. Banel",
+     "A. Hountondji"
+    ]
+   },
+   "Preston": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "L. Nicholls",
+     "O. Offiah",
+     "H. Clarke",
+     "A. Vukčević",
+     "T. Small",
+     "J. Thompson",
+     "G. Docherty",
+     "A. Hughes",
+     "A. Devine",
+     "A. Moran",
+     "D. Burgzorg"
+    ]
+   }
+  },
+  "partita": "Burnley - Preston"
  },
  "1570478": {
   "assenti": [
@@ -2066,6 +2254,7 @@
    "N. Donkor (Estac Troyes)",
    "P. Gozzi (Estac Troyes)",
    "Y. Kone (Estac Troyes)",
+   "J. Le Douaron (Estac Troyes)",
    "Y. Titi (Estac Troyes)",
    "M. Bidstrup (Lyon)",
    "L. Diarra (Lyon)",
@@ -2121,6 +2310,21 @@
     "gol_squadra": 28,
     "partite_squadra": 21,
     "quota_gol": 7
+   },
+   {
+    "nome": "J. Le Douaron",
+    "squadra": "Estac Troyes",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury",
+    "pres": 10,
+    "tit": 5,
+    "min": 485,
+    "gol": 1,
+    "ass": 0,
+    "voto": 6.55,
+    "gol_squadra": 11,
+    "partite_squadra": 12,
+    "quota_gol": 9
    },
    {
     "nome": "C. Mata",
@@ -3706,8 +3910,6 @@
    "A. Milik (Juventus)",
    "K. Thuram (Juventus)",
    "K. Yildiz (Juventus)",
-   "J. Ekhator (Juventus)",
-   "L. Kelly (Juventus)",
    "N. Bertola (Udinese)",
    "K. Davis (Udinese)",
    "I. Gueye (Udinese)",
@@ -3745,21 +3947,6 @@
     "gol_squadra": 16,
     "partite_squadra": 15,
     "quota_gol": 6
-   },
-   {
-    "nome": "L. Kelly",
-    "squadra": "Juventus",
-    "tipo": "Questionable",
-    "motivo": "Ankle Injury",
-    "pres": 10,
-    "tit": 6,
-    "min": 589,
-    "gol": 0,
-    "ass": 0,
-    "voto": 4.27,
-    "gol_squadra": 36,
-    "partite_squadra": 19,
-    "quota_gol": 0
    },
    {
     "nome": "E. Ebosse",
@@ -3850,21 +4037,6 @@
     "gol_squadra": 16,
     "partite_squadra": 15,
     "quota_gol": 0
-   },
-   {
-    "nome": "J. Ekhator",
-    "squadra": "Juventus",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury",
-    "pres": 5,
-    "tit": 2,
-    "min": 155,
-    "gol": 1,
-    "ass": 0,
-    "voto": 5.52,
-    "gol_squadra": 36,
-    "partite_squadra": 19,
-    "quota_gol": 3
    },
    {
     "nome": "A. Zanoli",
@@ -4089,6 +4261,7 @@
    "D. Carvajal (Getafe)",
    "Juanmi (Getafe)",
    "C. Uche (Getafe)",
+   "Djene (Getafe)",
    "S. Canos (Valencia)",
    "A. Dieng (Valencia)",
    "D. Lopez (Valencia)",
@@ -4096,6 +4269,21 @@
    "J. Vazquez (Valencia)"
   ],
   "assenti_peso": [
+   {
+    "nome": "Djene",
+    "squadra": "Getafe",
+    "tipo": "Questionable",
+    "motivo": "Injury",
+    "pres": 18,
+    "tit": 18,
+    "min": 1524,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.44,
+    "gol_squadra": 15,
+    "partite_squadra": 22,
+    "quota_gol": 0
+   },
    {
     "nome": "G. Rodriguez",
     "squadra": "Valencia",
@@ -4369,13 +4557,28 @@
    "D. Bartesaghi (AC Milan)",
    "S. Chukwueze (AC Milan)",
    "M. Gabbia (AC Milan)",
+   "M. Gila (AC Milan)",
    "R. Loftus-Cheek (AC Milan)",
    "A. Saelemaekers (AC Milan)",
    "S. Britschgi (Parma)",
-   "D. Drobnic (Parma)",
    "L. Valenti (Parma)"
   ],
   "assenti_peso": [
+   {
+    "nome": "M. Gila",
+    "squadra": "AC Milan",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury",
+    "pres": 14,
+    "tit": 12,
+    "min": 1144,
+    "gol": 1,
+    "ass": 0,
+    "voto": 6.35,
+    "gol_squadra": 35,
+    "partite_squadra": 18,
+    "quota_gol": 3
+   },
    {
     "nome": "S. Britschgi",
     "squadra": "Parma",
@@ -4419,21 +4622,6 @@
     "voto": 5.9,
     "gol_squadra": 35,
     "partite_squadra": 18,
-    "quota_gol": 0
-   },
-   {
-    "nome": "D. Drobnic",
-    "squadra": "Parma",
-    "tipo": "Missing Fixture",
-    "motivo": "Foot Injury",
-    "pres": 7,
-    "tit": 6,
-    "min": 540,
-    "gol": 0,
-    "ass": 0,
-    "voto": 5.65,
-    "gol_squadra": 11,
-    "partite_squadra": 15,
     "quota_gol": 0
    },
    {
@@ -5188,5 +5376,560 @@
    }
   },
   "partita": "Kayserispor - Bodrum FK"
+ },
+ "1551159": {
+  "titolari": {
+   "Arda Kardzhali": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "A. Gospodinov",
+     "David Akintola Idowu",
+     "V. Popov",
+     "S. Kovachev",
+     "P. Bachev",
+     "M. Paskalev",
+     "Adama Ardile Traoré",
+     "L. Kotev",
+     "B. Karagaren",
+     "S. Ivanov",
+     "V. Velev"
+    ]
+   },
+   "Dunav Ruse": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "B. Żelazowski",
+     "Andre Alves",
+     "B. Chorbadzhiyski",
+     "J. Cabarcas",
+     "D. Todorov",
+     "Jordan Layn Saint-Louis",
+     "K. Boychev",
+     "N. Fonkeu",
+     "Elisee Sou",
+     "M. Dilchovski",
+     "Álex Valiño"
+    ]
+   }
+  },
+  "partita": "Arda Kardzhali - Dunav Ruse"
+ },
+ "1598096": {
+  "titolari": {
+   "Chiangrai United": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "A. Worawong",
+     "P. Suksakit",
+     "Victor Cardozo",
+     "Hélio Baptista",
+     "T. Inprakhon",
+     "Douglas",
+     "Wanderson Papaterra",
+     "S. Thinjom",
+     "Robinho",
+     "Wendell",
+     "Dudu"
+    ]
+   },
+   "Ayutthaya FC": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "W. Makemusik",
+     "Atsadawut  Changthong",
+     "Diogo Brito",
+     "Hwang Hyun-Soo",
+     "Bhumchanok  Kamkla",
+     "C. Karin",
+     "K. Palić",
+     "H. Mita",
+     "Lucas Dias",
+     "Willen Mota",
+     "C. Laptrakul"
+    ]
+   }
+  },
+  "partita": "Chiangrai United - Ayutthaya FC"
+ },
+ "1565546": {
+  "titolari": {
+   "Dynamo Kyiv": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "H. Bushchan",
+     "O. Sych",
+     "T. Kędziora",
+     "A. Thiare",
+     "T. Mykhavko",
+     "M. Mykhaylenko",
+     "N. Voloshyn",
+     "O. Pikhalyonok",
+     "M. Shaparenko",
+     "S. Ogundana",
+     "A. Yarmolenko"
+    ]
+   },
+   "FC Kharkiv": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "H. Ermakov",
+     "I. Krupskyi",
+     "V. Salyuk",
+     "A. Shabanov",
+     "A. Smolyakov",
+     "Y. Pavlyuk",
+     "O. Yatsyk",
+     "R. Gadzhiev",
+     "C. Paraco",
+     "B. Zabërgja",
+     "P. Itodo"
+    ]
+   }
+  },
+  "partita": "Dynamo Kyiv - FC Kharkiv"
+ },
+ "1576553": {
+  "titolari": {
+   "Portimonense": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "Dudu",
+     "Italo Cabelinho",
+     "Xavier",
+     "S. Neves",
+     "Edney",
+     "Yanis da Rocha",
+     "Felipe Favero",
+     "João Reis",
+     "S. Yépié Yépié",
+     "Welinton Júnior",
+     "Danio Djassi"
+    ]
+   },
+   "Felgueiras 1932": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "Felipe Scheibig",
+     "B. Ouacharaf",
+     "Rui Rampa",
+     "Afonso de Freitas",
+     "Tiago Ventura",
+     "Beni Jetour",
+     "Joãozinho",
+     "Landinho",
+     "S. Vivas",
+     "Tiago Rafael Fernandes Leiite",
+     "Lucas da Costa Duarte"
+    ]
+   }
+  },
+  "partita": "Portimonense - Felgueiras 1932"
+ },
+ "1553250": {
+  "titolari": {
+   "Radomiak Radom": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "F. Majchrowicz",
+     "Z. Ouattara",
+     "S. Kingue",
+     "J. Grzesik",
+     "Conrado",
+     "R. Alves",
+     "C. Donis",
+     "Ronaldo Afonso",
+     "Luquinhas",
+     "A. Donis",
+     "A. Tapsoba"
+    ]
+   },
+   "Raków Częstochowa": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "T. Karić",
+     "F. Tudor",
+     "B. Racovițan",
+     "S. Svarnas",
+     "T. Pieńko",
+     "O. Repka",
+     "V. Kochergin",
+     "E. Otieno",
+     "P. Makuch",
+     "M. Emreli",
+     "I. Brusberg"
+    ]
+   }
+  },
+  "partita": "Radomiak Radom - Raków Częstochowa"
+ },
+ "1598098": {
+  "titolari": {
+   "Ratchaburi": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "K. Phatomakkakul",
+     "J. Curran",
+     "Tarek Aggoun",
+     "D. Ting",
+     "S. van Wermeskerken",
+     "Roque Mesa",
+     "R. Žulj",
+     "T. Limwanasathian",
+     "Martin Njiva Rakotoharimalala",
+     "P. Sangkasopha",
+     "E. Panya"
+    ]
+   },
+   "Uthai Thani": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Caíque",
+     "J. Wachpirom",
+     "Jeong Tae-Wook",
+     "J. Giraldo",
+     "T. Auksornsri",
+     "R. Maikami",
+     "W. Weidersjoe",
+     "Kelvin",
+     "B. Davis",
+     "A. Doloh",
+     "A. Boodjinda"
+    ]
+   }
+  },
+  "partita": "Ratchaburi - Uthai Thani"
+ },
+ "1560089": {
+  "titolari": {
+   "Bohemians 1905": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "T. Frühwald",
+     "M. Havel",
+     "D. Lischka",
+     "Matej Kadlec",
+     "P. Kareem",
+     "A. Čermák",
+     "S. Obinaya",
+     "P. Mirvald",
+     "J. Matoušek",
+     "R. Květ",
+     "L. Krobot"
+    ]
+   },
+   "Zlin": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Stepan Bachurek",
+     "O. Kukučka",
+     "J. Didiba",
+     "A. Křapka",
+     "M. Fukala",
+     "M. Kratochvíl",
+     "M. Cupák",
+     "M. Pišoja",
+     "T. Ulbrich",
+     "F. Appiah",
+     "Prince Emmanuel"
+    ]
+   }
+  },
+  "partita": "Bohemians 1905 - Zlin"
+ },
+ "1598099": {
+  "titolari": {
+   "Buriram United": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "N. Etheridge",
+     "K. Schindler",
+     "J. Praisuwan",
+     "S. Leeaoh",
+     "S. Haiprakhon",
+     "G. Čaušić",
+     "K. Dougall",
+     "T. Chotmuangpak",
+     "Darlan",
+     "Sebas Moyano",
+     "S. Schimmer"
+    ]
+   },
+   "Port FC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "M. Falkesgaard",
+     "S. Bureerat",
+     "P. Akkratum",
+     "M. Bihr",
+     "C. Otton",
+     "N. Shimura",
+     "P. Chamrasamee",
+     "Lucas Tocantins",
+     "Kaká Mendes",
+     "Bruno",
+     "Jude Jacob Soonsup-Bell"
+    ]
+   }
+  },
+  "partita": "Buriram United - Port FC"
+ },
+ "1635121": {
+  "titolari": {
+   "Sloga Doboj": {
+    "modulo": "4-3-2-1",
+    "titolari": [
+     "Bojan Pavlović",
+     "Nikola Pejović",
+     "Niko Bozickovic",
+     "Jasmin Čeliković",
+     "Ferni",
+     "Sergej Damjanic",
+     "Fernan Ferreiroa Lopez",
+     "Chuca",
+     "Jorge Bolivar Cano",
+     "Toni Jović",
+     "Lanre Kehinde"
+    ]
+   },
+   "FK Sarajevo": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Ivan Banić",
+     "Amar Beganović",
+     "Matija Glogovac",
+     "Luka Dajčer",
+     "Shane Maroodza",
+     "Antonio Galešić",
+     "Agon Elezi",
+     "Luka Hujber",
+     "Leo Mikić",
+     "Ivan Šarić",
+     "Bartol Barišić"
+    ]
+   }
+  },
+  "partita": "Sloga Doboj - FK Sarajevo"
+ },
+ "1577617": {
+  "titolari": {
+   "Tekstilshchik": {
+    "modulo": "4-2-2-2",
+    "titolari": [
+     "M. Volkov",
+     "A. Gapechkin",
+     "E. Guziev",
+     "A. Krutovskikh",
+     "D. Ivannikov",
+     "D. Ivanisenya",
+     "N. Ishchenko",
+     "A. Dzhebov",
+     "M. Kriushichev",
+     "A. Pomalyuk",
+     "K. Nikitin"
+    ]
+   },
+   "FK Neftekhimik": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Ismagilov",
+     "N. Pechenkin",
+     "P. Platonov",
+     "A. Kakhidze",
+     "M. Sukhoruchenko",
+     "N. Vasilyev",
+     "E. Mukba",
+     "D. Sukhomlinov",
+     "A. Teshkin",
+     "I. Pyatkin",
+     "A. Kotik"
+    ]
+   }
+  },
+  "partita": "Tekstilshchik - FK Neftekhimik"
+ },
+ "1649686": {
+  "titolari": {
+   "Salisbury": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Matthew Christopher Rowley",
+     "Charlie Sayers",
+     "Harry James Alan Thomas",
+     "N. Dupont",
+     "Josh Sommerton",
+     "M Ogunleye",
+     "Robbie Ewan Gallagher",
+     "J. Bartolo",
+     "L. Russe",
+     "Josh Hedges",
+     "Nathan Odokonyero"
+    ]
+   },
+   "Blackpool": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "B. Peacock-Farrell",
+     "J. Williams",
+     "A. Lyons",
+     "O. Casey",
+     "Z. Ashworth",
+     "Karoy Anderson",
+     "J. Brown",
+     "J. Bowler",
+     "L. Clarkson",
+     "C. Hamilton",
+     "J. Yates"
+    ]
+   }
+  },
+  "partita": "Salisbury - Blackpool"
+ },
+ "1576258": {
+  "titolari": {
+   "FC St. Pauli": {
+    "modulo": "3-4-1-2",
+    "titolari": [
+     "B. Voll",
+     "D. Nemeth",
+     "M. Mathisen",
+     "T. Ando",
+     "A. Pyrka",
+     "C. Metcalfe",
+     "Samuel Klein",
+     "L. Oppie",
+     "B. Hrgota",
+     "Y. Niang",
+     "Abdoulie Ceesay"
+    ]
+   },
+   "1. FC Heidenheim": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Frank  Feller",
+     "O. Mhamdi",
+     "P. Mainka",
+     "T. Siersleben",
+     "M. Heule",
+     "M. Costly",
+     "J. Schöppner",
+     "J. Niehues",
+     "P. Hennrich",
+     "Tim Radöhl",
+     "B. Zivzivadze"
+    ]
+   }
+  },
+  "partita": "FC St. Pauli - 1. FC Heidenheim"
+ },
+ "1584100": {
+  "titolari": {
+   "SSV Jahn Regensburg": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "M. Schmitt",
+     "N. Oliveira",
+     "L. Mühl",
+     "M. Karbstein",
+     "O. Schönfelder",
+     "S. Stolze",
+     "B. Saller",
+     "A. Fein",
+     "Z. Jánó",
+     "L. Hermes",
+     "N. Boujellab"
+    ]
+   },
+   "Preußen Münster": {
+    "modulo": "5-3-2",
+    "titolari": [
+     "M. Harsman",
+     "R. Rösch",
+     "L. Zeller",
+     "N. Koulis",
+     "A. Tikvić",
+     "N. Varelmann",
+     "M. Demirhan",
+     "P. Maier",
+     "M. Schulz",
+     "C. Makridis",
+     "F. Higl"
+    ]
+   }
+  },
+  "partita": "SSV Jahn Regensburg - Preußen Münster"
+ },
+ "1576253": {
+  "titolari": {
+   "SV Darmstadt 98": {
+    "modulo": "3-1-4-2",
+    "titolari": [
+     "M. Schuhen",
+     "P. Pfeiffer",
+     "A. Vukotić",
+     "R. Petretta",
+     "H. Akiyama",
+     "M. Bader",
+     "K. Klefisch",
+     "M. Richter",
+     "N. Weißhaupt",
+     "L. Kehl",
+     "M. Smit"
+    ]
+   },
+   "Eintracht Braunschweig": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "R. Hoffmann",
+     "T. Wagner",
+     "K. Ehlers",
+     "L. Frenkert",
+     "A. Opoku",
+     "R. Heußer",
+     "F. Flick",
+     "Max Marie",
+     "F. Di Michele Sanchez",
+     "M. Entrup",
+     "Yann Sturm"
+    ]
+   }
+  },
+  "partita": "SV Darmstadt 98 - Eintracht Braunschweig"
+ },
+ "1576259": {
+  "titolari": {
+   "VfL Wolfsburg": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "T. Wellenreuther",
+     "A. Zehnter",
+     "H. Wahl",
+     "M. Arnold",
+     "J. Mæhle",
+     "Bence Dárdai",
+     "M. Damar",
+     "E. Rexhbeçaj",
+     "A. Bernhardsson",
+     "F. Hornby",
+     "F. Reese"
+    ]
+   },
+   "1. FC Magdeburg": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "D. Reimann",
+     "H. Bockhorn",
+     "T. Müller",
+     "A. MacNulty",
+     "A. Nollenberger",
+     "L. Hyryläinen",
+     "F. Chávez",
+     "M. Kwarteng",
+     "E. Iyoha",
+     "M. Żukowski",
+     "B. Atik"
+    ]
+   }
+  },
+  "partita": "VfL Wolfsburg - 1. FC Magdeburg"
  }
 }
