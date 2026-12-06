@@ -5387,17 +5387,15 @@
  },
  "1494821": {
   "assenti": [
+   "D. Al Saed (Ham-Kam)",
    "B. Isufi (Ham-Kam)",
    "M. Johnsgard (Ham-Kam)",
    "M. Ofkir (Ham-Kam)",
-   "D. Al Saed (Ham-Kam)",
-   "P. Metcalfe (Ham-Kam)",
-   "F. Sjolstad (Ham-Kam)",
+   "F. Apetorgbor (Sandefjord)",
    "D. Koswal (Sandefjord)",
    "X. Lambrix (Sandefjord)",
    "F. Loftesnes-Bjune (Sandefjord)",
-   "M. Melchior (Sandefjord)",
-   "F. Apetorgbor (Sandefjord)"
+   "M. Melchior (Sandefjord)"
   ],
   "assenti_peso": [
    {
@@ -5412,36 +5410,6 @@
     "ass": 1,
     "voto": 6.78,
     "gol_squadra": 35,
-    "partite_squadra": 28,
-    "quota_gol": 0
-   },
-   {
-    "nome": "P. Metcalfe",
-    "squadra": "Ham-Kam",
-    "tipo": "Questionable",
-    "motivo": "Injury",
-    "pres": 24,
-    "tit": 24,
-    "min": 1951,
-    "gol": 2,
-    "ass": 6,
-    "voto": 6.81,
-    "gol_squadra": 37,
-    "partite_squadra": 28,
-    "quota_gol": 5
-   },
-   {
-    "nome": "F. Sjolstad",
-    "squadra": "Ham-Kam",
-    "tipo": "Questionable",
-    "motivo": "Injury",
-    "pres": 28,
-    "tit": 24,
-    "min": 1898,
-    "gol": 0,
-    "ass": 0,
-    "voto": 6.66,
-    "gol_squadra": 37,
     "partite_squadra": 28,
     "quota_gol": 0
    },
@@ -5508,7 +5476,7 @@
    {
     "nome": "D. Al Saed",
     "squadra": "Ham-Kam",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Muscle Injury",
     "pres": 11,
     "tit": 1,
@@ -5523,7 +5491,7 @@
    {
     "nome": "F. Apetorgbor",
     "squadra": "Sandefjord",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Injury",
     "pres": 10,
     "tit": 1,
@@ -5775,7 +5743,6 @@
   "assenti": [
    "D. Cornelius (Marseille)",
    "Emerson (Marseille)",
-   "G. Kondogbia (Marseille)",
    "L. Abergel (Nice)",
    "M. Bombito (Nice)",
    "S. Diop (Nice)",
@@ -5811,21 +5778,6 @@
     "gol_squadra": 19,
     "partite_squadra": 12,
     "quota_gol": 11
-   },
-   {
-    "nome": "G. Kondogbia",
-    "squadra": "Marseille",
-    "tipo": "Questionable",
-    "motivo": "Tendon Injury",
-    "pres": 10,
-    "tit": 6,
-    "min": 451,
-    "gol": 0,
-    "ass": 0,
-    "voto": 5.96,
-    "gol_squadra": 28,
-    "partite_squadra": 17,
-    "quota_gol": 0
    },
    {
     "nome": "A. Mendy",
@@ -6030,11 +5982,26 @@
  "1653975": {
   "assenti": [
    "Geovane Jesus (FC Dallas)",
-   "A. A. Julio Santos (FC Dallas)",
    "C. Pompeu (St. Louis City)",
-   "C. Holse (St. Louis City)"
+   "C. Holse (St. Louis City)",
+   "A. Matan (St. Louis City)"
   ],
   "assenti_peso": [
+   {
+    "nome": "A. Matan",
+    "squadra": "St. Louis City",
+    "tipo": "Questionable",
+    "motivo": "Abdominal Strain",
+    "pres": 15,
+    "tit": 10,
+    "min": 930,
+    "gol": 1,
+    "ass": 6,
+    "voto": 7.26,
+    "gol_squadra": 63,
+    "partite_squadra": 37,
+    "quota_gol": 2
+   },
    {
     "nome": "C. Holse",
     "squadra": "St. Louis City",
@@ -6049,21 +6016,6 @@
     "gol_squadra": 63,
     "partite_squadra": 37,
     "quota_gol": 10
-   },
-   {
-    "nome": "A. A. Julio Santos",
-    "squadra": "FC Dallas",
-    "tipo": "Questionable",
-    "motivo": "Lower-Body Injury",
-    "pres": 7,
-    "tit": 1,
-    "min": 115,
-    "gol": 0,
-    "ass": 0,
-    "voto": 5.53,
-    "gol_squadra": 70,
-    "partite_squadra": 38,
-    "quota_gol": 0
    },
    {
     "nome": "C. Pompeu",
@@ -6086,7 +6038,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "FC Dallas": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "Daniel",
+     "S. Moore",
+     "O. Urhoghide",
+     "N. Norris",
+     "H. Johansson",
+     "Ramiro",
+     "Kaick",
+     "R. Binyamin",
+     "J. Valiente",
+     "D. Job",
+     "P. Musa"
+    ]
+   },
+   "St. Louis City": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "R. Bürki",
+     "L. MacNaughton",
+     "T. Baumgartl",
+     "D. Polvara",
+     "C. Wallem",
+     "C. Durkin",
+     "D. Edelman",
+     "T. Totland",
+     "S. Becher",
+     "Rafael Navarro",
+     "A. Mățan"
+    ]
+   }
+  },
+  "partita": "FC Dallas - St. Louis City"
  },
  "1647387": {
   "titolari": {
@@ -10034,5 +10021,190 @@
    }
   },
   "partita": "Famalicao - Academico Viseu"
+ },
+ "1570054": {
+  "titolari": {
+   "Girona": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "P. Gazzaniga",
+     "Mateu Morey",
+     "David López",
+     "Alejandro Francés",
+     "Álex Moreno",
+     "Y. Asprilla",
+     "Fran Beltrán",
+     "I. Gonzalez",
+     "Unai Hernández",
+     "D. van de Beek",
+     "V. Vanat"
+    ]
+   },
+   "Valladolid": {
+    "modulo": "4-1-3-2",
+    "titolari": [
+     "Álvaro Aceves",
+     "Iván Alejo",
+     "Miguel Rubio",
+     "David Torres",
+     "Iván Garriel",
+     "S. Jurić",
+     "Dani Pérez",
+     "Víctor Fernández",
+     "J. Ponceau",
+     "Adrian Arnuncio",
+     "T. Abed"
+    ]
+   }
+  },
+  "partita": "Girona - Valladolid"
+ },
+ "1505579": {
+  "titolari": {
+   "Cobresal": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "M. Olguin",
+     "G. Pacheco",
+     "J. Tiznado",
+     "C. Moreno",
+     "A. Castillo",
+     "A. Astudillo",
+     "F. Villagrán",
+     "R. Huerta",
+     "C. Yanis",
+     "J. Brea",
+     "S. Pino"
+    ]
+   },
+   "Colo Colo": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "F. De Paul",
+     "I. Román",
+     "J. Méndez",
+     "D. Ulloa",
+     "M. Fernández",
+     "R. Catalan",
+     "Sebastian Vega",
+     "A. Olguin",
+     "L. Pastrán",
+     "L. Hernández",
+     "M. Bolados"
+    ]
+   }
+  },
+  "partita": "Cobresal - Colo Colo"
+ },
+ "1505583": {
+  "titolari": {
+   "O'Higgins": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "O. Carabalí",
+     "Felipe Andrés Faúndez González",
+     "A. Robledo",
+     "N. Garrido",
+     "L. Pavez",
+     "T. Avilés",
+     "F. Ogaz",
+     "J. Tapia",
+     "B. Rabello",
+     "B. Yáñez",
+     "A. Castillo"
+    ]
+   },
+   "Coquimbo Unido": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "D. Sánchez",
+     "L. Soza",
+     "Salvador Marcel Muñoz Bizien",
+     "Joshua Arancibia",
+     "S. Cabrera",
+     "Ythans Emilio Blanco Aguilera",
+     "P. Rodriguez",
+     "M. Zepeda",
+     "Martín Barraza",
+     "F. Pons",
+     "L. Pratto"
+    ]
+   }
+  },
+  "partita": "O'Higgins - Coquimbo Unido"
+ },
+ "1505585": {
+  "titolari": {
+   "Universidad de Chile": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "C. Toselli",
+     "I. Lichnovsky",
+     "F. Hormazábal",
+     "B. Tamayo",
+     "G. Añasgo",
+     "I. Poblete",
+     "M. Díaz",
+     "N. Fernández",
+     "J. Altamirano",
+     "O. Rivero",
+     "I. Vásquez"
+    ]
+   },
+   "Union La Calera": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "N. Avellaneda",
+     "C. Díaz",
+     "J. Salomoni",
+     "D. Gutiérrez",
+     "C. Gutiérrez",
+     "M. Hiriart",
+     "R. Pérez",
+     "C. Moya",
+     "K. Méndez",
+     "S. Sáez",
+     "B. Ferreyra"
+    ]
+   }
+  },
+  "partita": "Universidad de Chile - Union La Calera"
+ },
+ "1639813": {
+  "titolari": {
+   "Barcelona SC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "J. Angulo",
+     "B. Carabalí",
+     "J. Báez",
+     "C. Medina",
+     "J. Perlaza",
+     "S. Díaz",
+     "J. Intriago",
+     "B. Castillo",
+     "D. Díaz",
+     "Jefferson Wila",
+     "T. Rodríguez"
+    ]
+   },
+   "Macara": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "R. Rodriguez",
+     "J. Bolaños",
+     "S. Etchebarne",
+     "J. Marrufo",
+     "J. Mohor",
+     "J. Estacio",
+     "M. Tello",
+     "A. Campana",
+     "M. Miranda",
+     "M. Viera",
+     "F. Posse"
+    ]
+   }
+  },
+  "partita": "Barcelona SC - Macara"
  }
 }
