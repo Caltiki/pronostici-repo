@@ -519,8 +519,7 @@
   "Mercato": "OU 1.5",
   "Sel": "Over",
   "Prob": 78.5,
-  "Equa": 1.27,
-  "InSchedina": "si"
+  "Equa": 1.27
  },
  {
   "Data": "2026-12-10",
@@ -904,7 +903,8 @@
   "Mercato": "OU 1.5",
   "Sel": "Over",
   "Prob": 74.0,
-  "Equa": 1.35
+  "Equa": 1.35,
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-10",
@@ -1588,7 +1588,8 @@
   "Mercato": "Esito + Gol",
   "Sel": "1X + Under 4.5",
   "Prob": 65.2,
-  "Equa": 1.53
+  "Equa": 1.53,
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-10",
@@ -7678,6 +7679,26 @@
   "Data": "2026-12-10",
   "Ora": "18:45",
   "Campionato": "Europe Europa League",
+  "Partita": "Marseille - Celta Vigo",
+  "Casa": "Marseille",
+  "Ospite": "Celta Vigo",
+  "Linea_OU": "",
+  "Gol_attesi": 2.64,
+  "Margine": 2.2,
+  "Movimento": null,
+  "Principale": "",
+  "Schedina": "si",
+  "Fonte": "FootyMetrics",
+  "Gruppo": "Under Over",
+  "Mercato": "OU 1.5",
+  "Sel": "Under",
+  "Prob": 26.0,
+  "Equa": 3.84
+ },
+ {
+  "Data": "2026-12-10",
+  "Ora": "18:45",
+  "Campionato": "Europe Europa League",
   "Partita": "Celje - Olympiacos",
   "Casa": "Celje",
   "Ospite": "Olympiacos",
@@ -7733,26 +7754,6 @@
   "Sel": "Under",
   "Prob": 21.7,
   "Equa": 4.6
- },
- {
-  "Data": "2026-12-10",
-  "Ora": "18:30",
-  "Campionato": "Saudi Arabia Pro League",
-  "Partita": "Al Diraiyah FC - Al-Fayha",
-  "Casa": "Al Diraiyah FC",
-  "Ospite": "Al-Fayha",
-  "Linea_OU": "",
-  "Gol_attesi": 2.89,
-  "Margine": 4.6,
-  "Movimento": null,
-  "Principale": "",
-  "Schedina": "si",
-  "Fonte": "FootyMetrics",
-  "Gruppo": "Under Over",
-  "Mercato": "OU 1.5",
-  "Sel": "Under",
-  "Prob": 21.5,
-  "Equa": 4.64
  },
  {
   "Data": "2026-12-10",
