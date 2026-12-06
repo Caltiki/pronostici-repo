@@ -1,19 +1,19 @@
 {
  "medio": {
   "copertura": {
-   "1": 32017,
+   "1": 32018,
    "2": 5072,
    "3": 3118,
    "4": 1603,
    "5": 751
   },
-  "totale": 42561,
+  "totale": 42562,
   "brier": 0.5765,
   "brier_clima": 0.6401,
   "fonti": [
    {
     "nome": "betimate",
-    "partite": 41079,
+    "partite": 41080,
     "brier": 0.5771,
     "brier_media": 0.5759
    },
@@ -43,24 +43,24 @@
    }
   ],
   "mercato": {
-   "partite": 10654,
+   "partite": 10655,
    "poche": false,
    "brier": 0.5851,
    "brier_mercato": 0.5728,
-   "diff": 0.0124,
+   "diff": 0.0123,
    "es": 0.0013,
-   "t": 9.66,
+   "t": 9.64,
    "ic": [
-    0.0099,
-    0.0149
+    0.0098,
+    0.0148
    ],
    "per_fonte": [
     {
      "fonte": "Pinnacle",
-     "partite": 5497,
+     "partite": 5498,
      "diff": 0.0113,
      "es": 0.0016,
-     "t": 6.98
+     "t": 6.94
     },
     {
      "fonte": "AsianOdds",
@@ -86,7 +86,7 @@
    ]
   }
  },
- "aggiornato": "2026-12-06 04:07",
+ "aggiornato": "2026-12-06 04:09",
  "accordo": {
   "totale": 3974,
   "prende": {
