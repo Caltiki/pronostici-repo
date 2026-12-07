@@ -524,6 +524,12 @@
     28.4,
     44.8,
     "14:07"
+   ],
+   "1635250": [
+    53.1,
+    28.8,
+    18.1,
+    "16:07"
    ]
   }
  },
@@ -531,7 +537,8 @@
   "data": "2026-12-07",
   "id": [
    "1598767",
-   "1555222"
+   "1555222",
+   "1570862"
   ]
  },
  "infortuni": "2026-12-07 13:07",
@@ -557,53 +564,13 @@
   "Total Corners (1st Half)"
  ],
  "stat_tentativi": {
-  "1609160": 2,
-  "1648814": 2,
-  "1622671": 2,
-  "1551613": 2,
-  "1572761": 2,
-  "1573375": 2,
-  "1603627": 2,
-  "1624433": 2,
-  "1653363": 2,
-  "1653685": 2,
-  "1570859": 2,
-  "1571239": 2,
-  "1572759": 2,
-  "1572154": 2,
-  "1572458": 2,
-  "1573068": 2,
-  "1597834": 2,
-  "1646676": 2,
-  "1648133": 2,
-  "1653493": 2,
-  "1572155": 2,
-  "1611470": 2,
-  "1623179": 2,
-  "1570864": 2,
-  "1571243": 2,
-  "1597833": 2,
-  "1651257": 2,
-  "1653499": 2,
-  "1654250": 2,
-  "1654251": 2,
-  "1654252": 2,
-  "1651124": 2,
-  "1653368": 2,
-  "1653480": 2,
-  "1653475": 2,
-  "1653476": 2,
-  "1653507": 2,
-  "1648057": 2,
-  "1653369": 2,
-  "1653643": 2,
-  "1637733": 2,
-  "1637738": 2,
-  "1601945": 2,
-  "1551508": 1,
-  "1571237": 1,
-  "1598767": 1,
-  "1633955": 1
+  "1551508": 2,
+  "1571237": 2,
+  "1598767": 2,
+  "1633955": 2,
+  "1551509": 1,
+  "1650218": 1,
+  "1604087": 1
  },
  "statistiche_viste": [
   "Ball Possession",
@@ -629,53 +596,53 @@
  "bookmakers": "2026-12-07 07:07",
  "confronto_book": {
   "William Hill": [
-   3500,
-   3305.641801070016,
-   37118.937181127876
+   3512,
+   3313.301286011909,
+   37235.39272133733
   ],
   "Bet365": [
-   3412,
-   4205.644642875966,
-   27068.949234584434
+   3424,
+   4217.350974375255,
+   27168.133124246255
   ],
   "Marathonbet": [
-   3679,
-   3197.662562284448,
-   31492.621289644507
+   3691,
+   3207.2268482246322,
+   31590.787428341795
   ],
   "Betfair": [
-   3339,
-   2446.428076545422,
-   30121.64699623798
+   3351,
+   2453.7233501311775,
+   30223.1358150315
   ],
   "BetVictor": [
-   3223,
-   2918.4810797880205,
-   30466.10230297035
+   3235,
+   2928.3917337542075,
+   30571.315479745183
   ],
   "SBO": [
-   2857,
-   4275.893858359914,
-   38365.91608261169
+   2867,
+   4289.162707321913,
+   38509.930247751174
   ],
   "1xBet": [
-   3634,
-   3233.5139634150396,
-   26450.861887768282
+   3646,
+   3241.998254528806,
+   26537.720785575606
   ],
   "Betano": [
-   3530,
-   3815.3326874515196,
-   23162.613326568582
+   3542,
+   3826.007891851384,
+   23244.111834314623
   ],
   "Dafabet": [
-   2868,
-   2870.8941430373625,
-   17858.07563415565
+   2878,
+   2877.7289981448794,
+   17919.56631153043
   ],
   "media dei book": [
-   3669,
-   2813.998029077647,
+   3681,
+   2820.5379475847653,
    0.0
   ]
  },
@@ -696,22 +663,22 @@
  "esempio_giocatore": "{\"player\": {\"id\": 178, \"name\": \"Lucas Moura\", \"firstname\": \"Lucas\", \"lastname\": \"Rodrigues Moura da Silva\", \"age\": 33, \"birth\": {\"date\": \"1992-08-13\", \"place\": \"São Paulo\", \"country\": \"Brazil\"}, \"nationality\": \"Brazil\", \"height\": \"172\", \"weight\": \"72\", \"injured\": false, \"photo\": \"https://media.api-sports.io/football/players/178.png\"}, \"statistics\": [{\"team\": {\"id\": 126, \"name\": \"Sao Paulo\", \"logo\": \"https://media.api-sports.io/football/teams/126.png\"}, \"league\": {\"id\": 475, \"name\": \"Paulista - A1\", \"country\": \"Brazil\", \"logo\": \"https://media.api-sports.io/football/leagues/475.png\", \"flag\": \"https://media.api-sports.io/flags/br.svg\", \"season\": 2026}, \"games\": {\"appearences\": 9, \"lineups\": 7, \"minutes\": 604, \"number\": 7, \"position\": \"Attacker\", \"rating\": \"6.78\", \"captain\": false}, \"substitutes\": {\"in\": 2, \"out\": 7, \"bench\": 2}, \"shots\": {\"total\": 6, \"on\": 5}, \"goals\": {\"total\": 2, \"conceded\": 0, \"assists\": 0, \"saves\": null}, \"passes\": {\"total\": 159, \"key\": 9, \"accuracy\": null}, \"tackles\": {\"total\": 7, \"blocks\": null, \"interceptions\": 2}, \"duels\": {\"total\": 80, \"won\": 34}, \"dribbles\": {\"attempts\": 16, \"success\": 8, \"past\": null}, \"fouls\": {\"drawn\": 11, \"committed\": 4}, \"cards\": {\"yellow\": 1, \"yellowred\": 0, \"red\": 0}, \"penalty\": {\"won\": null, \"commited\": null, \"scored\": 0, \"missed\": 0, \"saved\": null}}, {\"team\": {\"id\": 126, \"name\": \"Sao Paulo\", \"logo\": \"https://media.api-sports.io/football/teams/126.png\"}, \"league\": {\"id\": 71, \"name\": \"Serie A\", \"country\": \"Brazil\", \"logo\": \"https://media.api-sports.io/football/leagues/71.png\", \"flag\": \"https://media.api-sports.io/flags/br.svg\", \"season\": 2026}, \"games\": {\"appearences\": 13, \"lineups\": 6, \"minutes\": 623, \"number\": 7, \"position\": \"Attacker\", \"rating\": \"6.76\", \"captain\": false}, \"substitutes\": {\"in\": 7, \"out\": 5, \"bench\": 7}, \"shots\": {\"total\": 12, \"on\": 7}, \"goals\": {\"total\": 2, \"conceded\": 0, \"assists\": 1, \"saves\": 0}, \"passes\": {\"total\": 220, \"key\": 9, \"accuracy\": 75}, \"tackles\": {\"total\": 9, \"blocks\": 0, \"interceptions\": 1}, \"duels\": {\"total\": 86, \"won\": 39}, \"dribbles\": {\"attempts\": 11, \"success\": 6, \"past\": null}, \"fouls\": {\"drawn\": 14, \"committed\": 9}, \"cards\": {\"yellow\": 1, \"yellowred\": 0, \"red\": 0}, \"penalty\": {\"won\": 0, \"commited\": 0, \"scored\": 1, \"missed\": 0, \"saved\": null}}]}",
  "costo_giro": {
   "data": "2026-12-07",
-  "oggi": 11,
+  "oggi": 12,
   "pieno": 22
  },
  "consumo_altri": {
   "data": "2026-12-07",
   "per_ora": 217,
-  "fine_restanti": 4320,
-  "fine_ora": "2026-12-07 15:10"
+  "fine_restanti": 4147,
+  "fine_ora": "2026-12-07 16:08"
  },
  "scorta": {
-  "ora": "2026-12-07 15:07",
-  "scorta": 3206,
-  "restanti": 4436,
-  "giri_rimasti": 8,
+  "ora": "2026-12-07 16:07",
+  "scorta": 2953,
+  "restanti": 4135,
+  "giri_rimasti": 7,
   "pieni_rimasti": 1,
-  "restanti_fine": 4305,
-  "margine": 1114
+  "restanti_fine": 4024,
+  "margine": 1194
  }
 }
