@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07 00:44",
+ "aggiornato": "2026-12-07 05:21",
  "date": [
   "2026-11-23",
   "2026-11-24",
@@ -110,24 +110,24 @@
    "righe": 5078
   },
   "2026-12-06": {
-   "presa": 1827,
-   "sbagliata": 1504,
+   "presa": 1847,
+   "sbagliata": 1517,
    "rimborso": 0,
-   "attesa": 323,
+   "attesa": 290,
    "righe": 3654
   },
   "2026-12-07": {
-   "presa": 0,
-   "sbagliata": 0,
+   "presa": 14,
+   "sbagliata": 8,
    "rimborso": 0,
-   "attesa": 774,
-   "righe": 774
+   "attesa": 741,
+   "righe": 763
   }
  },
  "taratura": {
   "totale": {
-   "righe": 42533,
-   "partite": 4803,
+   "righe": 42588,
+   "partite": 4808,
    "prevista": 54.3,
    "uscita": 54.5,
    "scarto": 0.2,
@@ -135,8 +135,8 @@
   },
   "fasce": [
    {
-    "righe": 7010,
-    "partite": 4051,
+    "righe": 7018,
+    "partite": 4055,
     "prevista": 37.4,
     "uscita": 36.6,
     "scarto": -0.8,
@@ -144,17 +144,17 @@
     "fascia": "35-40%"
    },
    {
-    "righe": 5642,
-    "partite": 3363,
+    "righe": 5651,
+    "partite": 3367,
     "prevista": 42.3,
     "uscita": 44.0,
-    "scarto": 1.6,
+    "scarto": 1.7,
     "errore_std": 0.7,
     "fascia": "40-45%"
    },
    {
-    "righe": 4223,
-    "partite": 3018,
+    "righe": 4230,
+    "partite": 3021,
     "prevista": 47.3,
     "uscita": 47.5,
     "scarto": 0.2,
@@ -162,8 +162,8 @@
     "fascia": "45-50%"
    },
    {
-    "righe": 6612,
-    "partite": 3680,
+    "righe": 6616,
+    "partite": 3682,
     "prevista": 52.5,
     "uscita": 52.8,
     "scarto": 0.3,
@@ -171,8 +171,8 @@
     "fascia": "50-55%"
    },
    {
-    "righe": 5533,
-    "partite": 3491,
+    "righe": 5541,
+    "partite": 3496,
     "prevista": 57.4,
     "uscita": 57.6,
     "scarto": 0.2,
@@ -180,17 +180,17 @@
     "fascia": "55-60%"
    },
    {
-    "righe": 4057,
-    "partite": 2719,
+    "righe": 4064,
+    "partite": 2723,
     "prevista": 62.2,
     "uscita": 62.2,
-    "scarto": -0.0,
+    "scarto": 0.0,
     "errore_std": 0.8,
     "fascia": "60-65%"
    },
    {
-    "righe": 2836,
-    "partite": 2096,
+    "righe": 2843,
+    "partite": 2100,
     "prevista": 67.3,
     "uscita": 69.6,
     "scarto": 2.3,
@@ -198,26 +198,26 @@
     "fascia": "65-70%"
    },
    {
-    "righe": 2025,
-    "partite": 1654,
+    "righe": 2027,
+    "partite": 1656,
     "prevista": 72.4,
-    "uscita": 72.5,
+    "uscita": 72.6,
     "scarto": 0.2,
     "errore_std": 1.0,
     "fascia": "70-75%"
    },
    {
-    "righe": 2168,
-    "partite": 1967,
+    "righe": 2170,
+    "partite": 1969,
     "prevista": 77.8,
     "uscita": 75.6,
-    "scarto": -2.1,
+    "scarto": -2.2,
     "errore_std": 0.9,
     "fascia": "75-80%"
    },
    {
-    "righe": 1372,
-    "partite": 1319,
+    "righe": 1373,
+    "partite": 1320,
     "prevista": 82.6,
     "uscita": 82.3,
     "scarto": -0.3,
@@ -254,8 +254,8 @@
   ],
   "gruppi": [
    {
-    "righe": 22914,
-    "partite": 4659,
+    "righe": 22949,
+    "partite": 4664,
     "prevista": 48.3,
     "uscita": 49.0,
     "scarto": 0.7,
@@ -263,8 +263,8 @@
     "nome": "Combo"
    },
    {
-    "righe": 9781,
-    "partite": 4803,
+    "righe": 9791,
+    "partite": 4808,
     "prevista": 68.0,
     "uscita": 67.5,
     "scarto": -0.5,
@@ -272,8 +272,8 @@
     "nome": "Under Over"
    },
    {
-    "righe": 4922,
-    "partite": 4802,
+    "righe": 4927,
+    "partite": 4807,
     "prevista": 52.2,
     "uscita": 53.1,
     "scarto": 1.0,
@@ -281,8 +281,8 @@
     "nome": "1X2"
    },
    {
-    "righe": 4916,
-    "partite": 4802,
+    "righe": 4921,
+    "partite": 4807,
     "prevista": 57.2,
     "uscita": 55.9,
     "scarto": -1.3,
@@ -292,10 +292,10 @@
   ],
   "fonti": [
    {
-    "righe": 37486,
-    "partite": 4135,
+    "righe": 37541,
+    "partite": 4140,
     "prevista": 54.2,
-    "uscita": 54.5,
+    "uscita": 54.6,
     "scarto": 0.3,
     "errore_std": 0.3,
     "nome": "Pinnacle"
@@ -374,6 +374,6 @@
    }
   ],
   "dal": "2026-11-03",
-  "al": "2026-12-06"
+  "al": "2026-12-07"
  }
 }
