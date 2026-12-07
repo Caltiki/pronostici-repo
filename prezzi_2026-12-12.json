@@ -611,7 +611,8 @@
   "Sel": "1X + Over 1.5",
   "Prob": 77.5,
   "Equa": 1.29,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-12",
@@ -1013,8 +1014,7 @@
   "Sel": "1",
   "Prob": 71.0,
   "Equa": 1.41,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2026-12-12",
@@ -7702,27 +7702,6 @@
   "Sel": "X",
   "Prob": 17.7,
   "Equa": 5.65,
-  "Rif_Book": "Pinnacle"
- },
- {
-  "Data": "2026-12-12",
-  "Ora": "15:30",
-  "Campionato": "Germany: Bundesliga",
-  "Partita": "VfB Stuttgart - Union Berlin",
-  "Casa": "VfB Stuttgart",
-  "Ospite": "Union Berlin",
-  "Linea_OU": 3.5,
-  "Gol_attesi": 3.61,
-  "Margine": 3.4,
-  "Movimento": null,
-  "Principale": "si",
-  "Schedina": "si",
-  "Fonte": "OddsAPI",
-  "Gruppo": "1X2",
-  "Mercato": "1X2",
-  "Sel": "X",
-  "Prob": 16.1,
-  "Equa": 6.21,
   "Rif_Book": "Pinnacle"
  }
 ]
