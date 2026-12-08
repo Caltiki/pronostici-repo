@@ -1,79 +1,516 @@
 [
  {
+  "Casa": "Palmeiras",
+  "Ospite": "Toluca",
+  "Ora": "18:00",
+  "Data": "2026-12-09",
+  "Lega": "Club World Cup - 2nd Round",
+  "Giornata": "",
+  "P1": 50.39,
+  "PX": 23.91,
+  "P2": 25.66,
+  "P_GG": 51.16,
+  "P_NG": 48.84,
+  "P_O15": 74.83,
+  "P_U15": 25.17,
+  "P_O25": 50.98,
+  "P_U25": 49.02,
+  "P_O35": 28.8,
+  "P_U35": 71.2,
+  "P_O45": 17.05,
+  "P_U45": 82.95,
+  "PT1": 36.03,
+  "PTX": 40.5,
+  "PT2": 23.46,
+  "P_Primo_Casa": 54.54,
+  "P_Nessun_Gol": 6.88,
+  "P_Primo_Ospite": 38.58,
+  "Esatto": "1-0",
+  "P_Esatto": 11.26,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     11.26
+    ],
+    [
+     "2-1",
+     9.34
+    ],
+    [
+     "2-0",
+     9.09
+    ],
+    [
+     "3-0",
+     4.97
+    ],
+    [
+     "3-1",
+     4.84
+    ],
+    [
+     "3-2",
+     2.76
+    ],
+    [
+     "Other",
+     8.14
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.09
+    ],
+    [
+     "0-0",
+     6.88
+    ],
+    [
+     "2-2",
+     4.75
+    ],
+    [
+     "Other",
+     0.2
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     7.0
+    ],
+    [
+     "1-2",
+     6.24
+    ],
+    [
+     "0-2",
+     3.67
+    ],
+    [
+     "2-3",
+     2.2
+    ],
+    [
+     "1-3",
+     2.17
+    ],
+    [
+     "0-3",
+     1.62
+    ],
+    [
+     "Other",
+     2.77
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 60.45,
+   "equal_8": 10.4,
+   "under_8": 29.15,
+   "over_9": 49.63,
+   "equal_9": 10.82,
+   "under_9": 39.55,
+   "over_10.5": 39.22,
+   "under_10.5": 60.78
+  },
+  "Linee_Casa": {
+   "over_1.5": 47.27,
+   "under_1.5": 52.73,
+   "over_2.5": 21.89,
+   "under_2.5": 78.11,
+   "over_3.5": 8.34,
+   "under_3.5": 91.66
+  },
+  "Linee_Ospite": {
+   "over_0.5": 59.63,
+   "under_0.5": 40.37,
+   "over_1.5": 27.36,
+   "under_1.5": 72.64,
+   "over_2.5": 9.94,
+   "under_2.5": 90.06,
+   "over_3.5": 2.97,
+   "under_3.5": 97.03
+  },
+  "WeSay": "2-0",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 9, 2026 5.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/club-world-cup/palmeiras-vs-toluca_game_270268.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/palmeiras/preview/palmeiras-vs-toluca-prediction-team-news-lineups_610667.html",
+  "Id": "270268"
+ },
+ {
+  "Casa": "Real Betis",
+  "Ospite": "Como",
+  "Ora": "18:45",
+  "Data": "2026-12-09",
+  "Lega": "Champions League - League Stage",
+  "Giornata": "Gameweek 6",
+  "P1": 40.16,
+  "PX": 21.76,
+  "P2": 38.04,
+  "P_GG": 60.82,
+  "P_NG": 39.18,
+  "P_O15": 81.72,
+  "P_U15": 18.28,
+  "P_O25": 60.96,
+  "P_U25": 39.04,
+  "P_O35": 38.82,
+  "P_U35": 61.18,
+  "P_O45": 24.49,
+  "P_U45": 75.51,
+  "PT1": 27.25,
+  "PTX": 37.73,
+  "PT2": 35.02,
+  "P_Primo_Casa": 42.78,
+  "P_Nessun_Gol": 4.5,
+  "P_Primo_Ospite": 52.72,
+  "Esatto": "1-1",
+  "P_Esatto": 9.58,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     8.38
+    ],
+    [
+     "1-0",
+     6.88
+    ],
+    [
+     "2-0",
+     5.98
+    ],
+    [
+     "3-1",
+     4.55
+    ],
+    [
+     "3-0",
+     3.29
+    ],
+    [
+     "3-2",
+     3.27
+    ],
+    [
+     "Other",
+     7.81
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     9.58
+    ],
+    [
+     "2-2",
+     5.86
+    ],
+    [
+     "0-0",
+     4.5
+    ],
+    [
+     "3-3",
+     1.44
+    ],
+    [
+     "Other",
+     0.38
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.81
+    ],
+    [
+     "0-1",
+     6.86
+    ],
+    [
+     "0-2",
+     5.2
+    ],
+    [
+     "1-3",
+     3.92
+    ],
+    [
+     "2-3",
+     3.37
+    ],
+    [
+     "0-3",
+     2.66
+    ],
+    [
+     "Other",
+     8.22
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 57.13,
+   "equal_8": 10.42,
+   "under_8": 32.45,
+   "over_9": 46.53,
+   "equal_9": 10.6,
+   "under_9": 42.87,
+   "over_10.5": 36.56,
+   "under_10.5": 63.44
+  },
+  "Linee_Casa": {
+   "over_1.5": 44.33,
+   "under_1.5": 55.67,
+   "over_2.5": 20.74,
+   "under_2.5": 79.26,
+   "over_3.5": 8.19,
+   "under_3.5": 91.81
+  },
+  "Linee_Ospite": {
+   "over_0.5": 71.5,
+   "under_0.5": 28.5,
+   "over_1.5": 42.13,
+   "under_1.5": 57.87,
+   "over_2.5": 19.99,
+   "under_2.5": 80.01,
+   "over_3.5": 8.6,
+   "under_3.5": 91.4
+  },
+  "WeSay": "3-2",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 9, 2026 5.45pm",
+  "Url": "https://www.sportsmole.co.uk/football/champions-league/betis-vs-como_game_264169.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/betis/champions-league/preview/betis-vs-como-prediction-team-news-lineups_610713.html",
+  "Id": "264169"
+ },
+ {
+  "Casa": "Slovan Bratislava",
+  "Ospite": "Shakhtar Donetsk",
+  "Ora": "18:45",
+  "Data": "2026-12-09",
+  "Lega": "Champions League - League Stage",
+  "Giornata": "Gameweek 6",
+  "P1": 35.3,
+  "PX": 22.3,
+  "P2": 42.4,
+  "P_GG": 55.5,
+  "P_NG": 44.5,
+  "P_O15": 79.64,
+  "P_U15": 20.36,
+  "P_O25": 58.37,
+  "P_U25": 41.63,
+  "P_O35": 36.64,
+  "P_U35": 63.36,
+  "P_O45": 23.3,
+  "P_U45": 76.7,
+  "PT1": 31.58,
+  "PTX": 38.17,
+  "PT2": 30.25,
+  "P_Primo_Casa": 48.89,
+  "P_Nessun_Gol": 5.58,
+  "P_Primo_Ospite": 45.53,
+  "Esatto": "1-1",
+  "P_Esatto": 9.75,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     7.24
+    ],
+    [
+     "1-0",
+     7.07
+    ],
+    [
+     "2-0",
+     4.83
+    ],
+    [
+     "3-1",
+     3.85
+    ],
+    [
+     "3-2",
+     3.0
+    ],
+    [
+     "3-0",
+     2.98
+    ],
+    [
+     "Other",
+     6.33
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     9.75
+    ],
+    [
+     "0-0",
+     5.58
+    ],
+    [
+     "2-2",
+     5.35
+    ],
+    [
+     "3-3",
+     1.36
+    ],
+    [
+     "Other",
+     0.26
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     8.15
+    ],
+    [
+     "0-1",
+     7.71
+    ],
+    [
+     "0-2",
+     6.68
+    ],
+    [
+     "1-3",
+     4.15
+    ],
+    [
+     "0-3",
+     3.36
+    ],
+    [
+     "2-3",
+     3.1
+    ],
+    [
+     "Other",
+     9.25
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 52.83,
+   "equal_8": 10.86,
+   "under_8": 36.32,
+   "over_9": 42.15,
+   "equal_9": 10.68,
+   "under_9": 47.17,
+   "over_10.5": 32.43,
+   "under_10.5": 67.57
+  },
+  "Linee_Casa": {
+   "over_1.5": 38.3,
+   "under_1.5": 61.7,
+   "over_2.5": 17.78,
+   "under_2.5": 82.22,
+   "over_3.5": 6.59,
+   "under_3.5": 93.41
+  },
+  "Linee_Ospite": {
+   "over_0.5": 73.21,
+   "under_0.5": 26.79,
+   "over_1.5": 44.66,
+   "under_1.5": 55.34,
+   "over_2.5": 21.48,
+   "under_2.5": 78.52,
+   "over_3.5": 9.51,
+   "under_3.5": 90.49
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 9, 2026 5.45pm",
+  "Url": "https://www.sportsmole.co.uk/football/champions-league/slovan-bratislava-vs-shakhtar-donetsk_game_264168.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/shakhtar-donetsk/champions-league/preview/slovan-bratislava-vs-shakhtar-prediction-team-news-lineups_610694.html",
+  "Id": "264168"
+ },
+ {
   "Casa": "Rayo Vallecano",
   "Ospite": "Athletic Bilbao",
   "Ora": "20:00",
   "Data": "2026-12-09",
   "Lega": "La Liga",
   "Giornata": "Gameweek 8",
-  "P1": 31.16,
-  "PX": 24.53,
-  "P2": 44.31,
-  "P_GG": 56.81,
-  "P_NG": 43.19,
-  "P_O15": 77.58,
-  "P_U15": 22.42,
-  "P_O25": 54.76,
-  "P_U25": 45.24,
-  "P_O35": 32.42,
-  "P_U35": 67.58,
-  "P_O45": 18.9,
-  "P_U45": 81.1,
-  "PT1": 21.24,
-  "PTX": 39.74,
-  "PT2": 39.02,
-  "P_Primo_Casa": 35.57,
-  "P_Nessun_Gol": 6.1,
-  "P_Primo_Ospite": 58.33,
+  "P1": 30.8,
+  "PX": 24.58,
+  "P2": 44.64,
+  "P_GG": 56.57,
+  "P_NG": 43.43,
+  "P_O15": 77.32,
+  "P_U15": 22.68,
+  "P_O25": 54.44,
+  "P_U25": 45.56,
+  "P_O35": 32.18,
+  "P_U35": 67.82,
+  "P_O45": 18.76,
+  "P_U45": 81.24,
+  "PT1": 21.21,
+  "PTX": 39.68,
+  "PT2": 39.11,
+  "P_Primo_Casa": 35.44,
+  "P_Nessun_Gol": 6.2,
+  "P_Primo_Ospite": 58.36,
   "Esatto": "1-1",
-  "P_Esatto": 11.18,
+  "P_Esatto": 11.19,
   "Esatti": {
    "casa": [
     [
      "2-1",
-     7.45
+     7.36
     ],
     [
      "1-0",
-     7.11
+     7.13
     ],
     [
      "2-0",
-     4.63
+     4.58
     ],
     [
      "3-1",
-     3.11
+     3.05
     ],
     [
      "3-2",
-     2.38
+     2.34
     ],
     [
      "3-0",
-     2.21
+     2.16
     ],
     [
      "Other",
-     4.27
+     4.17
     ]
    ],
    "pareggio": [
     [
      "1-1",
-     11.18
+     11.19
     ],
     [
      "0-0",
-     6.1
+     6.2
     ],
     [
      "2-2",
-     5.69
+     5.64
     ],
     [
      "3-3",
-     1.34
+     1.32
     ],
     [
      "Other",
@@ -83,61 +520,61 @@
    "ospite": [
     [
      "0-1",
-     9.22
+     9.37
     ],
     [
      "1-2",
-     9.02
+     9.03
     ],
     [
      "0-2",
-     7.0
+     7.1
     ],
     [
      "1-3",
-     4.73
+     4.74
     ],
     [
      "0-3",
-     3.66
+     3.71
     ],
     [
      "2-3",
-     3.41
+     3.4
     ],
     [
      "Other",
-     7.27
+     7.3
     ]
    ]
   },
   "Corner": {
-   "over_8": 64.46,
-   "equal_8": 10.49,
-   "under_8": 25.05,
-   "over_9": 53.21,
+   "over_8": 64.7,
+   "equal_8": 10.47,
+   "under_8": 24.83,
+   "over_9": 53.45,
    "equal_9": 11.25,
-   "under_9": 35.54,
-   "over_10.5": 42.13,
-   "under_10.5": 57.87
+   "under_9": 35.3,
+   "over_10.5": 42.34,
+   "under_10.5": 57.66
   },
   "Linee_Casa": {
-   "over_1.5": 34.72,
-   "under_1.5": 65.28,
-   "over_2.5": 13.54,
-   "under_2.5": 86.46,
-   "over_3.5": 4.5,
-   "under_3.5": 95.5
+   "over_1.5": 34.25,
+   "under_1.5": 65.75,
+   "over_2.5": 13.27,
+   "under_2.5": 86.73,
+   "over_3.5": 4.4,
+   "under_3.5": 95.6
   },
   "Linee_Ospite": {
-   "over_0.5": 75.69,
-   "under_0.5": 24.31,
-   "over_1.5": 44.73,
-   "under_1.5": 55.27,
-   "over_2.5": 20.64,
-   "under_2.5": 79.36,
-   "over_3.5": 7.5,
-   "under_3.5": 92.5
+   "over_0.5": 75.78,
+   "under_0.5": 24.22,
+   "over_1.5": 44.81,
+   "under_1.5": 55.19,
+   "over_2.5": 20.7,
+   "under_2.5": 79.3,
+   "over_3.5": 7.53,
+   "under_3.5": 92.47
   },
   "WeSay": "1-1",
   "WeSay_Segno": "X",
@@ -153,40 +590,40 @@
   "Data": "2026-12-09",
   "Lega": "Championship",
   "Giornata": "Gameweek 20",
-  "P1": 39.61,
-  "PX": 27.8,
-  "P2": 32.59,
-  "P_GG": 50.39,
-  "P_NG": 49.61,
-  "P_O15": 70.12,
-  "P_U15": 29.88,
-  "P_O25": 44.61,
-  "P_U25": 55.39,
-  "P_O35": 23.26,
-  "P_U35": 76.74,
-  "P_O45": 12.01,
-  "P_U45": 87.99,
-  "PT1": 30.9,
-  "PTX": 42.8,
-  "PT2": 26.29,
-  "P_Primo_Casa": 48.6,
-  "P_Nessun_Gol": 9.0,
-  "P_Primo_Ospite": 42.4,
+  "P1": 39.52,
+  "PX": 27.82,
+  "P2": 32.7,
+  "P_GG": 50.46,
+  "P_NG": 49.54,
+  "P_O15": 70.18,
+  "P_U15": 29.82,
+  "P_O25": 44.65,
+  "P_U25": 55.35,
+  "P_O35": 23.3,
+  "P_U35": 76.7,
+  "P_O45": 12.04,
+  "P_U45": 87.96,
+  "PT1": 30.94,
+  "PTX": 42.78,
+  "PT2": 26.28,
+  "P_Primo_Casa": 48.61,
+  "P_Nessun_Gol": 8.98,
+  "P_Primo_Ospite": 42.41,
   "Esatto": "1-1",
-  "P_Esatto": 13.09,
+  "P_Esatto": 13.1,
   "Esatti": {
    "casa": [
     [
      "1-0",
-     11.05
+     11.02
     ],
     [
      "2-1",
-     8.66
+     8.65
     ],
     [
      "2-0",
-     6.87
+     6.85
     ],
     [
      "3-1",
@@ -194,7 +631,7 @@
     ],
     [
      "3-0",
-     3.07
+     3.06
     ],
     [
      "3-2",
@@ -202,85 +639,85 @@
     ],
     [
      "Other",
-     4.15
+     4.13
     ]
    ],
    "pareggio": [
     [
      "1-1",
-     13.09
+     13.1
     ],
     [
      "0-0",
-     9.0
+     8.98
     ],
     [
      "2-2",
-     4.85
+     4.86
     ],
     [
      "Other",
-     0.08
+     0.09
     ]
    ],
    "ospite": [
     [
      "0-1",
-     9.83
+     9.87
     ],
     [
      "1-2",
-     7.48
+     7.49
     ],
     [
      "0-2",
-     5.55
+     5.57
     ],
     [
      "1-3",
-     2.79
+     2.8
     ],
     [
      "0-3",
-     2.15
+     2.16
     ],
     [
      "2-3",
-     1.78
+     1.79
     ],
     [
      "Other",
-     3.01
+     3.03
     ]
    ]
   },
   "Corner": {
-   "over_8": 65.67,
-   "equal_8": 10.18,
-   "under_8": 24.15,
-   "over_9": 54.63,
-   "equal_9": 11.04,
-   "under_9": 34.33,
-   "over_10.5": 43.63,
-   "under_10.5": 56.37
+   "over_8": 66.14,
+   "equal_8": 10.11,
+   "under_8": 23.75,
+   "over_9": 55.13,
+   "equal_9": 11.0,
+   "under_9": 33.86,
+   "over_10.5": 44.13,
+   "under_10.5": 55.87
   },
   "Linee_Casa": {
-   "over_1.5": 36.05,
-   "under_1.5": 63.95,
-   "over_2.5": 13.89,
-   "under_2.5": 86.11,
-   "over_3.5": 4.23,
-   "under_3.5": 95.77
+   "over_1.5": 36.03,
+   "under_1.5": 63.97,
+   "over_2.5": 13.88,
+   "under_2.5": 86.12,
+   "over_3.5": 4.22,
+   "under_3.5": 95.78
   },
   "Linee_Ospite": {
-   "over_0.5": 65.86,
-   "under_0.5": 34.14,
-   "over_1.5": 30.68,
-   "under_1.5": 69.32,
-   "over_2.5": 10.59,
-   "under_2.5": 89.41,
-   "over_3.5": 3.09,
-   "under_3.5": 96.91
+   "over_0.5": 66.01,
+   "under_0.5": 33.99,
+   "over_1.5": 30.79,
+   "under_1.5": 69.21,
+   "over_2.5": 10.66,
+   "under_2.5": 89.34,
+   "over_3.5": 3.12,
+   "under_3.5": 96.88
   },
   "WeSay": "1-1",
   "WeSay_Segno": "X",
@@ -288,5 +725,1467 @@
   "Url": "https://www.sportsmole.co.uk/football/championship/derby-county-vs-bristol-city_game_264177.html",
   "Url_Preview": "https://www.sportsmole.co.uk/football/bristol-city/preview/derby-vs-bristol-city-prediction-team-news-lineups_610657.html",
   "Id": "264177"
+ },
+ {
+  "Casa": "Lincoln City",
+  "Ospite": "Stoke City",
+  "Ora": "20:45",
+  "Data": "2026-12-09",
+  "Lega": "Championship",
+  "Giornata": "Gameweek 20",
+  "P1": 36.29,
+  "PX": 25.52,
+  "P2": 38.2,
+  "P_GG": 57.64,
+  "P_NG": 42.36,
+  "P_O15": 77.27,
+  "P_U15": 22.73,
+  "P_O25": 54.66,
+  "P_U25": 45.34,
+  "P_O35": 32.41,
+  "P_U35": 67.59,
+  "P_O45": 18.7,
+  "P_U45": 81.3,
+  "PT1": 30.71,
+  "PTX": 43.63,
+  "PT2": 25.66,
+  "P_Primo_Casa": 50.15,
+  "P_Nessun_Gol": 6.34,
+  "P_Primo_Ospite": 43.51,
+  "Esatto": "1-1",
+  "P_Esatto": 11.57,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     8.33
+    ],
+    [
+     "2-1",
+     8.21
+    ],
+    [
+     "2-0",
+     5.37
+    ],
+    [
+     "3-1",
+     3.69
+    ],
+    [
+     "3-2",
+     2.81
+    ],
+    [
+     "3-0",
+     2.63
+    ],
+    [
+     "Other",
+     5.25
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.57
+    ],
+    [
+     "0-0",
+     6.34
+    ],
+    [
+     "2-2",
+     5.97
+    ],
+    [
+     "3-3",
+     1.41
+    ],
+    [
+     "Other",
+     0.22
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     8.64
+    ],
+    [
+     "0-1",
+     8.06
+    ],
+    [
+     "0-2",
+     5.67
+    ],
+    [
+     "1-3",
+     4.06
+    ],
+    [
+     "2-3",
+     2.84
+    ],
+    [
+     "0-3",
+     2.76
+    ],
+    [
+     "Other",
+     6.17
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 62.49,
+   "equal_8": 10.97,
+   "under_8": 26.54,
+   "over_9": 50.89,
+   "equal_9": 11.6,
+   "under_9": 37.51,
+   "over_10.5": 39.66,
+   "under_10.5": 60.34
+  },
+  "Linee_Casa": {
+   "over_1.5": 38.4,
+   "under_1.5": 61.6,
+   "over_2.5": 16.01,
+   "under_2.5": 83.99,
+   "over_3.5": 5.47,
+   "under_3.5": 94.53
+  },
+  "Linee_Ospite": {
+   "over_0.5": 72.08,
+   "under_0.5": 27.92,
+   "over_1.5": 40.55,
+   "under_1.5": 59.45,
+   "over_2.5": 17.46,
+   "under_2.5": 82.54,
+   "over_3.5": 6.39,
+   "under_3.5": 93.61
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 9, 2026 7.45pm",
+  "Url": "https://www.sportsmole.co.uk/football/championship/lincoln-city-vs-stoke-city_game_264176.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/stoke-city/preview/lincoln-vs-stoke-prediction-team-news-lineups_610685.html",
+  "Id": "264176"
+ },
+ {
+  "Casa": "Preston North End",
+  "Ospite": "Portsmouth",
+  "Ora": "20:45",
+  "Data": "2026-12-09",
+  "Lega": "Championship",
+  "Giornata": "Gameweek 20",
+  "P1": 37.09,
+  "PX": 28.18,
+  "P2": 34.69,
+  "P_GG": 48.54,
+  "P_NG": 51.46,
+  "P_O15": 68.8,
+  "P_U15": 31.2,
+  "P_O25": 42.61,
+  "P_U25": 57.39,
+  "P_O35": 22.06,
+  "P_U35": 77.94,
+  "P_O45": 11.17,
+  "P_U45": 88.83,
+  "PT1": 25.03,
+  "PTX": 47.22,
+  "PT2": 27.75,
+  "P_Primo_Casa": 43.15,
+  "P_Nessun_Gol": 9.49,
+  "P_Primo_Ospite": 47.36,
+  "Esatto": "1-1",
+  "P_Esatto": 13.13,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     11.09
+    ],
+    [
+     "2-1",
+     7.81
+    ],
+    [
+     "2-0",
+     6.77
+    ],
+    [
+     "3-1",
+     3.19
+    ],
+    [
+     "3-0",
+     2.79
+    ],
+    [
+     "3-2",
+     1.91
+    ],
+    [
+     "Other",
+     3.53
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     13.13
+    ],
+    [
+     "0-0",
+     9.49
+    ],
+    [
+     "2-2",
+     4.77
+    ],
+    [
+     "Other",
+     0.09
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     10.61
+    ],
+    [
+     "1-2",
+     7.64
+    ],
+    [
+     "0-2",
+     6.28
+    ],
+    [
+     "1-3",
+     2.94
+    ],
+    [
+     "0-3",
+     2.31
+    ],
+    [
+     "2-3",
+     1.74
+    ],
+    [
+     "Other",
+     3.19
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 61.67,
+   "equal_8": 11.19,
+   "under_8": 27.14,
+   "over_9": 49.91,
+   "equal_9": 11.76,
+   "under_9": 38.33,
+   "over_10.5": 38.59,
+   "under_10.5": 61.41
+  },
+  "Linee_Casa": {
+   "over_1.5": 33.31,
+   "under_1.5": 66.69,
+   "over_2.5": 12.22,
+   "under_2.5": 87.78,
+   "over_3.5": 3.62,
+   "under_3.5": 96.38
+  },
+  "Linee_Ospite": {
+   "over_0.5": 66.32,
+   "under_0.5": 33.68,
+   "over_1.5": 31.58,
+   "under_1.5": 68.42,
+   "over_2.5": 10.98,
+   "under_2.5": 89.02,
+   "over_3.5": 3.28,
+   "under_3.5": 96.72
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 9, 2026 7.45pm",
+  "Url": "https://www.sportsmole.co.uk/football/championship/preston-north-end-vs-portsmouth_game_264175.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/preston-north-end/preview/preston-vs-portsmouth-prediction-team-news-lineups_610686.html",
+  "Id": "264175"
+ },
+ {
+  "Casa": "Arsenal",
+  "Ospite": "Real Madrid",
+  "Ora": "21:00",
+  "Data": "2026-12-09",
+  "Lega": "Champions League - League Stage",
+  "Giornata": "Gameweek 6",
+  "P1": 43.7,
+  "PX": 22.69,
+  "P2": 33.62,
+  "P_GG": 60.0,
+  "P_NG": 40.0,
+  "P_O15": 82.55,
+  "P_U15": 17.45,
+  "P_O25": 61.35,
+  "P_U25": 38.65,
+  "P_O35": 38.63,
+  "P_U35": 61.37,
+  "P_O45": 24.23,
+  "P_U45": 75.77,
+  "PT1": 32.07,
+  "PTX": 38.85,
+  "PT2": 29.08,
+  "P_Primo_Casa": 50.33,
+  "P_Nessun_Gol": 4.48,
+  "P_Primo_Ospite": 45.19,
+  "Esatto": "1-1",
+  "P_Esatto": 10.07,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     8.84
+    ],
+    [
+     "1-0",
+     6.97
+    ],
+    [
+     "2-0",
+     6.26
+    ],
+    [
+     "3-1",
+     4.87
+    ],
+    [
+     "3-0",
+     3.86
+    ],
+    [
+     "3-2",
+     3.51
+    ],
+    [
+     "Other",
+     9.39
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.07
+    ],
+    [
+     "2-2",
+     6.12
+    ],
+    [
+     "0-0",
+     4.48
+    ],
+    [
+     "3-3",
+     1.66
+    ],
+    [
+     "Other",
+     0.36
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.51
+    ],
+    [
+     "0-1",
+     6.01
+    ],
+    [
+     "0-2",
+     4.85
+    ],
+    [
+     "1-3",
+     3.42
+    ],
+    [
+     "2-3",
+     3.26
+    ],
+    [
+     "0-3",
+     2.52
+    ],
+    [
+     "Other",
+     6.05
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 60.94,
+   "equal_8": 10.56,
+   "under_8": 28.51,
+   "over_9": 49.92,
+   "equal_9": 11.01,
+   "under_9": 39.06,
+   "over_10.5": 39.33,
+   "under_10.5": 60.67
+  },
+  "Linee_Casa": {
+   "over_1.5": 48.13,
+   "under_1.5": 51.87,
+   "over_2.5": 23.65,
+   "under_2.5": 76.35,
+   "over_3.5": 9.75,
+   "under_3.5": 90.25
+  },
+  "Linee_Ospite": {
+   "over_0.5": 69.05,
+   "under_0.5": 30.95,
+   "over_1.5": 39.26,
+   "under_1.5": 60.74,
+   "over_2.5": 17.27,
+   "under_2.5": 82.73,
+   "over_3.5": 6.41,
+   "under_3.5": 93.59
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 9, 2026 8.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/champions-league/arsenal-vs-real-madrid_game_264179.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/arsenal/champions-league/preview/arsenal-vs-real-madrid-prediction-team-news-lineups_610692.html",
+  "Id": "264179"
+ },
+ {
+  "Casa": "Borussia Dortmund",
+  "Ospite": "Inter Milan",
+  "Ora": "21:00",
+  "Data": "2026-12-09",
+  "Lega": "Champions League - League Stage",
+  "Giornata": "Gameweek 6",
+  "P1": 44.64,
+  "PX": 21.8,
+  "P2": 33.53,
+  "P_GG": 61.75,
+  "P_NG": 38.25,
+  "P_O15": 82.36,
+  "P_U15": 17.64,
+  "P_O25": 62.26,
+  "P_U25": 37.74,
+  "P_O35": 38.89,
+  "P_U35": 61.11,
+  "P_O45": 24.52,
+  "P_U45": 75.48,
+  "PT1": 32.73,
+  "PTX": 36.09,
+  "PT2": 31.18,
+  "P_Primo_Casa": 49.41,
+  "P_Nessun_Gol": 4.49,
+  "P_Primo_Ospite": 46.1,
+  "Esatto": "1-1",
+  "P_Esatto": 9.26,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     9.23
+    ],
+    [
+     "1-0",
+     7.11
+    ],
+    [
+     "2-0",
+     6.29
+    ],
+    [
+     "3-1",
+     4.87
+    ],
+    [
+     "3-0",
+     3.88
+    ],
+    [
+     "3-2",
+     3.66
+    ],
+    [
+     "Other",
+     9.6
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     9.26
+    ],
+    [
+     "2-2",
+     6.15
+    ],
+    [
+     "0-0",
+     4.49
+    ],
+    [
+     "3-3",
+     1.59
+    ],
+    [
+     "Other",
+     0.31
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.85
+    ],
+    [
+     "0-1",
+     6.0
+    ],
+    [
+     "0-2",
+     4.56
+    ],
+    [
+     "1-3",
+     3.35
+    ],
+    [
+     "2-3",
+     3.17
+    ],
+    [
+     "0-3",
+     2.4
+    ],
+    [
+     "Other",
+     6.19
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 60.66,
+   "equal_8": 11.1,
+   "under_8": 28.23,
+   "over_9": 49.09,
+   "equal_9": 11.57,
+   "under_9": 39.34,
+   "over_10.5": 38.02,
+   "under_10.5": 61.98
+  },
+  "Linee_Casa": {
+   "over_1.5": 48.75,
+   "under_1.5": 51.25,
+   "over_2.5": 23.91,
+   "under_2.5": 76.09,
+   "over_3.5": 9.91,
+   "under_3.5": 90.09
+  },
+  "Linee_Ospite": {
+   "over_0.5": 68.59,
+   "under_0.5": 31.41,
+   "over_1.5": 39.23,
+   "under_1.5": 60.77,
+   "over_2.5": 17.01,
+   "under_2.5": 82.99,
+   "over_3.5": 6.5,
+   "under_3.5": 93.5
+  },
+  "WeSay": "2-2",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 9, 2026 8.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/champions-league/borussia-dortmund-vs-inter-milan_game_264181.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/borussia-dortmund/champions-league/preview/dortmund-vs-inter-milan-prediction-team-news-lineups_610717.html",
+  "Id": "264181"
+ },
+ {
+  "Casa": "LASK Linz",
+  "Ospite": "Fenerbahce",
+  "Ora": "21:00",
+  "Data": "2026-12-09",
+  "Lega": "Champions League - League Stage",
+  "Giornata": "Gameweek 6",
+  "P1": 34.17,
+  "PX": 24.32,
+  "P2": 41.48,
+  "P_GG": 60.62,
+  "P_NG": 39.38,
+  "P_O15": 81.79,
+  "P_U15": 18.21,
+  "P_O25": 60.87,
+  "P_U25": 39.13,
+  "P_O35": 38.74,
+  "P_U35": 61.26,
+  "P_O45": 24.31,
+  "P_U45": 75.69,
+  "PT1": 30.16,
+  "PTX": 39.43,
+  "PT2": 30.41,
+  "P_Primo_Casa": 52.24,
+  "P_Nessun_Gol": 5.09,
+  "P_Primo_Ospite": 42.67,
+  "Esatto": "1-1",
+  "P_Esatto": 10.26,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     7.61
+    ],
+    [
+     "1-0",
+     6.09
+    ],
+    [
+     "2-0",
+     4.57
+    ],
+    [
+     "3-1",
+     3.59
+    ],
+    [
+     "3-2",
+     3.26
+    ],
+    [
+     "3-0",
+     2.66
+    ],
+    [
+     "Other",
+     6.38
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.26
+    ],
+    [
+     "2-2",
+     6.59
+    ],
+    [
+     "0-0",
+     5.09
+    ],
+    [
+     "3-3",
+     1.9
+    ],
+    [
+     "Other",
+     0.47
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     8.41
+    ],
+    [
+     "0-1",
+     6.98
+    ],
+    [
+     "0-2",
+     6.1
+    ],
+    [
+     "1-3",
+     4.24
+    ],
+    [
+     "2-3",
+     3.5
+    ],
+    [
+     "0-3",
+     3.45
+    ],
+    [
+     "Other",
+     8.8
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 59.05,
+   "equal_8": 10.45,
+   "under_8": 30.5,
+   "over_9": 48.31,
+   "equal_9": 10.74,
+   "under_9": 40.95,
+   "over_10.5": 38.09,
+   "under_10.5": 61.91
+  },
+  "Linee_Casa": {
+   "over_1.5": 40.53,
+   "under_1.5": 59.47,
+   "over_2.5": 18.26,
+   "under_2.5": 81.74,
+   "over_3.5": 6.85,
+   "under_3.5": 93.15
+  },
+  "Linee_Ospite": {
+   "over_0.5": 75.16,
+   "under_0.5": 24.84,
+   "over_1.5": 46.72,
+   "under_1.5": 53.28,
+   "over_2.5": 22.36,
+   "under_2.5": 77.64,
+   "over_3.5": 9.27,
+   "under_3.5": 90.73
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 9, 2026 8.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/champions-league/lask-linz-vs-fenerbahce_game_264185.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/lask-linz/champions-league/preview/lask-vs-fenerbahce-prediction-team-news-lineups_610724.html",
+  "Id": "264185"
+ },
+ {
+  "Casa": "Lens",
+  "Ospite": "Bodo/Glimt",
+  "Ora": "21:00",
+  "Data": "2026-12-09",
+  "Lega": "Champions League - League Stage",
+  "Giornata": "Gameweek 6",
+  "P1": 34.02,
+  "PX": 21.03,
+  "P2": 44.96,
+  "P_GG": 62.75,
+  "P_NG": 37.25,
+  "P_O15": 85.71,
+  "P_U15": 14.29,
+  "P_O25": 67.56,
+  "P_U25": 32.44,
+  "P_O35": 46.55,
+  "P_U35": 53.45,
+  "P_O45": 31.25,
+  "P_U45": 68.75,
+  "PT1": 25.27,
+  "PTX": 34.22,
+  "PT2": 40.5,
+  "P_Primo_Casa": 41.13,
+  "P_Nessun_Gol": 3.57,
+  "P_Primo_Ospite": 55.3,
+  "Esatto": "1-1",
+  "P_Esatto": 8.66,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     7.31
+    ],
+    [
+     "1-0",
+     5.27
+    ],
+    [
+     "3-1",
+     4.13
+    ],
+    [
+     "2-0",
+     3.97
+    ],
+    [
+     "3-2",
+     3.8
+    ],
+    [
+     "3-0",
+     2.33
+    ],
+    [
+     "Other",
+     7.2
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     8.66
+    ],
+    [
+     "2-2",
+     6.2
+    ],
+    [
+     "0-0",
+     3.57
+    ],
+    [
+     "3-3",
+     2.06
+    ],
+    [
+     "Other",
+     0.53
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.99
+    ],
+    [
+     "0-2",
+     5.52
+    ],
+    [
+     "0-1",
+     5.44
+    ],
+    [
+     "1-3",
+     4.98
+    ],
+    [
+     "2-3",
+     3.61
+    ],
+    [
+     "0-3",
+     3.37
+    ],
+    [
+     "Other",
+     14.05
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 66.61,
+   "equal_8": 9.09,
+   "under_8": 24.3,
+   "over_9": 56.7,
+   "equal_9": 9.91,
+   "under_9": 33.39,
+   "over_10.5": 46.66,
+   "under_10.5": 53.34
+  },
+  "Linee_Casa": {
+   "over_1.5": 41.14,
+   "under_1.5": 58.86,
+   "over_2.5": 20.05,
+   "under_2.5": 79.95,
+   "over_3.5": 7.73,
+   "under_3.5": 92.27
+  },
+  "Linee_Ospite": {
+   "over_0.5": 77.65,
+   "under_0.5": 22.35,
+   "over_1.5": 52.11,
+   "under_1.5": 47.89,
+   "over_2.5": 28.6,
+   "under_2.5": 71.4,
+   "over_3.5": 14.58,
+   "under_3.5": 85.42
+  },
+  "WeSay": "0-0",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 9, 2026 8.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/champions-league/lens-vs-bodo-glimt_game_264184.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/lens/champions-league/preview/lens-vs-bodoglimt-prediction-team-news-lineups_610701.html",
+  "Id": "264184"
+ },
+ {
+  "Casa": "Liverpool",
+  "Ospite": "Porto",
+  "Ora": "21:00",
+  "Data": "2026-12-09",
+  "Lega": "Champions League - League Stage",
+  "Giornata": "Gameweek 6",
+  "P1": 40.91,
+  "PX": 23.23,
+  "P2": 35.86,
+  "P_GG": 60.44,
+  "P_NG": 39.56,
+  "P_O15": 81.37,
+  "P_U15": 18.63,
+  "P_O25": 59.88,
+  "P_U25": 40.12,
+  "P_O35": 37.5,
+  "P_U35": 62.5,
+  "P_O45": 23.12,
+  "P_U45": 76.88,
+  "PT1": 30.12,
+  "PTX": 39.91,
+  "PT2": 29.98,
+  "P_Primo_Casa": 47.58,
+  "P_Nessun_Gol": 4.81,
+  "P_Primo_Ospite": 47.61,
+  "Esatto": "1-1",
+  "P_Esatto": 10.32,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     8.63
+    ],
+    [
+     "1-0",
+     7.04
+    ],
+    [
+     "2-0",
+     5.85
+    ],
+    [
+     "3-1",
+     4.47
+    ],
+    [
+     "3-2",
+     3.58
+    ],
+    [
+     "3-0",
+     3.28
+    ],
+    [
+     "Other",
+     8.07
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.32
+    ],
+    [
+     "2-2",
+     6.21
+    ],
+    [
+     "0-0",
+     4.81
+    ],
+    [
+     "3-3",
+     1.61
+    ],
+    [
+     "Other",
+     0.28
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.78
+    ],
+    [
+     "0-1",
+     6.78
+    ],
+    [
+     "0-2",
+     5.32
+    ],
+    [
+     "1-3",
+     3.7
+    ],
+    [
+     "2-3",
+     3.35
+    ],
+    [
+     "0-3",
+     2.69
+    ],
+    [
+     "Other",
+     6.23
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 60.78,
+   "equal_8": 10.23,
+   "under_8": 28.99,
+   "over_9": 50.09,
+   "equal_9": 10.68,
+   "under_9": 39.22,
+   "over_10.5": 39.78,
+   "under_10.5": 60.22
+  },
+  "Linee_Casa": {
+   "over_1.5": 45.33,
+   "under_1.5": 54.67,
+   "over_2.5": 21.29,
+   "under_2.5": 78.71,
+   "over_3.5": 8.35,
+   "under_3.5": 91.65
+  },
+  "Linee_Ospite": {
+   "over_0.5": 70.95,
+   "under_0.5": 29.05,
+   "over_1.5": 40.75,
+   "under_1.5": 59.25,
+   "over_2.5": 17.86,
+   "under_2.5": 82.14,
+   "over_3.5": 6.51,
+   "under_3.5": 93.49
+  },
+  "WeSay": "3-2",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 9, 2026 8.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/champions-league/liverpool-vs-porto_game_264180.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/liverpool/champions-league/preview/liverpool-vs-porto-prediction-team-news-lineups_610734.html",
+  "Id": "264180"
+ },
+ {
+  "Casa": "PSV Eindhoven",
+  "Ospite": "Atletico Madrid",
+  "Ora": "21:00",
+  "Data": "2026-12-09",
+  "Lega": "Champions League - League Stage",
+  "Giornata": "Gameweek 6",
+  "P1": 44.37,
+  "PX": 20.22,
+  "P2": 35.38,
+  "P_GG": 64.82,
+  "P_NG": 35.18,
+  "P_O15": 86.03,
+  "P_U15": 13.97,
+  "P_O25": 68.04,
+  "P_U25": 31.96,
+  "P_O35": 46.59,
+  "P_U35": 53.41,
+  "P_O45": 31.58,
+  "P_U45": 68.42,
+  "PT1": 41.37,
+  "PTX": 33.62,
+  "PT2": 25.02,
+  "P_Primo_Casa": 55.72,
+  "P_Nessun_Gol": 3.27,
+  "P_Primo_Ospite": 41.01,
+  "Esatto": "1-1",
+  "P_Esatto": 8.4,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     7.4
+    ],
+    [
+     "1-0",
+     5.34
+    ],
+    [
+     "2-0",
+     4.87
+    ],
+    [
+     "3-1",
+     4.69
+    ],
+    [
+     "3-0",
+     4.0
+    ],
+    [
+     "3-2",
+     3.98
+    ],
+    [
+     "Other",
+     14.08
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     8.4
+    ],
+    [
+     "2-2",
+     6.42
+    ],
+    [
+     "0-0",
+     3.27
+    ],
+    [
+     "3-3",
+     1.8
+    ],
+    [
+     "Other",
+     0.32
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.38
+    ],
+    [
+     "0-1",
+     5.31
+    ],
+    [
+     "0-2",
+     4.73
+    ],
+    [
+     "1-3",
+     3.89
+    ],
+    [
+     "2-3",
+     3.56
+    ],
+    [
+     "0-3",
+     2.67
+    ],
+    [
+     "Other",
+     7.84
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 70.4,
+   "equal_8": 8.99,
+   "under_8": 20.61,
+   "over_9": 60.3,
+   "equal_9": 10.1,
+   "under_9": 29.6,
+   "over_10.5": 49.8,
+   "under_10.5": 50.2
+  },
+  "Linee_Casa": {
+   "over_1.5": 51.12,
+   "under_1.5": 48.88,
+   "over_2.5": 28.87,
+   "under_2.5": 71.13,
+   "over_3.5": 14.4,
+   "under_3.5": 85.6
+  },
+  "Linee_Ospite": {
+   "over_0.5": 68.39,
+   "under_0.5": 31.61,
+   "over_1.5": 42.59,
+   "under_1.5": 57.41,
+   "over_2.5": 20.08,
+   "under_2.5": 79.92,
+   "over_3.5": 8.16,
+   "under_3.5": 91.84
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 9, 2026 8.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/champions-league/psv-eindhoven-vs-atletico-madrid_game_264183.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/atletico-madrid/champions-league/preview/psv-vs-atletico-prediction-team-news-lineups_610691.html",
+  "Id": "264183"
+ },
+ {
+  "Casa": "Southampton",
+  "Ospite": "Burnley",
+  "Ora": "21:00",
+  "Data": "2026-12-09",
+  "Lega": "Championship",
+  "Giornata": "Gameweek 20",
+  "P1": 63.79,
+  "PX": 21.2,
+  "P2": 15.01,
+  "P_GG": 53.62,
+  "P_NG": 46.38,
+  "P_O15": 79.45,
+  "P_U15": 20.55,
+  "P_O25": 58.36,
+  "P_U25": 41.64,
+  "P_O35": 36.55,
+  "P_U35": 63.45,
+  "P_O45": 24.11,
+  "P_U45": 75.89,
+  "PT1": 47.88,
+  "PTX": 35.78,
+  "PT2": 16.34,
+  "P_Primo_Casa": 65.78,
+  "P_Nessun_Gol": 5.61,
+  "P_Primo_Ospite": 28.61,
+  "Esatto": "1-0",
+  "P_Esatto": 10.68,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     10.68
+    ],
+    [
+     "2-0",
+     10.19
+    ],
+    [
+     "2-1",
+     10.01
+    ],
+    [
+     "3-0",
+     7.08
+    ],
+    [
+     "3-1",
+     6.24
+    ],
+    [
+     "3-2",
+     3.31
+    ],
+    [
+     "Other",
+     16.28
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     9.08
+    ],
+    [
+     "0-0",
+     5.61
+    ],
+    [
+     "2-2",
+     4.91
+    ],
+    [
+     "3-3",
+     1.25
+    ],
+    [
+     "Other",
+     0.35
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     4.26
+    ],
+    [
+     "1-2",
+     4.14
+    ],
+    [
+     "0-2",
+     1.81
+    ],
+    [
+     "2-3",
+     1.48
+    ],
+    [
+     "1-3",
+     1.31
+    ],
+    [
+     "Other",
+     1.44
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 69.56,
+   "equal_8": 9.74,
+   "under_8": 20.7,
+   "over_9": 58.64,
+   "equal_9": 10.92,
+   "under_9": 30.44,
+   "over_10.5": 47.43,
+   "under_10.5": 52.57
+  },
+  "Linee_Casa": {
+   "over_1.5": 61.1,
+   "under_1.5": 38.9,
+   "over_2.5": 34.51,
+   "under_2.5": 65.49,
+   "over_3.5": 16.63,
+   "under_3.5": 83.37
+  },
+  "Linee_Ospite": {
+   "over_0.5": 50.16,
+   "under_0.5": 49.84,
+   "over_1.5": 20.57,
+   "under_1.5": 79.43,
+   "over_2.5": 6.4,
+   "under_2.5": 93.6,
+   "over_3.5": 1.79,
+   "under_3.5": 98.21
+  },
+  "WeSay": "3-0",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 9, 2026 8.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/championship/southampton-vs-burnley_game_264178.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/southampton/preview/southampton-vs-burnley-prediction-team-news-lineups_610687.html",
+  "Id": "264178"
+ },
+ {
+  "Casa": "Stuttgart",
+  "Ospite": "Lille",
+  "Ora": "21:00",
+  "Data": "2026-12-09",
+  "Lega": "Champions League - League Stage",
+  "Giornata": "Gameweek 6",
+  "P1": 53.7,
+  "PX": 21.17,
+  "P2": 25.17,
+  "P_GG": 60.56,
+  "P_NG": 39.44,
+  "P_O15": 83.3,
+  "P_U15": 16.7,
+  "P_O25": 62.84,
+  "P_U25": 37.16,
+  "P_O35": 40.3,
+  "P_U35": 59.7,
+  "P_O45": 25.86,
+  "P_U45": 74.14,
+  "PT1": 45.22,
+  "PTX": 36.53,
+  "PT2": 18.24,
+  "P_Primo_Casa": 63.05,
+  "P_Nessun_Gol": 3.99,
+  "P_Primo_Ospite": 32.96,
+  "Esatto": "2-1",
+  "P_Esatto": 9.59,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     9.59
+    ],
+    [
+     "1-0",
+     7.79
+    ],
+    [
+     "2-0",
+     7.64
+    ],
+    [
+     "3-1",
+     6.0
+    ],
+    [
+     "3-0",
+     5.19
+    ],
+    [
+     "3-2",
+     3.91
+    ],
+    [
+     "Other",
+     13.56
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     9.54
+    ],
+    [
+     "2-2",
+     5.84
+    ],
+    [
+     "0-0",
+     3.99
+    ],
+    [
+     "3-3",
+     1.51
+    ],
+    [
+     "Other",
+     0.29
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     6.18
+    ],
+    [
+     "0-1",
+     4.94
+    ],
+    [
+     "0-2",
+     3.3
+    ],
+    [
+     "2-3",
+     2.65
+    ],
+    [
+     "1-3",
+     2.59
+    ],
+    [
+     "0-3",
+     1.57
+    ],
+    [
+     "Other",
+     3.94
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 60.66,
+   "equal_8": 10.59,
+   "under_8": 28.75,
+   "over_9": 49.64,
+   "equal_9": 11.02,
+   "under_9": 39.34,
+   "over_10.5": 39.06,
+   "under_10.5": 60.94
+  },
+  "Linee_Casa": {
+   "over_1.5": 56.18,
+   "under_1.5": 43.82,
+   "over_2.5": 30.46,
+   "under_2.5": 69.54,
+   "over_3.5": 13.85,
+   "under_3.5": 86.15
+  },
+  "Linee_Ospite": {
+   "over_0.5": 61.85,
+   "under_0.5": 38.15,
+   "over_1.5": 31.78,
+   "under_1.5": 68.22,
+   "over_2.5": 12.55,
+   "under_2.5": 87.45,
+   "over_3.5": 4.23,
+   "under_3.5": 95.77
+  },
+  "WeSay": "2-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 9, 2026 8.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/champions-league/stuttgart-vs-lille_game_264182.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/stuttgart/champions-league/preview/stuttgart-vs-lille-prediction-team-news-lineups_610704.html",
+  "Id": "264182"
  }
 ]
