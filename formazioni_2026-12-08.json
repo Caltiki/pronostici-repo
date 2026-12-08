@@ -8,6 +8,7 @@
    "N. D'Agostino (Viking)",
    "T. Beelen (Feyenoord)",
    "J. Bos (Feyenoord)",
+   "T. Delianidis (Feyenoord)",
    "A. Hadj Moussa (Feyenoord)",
    "B. Nieuwkoop (Feyenoord)",
    "J. St. Juste (Feyenoord)",
@@ -127,6 +128,21 @@
     "squadra": "Feyenoord",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
+   },
+   {
+    "nome": "T. Delianidis",
+    "squadra": "Feyenoord",
+    "tipo": "Missing Fixture",
+    "motivo": "Off the Roster",
+    "pres": 0,
+    "tit": 0,
+    "min": 0,
+    "gol": 0,
+    "ass": 0,
+    "voto": null,
+    "gol_squadra": 39,
+    "partite_squadra": 20,
+    "quota_gol": 0
    },
    {
     "nome": "B. Nieuwkoop",
@@ -2264,5 +2280,116 @@
     "quota_gol": 0
    }
   ]
+ },
+ "1573656": {
+  "titolari": {
+   "Athletic Club W": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Adriana Nanclares",
+     "Ane Elexpuru",
+     "Maddi Torre",
+     "Bibiane Schulze",
+     "Garazi Fácila",
+     "Daniela Agote",
+     "M. Valero",
+     "Elene Gurtubay",
+     "Sara Ortega",
+     "Clara Pinedo",
+     "Jone Amezaga"
+    ]
+   },
+   "Deportivo Alavés W": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Sofía Fuente",
+     "Laia Parera",
+     "Ines Altamira",
+     "Pichi",
+     "Merche Izal García",
+     "A. Guallar",
+     "Kim Shin-Ji",
+     "Nayadet López",
+     "A. Gomez",
+     "C. Sobron",
+     "K. Z. Brima"
+    ]
+   }
+  },
+  "partita": "Athletic Club W - Deportivo Alavés W"
+ },
+ "1601645": {
+  "titolari": {
+   "Benevento": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "G. Vannucchi",
+     "L. Sernicola",
+     "P. Saio",
+     "L. Caldirola",
+     "P. Beruatto",
+     "C. Kouan",
+     "M. Maita",
+     "L. Cherubini",
+     "D. Okereke",
+     "P. Simonetti",
+     "F. Salvemini"
+    ]
+   },
+   "Padova": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "A. Sorrentino",
+     "L. Carissoni",
+     "E. Silletti",
+     "C. Pastina",
+     "A. Capelli",
+     "P. Fusi",
+     "M. Pompetti",
+     "K. Varas",
+     "M. Cocchi",
+     "L. Moro",
+     "F. Di Mariano"
+    ]
+   }
+  },
+  "partita": "Benevento - Padova"
+ },
+ "1573658": {
+  "titolari": {
+   "FC Levante Badalona W": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Meritxell Font",
+     "Itziar Pinillos",
+     "Cristina Cubedo",
+     "Sonia Majarín",
+     "Paula Sánchez",
+     "L. Requena",
+     "L. Martinez",
+     "Vicky Losada",
+     "MarÃ­a Llompart",
+     "Elena Julve",
+     "Irina Uribe"
+    ]
+   },
+   "Valencia W": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "A. Pinguet",
+     "Sara Tamarit",
+     "Lena Pérez",
+     "Nazaret Martin Vazquez",
+     "C. Sáez",
+     "A. Mbadi",
+     "T. Morato",
+     "C. Marin",
+     "S. Prat",
+     "Andrea Fernández Recio",
+     "Marta Mascarell"
+    ]
+   }
+  },
+  "partita": "FC Levante Badalona W - Valencia W"
  }
 }
