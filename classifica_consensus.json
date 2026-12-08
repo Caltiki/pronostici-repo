@@ -1,21 +1,21 @@
 {
  "medio": {
   "copertura": {
-   "1": 32599,
+   "1": 32600,
    "2": 5322,
    "3": 3270,
    "4": 1700,
    "5": 805
   },
-  "totale": 43696,
+  "totale": 43697,
   "brier": 0.5768,
   "brier_clima": 0.6402,
   "fonti": [
    {
     "nome": "betimate",
-    "partite": 42203,
+    "partite": 42204,
     "brier": 0.5774,
-    "brier_media": 0.5763
+    "brier_media": 0.5762
    },
    {
     "nome": "footymetrics",
@@ -43,13 +43,13 @@
    }
   ],
   "mercato": {
-   "partite": 11241,
+   "partite": 11240,
    "poche": false,
    "brier": 0.5857,
    "brier_mercato": 0.5733,
    "diff": 0.0124,
    "es": 0.0012,
-   "t": 10.02,
+   "t": 10.01,
    "ic": [
     0.01,
     0.0148
@@ -78,15 +78,15 @@
     },
     {
      "fonte": "FootyMetrics",
-     "partite": 86,
-     "diff": -0.0043,
-     "es": 0.0179,
-     "t": -0.24
+     "partite": 85,
+     "diff": -0.0056,
+     "es": 0.018,
+     "t": -0.31
     }
    ]
   }
  },
- "aggiornato": "2026-12-08 05:00",
+ "aggiornato": "2026-12-08 08:19",
  "accordo": {
   "totale": 4130,
   "prende": {
@@ -107,9 +107,9 @@
    }
   },
   "mercato": {
-   "partite": 2982,
+   "partite": 2981,
    "poche": false,
-   "brier": 0.5795,
+   "brier": 0.5794,
    "brier_mercato": 0.5679,
    "diff": 0.0116,
    "es": 0.0023,
@@ -142,10 +142,10 @@
     },
     {
      "fonte": "FootyMetrics",
-     "partite": 7,
-     "diff": 0.0534,
-     "es": 0.0556,
-     "t": 0.96
+     "partite": 6,
+     "diff": 0.0689,
+     "es": 0.0632,
+     "t": 1.09
     }
    ]
   },
