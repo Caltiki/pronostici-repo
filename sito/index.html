@@ -1914,6 +1914,10 @@
      (xG, Elo, quote) piu' distanziate e piu' quiete: l'occhio va prima alla
      partita, poi al pronostico, poi al resto. Niente colori nuovi. */
   .lista { gap: 14px; }
+  /* (202) SCHEDE DELLA PAGINA ELO STACCATE (8/12). Le partite di Elo non
+     stanno in una .lista e restavano attaccate una all'altra: stessa
+     distanza delle schede di Pronostici. */
+  #elo-lista > .riga + .riga { margin-top: 14px; }
   .riga summary { padding: 18px 16px; }
   .riga .alto { margin-bottom: 7px; }
   .riga .partita { font-size: 1.02rem; line-height: 1.28; letter-spacing: -.025em; }
