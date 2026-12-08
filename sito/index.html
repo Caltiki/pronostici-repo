@@ -1752,6 +1752,14 @@
      freccia: toccandola la barra scorre. In fondo la freccia sparisce;
      se ci sta tutto (schermo largo) non compare nessuna delle due. */
   .sez-guscio { position: sticky; top: 8px; z-index: 5; margin: 0 -8px; }
+  /* (201) FASCIA DIETRO LA BARRA (8/12). Scorrendo, le file di tasti
+     (es. Partite / Classifica nella pagina Elo) restavano a meta' sotto la
+     barra e sembravano attaccate; anche il testo si vedeva sopra la barra.
+     Ora dietro la barra c'e' una fascia del colore di fondo, da 8 px sopra
+     a 12 px sotto: quello che scorre sparisce pulito prima di toccarla.
+     L'ombra larga copre tutta la larghezza senza far scorrere in orizzontale. */
+  .sez-guscio::before { content: ""; position: absolute; top: -8px; bottom: -12px; left: 0; right: 0; z-index: -1;
+    pointer-events: none; background: var(--sfondo); box-shadow: 0 0 0 100vmax var(--sfondo); clip-path: inset(0 -100vmax); }
   .sez-guscio > nav.sezioni { position: relative; top: 0; margin: 0; --nav-sfondo: #0c4580; }
   :root[data-theme="light"] .sez-guscio > nav.sezioni { --nav-sfondo: var(--evidenza); }
   .freccia-sez {
