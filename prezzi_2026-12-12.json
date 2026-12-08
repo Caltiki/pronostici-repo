@@ -2075,8 +2075,7 @@
   "Mercato": "Esito + Gol",
   "Sel": "1X + Over 1.5",
   "Prob": 76.8,
-  "Equa": 1.3,
-  "InSchedina": "si"
+  "Equa": 1.3
  },
  {
   "Data": "2026-12-12",
@@ -2806,7 +2805,8 @@
   "Sel": "1X + Over 1.5",
   "Prob": 73.7,
   "Equa": 1.36,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-12",
@@ -3296,7 +3296,8 @@
   "Mercato": "1X2",
   "Sel": "1",
   "Prob": 71.2,
-  "Equa": 1.4
+  "Equa": 1.4,
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-12",
@@ -4358,8 +4359,7 @@
   "Sel": "1",
   "Prob": 67.4,
   "Equa": 1.48,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2026-12-12",
@@ -27483,24 +27483,23 @@
  },
  {
   "Data": "2026-12-12",
-  "Ora": "17:15",
-  "Campionato": "France: Ligue 1",
-  "Partita": "Paris Saint Germain - Paris FC",
-  "Casa": "Paris Saint Germain",
-  "Ospite": "Paris FC",
-  "Linea_OU": 3.25,
-  "Gol_attesi": 3.33,
-  "Margine": 3.7,
+  "Ora": "13:00",
+  "Campionato": "Germany 2. Bundesliga",
+  "Partita": "Hertha BSC - Darmstadt 98",
+  "Casa": "Hertha BSC",
+  "Ospite": "Darmstadt 98",
+  "Linea_OU": "",
+  "Gol_attesi": 3.48,
+  "Margine": 1.8,
   "Movimento": null,
-  "Principale": "si",
+  "Principale": "",
   "Schedina": "si",
-  "Fonte": "OddsAPI",
+  "Fonte": "FootyMetrics",
   "Gruppo": "1X2",
   "Mercato": "1X2",
   "Sel": "X",
-  "Prob": 17.7,
-  "Equa": 5.65,
-  "Rif_Book": "Pinnacle"
+  "Prob": 17.2,
+  "Equa": 5.8
  },
  {
   "Data": "2026-12-12",
