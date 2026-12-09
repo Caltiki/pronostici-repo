@@ -1441,7 +1441,8 @@
   "Sel": "1X + Over 1.5",
   "Prob": 79.6,
   "Equa": 1.26,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-13",
@@ -1502,8 +1503,7 @@
   "Sel": "1",
   "Prob": 78.9,
   "Equa": 1.27,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2026-12-13",
@@ -21680,27 +21680,6 @@
   "Sel": "X",
   "Prob": 16.5,
   "Equa": 6.06,
-  "Rif_Book": "Pinnacle"
- },
- {
-  "Data": "2026-12-13",
-  "Ora": "15:00",
-  "Campionato": "Italy: Serie A",
-  "Partita": "Inter Milan - Torino",
-  "Casa": "Inter Milan",
-  "Ospite": "Torino",
-  "Linea_OU": 3.25,
-  "Gol_attesi": 3.33,
-  "Margine": 3.8,
-  "Movimento": null,
-  "Principale": "si",
-  "Schedina": "si",
-  "Fonte": "OddsAPI",
-  "Gruppo": "1X2",
-  "Mercato": "1X2",
-  "Sel": "X",
-  "Prob": 13.0,
-  "Equa": 7.69,
   "Rif_Book": "Pinnacle"
  },
  {
