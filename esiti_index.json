@@ -1,7 +1,6 @@
 {
- "aggiornato": "2026-12-08 23:43",
+ "aggiornato": "2026-12-09 04:00",
  "date": [
-  "2026-11-24",
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
@@ -15,16 +14,10 @@
   "2026-12-05",
   "2026-12-06",
   "2026-12-07",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ],
  "giorni": {
-  "2026-11-24": {
-   "presa": 755,
-   "sbagliata": 615,
-   "rimborso": 0,
-   "attesa": 32,
-   "righe": 1402
-  },
   "2026-11-25": {
    "presa": 540,
    "sbagliata": 448,
@@ -117,17 +110,24 @@
    "righe": 847
   },
   "2026-12-08": {
-   "presa": 713,
-   "sbagliata": 563,
+   "presa": 728,
+   "sbagliata": 560,
    "rimborso": 0,
-   "attesa": 74,
-   "righe": 1350
+   "attesa": 63,
+   "righe": 1351
+  },
+  "2026-12-09": {
+   "presa": 0,
+   "sbagliata": 0,
+   "rimborso": 0,
+   "attesa": 851,
+   "righe": 851
   }
  },
  "taratura": {
   "totale": {
-   "righe": 44870,
-   "partite": 5028,
+   "righe": 44882,
+   "partite": 5029,
    "prevista": 54.3,
    "uscita": 54.6,
    "scarto": 0.2,
@@ -135,8 +135,8 @@
   },
   "fasce": [
    {
-    "righe": 7372,
-    "partite": 4243,
+    "righe": 7377,
+    "partite": 4244,
     "prevista": 37.4,
     "uscita": 36.7,
     "scarto": -0.7,
@@ -144,17 +144,17 @@
     "fascia": "35-40%"
    },
    {
-    "righe": 5939,
-    "partite": 3527,
+    "righe": 5930,
+    "partite": 3526,
     "prevista": 42.3,
     "uscita": 43.9,
-    "scarto": 1.5,
+    "scarto": 1.6,
     "errore_std": 0.6,
     "fascia": "40-45%"
    },
    {
-    "righe": 4481,
-    "partite": 3181,
+    "righe": 4485,
+    "partite": 3182,
     "prevista": 47.3,
     "uscita": 47.8,
     "scarto": 0.4,
@@ -162,17 +162,17 @@
     "fascia": "45-50%"
    },
    {
-    "righe": 6981,
-    "partite": 3863,
+    "righe": 6984,
+    "partite": 3865,
     "prevista": 52.5,
     "uscita": 52.8,
-    "scarto": 0.3,
+    "scarto": 0.4,
     "errore_std": 0.6,
     "fascia": "50-55%"
    },
    {
-    "righe": 5807,
-    "partite": 3666,
+    "righe": 5817,
+    "partite": 3669,
     "prevista": 57.4,
     "uscita": 57.6,
     "scarto": 0.2,
@@ -180,7 +180,7 @@
     "fascia": "55-60%"
    },
    {
-    "righe": 4301,
+    "righe": 4297,
     "partite": 2874,
     "prevista": 62.2,
     "uscita": 62.0,
@@ -189,11 +189,11 @@
     "fascia": "60-65%"
    },
    {
-    "righe": 2998,
-    "partite": 2209,
+    "righe": 3000,
+    "partite": 2210,
     "prevista": 67.3,
-    "uscita": 69.3,
-    "scarto": 2.0,
+    "uscita": 69.4,
+    "scarto": 2.1,
     "errore_std": 0.9,
     "fascia": "65-70%"
    },
@@ -207,26 +207,26 @@
     "fascia": "70-75%"
    },
    {
-    "righe": 2287,
-    "partite": 2071,
+    "righe": 2291,
+    "partite": 2073,
     "prevista": 77.8,
-    "uscita": 75.9,
-    "scarto": -1.9,
+    "uscita": 76.0,
+    "scarto": -1.7,
     "errore_std": 0.9,
     "fascia": "75-80%"
    },
    {
-    "righe": 1436,
-    "partite": 1381,
+    "righe": 1434,
+    "partite": 1379,
     "prevista": 82.6,
-    "uscita": 82.2,
-    "scarto": -0.4,
+    "uscita": 82.1,
+    "scarto": -0.5,
     "errore_std": 1.0,
     "fascia": "80-85%"
    },
    {
-    "righe": 456,
-    "partite": 434,
+    "righe": 455,
+    "partite": 433,
     "prevista": 87.3,
     "uscita": 87.5,
     "scarto": 0.2,
@@ -254,26 +254,26 @@
   ],
   "gruppi": [
    {
-    "righe": 24325,
-    "partite": 4884,
+    "righe": 24333,
+    "partite": 4885,
     "prevista": 48.4,
-    "uscita": 49.0,
+    "uscita": 49.1,
     "scarto": 0.6,
     "errore_std": 0.3,
     "nome": "Combo"
    },
    {
-    "righe": 10242,
-    "partite": 5028,
+    "righe": 10244,
+    "partite": 5029,
     "prevista": 68.0,
-    "uscita": 67.6,
-    "scarto": -0.4,
+    "uscita": 67.7,
+    "scarto": -0.3,
     "errore_std": 0.5,
     "nome": "Under Over"
    },
    {
-    "righe": 5154,
-    "partite": 5027,
+    "righe": 5155,
+    "partite": 5028,
     "prevista": 52.2,
     "uscita": 53.2,
     "scarto": 1.0,
@@ -281,8 +281,8 @@
     "nome": "1X2"
    },
    {
-    "righe": 5149,
-    "partite": 5027,
+    "righe": 5150,
+    "partite": 5028,
     "prevista": 57.2,
     "uscita": 55.9,
     "scarto": -1.3,
@@ -292,11 +292,11 @@
   ],
   "fonti": [
    {
-    "righe": 39807,
-    "partite": 4358,
+    "righe": 39819,
+    "partite": 4359,
     "prevista": 54.2,
     "uscita": 54.6,
-    "scarto": 0.3,
+    "scarto": 0.4,
     "errore_std": 0.2,
     "nome": "Pinnacle"
    },
