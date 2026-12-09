@@ -195,28 +195,6 @@
   .costruttore button.primo { font: inherit; font-weight: 700; padding: 9px 14px; border-radius: 10px; cursor: pointer; border: 1px solid var(--evidenza); color: var(--evidenza); background: var(--evidenza-tenue); }
   :root[data-theme="light"] .costruttore button.primo { border-color: rgba(11,74,134,.35); color: #072f57; background: rgba(94,168,255,.3); }
 
-  /* (235) SISTEMA: l'Excel del PC, un foglio per sotto-pagina */
-  .sis-tit { font-size: .8rem; font-weight: 600; margin: 8px 0 4px; }
-  .sis-tit span { font-weight: 400; color: var(--tenue); font-size: .74rem; }
-  .sis-gruppi-scelta { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin: 6px 0; font-size: .7rem; }
-  .sis-gruppi-scelta > span { color: var(--tenue); margin-right: 2px; }
-  .sis-gruppi-scelta button { font: inherit; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--bordo);
-    background: var(--scheda); color: var(--tenue); cursor: pointer; text-decoration: line-through; }
-  .sis-gruppi-scelta button[aria-pressed="true"] { background: var(--evidenza-tenue); color: var(--testo);
-    border-color: var(--evidenza); text-decoration: none; }
-  .sis-gruppi-scelta button:disabled { cursor: default; opacity: .7; }
-  .sis-conta { font-size: .72rem; color: var(--tenue); margin: 4px 0; }
-  .sis-scorri { overflow: auto; max-height: 75vh; -webkit-overflow-scrolling: touch; background: var(--scheda);
-    border: 1px solid var(--bordo); border-radius: var(--raggio-sm); }
-  table.sis { border-collapse: separate; border-spacing: 0; font-size: .72rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
-  table.sis th, table.sis td { padding: 3px 7px; border-bottom: 1px solid var(--bordo); text-align: left; }
-  table.sis td { max-width: 15em; overflow: hidden; text-overflow: ellipsis; }
-  table.sis thead tr:last-child th { position: sticky; top: 0; z-index: 1; background: var(--scheda); cursor: pointer;
-    font-weight: 600; box-shadow: 0 1px 0 var(--bordo); }
-  table.sis thead tr:last-child th:hover { color: var(--evidenza); }
-  table.sis tr.sis-gr th { font-size: .62rem; font-weight: 600; color: var(--tenue); letter-spacing: .04em;
-    border-left: 1px solid var(--bordo); background: var(--sfondo); }
-  table.sis tbody tr:nth-child(even) td:not([style]) { background: color-mix(in srgb, var(--scheda) 94%, var(--testo)); }
 </style>
 <style>
   :root {
@@ -2041,8 +2019,7 @@
       </svg>
     </button>
     <button data-sez="prezzi">Pronostici</button>
-    <!-- (235) l'Excel del Sistema, un foglio per sotto-pagina -->
-    <button data-sez="sistema">Sistema</button>
+    <!-- (237) Sistema tolta dalla barra (9/12): a Max non serviva -->
     <button data-sez="live" class="due">Partite<br>live</button>
     <button data-sez="cal">Calendario</button>
     <button data-sez="camp">Campionati</button>
@@ -2481,12 +2458,7 @@
       return;
     }
     if (p[0] === "giocate") { stato.sez = "giocate"; return; }
-    if (p[0] === "sistema") {
-      stato.sez = "sistema";
-      if (p[1] && SIS.foglio !== p[1]) { SIS.foglio = p[1]; SIS.ordine = null; SIS.quante = SIS_PASSO; }
-      SIS.data = /^\d{4}-\d{2}-\d{2}$/.test(p[2] || "") || p[2] === "tutti" ? p[2] : null;
-      return;
-    }
+    if (p[0] === "sistema") { stato.sez = "prezzi"; return; }      // (237) pagina tolta: i vecchi link portano ai Pronostici
     if (p[0] === "live") { stato.sez = "live"; return; }
     if (p[0] === "camp") {
       stato.sez = "camp";
@@ -2542,8 +2514,6 @@
       h += "/" + ELO.vista + (ELO.vista === "partite" && ELO.data ? "/" + ELO.data : "");
     } else if (stato.sez === "cerca") {
       h += "/" + encodeURIComponent(CERCA.q || "");
-    } else if (stato.sez === "sistema") {
-      h += "/" + (SIS.foglio || "") + (SIS.data ? "/" + SIS.data : "");
     } else if (stato.sez === "best" || stato.sez === "giocate" || stato.sez === "live") {
       // una pagina sola, senza giornata: tiene sempre oggi e i giorni dopo
     } else if (stato.sez === "xg") {
@@ -2787,7 +2757,6 @@
     if (stato.sez === "cal") return disegnaCalendario();
     if (stato.sez === "camp") return disegnaCampionati();
     if (stato.sez === "elo") return disegnaElo();
-    if (stato.sez === "sistema") return disegnaSistema();
     return disegnaGiornata(stato.sez);
   }
 
@@ -10170,10 +10139,55 @@
     if (B.elo) r.push("Rating ELO BeSoccer " + esc(p.Casa) + " " + f0(num(B.elo[0])) + " \u00b7 " + esc(p.Ospite) + " " + f0(num(B.elo[1])));
     if (B.xg) r.push("Gol attesi " + f2(num(B.xg[0])) + " \u2013 " + f2(num(B.xg[1])) + " (totale " + f2(num(B.xg[0]) + num(B.xg[1])) + ")");
     if (r.length) h += "<p>" + r.join("<br>") + "</p>";
+    h += golBesoccer(B.xg);
     if (B.p || B.xg) h += '<p class="piccolo">Il rating ELO di BeSoccer \u00e8 su una sua scala, non confrontabile col nostro. Letto dal server' +
       (p.BsAgg ? " il " + esc(String(p.BsAgg).slice(8, 10) + "/" + String(p.BsAgg).slice(5, 7) + " alle " + String(p.BsAgg).slice(11, 16)) : "") +
       (B.url ? ' \u00b7 <a href="' + esc(B.url) + '" target="_blank" rel="noopener">la partita su BeSoccer</a>' : "") + ".</p>";
     return h + "</div>";
+  }
+  // (237) I MERCATI GOL DI BESOCCER: Over/Under, Gol/No gol, multigol e
+  // risultati esatti, calcolati qui dai suoi gol attesi con Poisson (gol di
+  // casa e ospite indipendenti). Provato su 6 partite: la tabella dei
+  // risultati esatti di BeSoccer coincide con questo calcolo (scarti fino a
+  // 0,6 punti), quindi e' il suo stesso numero letto in un altro modo. Solo
+  // da guardare: NON entra nel consenso e non conta come altre fonti.
+  function bsPoisson(l) {
+    var p = [Math.exp(-l)];
+    for (var k = 1; k <= 10; k++) p.push(p[k - 1] * l / k);
+    return p;
+  }
+  function golBesoccer(xg) {
+    if (!xg) return "";
+    var a = num(xg[0]), b = num(xg[1]);
+    if (a == null || b == null || !isFinite(a) || !isFinite(b) || a < 0 || b < 0 || a + b <= 0) return "";
+    var pa = bsPoisson(a), pb = bsPoisson(b), tot = [], ris = [], gg = 0;
+    for (var i = 0; i <= 10; i++) for (var j = 0; j <= 10; j++) {
+      var q = pa[i] * pb[j];
+      tot[i + j] = (tot[i + j] || 0) + q;
+      if (i > 0 && j > 0) gg += q;
+      ris.push({ r: i + "-" + j, q: q });
+    }
+    var fino = function (n) { var t = 0; for (var k = 0; k <= n; k++) t += tot[k] || 0; return t; };
+    var fra = function (x, y) { var t = 0; for (var k = x; k <= y; k++) t += tot[k] || 0; return t; };
+    var cella = function (v) { return "<td>" + pv(100 * v) + "</td>"; };
+    var h = '<p style="margin-top:10px"><b>I gol secondo BeSoccer</b></p>' +
+      '<div class="tab-scorre"><table class="mercati"><thead><tr><th>Gol</th><th>Over</th><th>Under</th></tr></thead><tbody>' +
+      [1, 2, 3].map(function (n) {
+        return "<tr><td>" + n + ".5</td>" + cella(1 - fino(n)) + cella(fino(n)) + "</tr>";
+      }).join("") +
+      '</tbody></table><table class="mercati"><thead><tr><th>Segnano tutte e due?</th><th>S\u00ec (GG)</th><th>No (NG)</th></tr></thead><tbody>' +
+      "<tr><td>Gol / No gol</td>" + cella(gg) + cella(1 - gg) + "</tr></tbody></table></div>";
+    var mg = [[1, 2], [1, 3], [2, 3], [2, 4], [3, 5]];
+    h += '<div class="tab-scorre"><table class="mercati"><thead><tr><th>Multigol</th>' +
+      mg.map(function (x) { return "<th>" + x[0] + "-" + x[1] + "</th>"; }).join("") + "</tr></thead><tbody><tr><td>gol totali</td>" +
+      mg.map(function (x) { return cella(fra(x[0], x[1])); }).join("") + "</tr></tbody></table></div>";
+    ris.sort(function (x, y) { return y.q - x.q; });
+    var top = ris.slice(0, 5);
+    h += '<div class="tab-scorre"><table class="mercati"><thead><tr><th>Risultato esatto</th>' +
+      top.map(function (x) { return "<th>" + x.r + "</th>"; }).join("") + "</tr></thead><tbody><tr><td>i 5 pi\u00f9 probabili</td>" +
+      top.map(function (x) { return "<td>" + f1(100 * x.q) + "%</td>"; }).join("") + "</tr></tbody></table></div>";
+    return h + '<p class="piccolo">Calcolati dai gol attesi di BeSoccer: non sono un altro parere, sono gli stessi numeri letti in un altro modo, ' +
+      "per questo non contano nel consenso delle fonti. Multigol 2-4 = da 2 a 4 gol in tutta la partita.</p>";
   }
   function bloccoPredApi(p) {
     var P = p.Pred;
@@ -11527,230 +11541,6 @@
       });
     });
   }
-  // ------------------------------------------------------------ (235) SISTEMA
-  // L'EXCEL DEL SISTEMA (genera_pronostici.py, sul PC), un foglio per
-  // sotto-pagina. Lo pubblica sistema_pubblica.py: sistema_index.json (periodo
-  // e fogli) e sistema_<foglio>.json (colonne, gruppi, righe e i soli colori
-  // che dicono qualcosa). Niente di fisso sui fogli: se l'Excel cambia
-  // colonne o fogli, la pagina li mostra cosi' come arrivano.
-  // #sistema/<foglio>/<giorno|tutti>
-  var SIS = { foglio: null, data: null, cerca: "", ordine: null, verso: 1, quante: 150, nascosti: {} };
-  try { SIS.nascosti = JSON.parse(localStorage.getItem("caltiki-sis-nascosti") || "{}") || {}; } catch (e) { SIS.nascosti = {}; }
-  var SIS_PASSO = 150;
-
-  function sisNumero(s) {
-    var m = /^\s*([+\-−]?\d+(?:[.,]\d+)?)\s*%?\s*$/.exec(String(s || "").replace("−", "-"));
-    return m ? parseFloat(m[1].replace(",", ".")) : null;
-  }
-  function sisLegenda(leg) {
-    // CAMPO -> DESCRIZIONE, per il suggerimento sulle intestazioni. "CASA / OSPITE"
-    // vale per tutte e due; le voci con le parentesi restano come sono.
-    var m = {};
-    if (!leg || !leg.righe) return m;
-    var ic = leg.colonne.indexOf("CAMPO"), id = leg.colonne.indexOf("DESCRIZIONE");
-    if (ic < 0 || id < 0) return m;
-    leg.righe.forEach(function (r) {
-      var c = r[ic], d = r[id];
-      if (!c || !d) return;
-      m[c.toUpperCase()] = d;
-      c.split(" / ").forEach(function (x) { if (!m[x.trim().toUpperCase()]) m[x.trim().toUpperCase()] = d; });
-    });
-    return m;
-  }
-
-  function disegnaSistema() {
-    $cont.innerHTML = messaggio("vuoto", "Carico&hellip;");
-    var t = Math.floor(Date.now() / 300000);
-    leggiUrl(BASE + "sistema_index.json?t=" + t, "sistema_index").then(function (ix) {
-      if (stato.sez !== "sistema") return;
-      var fogli = (ix.fogli || []).filter(function (f) { return f && f.id && f.file; });
-      if (!fogli.length) throw new Error("nessun foglio");
-      if (!fogli.some(function (f) { return f.id === SIS.foglio; })) {
-        var sl = fogli.filter(function (f) { return /shortlist/.test(f.id); })[0];
-        SIS.foglio = (sl || fogli[0]).id;
-      }
-      var F = fogli.filter(function (f) { return f.id === SIS.foglio; })[0];
-      var leg = fogli.filter(function (f) { return f.id === "legenda"; })[0];
-      var v = encodeURIComponent(ix.aggiornato || "");
-      document.getElementById("aggiornato").textContent = testoAggiornato("Sistema", ix.aggiornato);
-      return Promise.all([
-        leggiUrl(BASE + F.file + "?v=" + v, F.file),
-        leg && leg !== F ? leggiUrl(BASE + leg.file + "?v=" + v, leg.file).catch(function () { return null; }) : null
-      ]).then(function (b) {
-        if (stato.sez !== "sistema" || SIS.foglio !== F.id) return;
-        paginaSistema(ix, fogli, F, b[0], sisLegenda(b[1] || (leg === F ? b[0] : null)));
-      });
-    }).catch(function () {
-      if (stato.sez !== "sistema") return;
-      $cont.innerHTML = '<h2 class="reg-tit">Sistema</h2>' + messaggio("vuoto",
-        "Il Sistema non è ancora pubblicato. Si pubblica dal PC con SISTEMA_PUBBLICA.bat, dopo aver generato l’Excel.");
-    });
-  }
-
-  function paginaSistema(ix, fogli, F, d, desc) {
-    var col = d.colonne || [], righe = d.righe || [], cd = d.col_data;
-    // i colori: indice riga -> colonna -> stile
-    if (!d._st) {
-      d._st = {};
-      (d.segni || []).forEach(function (s) { (d._st[s[0]] = d._st[s[0]] || {})[s[1]] = s[2]; });
-    }
-    var date = [];
-    if (cd != null) {
-      var visti = {};
-      righe.forEach(function (r) { var x = String(r[cd] || "").slice(0, 10); if (/^\d{4}-\d{2}-\d{2}$/.test(x)) visti[x] = 1; });
-      date = Object.keys(visti).sort();
-      if (SIS.data !== "tutti" && date.indexOf(SIS.data) < 0) {
-        var futuri = date.filter(function (x) { return x >= oggi(); });
-        SIS.data = date.indexOf(oggi()) >= 0 ? oggi() : futuri.length ? futuri[0] : "tutti";
-      }
-    } else {
-      SIS.data = null;
-    }
-    scriviHash();                       // il foglio e il giorno scelti qui finiscono nell'indirizzo
-    var nasc = SIS.nascosti[F.id] || {};
-    var periodo = ix.dal && ix.al ? "dal " + ix.dal.slice(8, 10) + "/" + ix.dal.slice(5, 7) + " al " + ix.al.slice(8, 10) + "/" + ix.al.slice(5, 7) : "";
-    var h = '<h2 class="reg-tit">Sistema</h2>' +
-      '<p class="descr">L’Excel del Sistema (genera_pronostici.py), un foglio per pagina' + (periodo ? ", " + periodo : "") +
-      ". Tocca l’intestazione di una colonna per ordinare" + (Object.keys(desc).length ? "; tienici sopra il mouse per la spiegazione (dalla Legenda)" : "") +
-      ". I colori sono quelli dell’Excel che dicono qualcosa (edge, forma, consenso…).</p>" +
-      '<div class="chips-scorri">' + chipsHtml(fogli.map(function (f) { return [f.id, f.nome]; }), F.id, "data-sfoglio") + "</div>";
-    if (d.titolo || d.sottotitolo) {
-      h += '<p class="sis-tit">' + esc(d.titolo || "") + (d.sottotitolo ? '<br><span>' + esc(d.sottotitolo) + "</span>" : "") + "</p>";
-    }
-    if (date.length) {
-      h += '<div class="chips-scorri">' + chipsHtml(date.map(function (x) { return [x, etichettaData(x)]; }).concat([["tutti", "Tutti i giorni"]]), SIS.data, "data-sdata") + "</div>";
-    }
-    var gr = d.gruppi || [];
-    if (gr.length > 2) {
-      h += '<div class="sis-gruppi-scelta"><span>Colonne:</span>' + gr.map(function (g, i) {
-        return '<button type="button" data-sgruppo="' + i + '" aria-pressed="' + (!nasc[g[0]]) + '"' + (i === 0 ? " disabled" : "") + ">" + esc(g[0]) + "</button>";
-      }).join("") + "</div>";
-    }
-    h += '<div class="strumenti"><input type="search" id="cerca-sis" placeholder="Squadra, campionato, esito…" value="' + esc(SIS.cerca) + '" autocomplete="off"></div>' +
-      '<div id="sis-tab"></div>';
-    $cont.innerHTML = h;
-
-    $cont.querySelectorAll("[data-sfoglio]").forEach(function (x) {
-      x.addEventListener("click", function () { SIS.foglio = x.dataset.sfoglio; SIS.ordine = null; SIS.quante = SIS_PASSO; disegna(); });
-    });
-    $cont.querySelectorAll("[data-sdata]").forEach(function (x) {
-      x.addEventListener("click", function () {
-        SIS.data = x.dataset.sdata; SIS.quante = SIS_PASSO;
-        $cont.querySelectorAll("[data-sdata]").forEach(function (y) { y.setAttribute("aria-pressed", String(y === x)); });
-        scriviHash(); tabellaSistema(F, d, desc);
-      });
-    });
-    $cont.querySelectorAll("[data-sgruppo]").forEach(function (x) {
-      x.addEventListener("click", function () {
-        var g = gr[+x.dataset.sgruppo][0], n = SIS.nascosti[F.id] = SIS.nascosti[F.id] || {};
-        if (n[g]) delete n[g]; else n[g] = 1;
-        x.setAttribute("aria-pressed", String(!n[g]));
-        try { localStorage.setItem("caltiki-sis-nascosti", JSON.stringify(SIS.nascosti)); } catch (e) {}
-        tabellaSistema(F, d, desc);
-      });
-    });
-    document.getElementById("cerca-sis").addEventListener("input", function (e) { SIS.cerca = e.target.value; SIS.quante = SIS_PASSO; tabellaSistema(F, d, desc); });
-    tabellaSistema(F, d, desc);
-  }
-
-  function tabellaSistema(F, d, desc) {
-    var col = d.colonne || [], cd = d.col_data, gr = d.gruppi || [], nasc = SIS.nascosti[F.id] || {};
-    // le colonne visibili (i gruppi spenti escono)
-    var vis = col.map(function (c, k) { return k; });
-    if (gr.length > 2) {
-      var fuori = {};
-      gr.forEach(function (g) { if (nasc[g[0]]) for (var k = g[1]; k < g[1] + g[2]; k++) fuori[k] = 1; });
-      vis = vis.filter(function (k) { return !fuori[k]; });
-    }
-    var q = SIS.cerca.trim().toLowerCase();
-    var lista = [];
-    (d.righe || []).forEach(function (r, i) {
-      if (cd != null && SIS.data && SIS.data !== "tutti" && String(r[cd] || "").slice(0, 10) !== SIS.data) return;
-      if (q && r.join(" \u0001 ").toLowerCase().indexOf(q) < 0) return;
-      lista.push(i);
-    });
-    if (SIS.ordine != null && SIS.ordine < col.length) {
-      var k = SIS.ordine, vv = SIS.verso;
-      // UNA COLONNA DI NUMERI si ordina come numeri, e quello che numero non
-      // e' ("n.d.", il simbolo del giro, la lineetta) va in fondo con i vuoti
-      var vuoto = function (x) { return x === "" || x === "\u2014" || x === "-"; };
-      var pieni = lista.filter(function (i) { return !vuoto(d.righe[i][k]); });
-      // numerica = ci sono numeri e il resto sono al massimo tre segnaposto
-      // (nel Riepilogo EDGE e' "n.d." su 2.726 righe e un numero su 580)
-      var altri = {}, nNum = 0;
-      pieni.forEach(function (i) { var x = d.righe[i][k]; if (sisNumero(x) != null) nNum++; else altri[x] = 1; });
-      var numerica = nNum > 0 && Object.keys(altri).length <= 3;
-      lista.sort(function (a, b) {
-        var x = d.righe[a][k], y = d.righe[b][k];
-        var vx = vuoto(x) || (numerica && sisNumero(x) == null);
-        var vy = vuoto(y) || (numerica && sisNumero(y) == null);
-        if (vx !== vy) return vx ? 1 : -1;
-        if (vx) return a - b;
-        if (numerica) return (sisNumero(x) - sisNumero(y)) * vv || a - b;
-        return String(x).localeCompare(String(y), "it") * vv || a - b;
-      });
-    }
-    var tot = lista.length, mostra = lista.slice(0, SIS.quante);
-    var h = '<p class="sis-conta">' + tot.toLocaleString("it-IT") + (tot === 1 ? " riga" : " righe") +
-      (tot > mostra.length ? ", mostrate le prime " + mostra.length : "") + "</p>";
-    if (!tot) {
-      $cont.querySelector("#sis-tab").innerHTML = h + messaggio("vuoto", "Nessuna riga con questi filtri.");
-      return;
-    }
-    h += '<div class="sis-scorri"><table class="sis"><thead>';
-    if (gr.length) {
-      h += '<tr class="sis-gr">';
-      var k0 = 0;
-      gr.forEach(function (g) {
-        var dentro = vis.filter(function (k) { return k >= g[1] && k < g[1] + g[2]; }).length;
-        var prima = vis.filter(function (k) { return k >= k0 && k < g[1]; }).length;
-        if (prima) h += '<th colspan="' + prima + '"></th>';
-        if (dentro) h += '<th colspan="' + dentro + '">' + esc(g[0]) + "</th>";
-        k0 = g[1] + g[2];
-      });
-      var dopo = vis.filter(function (k) { return k >= k0; }).length;
-      if (dopo) h += '<th colspan="' + dopo + '"></th>';
-      h += "</tr>";
-    }
-    h += "<tr>" + vis.map(function (k) {
-      var nome = col[k] || "", sp = desc[nome.toUpperCase()];
-      var freccia = SIS.ordine === k ? (SIS.verso > 0 ? " ▲" : " ▼") : "";
-      return '<th data-scol="' + k + '"' + (sp ? ' title="' + esc(sp) + '"' : "") + ">" + esc(nome) + freccia + "</th>";
-    }).join("") + "</tr></thead><tbody>";
-    var stili = d.stili || [];
-    mostra.forEach(function (i) {
-      var r = d.righe[i], st = d._st[i] || {};
-      h += "<tr>" + vis.map(function (k) {
-        var s = st[k] != null ? stili[st[k]] : null, stile = "";
-        if (s) stile = ' style="background:#' + s[0] + ";color:#" + (s[1] || sisContrasto(s[0])) + '"';
-        var v = r[k] == null ? "" : String(r[k]);
-        // i testi lunghi (campionato, dettaglio fonti) si accorciano: intero al passaggio del mouse
-        return "<td" + stile + (v.length > 22 ? ' title="' + esc(v) + '"' : "") + ">" + esc(v) + "</td>";
-      }).join("") + "</tr>";
-    });
-    h += "</tbody></table></div>";
-    if (tot > mostra.length) {
-      h += '<button type="button" class="altre" id="sis-altre">Mostra altre ' + Math.min(SIS_PASSO, tot - mostra.length) +
-        " (ne restano " + (tot - mostra.length) + ")</button>";
-    }
-    var box = $cont.querySelector("#sis-tab");
-    box.innerHTML = h;
-    box.querySelectorAll("[data-scol]").forEach(function (x) {
-      x.addEventListener("click", function () {
-        var k = +x.dataset.scol;
-        if (SIS.ordine === k) SIS.verso = -SIS.verso;
-        else { SIS.ordine = k; SIS.verso = sisNumero((d.righe[lista[0]] || [])[k]) != null ? -1 : 1; }
-        tabellaSistema(F, d, desc);
-      });
-    });
-    var altre = box.querySelector("#sis-altre");
-    if (altre) altre.addEventListener("click", function () { SIS.quante += SIS_PASSO; tabellaSistema(F, d, desc); });
-  }
-  function sisContrasto(hex) {
-    var n = parseInt(hex, 16), r = (n >> 16) & 255, g = (n >> 8) & 255, b = n & 255;
-    return (r * 299 + g * 587 + b * 114) / 1000 > 140 ? "1a1917" : "ffffff";
-  }
-
   function disegnaCalendario() {
     $cont.innerHTML = messaggio("vuoto", "Carico&hellip;");
     Promise.all([indiceCalendario(), caricaLoghi(), caricaPinGlobale().catch(function () { return null; }),
