@@ -163,7 +163,42 @@
     "partite_squadra": 20,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Real Betis": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Álvaro Vallés",
+     "Aitor Ruibal",
+     "Diego Llorente",
+     "Natan",
+     "Fran García",
+     "F. Bernal",
+     "Dani Ceballos",
+     "Antony",
+     "Isco",
+     "A. Ezzalzouli",
+     "T. Parrott"
+    ]
+   },
+   "Como": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "J. Butez",
+     "T. Chalobah",
+     "Jacobo Ramón Naveros",
+     "M. Kempf",
+     "Álex Valle",
+     "M. Perrone",
+     "L. da Cunha",
+     "Yan Couto",
+     "N. Paz",
+     "M. Caqueret",
+     "Assane Diao"
+    ]
+   }
+  },
+  "partita": "Real Betis - Como"
  },
  "1635732": {
   "assenti": [
@@ -357,7 +392,42 @@
     "partite_squadra": 19,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Slovan Bratislava": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Popović",
+     "D. Matsuoka",
+     "K. Bajrič",
+     "S. Marković",
+     "Sandro Cruz",
+     "A. Gajdoš",
+     "P. Pokorný",
+     "R. Ibrahim",
+     "Suleiman Camara",
+     "A. Griger",
+     "N. Marcelli"
+    ]
+   },
+   "Shakhtar Donetsk": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "D. Riznyk",
+     "Vinícius Tobias",
+     "A. Ghram",
+     "M. Matvienko",
+     "Pedrinho",
+     "E. Nazaryna",
+     "Alisson Santana",
+     "O. Ocheretko",
+     "Marlon Gomes",
+     "G. Mendoza",
+     "Luca Meirelles"
+    ]
+   }
+  },
+  "partita": "Slovan Bratislava - Shakhtar Donetsk"
  },
  "1563319": {
   "assenti": [
@@ -2357,5 +2427,115 @@
    }
   },
   "partita": "Deportivo de La Coruña W - Real Sociedad W"
+ },
+ "1612294": {
+  "titolari": {
+   "Future FC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Mostafa Makhlouf",
+     "Ali Fawzi",
+     "Ahmed Youssef",
+     "M. Halawani",
+     "A. Redjem",
+     "Mohamed Sabry",
+     "Ghanam Mohamed",
+     "Mohamed Gharib",
+     "K. A. Kaboria",
+     "Abdel Rahman Rizk",
+     "Mahmoud Mamdouh"
+    ]
+   },
+   "Olympic El Qanah": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Mohamed Shaaban",
+     "Ossama Fathy",
+     "Mohamed El Shebini",
+     "M. Mahdy",
+     "Mohab Samy",
+     "Mahmoud Behiry",
+     "Mohamed El Kott",
+     "M. Wayo",
+     "Momen Rady",
+     "M. Hany",
+     "Hazem Abou Sena"
+    ]
+   }
+  },
+  "partita": "Future FC - Olympic El Qanah"
+ },
+ "1601652": {
+  "titolari": {
+   "Hellas Verona": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "S. Perilli",
+     "G. Zappa",
+     "A. Edmundsson",
+     "T. Slotsager",
+     "M. Frese",
+     "K. Sezonienko",
+     "E. Iannoni",
+     "N. Lella",
+     "D. Livramento",
+     "S. Mulattieri",
+     "D. Mosquera"
+    ]
+   },
+   "Avellino": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "T. Martinelli",
+     "T. Cancellotti",
+     "M. Venturi",
+     "P. Enrici",
+     "F. Missori",
+     "M. Palumbo",
+     "G. Faticanti",
+     "M. Besaggio",
+     "B. Moruzzi",
+     "W. Cheddira",
+     "R. Russo"
+    ]
+   }
+  },
+  "partita": "Hellas Verona - Avellino"
+ },
+ "1612295": {
+  "titolari": {
+   "Zamalek SC": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Omar Gaber",
+     "Ahmed Hossam",
+     "El Sayed Osama",
+     "Ahmed Abou El Fotouh",
+     "Mohamed Shehata",
+     "Ahmed Rabie",
+     "Abdalla El Said",
+     "Chico Banza",
+     "Ahmed Sherif",
+     "M. Bentayg"
+    ]
+   },
+   "AL Masry": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Mohamed El Sayed",
+     "Karim El Eraki",
+     "B. El Mohamady",
+     "Mostafa Al Aash",
+     "Khaled Sobhy",
+     "Mohamed Makhlouf",
+     "A. Sawafta",
+     "Ahmed El Armouty",
+     "A. Deghmoum",
+     "A. Ziani",
+     "Mohamed El Shamy"
+    ]
+   }
+  },
+  "partita": "Zamalek SC - AL Masry"
  }
 }
