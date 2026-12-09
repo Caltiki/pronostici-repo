@@ -9436,8 +9436,7 @@
     }).catch(function () {});
     Promise.all([leggi("scheda_" + d + ".json"), caricaLoghi()]).then(function (a) { return a[0]; }).then(function (s) {
       if (stato.sez !== "scheda" || SCHEDA.data !== d || SCHEDA.chiave !== al) return;
-      var id = s && s.alias ? s.alias[al] : null;
-      var p = id == null ? null : (s.partite || []).filter(function (x) { return x.id === id; })[0];
+      var p = schedaDaChiave(s, al), id = p ? p.id : null;
       if (!p) {
         $cont.innerHTML = '<div class="scheda"><button type="button" class="indietro" id="indietro">← Indietro</button>' +
           "<p>Questa partita non c'è nelle schede del " + esc(etichettaData(d)) +
@@ -11823,16 +11822,35 @@
   // fonte; si cerca la riga nella tabella "alias" delle schede, con i nomi
   // esattamente uguali. sito[id] diventa l'indirizzo della scheda; se non
   // c'e', resta true (sul sito, senza link).
+  // (236) LE PARTITE DELLE SOLE FONTI DI PRONOSTICI. La tabella "alias"
+  // copre solo le pagine che portano alla scheda (prezzi, consensus,
+  // poisson, AsianOdds, FPNET). Una partita che c'e' solo per WebPronostici
+  // o xGaura ha la sua scheda, ma nessun alias: l'etichetta "sul sito"
+  // restava senza link (11/12: 35 partite su 110). Qui, se l'alias manca, si
+  // cerca la scheda con Casa e Ospite scritti esattamente come in
+  // partite_api, e il link usa la chiave "nomi|Casa|Ospite" (non l'id, che
+  // cambia a ogni giro delle schede).
   function linkSchede(sito, mappa, scheda, d) {
     var al = scheda && scheda.alias ? scheda.alias : {}, PRE = ["prezzi", "consensusmedio", "asianodds", "poisson", "consensus", "fpnet"];
+    var nomi = {};
+    ((scheda && scheda.partite) || []).forEach(function (p) { if (p && p.Casa && p.Ospite) nomi[p.Casa + "|" + p.Ospite] = true; });
     for (var k2 in mappa) {
       var idk = String(mappa[k2]);
       if (sito[idk] !== true) continue;
       for (var j = 0; j < PRE.length; j++) {
         if (al[PRE[j] + "|" + k2] != null) { sito[idk] = "#scheda/" + d + "/" + encodeURIComponent(PRE[j] + "|" + k2); break; }
       }
+      if (sito[idk] === true && nomi[k2]) sito[idk] = "#scheda/" + d + "/" + encodeURIComponent("nomi|" + k2);
     }
     return sito;
+  }
+  // La scheda di una chiave: dall'alias, o (236) dai nomi per "nomi|Casa|Ospite".
+  function schedaDaChiave(s, al) {
+    var id = s && s.alias ? s.alias[al] : null, tutte = (s && s.partite) || [];
+    if (id != null) return tutte.filter(function (x) { return x.id === id; })[0] || null;
+    if (String(al).indexOf("nomi|") !== 0) return null;
+    var k = String(al).slice(5);
+    return tutte.filter(function (x) { return x.Casa + "|" + x.Ospite === k; })[0] || null;
   }
   // (230) LE PARTITE "IN CORSO" DA ORE. Il calendario si rifa' a ogni giro
   // Pinnacle; quando le richieste del giorno finiscono (sabato 28 e domenica
