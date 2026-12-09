@@ -1,66 +1,66 @@
 {
  "medio": {
   "copertura": {
-   "1": 32729,
-   "2": 5352,
-   "3": 3299,
-   "4": 1735,
-   "5": 826
+   "1": 32731,
+   "2": 5354,
+   "3": 3309,
+   "4": 1738,
+   "5": 828
   },
-  "totale": 43941,
+  "totale": 43960,
   "brier": 0.5768,
   "brier_clima": 0.6402,
   "fonti": [
    {
     "nome": "betimate",
-    "partite": 42446,
+    "partite": 42463,
     "brier": 0.5775,
-    "brier_media": 0.5763
+    "brier_media": 0.5762
    },
    {
     "nome": "footymetrics",
-    "partite": 4519,
+    "partite": 4535,
     "brier": 0.6026,
     "brier_media": 0.5921
    },
    {
     "nome": "ratingbet",
-    "partite": 3059,
-    "brier": 0.5706,
-    "brier_media": 0.5754
+    "partite": 3065,
+    "brier": 0.5705,
+    "brier_media": 0.5753
    },
    {
     "nome": "soccersite",
-    "partite": 8722,
-    "brier": 0.5899,
-    "brier_media": 0.5818
+    "partite": 8739,
+    "brier": 0.5898,
+    "brier_media": 0.5817
    },
    {
     "nome": "statarea",
-    "partite": 5654,
-    "brier": 0.6031,
-    "brier_media": 0.5967
+    "partite": 5656,
+    "brier": 0.603,
+    "brier_media": 0.5966
    }
   ],
   "mercato": {
-   "partite": 11403,
+   "partite": 11422,
    "poche": false,
-   "brier": 0.5856,
-   "brier_mercato": 0.5733,
-   "diff": 0.0123,
+   "brier": 0.5855,
+   "brier_mercato": 0.5731,
+   "diff": 0.0124,
    "es": 0.0012,
-   "t": 10.0,
+   "t": 10.11,
    "ic": [
-    0.0099,
-    0.0147
+    0.01,
+    0.0148
    ],
    "per_fonte": [
     {
      "fonte": "Pinnacle",
-     "partite": 6178,
-     "diff": 0.0112,
+     "partite": 6193,
+     "diff": 0.0114,
      "es": 0.0015,
-     "t": 7.37
+     "t": 7.5
     },
     {
      "fonte": "AsianOdds",
@@ -71,22 +71,22 @@
     },
     {
      "fonte": "altri book",
-     "partite": 456,
-     "diff": 0.0091,
+     "partite": 458,
+     "diff": 0.0086,
      "es": 0.0064,
-     "t": 1.43
+     "t": 1.34
     },
     {
      "fonte": "FootyMetrics",
-     "partite": 85,
-     "diff": -0.005,
-     "es": 0.018,
-     "t": -0.28
+     "partite": 87,
+     "diff": 0.0025,
+     "es": 0.0184,
+     "t": 0.13
     }
    ]
   }
  },
- "aggiornato": "2026-12-09 07:48",
+ "aggiornato": "2026-12-09 17:14",
  "accordo": {
   "totale": 4176,
   "prende": {
