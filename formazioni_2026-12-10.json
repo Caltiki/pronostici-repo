@@ -528,8 +528,7 @@
    "G. Puerta (Olympiakos Piraeus)",
    "J. Roca (Olympiakos Piraeus)",
    "L. Scipioni (Olympiakos Piraeus)",
-   "Y. Yazici (Olympiakos Piraeus)",
-   "S. Hezze (Olympiakos Piraeus)"
+   "Y. Yazici (Olympiakos Piraeus)"
   ],
   "assenti_peso": [
    {
@@ -543,21 +542,6 @@
     "gol": 1,
     "ass": 3,
     "voto": 6.96,
-    "gol_squadra": 31,
-    "partite_squadra": 18,
-    "quota_gol": 3
-   },
-   {
-    "nome": "S. Hezze",
-    "squadra": "Olympiakos Piraeus",
-    "tipo": "Missing Fixture",
-    "motivo": "Knee Injury",
-    "pres": 14,
-    "tit": 9,
-    "min": 856,
-    "gol": 1,
-    "ass": 0,
-    "voto": 6.85,
     "gol_squadra": 31,
     "partite_squadra": 18,
     "quota_gol": 3
@@ -1010,16 +994,15 @@
    "J. Lerma (Crystal Palace)",
    "Y. Pino (Crystal Palace)",
    "C. Riad (Crystal Palace)",
-   "I. Sarr (Crystal Palace)",
-   "T. Tomiyasu (Crystal Palace)",
-   "T. Mitchell (Crystal Palace)"
+   "T. Mitchell (Crystal Palace)",
+   "I. Sarr (Crystal Palace)"
   ],
   "assenti_peso": [
    {
     "nome": "T. Mitchell",
     "squadra": "Crystal Palace",
     "tipo": "Questionable",
-    "motivo": "Injury",
+    "motivo": "Knee Injury",
     "pres": 19,
     "tit": 17,
     "min": 1500,
@@ -1059,21 +1042,6 @@
     "gol_squadra": 32,
     "partite_squadra": 21,
     "quota_gol": 3
-   },
-   {
-    "nome": "T. Tomiyasu",
-    "squadra": "Crystal Palace",
-    "tipo": "Missing Fixture",
-    "motivo": "Calf Injury",
-    "pres": 5,
-    "tit": 3,
-    "min": 280,
-    "gol": 0,
-    "ass": 0,
-    "voto": 5.45,
-    "gol_squadra": 32,
-    "partite_squadra": 21,
-    "quota_gol": 0
    },
    {
     "nome": "C. Polak",
@@ -1138,7 +1106,7 @@
    {
     "nome": "I. Sarr",
     "squadra": "Crystal Palace",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Groin Injury",
     "pres": 5,
     "tit": 1,
@@ -1231,10 +1199,26 @@
   "assenti": [
    "D. Cornelius (Marseille)",
    "Emerson (Marseille)",
+   "P. Hojbjerg (Marseille)",
    "I. Aspas (Celta Vigo)",
    "A. Nunez (Celta Vigo)"
   ],
   "assenti_peso": [
+   {
+    "nome": "P. Hojbjerg",
+    "squadra": "Marseille",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 14,
+    "tit": 13,
+    "min": 1189,
+    "gol": 2,
+    "ass": 0,
+    "voto": 7.1,
+    "gol_squadra": 29,
+    "partite_squadra": 18,
+    "quota_gol": 7
+   },
    {
     "nome": "Emerson",
     "squadra": "Marseille",
@@ -1938,6 +1922,7 @@
    "N. Perera (AC Milan)",
    "A. Rabiot (AC Milan)",
    "A. Saelemaekers (AC Milan)",
+   "P. Terracciano (AC Milan)",
    "O. Alderete (Sunderland)",
    "J. Angulo (Sunderland)",
    "D. Ballard (Sunderland)",
@@ -2217,6 +2202,21 @@
     "squadra": "AC Milan",
     "tipo": "Missing Fixture",
     "motivo": "Suspended"
+   },
+   {
+    "nome": "P. Terracciano",
+    "squadra": "AC Milan",
+    "tipo": "Missing Fixture",
+    "motivo": "Shoulder Injury",
+    "pres": 0,
+    "tit": 0,
+    "min": 0,
+    "gol": 0,
+    "ass": 0,
+    "voto": null,
+    "gol_squadra": 36,
+    "partite_squadra": 19,
+    "quota_gol": 0
    }
   ]
  },
@@ -2355,17 +2355,32 @@
  "1636230": {
   "assenti": [
    "L. Barreiro (Benfica)",
-   "E. Barrenechea (Benfica)",
    "J. Duran (Benfica)",
-   "I. Apostolakis (OFI)",
+   "C. Lenglet (Benfica)",
+   "E. Barrenechea (Benfica)",
+   "G. Prestianni (Benfica)",
    "A. Chatzigiovanis (OFI)",
    "L. Dickmann (OFI)",
    "B. Gonzalez (OFI)",
-   "K. Kodro (OFI)",
    "N. Marinakis (OFI)",
    "A. Poungouras (OFI)"
   ],
   "assenti_peso": [
+   {
+    "nome": "G. Prestianni",
+    "squadra": "Benfica",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 22,
+    "tit": 18,
+    "min": 1338,
+    "gol": 11,
+    "ass": 6,
+    "voto": 7.97,
+    "gol_squadra": 51,
+    "partite_squadra": 24,
+    "quota_gol": 22
+   },
    {
     "nome": "A. Poungouras",
     "squadra": "OFI",
@@ -2382,6 +2397,21 @@
     "quota_gol": 4
    },
    {
+    "nome": "C. Lenglet",
+    "squadra": "Benfica",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury",
+    "pres": 20,
+    "tit": 20,
+    "min": 1160,
+    "gol": 1,
+    "ass": 1,
+    "voto": 5.4,
+    "gol_squadra": 51,
+    "partite_squadra": 24,
+    "quota_gol": 2
+   },
+   {
     "nome": "L. Dickmann",
     "squadra": "OFI",
     "tipo": "Missing Fixture",
@@ -2395,21 +2425,6 @@
     "gol_squadra": 23,
     "partite_squadra": 21,
     "quota_gol": 0
-   },
-   {
-    "nome": "K. Kodro",
-    "squadra": "OFI",
-    "tipo": "Missing Fixture",
-    "motivo": "Injury",
-    "pres": 13,
-    "tit": 9,
-    "min": 772,
-    "gol": 4,
-    "ass": 1,
-    "voto": 6.83,
-    "gol_squadra": 23,
-    "partite_squadra": 21,
-    "quota_gol": 17
    },
    {
     "nome": "L. Barreiro",
@@ -2442,24 +2457,9 @@
     "quota_gol": 8
    },
    {
-    "nome": "I. Apostolakis",
-    "squadra": "OFI",
-    "tipo": "Missing Fixture",
-    "motivo": "Inactive",
-    "pres": 14,
-    "tit": 4,
-    "min": 404,
-    "gol": 1,
-    "ass": 0,
-    "voto": 5.66,
-    "gol_squadra": 23,
-    "partite_squadra": 21,
-    "quota_gol": 4
-   },
-   {
     "nome": "E. Barrenechea",
     "squadra": "Benfica",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Knee Injury",
     "pres": 14,
     "tit": 10,
@@ -2530,9 +2530,25 @@
    "J. Sanchez (Bournemouth)",
    "A. Toth (Bournemouth)",
    "V. Jemelka (Plzen)",
+   "T. Ladra (Plzen)",
    "M. Tvrdon (Plzen)"
   ],
   "assenti_peso": [
+   {
+    "nome": "T. Ladra",
+    "squadra": "Plzen",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 19,
+    "tit": 7,
+    "min": 746,
+    "gol": 2,
+    "ass": 0,
+    "voto": 6.04,
+    "gol_squadra": 38,
+    "partite_squadra": 24,
+    "quota_gol": 5
+   },
    {
     "nome": "B. Diakite",
     "squadra": "Bournemouth",
@@ -2659,19 +2675,53 @@
   "assenti": [
    "A. Douglas (Lech Poznan)",
    "A. Gholizadeh (Lech Poznan)",
-   "F. Jagiello (Lech Poznan)",
+   "A. Kozubal (Lech Poznan)",
    "W. Monka (Lech Poznan)",
    "J. Moutinho (Lech Poznan)",
-   "P. Rodriguez (Lech Poznan)",
+   "F. Jagiello (Lech Poznan)",
    "M. Ishak (Lech Poznan)",
+   "L. Palma (Lech Poznan)",
+   "P. Rodriguez (Lech Poznan)",
    "E. Botka (Ferencvarosi TC)",
+   "N. Keita (Ferencvarosi TC)",
    "B. Nagy (Ferencvarosi TC)",
    "B. Otvos (Ferencvarosi TC)",
    "I. Pappoe (Ferencvarosi TC)",
    "G. Szecsi (Ferencvarosi TC)",
-   "B. Yusuf (Ferencvarosi TC)"
+   "B. Yusuf (Ferencvarosi TC)",
+   "M. Gomez (Ferencvarosi TC)"
   ],
   "assenti_peso": [
+   {
+    "nome": "M. Gomez",
+    "squadra": "Ferencvarosi TC",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 27,
+    "tit": 25,
+    "min": 1966,
+    "gol": 3,
+    "ass": 1,
+    "voto": 7.06,
+    "gol_squadra": 43,
+    "partite_squadra": 28,
+    "quota_gol": 7
+   },
+   {
+    "nome": "A. Kozubal",
+    "squadra": "Lech Poznan",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 22,
+    "tit": 21,
+    "min": 1483,
+    "gol": 2,
+    "ass": 1,
+    "voto": 6.55,
+    "gol_squadra": 48,
+    "partite_squadra": 27,
+    "quota_gol": 4
+   },
    {
     "nome": "B. Yusuf",
     "squadra": "Ferencvarosi TC",
@@ -2690,7 +2740,7 @@
    {
     "nome": "P. Rodriguez",
     "squadra": "Lech Poznan",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Inactive",
     "pres": 22,
     "tit": 18,
@@ -2718,6 +2768,21 @@
     "quota_gol": 0
    },
    {
+    "nome": "L. Palma",
+    "squadra": "Lech Poznan",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 25,
+    "tit": 15,
+    "min": 1214,
+    "gol": 3,
+    "ass": 6,
+    "voto": 6.77,
+    "gol_squadra": 48,
+    "partite_squadra": 27,
+    "quota_gol": 6
+   },
+   {
     "nome": "M. Ishak",
     "squadra": "Lech Poznan",
     "tipo": "Questionable",
@@ -2735,7 +2800,7 @@
    {
     "nome": "F. Jagiello",
     "squadra": "Lech Poznan",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Inactive",
     "pres": 19,
     "tit": 7,
@@ -2746,6 +2811,21 @@
     "gol_squadra": 48,
     "partite_squadra": 27,
     "quota_gol": 4
+   },
+   {
+    "nome": "N. Keita",
+    "squadra": "Ferencvarosi TC",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 8,
+    "tit": 3,
+    "min": 227,
+    "gol": 0,
+    "ass": 0,
+    "voto": 3.65,
+    "gol_squadra": 43,
+    "partite_squadra": 28,
+    "quota_gol": 0
    },
    {
     "nome": "E. Botka",
@@ -2829,11 +2909,15 @@
    "P. Hristov (Levski Sofia)",
    "O. Kamdem (Levski Sofia)",
    "R. Kirilov (Levski Sofia)",
+   "C. Makoun (Levski Sofia)",
    "M. Sangare (Levski Sofia)",
-   "D. Bassi (Lillestrom)",
+   "A. Bouras (Levski Sofia)",
+   "Maicon (Levski Sofia)",
+   "G. Trdin (Levski Sofia)",
    "E. B. Garnas (Lillestrom)",
-   "F. Gulbrandsen (Lillestrom)",
-   "Felix Va (Lillestrom)"
+   "D. Bassi (Lillestrom)",
+   "Felix Va (Lillestrom)",
+   "F. Gulbrandsen (Lillestrom)"
   ],
   "assenti_peso": [
    {
@@ -2854,7 +2938,7 @@
    {
     "nome": "F. Gulbrandsen",
     "squadra": "Lillestrom",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Groin Injury",
     "pres": 19,
     "tit": 10,
@@ -2867,9 +2951,24 @@
     "quota_gol": 7
    },
    {
+    "nome": "Maicon",
+    "squadra": "Levski Sofia",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 12,
+    "tit": 10,
+    "min": 719,
+    "gol": 0,
+    "ass": 1,
+    "voto": 5.19,
+    "gol_squadra": 10,
+    "partite_squadra": 13,
+    "quota_gol": 0
+   },
+   {
     "nome": "D. Bassi",
     "squadra": "Lillestrom",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Injury",
     "pres": 10,
     "tit": 7,
@@ -2879,6 +2978,36 @@
     "voto": 6.01,
     "gol_squadra": 45,
     "partite_squadra": 35,
+    "quota_gol": 0
+   },
+   {
+    "nome": "C. Makoun",
+    "squadra": "Levski Sofia",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 7,
+    "tit": 5,
+    "min": 455,
+    "gol": 0,
+    "ass": 0,
+    "voto": 5.01,
+    "gol_squadra": 10,
+    "partite_squadra": 13,
+    "quota_gol": 0
+   },
+   {
+    "nome": "G. Trdin",
+    "squadra": "Levski Sofia",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 10,
+    "tit": 5,
+    "min": 416,
+    "gol": 0,
+    "ass": 0,
+    "voto": 3.93,
+    "gol_squadra": 10,
+    "partite_squadra": 13,
     "quota_gol": 0
    },
    {
@@ -2894,6 +3023,21 @@
     "voto": 6.3,
     "gol_squadra": 45,
     "partite_squadra": 35,
+    "quota_gol": 0
+   },
+   {
+    "nome": "A. Bouras",
+    "squadra": "Levski Sofia",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 5,
+    "tit": 4,
+    "min": 187,
+    "gol": 0,
+    "ass": 0,
+    "voto": 1.71,
+    "gol_squadra": 10,
+    "partite_squadra": 13,
     "quota_gol": 0
    },
    {
@@ -3159,6 +3303,7 @@
    "J. Martin (Real Sociedad)",
    "A. Odriozola (Real Sociedad)",
    "N. Jatta (Torreense)",
+   "L. Paes Souza (Torreense)",
    "A. Baradji (Torreense)"
   ],
   "assenti_peso": [
@@ -3206,6 +3351,21 @@
     "gol_squadra": 36,
     "partite_squadra": 21,
     "quota_gol": 3
+   },
+   {
+    "nome": "L. Paes Souza",
+    "squadra": "Torreense",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 5,
+    "tit": 4,
+    "min": 388,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.5,
+    "gol_squadra": 11,
+    "partite_squadra": 18,
+    "quota_gol": 0
    },
    {
     "nome": "N. Jatta",
@@ -3484,5 +3644,153 @@
     "motivo": "Groin Injury"
    }
   ]
+ },
+ "1551239": {
+  "titolari": {
+   "Home United": {
+    "modulo": "5-4-1",
+    "titolari": [
+     "Victor Aznar",
+     "H. Syahin",
+     "H. Harun",
+     "B. Wright",
+     "T. Datković",
+     "R. Stewart",
+     "M. Phaëton",
+     "K. Nakamura",
+     "G. Haag",
+     "B. Ramselaar",
+     "L. Thy"
+    ]
+   },
+   "Persib Bandung": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "F. Maulana",
+     "D. Lončar",
+     "Júlio César",
+     "G. Mutombo",
+     "K. Rudianto",
+     "L. Guaycochea",
+     "M. Klok",
+     "R. Oratmangoen",
+     "E. Reijnders",
+     "Uilliam Barros Pereira",
+     "M. Peralta"
+    ]
+   }
+  },
+  "partita": "Home United - Persib Bandung"
+ },
+ "1642214": {
+  "titolari": {
+   "Kerala Blasters": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "Amrinder Singh",
+     "F. Ndiaye",
+     "J. Bolton",
+     "RV Hormipam",
+     "A. Ranawade",
+     "Freddy Lallawmawma",
+     "Naocha Huidrom Singh",
+     "N. Kosović",
+     "Mohammed Sanan",
+     "Adrian Luna",
+     "MS Sreekuttan"
+    ]
+   },
+   "SC Delhi": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "N. Fernandes",
+     "Ashutosh Mehta",
+     "Nduka Junior Harrison",
+     "Manoj Mohammed",
+     "A. Lalrochana",
+     "Juan Sebastián Peña Bermúdez",
+     "Mohammed Azhar",
+     "David Richard Ndayishimiye",
+     "Mohammed Aimen",
+     "Lalrinliana Hnamte",
+     "Rodriguinho"
+    ]
+   }
+  },
+  "partita": "Kerala Blasters - SC Delhi"
+ },
+ "1553931": {
+  "titolari": {
+   "Radnicki 1923": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "Luka Lijeskić",
+     "Bojica Nikčević",
+     "Slobodan Simović",
+     "Nikola Marjanović",
+     "Ilija Babić",
+     "Miloš Ristić",
+     "Mohamed Cissé",
+     "Nemanja Glavčić",
+     "David Buchta",
+     "Jovan Živković",
+     "Uroš Sremčević"
+    ]
+   },
+   "FK Partizan": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Marko Milošević",
+     "Vukašin Đurđević",
+     "Stefan Milić",
+     "Sidney Lima",
+     "Mario Jurčevič",
+     "Iddrisu Baba",
+     "Igor Miladinović",
+     "Demba Seck",
+     "Milan Vukotić",
+     "Nikola Čumić",
+     "Ibrahim Zubairu"
+    ]
+   }
+  },
+  "partita": "Radnicki 1923 - FK Partizan"
+ },
+ "1603098": {
+  "titolari": {
+   "Abha": {
+    "modulo": "4-5-1",
+    "titolari": [
+     "D. Léon",
+     "Mohammed Al Dossary",
+     "Abdullah Al Fahad",
+     "A. Diallo",
+     "Safwan Saud",
+     "A. Gory",
+     "M. Borrell",
+     "N. Fekir",
+     "L. Rosier",
+     "G. Nkoudou",
+     "M. Batshuayi"
+    ]
+   },
+   "Al Riyadh": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "M. Borjan",
+     "Awad Dahal",
+     "Mohammed Al Khaibari",
+     "R. Abascal",
+     "Hussain Qasim",
+     "T. Okou",
+     "K. Keita",
+     "V. Lekhal",
+     "A. M. Al Harthi",
+     "Trézéguet",
+     "Leandro Antunes"
+    ]
+   }
+  },
+  "partita": "Abha - Al Riyadh"
  }
 }
