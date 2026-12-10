@@ -1163,6 +1163,7 @@
    "D. Rallis (Jagiellonia)",
    "Z. Zalewski (Jagiellonia)",
    "Y. Sylla (Jagiellonia)",
+   "B. Chilwell (Crystal Palace)",
    "C. Doucoure (Crystal Palace)",
    "Z. Gozo (Crystal Palace)",
    "E. Guessand (Crystal Palace)",
@@ -1214,6 +1215,21 @@
     "gol": 1,
     "ass": 0,
     "voto": 6.26,
+    "gol_squadra": 32,
+    "partite_squadra": 21,
+    "quota_gol": 3
+   },
+   {
+    "nome": "B. Chilwell",
+    "squadra": "Crystal Palace",
+    "tipo": "Missing Fixture",
+    "motivo": "Illness",
+    "pres": 7,
+    "tit": 4,
+    "min": 377,
+    "gol": 1,
+    "ass": 1,
+    "voto": 4.12,
     "gol_squadra": 32,
     "partite_squadra": 21,
     "quota_gol": 3
@@ -1418,7 +1434,7 @@
     "nome": "P. Hojbjerg",
     "squadra": "Marseille",
     "tipo": "Missing Fixture",
-    "motivo": "Inactive",
+    "motivo": "Rest",
     "pres": 14,
     "tit": 13,
     "min": 1189,
@@ -1987,7 +2003,7 @@
     "nome": "H. Do Marcolino",
     "squadra": "Rennes",
     "tipo": "Missing Fixture",
-    "motivo": "Inactive",
+    "motivo": "Ankle Injury",
     "pres": 3,
     "tit": 1,
     "min": 109,
@@ -2238,7 +2254,6 @@
    "A. Rabiot (AC Milan)",
    "A. Saelemaekers (AC Milan)",
    "P. Terracciano (AC Milan)",
-   "O. Alderete (Sunderland)",
    "J. Angulo (Sunderland)",
    "D. Ballard (Sunderland)",
    "B. Brobbey (Sunderland)",
@@ -2248,7 +2263,8 @@
    "E. Le Fee (Sunderland)",
    "R. Mundle (Sunderland)",
    "J. Ta Bi (Sunderland)",
-   "G. Xhaka (Sunderland)"
+   "G. Xhaka (Sunderland)",
+   "O. Alderete (Sunderland)"
   ],
   "assenti_peso": [
    {
@@ -2329,7 +2345,7 @@
    {
     "nome": "O. Alderete",
     "squadra": "Sunderland",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Illness",
     "pres": 10,
     "tit": 8,
@@ -3403,9 +3419,11 @@
    "P. Sulc (Lyon)",
    "A. Ait El Hadj (Union St. Gilloise)",
    "M. Biondic (Union St. Gilloise)",
-   "N. Havenaar (Union St. Gilloise)",
+   "V. Chambaere (Union St. Gilloise)",
    "K. Mac Allister (Union St. Gilloise)",
-   "I. Pavlic (Union St. Gilloise)"
+   "I. Pavlic (Union St. Gilloise)",
+   "N. Chibani (Union St. Gilloise)",
+   "N. Havenaar (Union St. Gilloise)"
   ],
   "assenti_peso": [
    {
@@ -3426,7 +3444,7 @@
    {
     "nome": "N. Havenaar",
     "squadra": "Union St. Gilloise",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Inactive",
     "pres": 15,
     "tit": 11,
@@ -3482,6 +3500,21 @@
     "gol_squadra": 45,
     "partite_squadra": 20,
     "quota_gol": 7
+   },
+   {
+    "nome": "N. Chibani",
+    "squadra": "Union St. Gilloise",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 10,
+    "tit": 8,
+    "min": 663,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.17,
+    "gol_squadra": 45,
+    "partite_squadra": 20,
+    "quota_gol": 0
    },
    {
     "nome": "K. Mac Allister",
@@ -3556,6 +3589,21 @@
     "voto": 6.9,
     "gol_squadra": 30,
     "partite_squadra": 22,
+    "quota_gol": 0
+   },
+   {
+    "nome": "V. Chambaere",
+    "squadra": "Union St. Gilloise",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 3,
+    "tit": 3,
+    "min": 210,
+    "gol": 0,
+    "ass": 0,
+    "voto": 5.98,
+    "gol_squadra": 45,
+    "partite_squadra": 20,
     "quota_gol": 0
    },
    {
@@ -3733,6 +3781,7 @@
    "J. Omoregie (Red Bull Salzburg)",
    "D. Schmid (Red Bull Salzburg)",
    "H. Tabakovic (Red Bull Salzburg)",
+   "M. Andersen (Sparta Praha)",
    "E. Cobbaut (Sparta Praha)",
    "J. Grimaldo (Sparta Praha)",
    "O. Penxa (Sparta Praha)",
@@ -3924,6 +3973,21 @@
     "squadra": "Red Bull Salzburg",
     "tipo": "Missing Fixture",
     "motivo": "Achilles Tendon Injury"
+   },
+   {
+    "nome": "M. Andersen",
+    "squadra": "Sparta Praha",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 0,
+    "tit": 0,
+    "min": 0,
+    "gol": 0,
+    "ass": 0,
+    "voto": 0.0,
+    "gol_squadra": 41,
+    "partite_squadra": 24,
+    "quota_gol": 0
    },
    {
     "nome": "E. Cobbaut",
@@ -4773,5 +4837,42 @@
    }
   },
   "partita": "Ghazl El Mehalla - Al Ahly"
+ },
+ "1611423": {
+  "titolari": {
+   "MC Alger": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Ramdane",
+     "A. Abdellaoui",
+     "M. Benkhemassa",
+     "R. Halaïmia",
+     "M. Khelif",
+     "O. Benhaoua",
+     "C. Boukholda",
+     "A. Menezla",
+     "A. Azaizeh",
+     "S. Bayazid",
+     "Z. Ferhat"
+    ]
+   },
+   "ES Setif": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Oukidja",
+     "Mouaz Sadaoui",
+     "Hadi Al Hourani",
+     "M. Boukerma",
+     "reda boumechra",
+     "Abdelrahman Bouneqab Ahd",
+     "S. Bouteldja",
+     "Mudasiru salifu",
+     "R. Benayad",
+     "M. Hamek",
+     "Mick Omfia"
+    ]
+   }
+  },
+  "partita": "MC Alger - ES Setif"
  }
 }
