@@ -1,7 +1,6 @@
 {
- "aggiornato": "2026-12-09 23:43",
+ "aggiornato": "2026-12-10 06:04",
  "date": [
-  "2026-11-25",
   "2026-11-26",
   "2026-11-27",
   "2026-11-28",
@@ -15,16 +14,10 @@
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "giorni": {
-  "2026-11-25": {
-   "presa": 540,
-   "sbagliata": 448,
-   "rimborso": 0,
-   "attesa": 0,
-   "righe": 988
-  },
   "2026-11-26": {
    "presa": 470,
    "sbagliata": 377,
@@ -117,17 +110,24 @@
    "righe": 1351
   },
   "2026-12-09": {
-   "presa": 496,
-   "sbagliata": 366,
+   "presa": 500,
+   "sbagliata": 373,
    "rimborso": 0,
    "attesa": 0,
-   "righe": 862
+   "righe": 873
+  },
+  "2026-12-10": {
+   "presa": 11,
+   "sbagliata": 1,
+   "rimborso": 0,
+   "attesa": 697,
+   "righe": 709
   }
  },
  "taratura": {
   "totale": {
-   "righe": 45797,
-   "partite": 5116,
+   "righe": 45820,
+   "partite": 5118,
    "prevista": 54.3,
    "uscita": 54.6,
    "scarto": 0.3,
@@ -135,7 +135,7 @@
   },
   "fasce": [
    {
-    "righe": 7525,
+    "righe": 7529,
     "partite": 4320,
     "prevista": 37.4,
     "uscita": 36.8,
@@ -144,26 +144,26 @@
     "fascia": "35-40%"
    },
    {
-    "righe": 6063,
-    "partite": 3593,
+    "righe": 6066,
+    "partite": 3597,
     "prevista": 42.3,
     "uscita": 43.9,
-    "scarto": 1.6,
+    "scarto": 1.5,
     "errore_std": 0.6,
     "fascia": "40-45%"
    },
    {
-    "righe": 4587,
-    "partite": 3253,
+    "righe": 4588,
+    "partite": 3254,
     "prevista": 47.3,
     "uscita": 47.7,
-    "scarto": 0.3,
+    "scarto": 0.4,
     "errore_std": 0.7,
     "fascia": "45-50%"
    },
    {
-    "righe": 7118,
-    "partite": 3943,
+    "righe": 7122,
+    "partite": 3944,
     "prevista": 52.5,
     "uscita": 52.8,
     "scarto": 0.4,
@@ -171,8 +171,8 @@
     "fascia": "50-55%"
    },
    {
-    "righe": 5930,
-    "partite": 3735,
+    "righe": 5934,
+    "partite": 3739,
     "prevista": 57.4,
     "uscita": 57.7,
     "scarto": 0.3,
@@ -180,8 +180,8 @@
     "fascia": "55-60%"
    },
    {
-    "righe": 4396,
-    "partite": 2937,
+    "righe": 4392,
+    "partite": 2936,
     "prevista": 62.2,
     "uscita": 62.0,
     "scarto": -0.2,
@@ -189,8 +189,8 @@
     "fascia": "60-65%"
    },
    {
-    "righe": 3070,
-    "partite": 2262,
+    "righe": 3078,
+    "partite": 2268,
     "prevista": 67.3,
     "uscita": 69.5,
     "scarto": 2.2,
@@ -198,17 +198,17 @@
     "fascia": "65-70%"
    },
    {
-    "righe": 2192,
+    "righe": 2194,
     "partite": 1782,
     "prevista": 72.4,
-    "uscita": 73.1,
+    "uscita": 73.2,
     "scarto": 0.8,
     "errore_std": 1.0,
     "fascia": "70-75%"
    },
    {
-    "righe": 2328,
-    "partite": 2105,
+    "righe": 2329,
+    "partite": 2106,
     "prevista": 77.8,
     "uscita": 76.2,
     "scarto": -1.6,
@@ -225,8 +225,8 @@
     "fascia": "80-85%"
    },
    {
-    "righe": 460,
-    "partite": 438,
+    "righe": 461,
+    "partite": 439,
     "prevista": 87.3,
     "uscita": 87.6,
     "scarto": 0.3,
@@ -234,11 +234,11 @@
     "fascia": "85-90%"
    },
    {
-    "righe": 298,
-    "partite": 270,
+    "righe": 297,
+    "partite": 269,
     "prevista": 91.7,
-    "uscita": 89.3,
-    "scarto": -2.4,
+    "uscita": 89.2,
+    "scarto": -2.5,
     "errore_std": 1.6,
     "fascia": "90-95%"
    },
@@ -254,8 +254,8 @@
   ],
   "gruppi": [
    {
-    "righe": 24888,
-    "partite": 4972,
+    "righe": 24903,
+    "partite": 4974,
     "prevista": 48.4,
     "uscita": 49.1,
     "scarto": 0.7,
@@ -263,8 +263,8 @@
     "nome": "Combo"
    },
    {
-    "righe": 10426,
-    "partite": 5116,
+    "righe": 10430,
+    "partite": 5118,
     "prevista": 68.0,
     "uscita": 67.8,
     "scarto": -0.2,
@@ -272,17 +272,17 @@
     "nome": "Under Over"
    },
    {
-    "righe": 5243,
-    "partite": 5115,
+    "righe": 5245,
+    "partite": 5117,
     "prevista": 52.2,
     "uscita": 53.1,
-    "scarto": 0.9,
+    "scarto": 1.0,
     "errore_std": 0.7,
     "nome": "1X2"
    },
    {
-    "righe": 5240,
-    "partite": 5115,
+    "righe": 5242,
+    "partite": 5117,
     "prevista": 57.2,
     "uscita": 56.1,
     "scarto": -1.1,
@@ -292,8 +292,8 @@
   ],
   "fonti": [
    {
-    "righe": 40693,
-    "partite": 4442,
+    "righe": 40716,
+    "partite": 4444,
     "prevista": 54.2,
     "uscita": 54.6,
     "scarto": 0.4,
@@ -348,7 +348,7 @@
    {
     "righe": 37,
     "partite": 4,
-    "prevista": 53.8,
+    "prevista": 53.9,
     "uscita": 51.4,
     "scarto": -2.5,
     "errore_std": 8.2,
@@ -374,6 +374,6 @@
    }
   ],
   "dal": "2026-11-03",
-  "al": "2026-12-09"
+  "al": "2026-12-10"
  }
 }

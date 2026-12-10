@@ -4,29 +4,29 @@
    "1": 32731,
    "2": 5358,
    "3": 3312,
-   "4": 1751,
+   "4": 1752,
    "5": 844
   },
-  "totale": 43996,
+  "totale": 43997,
   "brier": 0.5769,
   "brier_clima": 0.6402,
   "fonti": [
    {
     "nome": "betimate",
-    "partite": 42499,
+    "partite": 42500,
     "brier": 0.5776,
     "brier_media": 0.5763
    },
    {
     "nome": "footymetrics",
-    "partite": 4563,
+    "partite": 4564,
     "brier": 0.6029,
-    "brier_media": 0.5926
+    "brier_media": 0.5925
    },
    {
     "nome": "ratingbet",
-    "partite": 3093,
-    "brier": 0.5717,
+    "partite": 3094,
+    "brier": 0.5716,
     "brier_media": 0.5764
    },
    {
@@ -37,19 +37,19 @@
    },
    {
     "nome": "statarea",
-    "partite": 5680,
+    "partite": 5681,
     "brier": 0.6033,
     "brier_media": 0.5969
    }
   ],
   "mercato": {
-   "partite": 11458,
+   "partite": 11459,
    "poche": false,
    "brier": 0.5858,
-   "brier_mercato": 0.5735,
+   "brier_mercato": 0.5734,
    "diff": 0.0124,
    "es": 0.0012,
-   "t": 10.09,
+   "t": 10.11,
    "ic": [
     0.01,
     0.0148
@@ -57,10 +57,10 @@
    "per_fonte": [
     {
      "fonte": "Pinnacle",
-     "partite": 6225,
+     "partite": 6226,
      "diff": 0.0113,
      "es": 0.0015,
-     "t": 7.46
+     "t": 7.49
     },
     {
      "fonte": "AsianOdds",
@@ -86,45 +86,45 @@
    ]
   }
  },
- "aggiornato": "2026-12-09 22:44",
+ "aggiornato": "2026-12-10 05:05",
  "accordo": {
-  "totale": 4194,
+  "totale": 4199,
   "prende": {
    "statarea": {
-    "prese": 1724,
-    "su": 3120,
+    "prese": 1725,
+    "su": 3122,
     "pct": 55.3
    },
    "webpronostici": {
     "prese": 919,
-    "su": 1699,
-    "pct": 54.1
+    "su": 1702,
+    "pct": 54.0
    },
    "consensus": {
-    "prese": 1916,
-    "su": 3639,
-    "pct": 52.7
+    "prese": 1917,
+    "su": 3643,
+    "pct": 52.6
    }
   },
   "mercato": {
-   "partite": 3044,
+   "partite": 3049,
    "poche": false,
-   "brier": 0.5805,
-   "brier_mercato": 0.569,
-   "diff": 0.0114,
+   "brier": 0.5804,
+   "brier_mercato": 0.5689,
+   "diff": 0.0115,
    "es": 0.0023,
-   "t": 5.01,
+   "t": 5.04,
    "ic": [
-    0.0069,
+    0.007,
     0.0159
    ],
    "per_fonte": [
     {
      "fonte": "Pinnacle",
-     "partite": 1545,
-     "diff": 0.0102,
+     "partite": 1550,
+     "diff": 0.0103,
      "es": 0.0032,
-     "t": 3.19
+     "t": 3.23
     },
     {
      "fonte": "AsianOdds",
@@ -151,8 +151,8 @@
   },
   "favorito_mercato": 55.0,
   "testa_a_testa": {
-   "partite": 2634,
-   "consensus": 54.0,
+   "partite": 2638,
+   "consensus": 53.9,
    "mercato": 56.6
   }
  }
