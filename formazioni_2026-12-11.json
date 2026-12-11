@@ -267,7 +267,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Ankle Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Perth Glory": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "D. Solsky",
+     "T. Kuzamba",
+     "C. Deng",
+     "L. Jackson",
+     "Charbel Shamoon",
+     "J. Kucharski",
+     "Lucas Scicluna",
+     "Giovanni De Abreu",
+     "W. Freney",
+     "P. Jacobsz",
+     "S. Despotovski"
+    ]
+   },
+   "Melbourne City": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "J. Nieuwenhuizen",
+     "N. Atkinson",
+     "J. Cascante",
+     "H. Delbridge",
+     "A. Behich",
+     "Matheus Rossetto",
+     "Kavian Rahmani",
+     "A. Nabbout",
+     "E. Marcondes",
+     "M. Memeti",
+     "M. Caputo"
+    ]
+   }
+  },
+  "partita": "Perth Glory - Melbourne City"
  },
  "1584494": {
   "assenti": [
@@ -1172,5 +1207,79 @@
    }
   },
   "partita": "Sabah FA - Kuala Lumpur FA"
+ },
+ "1603105": {
+  "titolari": {
+   "Al-Qadisiyah FC": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "K. Casteels",
+     "G. Álvarez",
+     "Nacho",
+     "Yasir Al Shahrani",
+     "Turki Al Ammar",
+     "T. Reijnders",
+     "J. Weigl",
+     "Musab Al Juwayr",
+     "S. Suleiman",
+     "M. Retegui",
+     "J. Quiñones"
+    ]
+   },
+   "Al-Fateh": {
+    "modulo": "5-3-2",
+    "titolari": [
+     "A. Šemper",
+     "A. Alamine Ali",
+     "M. Lixandru",
+     "K. Boateng",
+     "Abdulaziz Al Suwailem",
+     "Muntathir Al Shaqaq",
+     "Abdulaziz Al Fawaz",
+     "Ali Al Hassan",
+     "Z. Youssouf",
+     "M. Batna",
+     "L. Haraslín"
+    ]
+   }
+  },
+  "partita": "Al-Qadisiyah FC - Al-Fateh"
+ },
+ "1555572": {
+  "titolari": {
+   "Hapoel Petah Tikva": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "O. Katz",
+     "S. Israeli",
+     "A. Moucketou-Moussounda",
+     "O. Israelov",
+     "H. Shalom",
+     "B. Gontran",
+     "E. Asante",
+     "N. Cohen",
+     "T. Altman",
+     "R. Levy",
+     "E. Bille"
+    ]
+   },
+   "Ironi Tiberias": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "I. Sharon",
+     "R. Unger",
+     "O. Bačo",
+     "Z. Morgan",
+     "D. Golani",
+     "M. Badjie",
+     "C. Kouakou",
+     "N. Gbamblé",
+     "E. Shamir",
+     "N. Gotlieb",
+     "Ghanam Case"
+    ]
+   }
+  },
+  "partita": "Hapoel Petah Tikva - Ironi Tiberias"
  }
 }
