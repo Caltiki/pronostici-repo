@@ -822,7 +822,42 @@
     "partite_squadra": 16,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Udinese": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "M. Okoye",
+     "O. Solet",
+     "D. Alaba",
+     "J. Abankwah",
+     "M. Vojvoda",
+     "S. Lovrić",
+     "J. Karlström",
+     "J. Ekkelenkamp",
+     "H. Kamara",
+     "N. Zaniolo",
+     "V. Bayo"
+    ]
+   },
+   "Frosinone": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "L. Palmisani",
+     "A. Oyono",
+     "I. Monterisi",
+     "G. Cittadini",
+     "G. Bracaglia",
+     "P. Masini",
+     "G. Calò",
+     "F. Ghedjemis",
+     "R. Schmid",
+     "A. Zerbin",
+     "T. Bobček"
+    ]
+   }
+  },
+  "partita": "Udinese - Frosinone"
  },
  "1552847": {
   "assenti": [
@@ -961,7 +996,42 @@
     "partite_squadra": 13,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Auxerre": {
+    "modulo": "4-3-2-1",
+    "titolari": [
+     "P. Nardi",
+     "M. Senaya",
+     "S. Diomandé",
+     "T. Siwe",
+     "R. Mandengue",
+     "N. Ahamada",
+     "P. Ekwah",
+     "A. Piedfort",
+     "R. Labeau Lascary",
+     "Mamoudou Cissokho",
+     "C. Archer"
+    ]
+   },
+   "Toulouse": {
+    "modulo": "4-3-2-1",
+    "titolari": [
+     "G. Restes",
+     "I. Diallo",
+     "S. Koumbassa",
+     "M. McKenzie",
+     "C. Tapé",
+     "N. Sigur",
+     "C. Cásseres",
+     "T. Jørgensen",
+     "A. Dønnum",
+     "S. Oppong",
+     "C. Tengstedt"
+    ]
+   }
+  },
+  "partita": "Auxerre - Toulouse"
  },
  "1563324": {
   "assenti": [
@@ -1086,7 +1156,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Hamstring Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Bolton": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "G. Bazunu",
+     "Luca Stephenson",
+     "C. Forino-Joseph",
+     "A. Famewo",
+     "M. Conway",
+     "X. Simons",
+     "J. Sheehan",
+     "Gaizka Larrazabal",
+     "Ruben Rodrigues",
+     "S. Iling-Junior",
+     "T. Bair"
+    ]
+   },
+   "Wrexham": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "A. Patterson",
+     "M. Cleworth",
+     "J. Worrall",
+     "C. Doyle",
+     "Daniel Edward Peter Imray",
+     "G. Dobson",
+     "B. Whiteman",
+     "J. Ekomié",
+     "G. Thomason",
+     "L. O&apos;Brien",
+     "K. Moore"
+    ]
+   }
+  },
+  "partita": "Bolton - Wrexham"
  },
  "1570486": {
   "assenti": [
@@ -1202,7 +1307,42 @@
     "partite_squadra": 16,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Elche": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "M. Dituro",
+     "Buba Sangaré",
+     "Víctor Chust",
+     "Bigas",
+     "R. Revivo",
+     "Martim Neto",
+     "Gonzalo Villar",
+     "Marc Aguado",
+     "Tete Morente",
+     "Fer Niño",
+     "Germán Valera"
+    ]
+   },
+   "Sevilla": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "O. Vlachodimos",
+     "Juan Iglesias",
+     "Andrés Castrín",
+     "Kike Salas",
+     "G. Suazo",
+     "L. Agoumé",
+     "G. Kochorashvili",
+     "R. Vargas",
+     "Y. Fofana",
+     "Félix Correia",
+     "L. Stassin"
+    ]
+   }
+  },
+  "partita": "Elche - Sevilla"
  },
  "1637746": {
   "titolari": {
@@ -2781,5 +2921,153 @@
    }
   },
   "partita": "Voitsberg - FC BW Linz"
+ },
+ "1558701": {
+  "titolari": {
+   "Genk": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "T. Leysen",
+     "M. Smets",
+     "C. Ravych",
+     "J. Kongolo",
+     "K. Amaro",
+     "B. Tahirović",
+     "B. Heynen",
+     "Noah Adedeji-Sternberg",
+     "J. Ito",
+     "D. Heymans",
+     "R. Durosinmi"
+    ]
+   },
+   "OH Leuven": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "D. van den Heuvel",
+     "E. Pletinckx",
+     "N. Dussenne",
+     "R. Nyakossi",
+     "Óscar Gil",
+     "W. George",
+     "S. Schrijvers",
+     "D. Opoku",
+     "E. Addai",
+     "R. Mirisola",
+     "W. Balikwisha"
+    ]
+   }
+  },
+  "partita": "Genk - OH Leuven"
+ },
+ "1580962": {
+  "titolari": {
+   "Paris FC W": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "M. Chavas",
+     "M. N'Dongala",
+     "C. Ould Hocine",
+     "H. Diaz",
+     "Kenza Dufour",
+     "A. Le MogueÌdec",
+     "K. Korošec",
+     "A. Reynders",
+     "Maeline Mendy",
+     "C. Matéo",
+     "É. Viens"
+    ]
+   },
+   "Marseille W": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "E. Burns",
+     "A. Béché",
+     "C. Baltrip-Reyes",
+     "M. Cosson",
+     "Nelly Rodrigues",
+     "L. Missimo",
+     "S. Elisor",
+     "N. Bamenga",
+     "M. Garbino",
+     "M. Bourdieu",
+     "L. Fleury"
+    ]
+   }
+  },
+  "partita": "Paris FC W - Marseille W"
+ },
+ "1575563": {
+  "titolari": {
+   "Academico Viseu": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Ewerton",
+     "Tomás Domingos",
+     "A. Correia",
+     "N. Michelis",
+     "G. Costa",
+     "S. Messeguem",
+     "Luís Silva",
+     "João Guilherme",
+     "C. Kahraman",
+     "Á. Zamora",
+     "André Clóvis"
+    ]
+   },
+   "Arouca": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "I. de Arruabarrena",
+     "Tiago Esgaio",
+     "Javi Sánchez",
+     "José Fontán",
+     "O. Lebedenko",
+     "E. van Ee",
+     "T. Fukui",
+     "A. Trezza",
+     "Lee Hyun-Ju",
+     "N. Djouahra",
+     "Barbero"
+    ]
+   }
+  },
+  "partita": "Academico Viseu - Arouca"
+ },
+ "1639846": {
+  "titolari": {
+   "Mushuc Runa SC": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "J. Collaguazo",
+     "Cristopher Adonis Angulo Caicedo",
+     "Ronny Alfonso Biojo Preciado",
+     "J. Cusme",
+     "Gisson Derian Tenorio Rodriguez",
+     "T. Minda",
+     "Esteban Nicolás Dávila Alarcón",
+     "J. Gonzalez",
+     "M. Perea",
+     "D. Merino",
+     "E. Caicedo"
+    ]
+   },
+   "Deportivo Cuenca": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "F. Ferrero",
+     "Ignacio Ariel Mosquera Arroyo",
+     "E. Guevara",
+     "S. Postel",
+     "C. Gruezo",
+     "B. García",
+     "É. Vega",
+     "J. Ordoñez",
+     "J. Mejia",
+     "R. Ibarra",
+     "C. Benalcazar"
+    ]
+   }
+  },
+  "partita": "Mushuc Runa SC - Deportivo Cuenca"
  }
 }
