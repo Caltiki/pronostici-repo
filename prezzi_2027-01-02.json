@@ -102,7 +102,7 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "1X + Under 4.5",
-  "Prob": 73.1,
+  "Prob": 72.9,
   "Equa": 1.37,
   "Rif_Book": "Pinnacle",
   "InSchedina": "si"
@@ -460,8 +460,8 @@
   "Gruppo": "Gol NoGol",
   "Mercato": "BTTS",
   "Sel": "NoGol",
-  "Prob": 56.7,
-  "Equa": 1.76,
+  "Prob": 56.5,
+  "Equa": 1.77,
   "Rif_Book": "Pinnacle"
  },
  {
@@ -502,8 +502,8 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "1X + Over 1.5",
-  "Prob": 55.6,
-  "Equa": 1.8,
+  "Prob": 55.4,
+  "Equa": 1.81,
   "Rif_Book": "Pinnacle"
  },
  {
@@ -544,8 +544,8 @@
   "Gruppo": "1X2",
   "Mercato": "1X2",
   "Sel": "1",
-  "Prob": 54.3,
-  "Equa": 1.84,
+  "Prob": 53.9,
+  "Equa": 1.86,
   "Rif_Book": "Pinnacle"
  },
  {
@@ -691,8 +691,8 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "1X + Under 2.5",
-  "Prob": 47.8,
-  "Equa": 2.09,
+  "Prob": 47.7,
+  "Equa": 2.1,
   "Rif_Book": "Pinnacle"
  },
  {
@@ -741,27 +741,6 @@
   "Data": "2027-01-02",
   "Ora": "21:00",
   "Campionato": "France: Ligue 1",
-  "Partita": "Lorient - Auxerre",
-  "Casa": "Lorient",
-  "Ospite": "Auxerre",
-  "Linea_OU": 2.25,
-  "Gol_attesi": 2.33,
-  "Margine": 5.0,
-  "Movimento": null,
-  "Principale": "si",
-  "Schedina": "si",
-  "Fonte": "OddsAPI",
-  "Gruppo": "Combo",
-  "Mercato": "Esito + Gol",
-  "Sel": "1X + NoGol",
-  "Prob": 44.7,
-  "Equa": 2.24,
-  "Rif_Book": "Pinnacle"
- },
- {
-  "Data": "2027-01-02",
-  "Ora": "21:00",
-  "Campionato": "France: Ligue 1",
   "Partita": "Troyes - Rennes",
   "Casa": "Troyes",
   "Ospite": "Rennes",
@@ -795,9 +774,30 @@
   "Fonte": "OddsAPI",
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
+  "Sel": "1X + NoGol",
+  "Prob": 44.3,
+  "Equa": 2.26,
+  "Rif_Book": "Pinnacle"
+ },
+ {
+  "Data": "2027-01-02",
+  "Ora": "21:00",
+  "Campionato": "France: Ligue 1",
+  "Partita": "Lorient - Auxerre",
+  "Casa": "Lorient",
+  "Ospite": "Auxerre",
+  "Linea_OU": 2.25,
+  "Gol_attesi": 2.33,
+  "Margine": 5.0,
+  "Movimento": null,
+  "Principale": "si",
+  "Schedina": "si",
+  "Fonte": "OddsAPI",
+  "Gruppo": "Combo",
+  "Mercato": "Esito + Gol",
   "Sel": "X2 + Under 4.5",
-  "Prob": 43.5,
-  "Equa": 2.3,
+  "Prob": 43.8,
+  "Equa": 2.28,
   "Rif_Book": "Pinnacle"
  },
  {
@@ -943,8 +943,8 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "1 + Over 1.5",
-  "Prob": 39.5,
-  "Equa": 2.53,
+  "Prob": 39.1,
+  "Equa": 2.55,
   "Rif_Book": "Pinnacle"
  },
  {
