@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11 07:38",
+ "aggiornato": "2026-12-12 07:38",
  "parametri": {
   "K_MERCATO": 0.5,
   "K_GOL": 0.02,
@@ -9,77 +9,77 @@
   "THETA": 0.08
  },
  "date": [
-  "2026-12-11",
   "2026-12-12",
   "2026-12-13",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
- "partite_storico": 1152175,
- "partite_con_quote": 2874,
+ "partite_storico": 1152237,
+ "partite_con_quote": 2930,
  "misura": {
   "tutte": {
-   "partite": 2873,
-   "brier_modello": 0.5996,
-   "brier_pinnacle": 0.5851,
-   "logloss_modello": 1.0035,
-   "logloss_pinnacle": 0.9826,
-   "diff": 0.0145,
-   "t": 6.61,
+   "partite": 2929,
+   "brier_modello": 0.5995,
+   "brier_pinnacle": 0.5854,
+   "logloss_modello": 1.0033,
+   "logloss_pinnacle": 0.9828,
+   "diff": 0.0141,
+   "t": 6.49,
    "con_elo": {
-    "partite": 2870,
-    "brier_modello": 0.5995,
-    "brier_elo": 0.602,
-    "brier_pinnacle": 0.5848,
-    "diff_modello_elo": -0.0026,
-    "t": -1.4
+    "partite": 2926,
+    "brier_modello": 0.5993,
+    "brier_elo": 0.6022,
+    "brier_pinnacle": 0.5851,
+    "diff_modello_elo": -0.0029,
+    "t": -1.59
    },
    "over_under": {
-    "partite": 832,
+    "partite": 848,
     "brier_modello": 0.4985,
-    "brier_pinnacle": 0.4979,
-    "diff": 0.0005,
-    "t": 0.13
+    "brier_pinnacle": 0.4977,
+    "diff": 0.0008,
+    "t": 0.21
    }
   },
   "ultimi_14_giorni": {
-   "partite": 1566,
-   "brier_modello": 0.6039,
-   "brier_pinnacle": 0.5942,
-   "logloss_modello": 1.0098,
-   "logloss_pinnacle": 0.9958,
-   "diff": 0.0097,
-   "t": 3.65,
+   "partite": 1528,
+   "brier_modello": 0.6011,
+   "brier_pinnacle": 0.5922,
+   "logloss_modello": 1.0056,
+   "logloss_pinnacle": 0.9926,
+   "diff": 0.0089,
+   "t": 3.34,
    "con_elo": {
-    "partite": 1565,
-    "brier_modello": 0.6038,
-    "brier_elo": 0.6095,
-    "brier_pinnacle": 0.594,
-    "diff_modello_elo": -0.0057,
-    "t": -2.2
+    "partite": 1527,
+    "brier_modello": 0.601,
+    "brier_elo": 0.6083,
+    "brier_pinnacle": 0.592,
+    "diff_modello_elo": -0.0073,
+    "t": -2.76
    },
    "over_under": {
-    "partite": 441,
-    "brier_modello": 0.5016,
+    "partite": 435,
+    "brier_modello": 0.5018,
     "brier_pinnacle": 0.4981,
-    "diff": 0.0035,
-    "t": 0.71
+    "diff": 0.0037,
+    "t": 0.77
    }
   },
   "fiducia_alta": {
-   "partite": 15,
-   "brier_modello": 0.646,
-   "brier_pinnacle": 0.6329,
-   "logloss_modello": 1.0611,
-   "logloss_pinnacle": 1.04,
-   "diff": 0.0131,
-   "t": 0.53,
+   "partite": 16,
+   "brier_modello": 0.6453,
+   "brier_pinnacle": 0.6344,
+   "logloss_modello": 1.06,
+   "logloss_pinnacle": 1.0426,
+   "diff": 0.0108,
+   "t": 0.47,
    "con_elo": {
-    "partite": 15,
-    "brier_modello": 0.646,
-    "brier_elo": 0.6508,
-    "brier_pinnacle": 0.6329,
-    "diff_modello_elo": -0.0048,
-    "t": -0.17
+    "partite": 16,
+    "brier_modello": 0.6453,
+    "brier_elo": 0.6507,
+    "brier_pinnacle": 0.6344,
+    "diff_modello_elo": -0.0055,
+    "t": -0.21
    },
    "over_under": {
     "partite": 4,
@@ -90,27 +90,27 @@
    }
   },
   "stesso_campionato": {
-   "partite": 2845,
-   "brier_modello": 0.6007,
-   "brier_pinnacle": 0.5874,
-   "logloss_modello": 1.0051,
-   "logloss_pinnacle": 0.9858,
-   "diff": 0.0133,
-   "t": 6.1,
+   "partite": 2901,
+   "brier_modello": 0.6005,
+   "brier_pinnacle": 0.5876,
+   "logloss_modello": 1.0048,
+   "logloss_pinnacle": 0.986,
+   "diff": 0.0129,
+   "t": 5.98,
    "con_elo": {
-    "partite": 2842,
-    "brier_modello": 0.6005,
-    "brier_elo": 0.6036,
-    "brier_pinnacle": 0.5871,
-    "diff_modello_elo": -0.0031,
-    "t": -1.68
+    "partite": 2898,
+    "brier_modello": 0.6003,
+    "brier_elo": 0.6038,
+    "brier_pinnacle": 0.5873,
+    "diff_modello_elo": -0.0034,
+    "t": -1.87
    },
    "over_under": {
-    "partite": 822,
-    "brier_modello": 0.498,
-    "brier_pinnacle": 0.4978,
-    "diff": 0.0002,
-    "t": 0.04
+    "partite": 838,
+    "brier_modello": 0.4981,
+    "brier_pinnacle": 0.4976,
+    "diff": 0.0005,
+    "t": 0.12
    }
   }
  },
