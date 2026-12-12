@@ -3348,7 +3348,9 @@
         var gol = r0.Gol_Casa != null && r0.Gol_Ospite != null ? r0.Gol_Casa + "-" + r0.Gol_Ospite : "";
         var dentro = g.map(function (r) {
           var i = mostrate.length; mostrate.push(r);
-          return rigaPrezzo(r, i);
+          // (238) il campionato lo dice gia' la testa della scheda; resta
+          // sulla riga solo quando la riga E' la scheda (mercato, un esito)
+          return rigaPrezzo(r, i, !(mercato && g.length === 1));
         }).join("");
         var scelte_ = g.filter(function (r) { return scelte[chiave(r)]; }).length;
         // L'esito della giocata IN SCHEDINA sulla scheda chiusa, come nella
@@ -4743,7 +4745,7 @@
     var grande = stato.sez === "prezzi" && stato.vista.prezzi === "schedina";      // nella Schedina piu' grandi
     return '<div class="bex-riga' + (grande ? " grande" : "") + '">' + pezzi.join(" \u00b7 ") + scartoHtml(meglio, eq) + "</div>";
   }
-  function rigaPrezzo(r, i) {
+  function rigaPrezzo(r, i, senzaLega) {
     var prob = num(r.Prob), equa = num(r.Equa), marg = num(r.Margine);
     var linea = r.Linea_OU, gol = num(r.Gol_attesi), mov = num(r.Movimento);
     var merc = String(r.Mercato || ""), sel = String(r.Sel || "");
@@ -4752,7 +4754,7 @@
     var scelta = !!scelte[k];
 
     var det = [];
-    if (r.Campionato) det.push("<p>" + esc(r.Campionato) + "</p>");
+    if (r.Campionato && senzaLega) det.push("<p>" + esc(r.Campionato) + "</p>");
     det.push("<p>Quota equa " + f2(equa) + " – probabilità " + f0(prob) + "%. " +
       "Sopra quella quota prendi valore, sotto paghi margine.</p>");
     // IL RIFERIMENTO SHARP (11/11): sulle righe 1X2 di AsianOdds, il prezzo
@@ -4837,6 +4839,8 @@
       (fid ? '<span class="pill pill-marg ' + fid[0] + '" data-marg="' + fid[0] + '" title="' + esc(fid[1]) + ' \u00b7 tocca: solo queste">margine ' + f1(marg) + "%</span>" : "") +
       (r._fresca ? '<span class="pill fresca" title="Quota Pinnacle aggiornata">\u21bb ' + esc(r._fresca) + "</span>" : "") +
       "</div>" +
+      // (238) IL CAMPIONATO sopra le squadre, come nel Calendario (12/12).
+      (r.Campionato && !senzaLega ? '<small class="cal-lega-nome">' + esc(r.Campionato) + "</small>" : "") +
       '<div class="partita">' + partitaHtml(r.Casa, r.Ospite, r.Partita, campiRiga(r)) + "</div>" + PROB_CARTA +
       '<div class="sel"><b class="esito-sel">' + esc(etichettaSel(r)) + "</b></div>" + bexHtml(r) + caloHtml(r) +
       (prob != null ? '<div class="pbar"><i style="width:' + Math.min(100, prob) + '%"></i></div>' : "") +
