@@ -1,19 +1,19 @@
 {
  "medio": {
   "copertura": {
-   "1": 33073,
-   "2": 5499,
+   "1": 33074,
+   "2": 5500,
    "3": 3402,
    "4": 1816,
    "5": 868
   },
-  "totale": 44658,
+  "totale": 44660,
   "brier": 0.5769,
   "brier_clima": 0.6402,
   "fonti": [
    {
     "nome": "betimate",
-    "partite": 43156,
+    "partite": 43158,
     "brier": 0.5777,
     "brier_media": 0.5764
    },
@@ -31,9 +31,9 @@
    },
    {
     "nome": "soccersite",
-    "partite": 9054,
+    "partite": 9055,
     "brier": 0.5903,
-    "brier_media": 0.5821
+    "brier_media": 0.582
    },
    {
     "nome": "statarea",
@@ -43,7 +43,7 @@
    }
   ],
   "mercato": {
-   "partite": 11817,
+   "partite": 11819,
    "poche": false,
    "brier": 0.5859,
    "brier_mercato": 0.5735,
@@ -57,7 +57,7 @@
    "per_fonte": [
     {
      "fonte": "Pinnacle",
-     "partite": 6522,
+     "partite": 6524,
      "diff": 0.0116,
      "es": 0.0015,
      "t": 7.87
@@ -86,7 +86,7 @@
    ]
   }
  },
- "aggiornato": "2026-12-12 09:08",
+ "aggiornato": "2026-12-12 12:26",
  "accordo": {
   "totale": 4251,
   "prende": {
