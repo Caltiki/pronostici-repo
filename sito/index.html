@@ -2619,7 +2619,7 @@
   }
 
   function testoCerca(r) {
-    return [r.Partita, r.Casa, r.Ospite, r.Campionato, r.Lega, r.Elenco]
+    return [r.Partita, r.Casa, r.Ospite, r.Campionato, r.Lega, r._lega, r.Elenco]
       .join(" ").toLowerCase();
   }
 
@@ -4836,11 +4836,12 @@
       // DA DOVE VIENE LA QUOTA (112), accanto al margine: e' il margine di
       // quel book. "più book" = la migliore fra piu' bookmaker.
       fonteQuotaHtml(r.Fonte, r) +
+      // (239) il campionato, con l'etichetta che filtra; non dentro la
+      // scheda di Tutte le partite, dove sta gia' in testa
+      (senzaLega ? "" : legaRiga(r.Campionato)) +
       (fid ? '<span class="pill pill-marg ' + fid[0] + '" data-marg="' + fid[0] + '" title="' + esc(fid[1]) + ' \u00b7 tocca: solo queste">margine ' + f1(marg) + "%</span>" : "") +
       (r._fresca ? '<span class="pill fresca" title="Quota Pinnacle aggiornata">\u21bb ' + esc(r._fresca) + "</span>" : "") +
       "</div>" +
-      // (238) IL CAMPIONATO sopra le squadre, come nel Calendario (12/12).
-      (r.Campionato && !senzaLega ? '<small class="cal-lega-nome">' + esc(r.Campionato) + "</small>" : "") +
       '<div class="partita">' + partitaHtml(r.Casa, r.Ospite, r.Partita, campiRiga(r)) + "</div>" + PROB_CARTA +
       '<div class="sel"><b class="esito-sel">' + esc(etichettaSel(r)) + "</b></div>" + bexHtml(r) + caloHtml(r) +
       (prob != null ? '<div class="pbar"><i style="width:' + Math.min(100, prob) + '%"></i></div>' : "") +
@@ -6086,7 +6087,6 @@
     }
 
     var det = [];
-    if (r.Lega) det.push("<p>" + esc(r.Lega) + "</p>");
     det.push("<p>Media delle fonti: 1 " + pv(p1) + " · X " + pv(px) + " · 2 " + pv(p2) + "</p>");
     var acc = accordoSegno(r);
     if (acc) {
@@ -6113,7 +6113,7 @@
     return '<div class="riga"><details><summary>' +
       '<span class="segno">' + esc(segno || "?") + "</span>" +
       '<div class="corpo">' +
-      '<div class="alto"><span>' + esc(r.Ora || "") + "</span>" + golHtml(r) + "<span>" + fonti + (fonti === 1 ? " fonte" : " fonti") + "</span></div>" +
+      '<div class="alto"><span>' + esc(r.Ora || "") + "</span>" + golHtml(r) + legaRiga(r.Lega) + "<span>" + fonti + (fonti === 1 ? " fonte" : " fonti") + "</span></div>" +
       '<div class="partita">' + partitaHtml(r.Casa, r.Ospite, "", campiRiga(r)) + "</div>" + sqHtml(r) +
       (coda ? '<div class="sel">' + coda + "</div>" : "") +
       (acc ? '<div class="accordo-conta">D\u2019accordo ' + articolo(acc.segno) + ": <b>" + acc.si.length +
@@ -6192,7 +6192,6 @@
     }
 
     var det = [];
-    if (r.Lega) det.push("<p>" + esc(String(r.Lega).replace(/\s*\[\d+\]$/, "")) + "</p>");
     det.push("<p>Modello: 1 " + f0(p1) + "% \u00b7 X " + f0(px) + "% \u00b7 2 " + f0(p2) + "%" +
       (num(r.Equa_Segno) != null ? " \u2013 quota del modello sul " + esc(segno) + " " + f2(num(r.Equa_Segno)) : "") + "</p>");
     var usc = segnoUscito(r);
@@ -6233,7 +6232,7 @@
     return '<div class="riga"><details><summary>' +
       '<span class="segno">' + esc(segno || "?") + "</span>" +
       '<div class="corpo">' +
-      '<div class="alto"><span>' + esc(r.Ora || "") + "</span>" + golHtml(r) + esitoSm(r) + (r.Lega ? '<span class="chip">' + esc(String(r.Lega).replace(/\s*\[\d+\]$/, "")) + "</span>" : "") +
+      '<div class="alto"><span>' + esc(r.Ora || "") + "</span>" + golHtml(r) + esitoSm(r) + legaRiga(r.Lega) +
         (r.Fonte_xG === "FotMob" ? '<span class="chip">xG FotMob</span>' : r.Fonte_xG === "API-Football" ? '<span class="chip">xG del sito</span>' : "") + "</div>" +
       '<div class="partita">' + partitaHtml(r.Casa, r.Ospite, "", campiRiga(r)) + "</div>" +
       '<div class="sel">\u03bb ' + f2(lc) + " \u2013 " + f2(lo) + coda + "</div>" +
@@ -7517,7 +7516,7 @@
     return '<div class="riga"><details><summary>' +
       '<span class="segno">' + fav + "</span>" +
       '<div class="corpo">' +
-      '<div class="alto"><span>' + esc(r.Ora || "") + "</span>" + golHtml(r) +
+      '<div class="alto"><span>' + esc(r.Ora || "") + "</span>" + golHtml(r) + legaRiga(r.Lega) +
       (fid ? '<span class="pill ' + fid[0] + '">105 \u00b7 margine ' + f1(marg) + "%</span>" : "") +
       (aff ? '<span class="chip">affidabile</span>' : "") + "</div>" +
       '<div class="partita">' + partitaHtml(r.Casa, r.Ospite, "", campiRiga(r)) + "</div>" + sqHtml(r) +
@@ -7613,6 +7612,8 @@
       return righe.map(function (r) {
         var p = per[s.alias["consensus|" + r.Casa + "|" + r.Ospite]];
         if (!p) return r;
+        // (239) il campionato: consensus_<data>.json non lo porta, la scheda si'
+        if (p.Lega && !r._lega) { var c = {}; for (var kk in r) c[kk] = r[kk]; c._lega = p.Lega; r = c; }
         var segni = (p.Pronostici || []).filter(function (x) {
           return x.Fonte === "xgaura" && x.Mercato === "1X2" && /^[1X2]$/.test(String(x.Sel || ""));
         }).map(function (x) { return x.Sel; });
@@ -7671,7 +7672,7 @@
     return '<div class="riga"><details><summary>' +
       '<span class="segno">' + esc(pron || "?") + "</span>" +
       '<div class="corpo">' +
-      '<div class="alto"><span>' + esc(r.Ora || "") + "</span>" + golHtml(r) + etichettaXgaura(r) + "</div>" +
+      '<div class="alto"><span>' + esc(r.Ora || "") + "</span>" + golHtml(r) + legaRiga(r._lega) + etichettaXgaura(r) + "</div>" +
       '<div class="partita">' + partitaHtml(r.Casa, r.Ospite, "", campiRiga(r)) + "</div>" + sqHtml(r) +
       '<div class="sel">Statarea ' + esc(r["Pron Statarea"]) + " \u00b7 WebPronostici " + esc(r["Pron WebPron"]) + "</div>" +
       tripla("fonti", p1, px, p2) +
@@ -8138,6 +8139,17 @@
     return '<span class="sq" data-lc="' + esc(casa + "|" + ospite) + '">' + logoId(casa, ic, false, dove) + esc(casa) +
       '</span> \u2013 <span class="sq">' + logoId(ospite, io, false, dove) + esc(ospite) + "</span>";
   }
+  // (239) IL CAMPIONATO IN OGNI RIGA, con l'etichetta col bordo accanto
+  // all'ora, la stessa di Mercato Pinnacle e Tutte le partite: toccata,
+  // filtra la pagina su quel campionato. Max l'ha scelta il 12/12 per tutte
+  // le pagine (Pronostici, Mercato AsianOdds, Consenso fonti, Gol attesi,
+  // Statarea + WebPronostici). Il numero fra quadre di Poisson
+  // ("Serie A [135]") non si mostra.
+  function legaRiga(nome) {
+    nome = String(nome || "").replace(/\s*\[\d+\]$/, "").trim();
+    return nome ? '<span class="chip chip-lega" data-lega="' + esc(nome) +
+      '" title="Tocca: solo le partite di questo campionato">' + esc(nome) + "</span>" : "";
+  }
   function partitaHtml(casa, ospite, testo, dove) {
     if (!casa || !ospite) return esc(testo || "");
     // data-lc: la chiave per i LIVE (vedi aggiornaLive), "Casa|Ospite" come
@@ -8272,7 +8284,6 @@
     var k = chiave(r), scelta = !!scelte[k];
     var p = r._p || [];
     var det = [];
-    if (r.Lega) det.push("<p>" + esc(r.Lega) + "</p>");
     det.push("<p>Quote " + esc(r.Fonte === "AsianOdds" ? "del " + nomeQuotaDi(r) : r.Fonte === "OddsAPI" ? nomeQuotaDi(r) + " (The Odds API)" : r.Fonte) + ": <span class=nw><b class=seg>1</b> " + qv(r.Q1) + "</span>" + " · <span class=nw><b class=seg>X</b> " + qv(r.QX) + "</span>" + " · <span class=nw><b class=seg>2</b> " + qv(r.Q2) + "</span>" +
       (marg != null ? " (margine " + mv(marg) + ")" : "") + "</p>");
     if (p[0] != null) det.push("<p>Senza margine: <span class=nw><b class=seg>1</b> " + pv(p[0]) + "</span>" + " · <span class=nw><b class=seg>X</b> " + pv(p[1]) + "</span>" + " · <span class=nw><b class=seg>2</b> " + pv(p[2]) + "</span>" + "</p>");
@@ -8285,7 +8296,7 @@
       "<details><summary>" +
       '<span class="segno">' + esc(esito || "?") + "</span>" +
       '<div class="corpo">' +
-      '<div class="alto"><span>' + esc(r.Ora || "") + "</span>" + fonteQuotaHtml(r.Fonte, r) +
+      '<div class="alto"><span>' + esc(r.Ora || "") + "</span>" + fonteQuotaHtml(r.Fonte, r) + legaRiga(r.Lega) +
       (fid ? '<span class="pill pill-marg ' + fid[0] + '" data-marg="' + fid[0] + '" title="' + esc(fid[1]) + ' \u00b7 tocca: solo queste">margine ' + f1(marg) + "%</span>" : "") + "</div>" +
       '<div class="partita">' + partitaHtml(r.Casa, r.Ospite, "", campiRiga(r)) + "</div>" +
       '<div class="sel">' + sel + (r._quota ? " · quota book " + qv(r._quota) : "") + "</div>" +
