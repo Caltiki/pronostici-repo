@@ -28,6 +28,13 @@ COSA FA, dentro il clone di gh-data, dopo il commit del job:
      da capo, fino a TENTATIVI volte, con una pausa che cresce.
 Stampa sempre il motivo di ogni passo non riuscito.
 
+(12/12) IL PUSH "RIFIUTATO" CHE INVECE E' PASSATO. Il 12/12 alle 10:02 il
+job betimate e' finito in errore con "cannot lock ref 'refs/heads/gh-data':
+is at 9e49ffc... but expected 3d0213e...": ma 9e49ffc era proprio il suo
+commit, gia' sul ramo. GitHub aveva applicato il push e poi risposto con un
+errore. Ora, se il push non va, prima di riprovare si guarda il ramo su
+GitHub: se c'e' gia' il nostro commit, e' pubblicato.
+
 Uso (dentro il clone, remote "origin" gia' impostato, commit gia' fatto):
     python spingi_ghdata.py gh-data
 Esce con 0 se ha pubblicato (o non c'era niente da pubblicare), 1 se no.
@@ -112,6 +119,13 @@ def rifai_sopra(ramo, base):
     return git("commit", "-q", "-m", msg + " (rifatto sopra)").returncode == 0
 
 
+def gia_pubblicato(ramo):
+    """(12/12) Il ramo su GitHub punta gia' al nostro HEAD?"""
+    noi = git("rev-parse", "HEAD").stdout.strip()
+    la = git("ls-remote", "origin", "refs/heads/" + ramo, ok=True).stdout.split()
+    return bool(noi) and bool(la) and la[0] == noi
+
+
 def main():
     ramo = sys.argv[1] if len(sys.argv) > 1 else "gh-data"
     # i CSV d'archivio si uniscono riga per riga invece di fermare il rebase
@@ -135,6 +149,9 @@ def main():
         p = git("push", "-q", "origin", "HEAD:" + ramo)
         if p.returncode == 0:
             print("Pubblicato su {}{}.".format(ramo, "" if t == 1 else " al tentativo {}".format(t)))
+            return 0
+        if gia_pubblicato(ramo):
+            print("Il push ha risposto con un errore, ma il ramo {} ha gia' il nostro commit: pubblicato.".format(ramo))
             return 0
         if t < TENTATIVI:
             attesa = 15 * t
