@@ -2623,6 +2623,62 @@
       .join(" ").toLowerCase();
   }
 
+  // (240) LA RICERCA CHE CAPISCE LE SIGLE (12/12). Prima la ricerca cercava
+  // il testo scritto cosi' com'era: "PSG" trovava solo "PSG U19", non
+  // "Paris Saint Germain"; "P.s.g" niente. Ora, in tutte le caselle di
+  // ricerca del sito:
+  //  - maiuscole, accenti, punti, trattini e apostrofi non contano
+  //    ("P.s.g" = "psg", "Saint-Etienne" = "saint etienne");
+  //  - una sigla di 3 lettere (4 se in maiuscolo o coi punti) trova anche
+  //    le squadre con quelle iniziali ("psg" -> Paris Saint Germain,
+  //    "qpr" -> Queens Park Rangers);
+  //  - qualche nome corto d'uso comune che non e' una sigla delle iniziali
+  //    (SIGLE_CERCA: "bvb", "man utd", "spurs", "barca"...).
+  var SIGLE_CERCA = {
+    "psg": "paris saint germain", "bvb": "dortmund", "man utd": "manchester united",
+    "man united": "manchester united", "man city": "manchester city", "spurs": "tottenham",
+    "wolves": "wolverhampton", "barca": "barcelona", "rbl": "leipzig", "lipsia": "leipzig",
+    "atleti": "atletico madrid"
+  };
+  function chiaveCerca(t) { return senzaAccenti(String(t || "")).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(); }
+  var DOMANDE_CERCA = {};
+  function domandaCerca(q) {
+    if (DOMANDE_CERCA[q] !== undefined) return DOMANDE_CERCA[q];
+    var n = chiaveCerca(q), d = null;
+    if (n) {
+      var attaccata = n.replace(/ /g, ""), soloLettere = /^([a-z0-9] )+[a-z0-9]$/.test(n);
+      var v = [n];
+      if (soloLettere) v.push(attaccata);            // "p s g" -> "psg"
+      var s = SIGLE_CERCA[n] || SIGLE_CERCA[attaccata];
+      if (s) v.push(s);
+      // la sigla: 3 lettere sempre ("psg", "Psg", "P.s.g"); 4 lettere solo
+      // se scritta in maiuscolo o con i punti ("SPAL"), altrimenti "roma"
+      // troverebbe "Ross Ormskirk Milton Abbey"
+      var grezza = String(q || "").trim();
+      var sigla = (n === attaccata || soloLettere) && (/^[a-z]{3}$/.test(attaccata) ||
+        (/^[a-z]{4}$/.test(attaccata) && (soloLettere || grezza === grezza.toUpperCase()))) ? attaccata : "";
+      d = { v: v, sigla: sigla };
+    }
+    return (DOMANDE_CERCA[q] = d);
+  }
+  // testo: dove cercare; q: quello che ha scritto chi cerca; daInizio: la
+  // parola deve cominciare li' ("napoli" non trova "Anapolis").
+  function trovaCerca(testo, q, daInizio) {
+    var d = domandaCerca(q);
+    if (!d) return true;
+    var t = " " + chiaveCerca(testo) + " ";
+    for (var i = 0; i < d.v.length; i++) if (t.indexOf(daInizio ? " " + d.v[i] : d.v[i]) >= 0) return true;
+    if (d.sigla) {
+      var w = t.trim().split(" "), k = d.sigla.length;
+      for (var j = 0; j + k <= w.length; j++) {
+        var ini = "";
+        for (var m = 0; m < k; m++) ini += w[j + m].charAt(0);
+        if (ini === d.sigla) return true;
+      }
+    }
+    return false;
+  }
+
   // ---------------------------------------------------------- disegno
 
   var $cont = document.getElementById("contenuto");
@@ -3062,9 +3118,9 @@
       if (tfR.length) passano = tfR; else TF = null;
     }
     var q = stato.cerca.toLowerCase();
-    var visibili = q ? passano.filter(function (r) { return testoCerca(r).indexOf(q) >= 0; }) : passano;
+    var visibili = q ? passano.filter(function (r) { return trovaCerca(testoCerca(r), q); }) : passano;
     visibili = ordina(sez, visibili.slice());
-    var visRiep = TF ? (q ? baseTess.filter(function (r) { return testoCerca(r).indexOf(q) >= 0; }) : baseTess) : visibili;
+    var visRiep = TF ? (q ? baseTess.filter(function (r) { return trovaCerca(testoCerca(r), q); }) : baseTess) : visibili;
 
     var $r = document.getElementById("righe");
     if (!$r) return;
@@ -3497,7 +3553,7 @@
     function partite(righe) {
       var n = 0, inVista = 0, nomi = [];
       (Array.isArray(righe) ? righe : []).forEach(function (r) {
-        if (testoCerca(r).indexOf(q) < 0) return;
+        if (!trovaCerca(testoCerca(r), q)) return;
         n++;
         if (conf.tiene(r, vista)) inVista++;
         var nome = r.Casa && r.Ospite ? r.Casa + " – " + r.Ospite : (r.Partita || "");
@@ -8507,7 +8563,7 @@
     var q = stato.cerca.toLowerCase();
     var vis = tutte.filter(function (p) {
       if (FONTI.fonte && !p.Pronostici.some(function (x) { return x.Fonte === FONTI.fonte; })) return false;
-      return !q || (p.Casa + " " + p.Ospite + " " + p.Lega).toLowerCase().indexOf(q) >= 0;
+      return !q || trovaCerca(p.Casa + " " + p.Ospite + " " + p.Lega, q);
     });
     // I conti della giornata, su quello che si vede: con una fonte scelta
     // diventano i conti di quella fonte.
@@ -10439,7 +10495,7 @@
           var T = leghe[n][f];
           if (!T) return;
           T.squadre.forEach(function (v) {
-            if (String(v.nome).toLowerCase().indexOf(q) >= 0)
+            if (trovaCerca(v.nome, q))
               trovate.push(Object.assign({}, v, { lega: n, fonte: f === "fotmob" ? "FotMob" : "Understat" }));
           });
         });
@@ -10894,7 +10950,7 @@
       $s.innerHTML = '<div class="camp-sugg-msg">Cerco&hellip;</div>';
       indiceSquadre(leghe).then(function (v) {
         if (normNome($i.value) !== q) return;
-        var r = v.filter(function (x) { return x.k.indexOf(q) >= 0; }).sort(function (a, b) {
+        var r = v.filter(function (x) { return x.k.indexOf(q) >= 0 || trovaCerca(x.n, $i.value); }).sort(function (a, b) {
           return (b.k.indexOf(q) === 0) - (a.k.indexOf(q) === 0) || a.n.localeCompare(b.n);
         }).slice(0, 12);
         $s.innerHTML = r.length ? r.map(function (x) {
@@ -11220,8 +11276,8 @@
     if (!idx) return;
     // dall'inizio di una parola: "napoli" trova Napoli, non Anapolis
     var qq = " " + q;
-    var sq = idx.squadre.filter(function (x) { return (" " + x.n).indexOf(qq) >= 0; }).slice(0, 12);
-    var trov = idx.partite.filter(function (x) { return (" " + x.n).indexOf(qq) >= 0; });
+    var sq = idx.squadre.filter(function (x) { return (" " + x.n).indexOf(qq) >= 0 || trovaCerca(x.n, CERCA.q, true); }).slice(0, 12);
+    var trov = idx.partite.filter(function (x) { return (" " + x.n).indexOf(qq) >= 0 || trovaCerca(x.n, CERCA.q, true); });
     var o = oggi();
     trov.sort(function (a, b) {
       var fa = a.d >= o, fb = b.d >= o;
@@ -11756,7 +11812,7 @@
     if (!$l) return;
     var q = CAL.cerca.trim().toLowerCase();
     var righe = lista.filter(function (x) {
-      if (q && [x.casa, x.ospite, x.lega].join(" ").toLowerCase().indexOf(q) < 0) return false;
+      if (q && !trovaCerca([x.casa, x.ospite, x.lega].join(" "), q)) return false;
       if (CAL.filtro === "sito") return !!sito[String(x.id)];
       if (CAL.filtro === "pin") return !!PIN_G.perId[String(x.id)];
       if (CAL.filtro === "live") return !!statoCal(x).vivo;
@@ -12102,7 +12158,7 @@
       return { x: x, c: c, o: o, p: p, pin: pin, pp: pp, sc: sc };
     }).filter(function (r) {
       if (ELO.filtro === "sito" && !sito[String(r.x.id)]) return false;
-      if (q && [r.x.casa, r.x.ospite, r.x.lega].join(" ").toLowerCase().indexOf(q) < 0) return false;
+      if (q && !trovaCerca([r.x.casa, r.x.ospite, r.x.lega].join(" "), q)) return false;
       return true;
     });
     var ord = {
@@ -12170,7 +12226,7 @@
       var q = ELO.cerca.trim().toLowerCase();
       var v = D.lista.filter(function (s) {
         if (ELO.camp && String(s[5]) !== ELO.camp) return false;
-        return !q || String(s[1]).toLowerCase().indexOf(q) >= 0;
+        return !q || trovaCerca(s[1], q);
       });
       var h = '<p class="conta">' + v.length + " squadre · rating dopo le partite fino al " + esc(D.ultima || "?") + "</p>" +
         '<div class="elo-tab">' + v.slice(0, ELO.quante).map(function (s) {
@@ -12377,7 +12433,7 @@
     var $l = document.getElementById("live-lista");
     if (!$l || !LIVE_PAG.dati) return;
     var q = LIVE_PAG.cerca.trim().toLowerCase();
-    var tiene = function (x) { return !q || [x.casa, x.ospite, x.lega, x.paese].join(" ").toLowerCase().indexOf(q) >= 0; };
+    var tiene = function (x) { return !q || trovaCerca([x.casa, x.ospite, x.lega, x.paese].join(" "), q); };
     var tutte = (LIVE_PAG.dati.partite || []).filter(function (x) { return x && IN_CORSO[x.stato] && tiene(x); });
     var perInizio = function (a, b) { return String(a.inizio || "").localeCompare(String(b.inizio || "")) || String(a.casa).localeCompare(String(b.casa)); };
     var nostre = tutte.filter(nostraLive).sort(perInizio);
