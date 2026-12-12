@@ -3049,19 +3049,34 @@
     m.className = "ora-adesso";
     m.textContent = "adesso \u00b7 " + adessoHM();
     el.parentNode.insertBefore(m, el);
+    // (241) LA RIGA "ADESSO" SI FERMAVA PIU' IN BASSO (12/12, telefono: sopra
+    // si vedeva ancora mezza partita prima). Le card sopra si allungano
+    // dopo il primo disegno (stemmi, Elo, quote) anche oltre i 2 secondi in
+    // cui si ricorreggeva, e sul telefono la barra degli indirizzi che si
+    // nasconde cambia scrollY: il vecchio controllo "si e' scorso a mano"
+    // lo scambiava per un dito e smetteva di correggere. Ora: si riallinea
+    // ogni volta che la pagina cambia altezza, per 8 secondi, e si smette
+    // solo quando chi legge tocca, scorre o preme un tasto davvero.
     var guscio = document.querySelector(".sez-guscio");
-    var su = (guscio ? guscio.getBoundingClientRect().height : 80) + 18;
-    var fatta = null;
+    var mano = false, ro = null;
+    var tocco = function () { mano = true; };
+    var EVENTI = ["touchstart", "wheel", "mousedown", "keydown"];
+    EVENTI.forEach(function (ev) { window.addEventListener(ev, tocco, { passive: true }); });
     var vai = function () {
-      // se nel frattempo si e' scorso a mano, si lascia stare
-      if (fatta != null && Math.abs(window.scrollY - fatta) > 4) return;
-      fatta = Math.max(0, m.getBoundingClientRect().top + window.scrollY - su);
-      window.scrollTo({ top: fatta, behavior: "instant" });
+      if (mano || !m.isConnected) return;
+      var su = (guscio ? guscio.getBoundingClientRect().height : 80) + 18;
+      var dove = Math.max(0, m.getBoundingClientRect().top + window.scrollY - su);
+      if (Math.abs(window.scrollY - dove) > 2) window.scrollTo({ top: dove, behavior: "instant" });
     };
     vai();
-    // le card si allungano un poco dopo (Elo, quote, stemmi): si ricorregge
+    try { ro = new ResizeObserver(vai); ro.observe(document.body); } catch (e) { ro = null; }
     setTimeout(vai, 700);
     setTimeout(vai, 1800);
+    setTimeout(function () {
+      vai();
+      if (ro) ro.disconnect();
+      EVENTI.forEach(function (ev) { window.removeEventListener(ev, tocco); });
+    }, 8000);
   }
 
   function ridisegnaRighe() {
