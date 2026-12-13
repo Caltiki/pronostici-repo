@@ -569,7 +569,42 @@
     "tipo": "Questionable",
     "motivo": "Knee Injury - ACL"
    }
-  ]
+  ],
+  "titolari": {
+   "PSV Eindhoven": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "M. Kovář",
+     "S. Dest",
+     "L. Geertruida",
+     "Yarek Gasiorowski",
+     "F. Kostić",
+     "P. Wanner",
+     "K. Sano",
+     "E. Bajraktarevic",
+     "G. Til",
+     "R. van Bommel",
+     "R. Pepi"
+    ]
+   },
+   "Telstar": {
+    "modulo": "5-4-1",
+    "titolari": [
+     "R. Koeman",
+     "Gerald Alders",
+     "Isaiah Ahmed",
+     "A. Soualhia",
+     "M. Peersman",
+     "J. Hardeveld",
+     "A. Martha",
+     "N. Shenkman",
+     "N. Rossen",
+     "P. Brouwer",
+     "N. Þórisson"
+    ]
+   }
+  },
+  "partita": "PSV Eindhoven - Telstar"
  },
  "1550232": {
   "assenti": [
@@ -694,7 +729,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Lazio": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "C. Mandas",
+     "R. Floriani Mussolini",
+     "Diogo Leite",
+     "O. Provstgaard",
+     "Nuno Tavares",
+     "D. Frattesi",
+     "R. Belahyane",
+     "K. Taylor",
+     "G. Isaksen",
+     "T. Noslin",
+     "M. Zaccagni"
+    ]
+   },
+   "AS Roma": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "M. Svilar",
+     "L. Balerdi",
+     "E. Ndicka",
+     "Hermoso",
+     "E. Lulli",
+     "M. Koné",
+     "B. Cristante",
+     "N. Molina",
+     "P. Dybala",
+     "M. Soulé",
+     "D. Malen"
+    ]
+   }
+  },
+  "partita": "Lazio - AS Roma"
  },
  "1570483": {
   "assenti": [
@@ -4274,6 +4344,7 @@
    "S. Musah (Werder Bremen)",
    "M. N'Diaye (Werder Bremen)",
    "J. Stage (Werder Bremen)",
+   "N. Stark (Werder Bremen)",
    "K. Topp (Werder Bremen)",
    "M. Weiser (Werder Bremen)",
    "R. Andrich (Bayer Leverkusen)",
@@ -4435,6 +4506,21 @@
     "gol": 0,
     "ass": 0,
     "voto": null,
+    "gol_squadra": 30,
+    "partite_squadra": 14,
+    "quota_gol": 0
+   },
+   {
+    "nome": "N. Stark",
+    "squadra": "Werder Bremen",
+    "tipo": "Missing Fixture",
+    "motivo": "Illness",
+    "pres": 0,
+    "tit": 0,
+    "min": 0,
+    "gol": 0,
+    "ass": 0,
+    "voto": 0.0,
     "gol_squadra": 30,
     "partite_squadra": 14,
     "quota_gol": 0
@@ -5558,5 +5644,893 @@
    }
   },
   "partita": "Boluspor - İstanbulspor"
+ },
+ "1598104": {
+  "titolari": {
+   "Bangkok United": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "P. Khammai",
+     "J. Strauß",
+     "K. Nontharat",
+     "Everton",
+     "Lee Ki-Je",
+     "P. A-nan",
+     "Y. Cohen",
+     "A. Cáceres",
+     "W. Pomphan",
+     "Willian Popp",
+     "Muhsen Al Ghassani"
+    ]
+   },
+   "Chonburi FC": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "K. Mendoza",
+     "S. Channgom",
+     "K. Linares",
+     "Wellington Priori",
+     "J. Sattham",
+     "Bruno Ritter",
+     "Y. Burapha",
+     "S. Sontisawat",
+     "Ryoma Ito",
+     "Stênio Júnior",
+     "Dennis Murillo"
+    ]
+   }
+  },
+  "partita": "Bangkok United - Chonburi FC"
+ },
+ "1576564": {
+  "titolari": {
+   "Farense": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "J. Tånnander",
+     "Lucas D'Agrella",
+     "Gonçalo Silva",
+     "N. Zolotić",
+     "Alex Pinto",
+     "Rafael Teixeira",
+     "Cláudio Falcão",
+     "S. Singh",
+     "Derick Poloni",
+     "João Resende",
+     "André Candeias"
+    ]
+   },
+   "Amarante": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "Diogo Figueiredo",
+     "Feliciano Mendes",
+     "João Filipe",
+     "Gonçalo Cunha",
+     "lawrence",
+     "Tokinho",
+     "Nito Gomes",
+     "Ian Custódio",
+     "Rudi Almeida",
+     "A. Idache",
+     "Rúben Alves"
+    ]
+   }
+  },
+  "partita": "Farense - Amarante"
+ },
+ "1573668": {
+  "titolari": {
+   "Granada": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Laura Sanchez Comuñas",
+     "B. Munoz",
+     "G. R. Alvarez Huerta",
+     "Juliana",
+     "Teresa Merida",
+     "V. Molina",
+     "Miku Ito",
+     "Daniela Miñambres",
+     "W. Fon",
+     "Bárbara López",
+     "I. Santiago"
+    ]
+   },
+   "Athletic Club W": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Eunate Astralaga",
+     "A. Martinez",
+     "Maddi Torre",
+     "Bibiane Schulze",
+     "N. Zaldivar",
+     "Ane Elexpuru",
+     "Clara Pinedo",
+     "Irene Oguiza",
+     "Jone Amezaga",
+     "A. Azkona",
+     "Sara Ortega"
+    ]
+   }
+  },
+  "partita": "Granada - Athletic Club W"
+ },
+ "1565554": {
+  "titolari": {
+   "Kolos Kovalivka": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "I. Pakholyuk",
+     "Z. Rukhadze",
+     "E. Kozik",
+     "V. Shershen",
+     "A. Tsurikov",
+     "O. Demchenko",
+     "A. Gusol",
+     "N. Gagnidze",
+     "A. Rrapaj",
+     "I. Kasalla",
+     "Y. Klymchuk"
+    ]
+   },
+   "Zorya Luhansk": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "V. Rybak",
+     "I. Perduta",
+     "Jordan",
+     "A. JanjiÄ",
+     "V. Kravets",
+     "A. Slesar",
+     "M. Boyko",
+     "J. Bašić",
+     "D. Popara",
+     "I. Nesterenko",
+     "I. Gorbach"
+    ]
+   }
+  },
+  "partita": "Kolos Kovalivka - Zorya Luhansk"
+ },
+ "1598105": {
+  "titolari": {
+   "Pattani": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "D. Damyanov",
+     "B. Theppawong",
+     "Rodolfo Filemon",
+     "Maicon Douglas",
+     "C. Buran",
+     "F. Nunes",
+     "T. Prueangna",
+     "J. Phokhi",
+     "Nacho Abeledo",
+     "Igor Neves",
+     "J. Da Sylva"
+    ]
+   },
+   "Rayong FC": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "W. Ganthong",
+     "S. Romphopak",
+     "H. Katano",
+     "Mayron Marques",
+     "T. Pimoytha",
+     "João Afonso",
+     "C. Pombubpha",
+     "P. Phothep",
+     "P. Kaminthong",
+     "João Felipe",
+     "M. Sarakum"
+    ]
+   }
+  },
+  "partita": "Pattani - Rayong FC"
+ },
+ "1565558": {
+  "titolari": {
+   "Polessya": {
+    "modulo": "4-3-2-1",
+    "titolari": [
+     "Y. Volynets",
+     "M. Kravchenko",
+     "S. Chobotenko",
+     "E. Sarapiy",
+     "B. Krushynskyi",
+     "V. Shepelev",
+     "R. Babenko",
+     "O. Fedor",
+     "V. Veleten",
+     "M. Bragaru",
+     "I. Krasnopir"
+    ]
+   },
+   "Chornomorets": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "C. Aniagboso",
+     "O. Pushkarev",
+     "V. Kurko",
+     "M. Farina",
+     "M. Kogut",
+     "M. Jobe",
+     "G. Robakidze",
+     "D. Alefirenko",
+     "V. Faraseenko",
+     "K. Popov",
+     "A. Khoma"
+    ]
+   }
+  },
+  "partita": "Polessya - Chornomorets"
+ },
+ "1573670": {
+  "titolari": {
+   "Real Sociedad W": {
+    "modulo": "5-4-1",
+    "titolari": [
+     "Julia Arrula",
+     "A. Vicente",
+     "Esther Laborde",
+     "Nahia Aparicio",
+     "Claudia Florentino",
+     "Cecilia Marcos",
+     "Arola Aparicio",
+     "Paula Fernández",
+     "K. Cahynová",
+     "Ainhoa MarÃ­n",
+     "Nerea Eizagirre"
+    ]
+   },
+   "Atletico Madrid W": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Genesis Perez",
+     "Lucía Rodríguez",
+     "V. Calligaris",
+     "Lauren",
+     "Rosa Otermin",
+     "N. Martin",
+     "Maite Zubieta",
+     "A. Poljak",
+     "Luany",
+     "S. Jensen",
+     "Jennifer Hermoso"
+    ]
+   }
+  },
+  "partita": "Real Sociedad W - Atletico Madrid W"
+ },
+ "1576565": {
+  "titolari": {
+   "Sporting CP B": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Francisco Silva",
+     "Rodrigo Rodrigues",
+     "Kauã Oliveira",
+     "Lucas Taibo",
+     "Rodrigo Dias",
+     "M. Tanlongo",
+     "Samuel Justo",
+     "M. Sanha",
+     "Mauro Couto",
+     "Paulo Cardoso",
+     "Rafael Ferreira Nel"
+    ]
+   },
+   "Academica": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Victor Braga",
+     "Xavi",
+     "Ricardo Teixeira",
+     "Ni",
+     "Hélder Lopes",
+     "J. Sinisterra",
+     "Marcos Paulo",
+     "Hugo Nunes",
+     "Rui Gomes",
+     "A. Coundoul",
+     "A. Mané"
+    ]
+   }
+  },
+  "partita": "Sporting CP B - Academica"
+ },
+ "1565560": {
+  "titolari": {
+   "Veres Rivne": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Oleksandr Kharechko",
+     "K. Stamoulis",
+     "I. Kharatin",
+     "I. Sanotskyi",
+     "Pavlo Bagriy",
+     "V. Sharay",
+     "D. Checher",
+     "R. Baran",
+     "André Gonçalves",
+     "K. Cipot",
+     "Alagie Wally"
+    ]
+   },
+   "FC Kharkiv": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "H. Ermakov",
+     "I. Krupskyi",
+     "V. Salyuk",
+     "A. Shabanov",
+     "A. Smolyakov",
+     "D. Antyukh",
+     "I. Kalyuzhnyi",
+     "Y. Pavlyuk",
+     "B. Zabërgja",
+     "C. Paraco",
+     "E. Rashica"
+    ]
+   }
+  },
+  "partita": "Veres Rivne - FC Kharkiv"
+ },
+ "1553256": {
+  "titolari": {
+   "Korona Kielce": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "X. Dziekoński",
+     "N. Barczak",
+     "K. Sotiriou",
+     "A. Mosór",
+     "K. Matuszewski",
+     "C. Mena",
+     "M. Remacle",
+     "P. Hellebrand",
+     "D. Błanik",
+     "Kamil Jakubczyk",
+     "Daniel Bak"
+    ]
+   },
+   "Jagiellonia": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "S. Abramowicz",
+     "Rodrigo Conceição",
+     "A. Konstantopoulos",
+     "D. Stojinović",
+     "B. Wdowik",
+     "Eryk Kozlowski",
+     "A. Klynge",
+     "Jesús Imaz",
+     "Z. Zalewski",
+     "N. Prelec",
+     "K. Szmyt"
+    ]
+   }
+  },
+  "partita": "Korona Kielce - Jagiellonia"
+ },
+ "1642217": {
+  "titolari": {
+   "Mumbai City": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "Ashish Sibi",
+     "Lazar Ćirković",
+     "Carlos Delgado",
+     "Nathan Rodrigues",
+     "Farukh Choudhary",
+     "Sergio Llamas",
+     "Lalnuntluanga Bawitlung",
+     "Zothanpuia Zothanpuia",
+     "Akash Mishra",
+     "Brandon Fernandes",
+     "Wilmar Jordan"
+    ]
+   },
+   "East Bengal II": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Phurba Tempa Lachenpa",
+     "Hardik Bhatt",
+     "Chungnunga Lal",
+     "Sandip Mandi",
+     "Jay Gupta",
+     "Bipin Singh",
+     "Rohit Kumar",
+     "Jeakson Singh",
+     "Vishnu PV",
+     "Łukasz Zwoliński",
+     "Dani Ramirez"
+    ]
+   }
+  },
+  "partita": "Mumbai City - East Bengal II"
+ },
+ "1601301": {
+  "titolari": {
+   "Sassuolo W": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "Noemi Benz",
+     "Caterina Venturelli",
+     "S. Caiazzo",
+     "D. Cox",
+     "Katja Skupień",
+     "M. Brustia",
+     "H. Fercocq",
+     "A. Andersone",
+     "D. Philtjens",
+     "P. StaniÄ",
+     "L. Clelland"
+    ]
+   },
+   "Lazio W": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "Leah Freeman",
+     "C. Masu",
+     "M. Connolly",
+     "C. Zannini",
+     "Andrea Karoline Nymo Holmstrøm",
+     "E. Goldoni",
+     "J. Roddar",
+     "M. Monnecchi",
+     "Carla Camacho",
+     "M. Sciabica",
+     "N. Ngueleu"
+    ]
+   }
+  },
+  "partita": "Sassuolo W - Lazio W"
+ },
+ "1598106": {
+  "titolari": {
+   "Uthai Thani": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Caíque",
+     "J. Wachpirom",
+     "W. Playnum",
+     "J. Giraldo",
+     "C. Charalampous",
+     "W. Weidersjoe",
+     "R. Maikami",
+     "Kelvin",
+     "B. Davis",
+     "T. Rattanapoom",
+     "A. Boodjinda"
+    ]
+   },
+   "BG Pathum United": {
+    "modulo": "3-1-4-2",
+    "titolari": [
+     "S. Anuin",
+     "K. Kaman",
+     "A. Belmonte",
+     "C. Buaphan",
+     "S. Pongsuwan",
+     "W. Choolthong",
+     "S. Yooyen",
+     "Raniel",
+     "E. Osmanović",
+     "A. Coffey",
+     "C. Songkrasin"
+    ]
+   }
+  },
+  "partita": "Uthai Thani - BG Pathum United"
+ },
+ "1635123": {
+  "titolari": {
+   "BSK Banja Luka": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "Srđan Modić",
+     "Domagoj Čulina",
+     "Saša Marjanović",
+     "Diouf Cherif Atab",
+     "Filip Račić",
+     "Boro Erić",
+     "David Čavić",
+     "Fedor Predragović",
+     "Juraj Ljubić",
+     "Nedim Keranovic",
+     "Stefan Marčetić"
+    ]
+   },
+   "Borac Banja Luka": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Damjan Siskovski",
+     "Branimir Cipetić",
+     "Bart Meijers",
+     "Abel Pascual",
+     "Sebastian Herrera",
+     "Ivan Kukavica",
+     "Srđan Grahovac",
+     "Amar Milak",
+     "Stojan Vranješ",
+     "Alessio Curci",
+     "Karlo Perić"
+    ]
+   }
+  },
+  "partita": "BSK Banja Luka - Borac Banja Luka"
+ },
+ "1607744": {
+  "titolari": {
+   "Crystal Palace W": {
+    "modulo": "3-4-1-2",
+    "titolari": [
+     "P. Peyraud-Magnin",
+     "A. Swaby",
+     "A. Everett",
+     "T. Goldie",
+     "J. Napier",
+     "S. Enge",
+     "F. Tsunoda",
+     "L. Lloyd-Smith",
+     "A. Blanchard",
+     "A. Larkin",
+     "S. O’Brien"
+    ]
+   },
+   "Manchester City W": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Yamashita",
+     "K. Casparij",
+     "J. Rose",
+     "R. Knaak",
+     "C. Wamser",
+     "L. Blindkilde",
+     "Y. Hasegawa",
+     "B. Mead",
+     "A. Fujino",
+     "S. Coffey",
+     "K. Shaw"
+    ]
+   }
+  },
+  "partita": "Crystal Palace W - Manchester City W"
+ },
+ "1607741": {
+  "titolari": {
+   "Manchester United W": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "P. Tullis-Joyce",
+     "H. Lundkvist",
+     "M. Le Tissier",
+     "D. Janssen",
+     "A. Sandberg",
+     "J. Olme",
+     "H. Miyazawa",
+     "C. Bizet Ildhusøy",
+     "E. Toone",
+     "S. Awujo",
+     "E. Terland"
+    ]
+   },
+   "Brighton W": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "C. Nnadozie",
+     "M. Mpomé",
+     "C. Hayes",
+     "M. Vanegas",
+     "M. Olislagers",
+     "M. Symonds",
+     "K. Seike",
+     "L. Wälti",
+     "O. Tvedten",
+     "O. Garcia",
+     "F. Kirby"
+    ]
+   }
+  },
+  "partita": "Manchester United W - Brighton W"
+ },
+ "1598107": {
+  "titolari": {
+   "Rasi Salai United": {
+    "modulo": "5-3-2",
+    "titolari": [
+     "Gabriel Bernard",
+     "P. Petra",
+     "Thitiphong Photumtha",
+     "S. Kunmee",
+     "N. Orji",
+     "A. Nusonsala",
+     "P. Wongsa",
+     "Nattapon Yongsakool",
+     "Ricardo Cardoso",
+     "Gilberto Macena",
+     "Kim Ji-Min"
+    ]
+   },
+   "Sisaket United": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Steven van Dijk",
+     "Borech",
+     "Pakornkiat Kaena",
+     "I. Honny",
+     "Chutikom Klinjumpasri",
+     "K. Wongma",
+     "N. Kamnet",
+     "S. Sutthisak",
+     "M. Doucouré",
+     "Jefinho",
+     "D. Darbellay"
+    ]
+   }
+  },
+  "partita": "Rasi Salai United - Sisaket United"
+ },
+ "1560101": {
+  "titolari": {
+   "Sigma Olomouc": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "Jan Koutný",
+     "J. Král",
+     "M. Malý",
+     "L. Lurvink",
+     "H. Mikaelsson",
+     "M. Soldo",
+     "M. Beran",
+     "A. Ekeroth",
+     "D. Janošek",
+     "V. Sejk",
+     "A. Ghali"
+    ]
+   },
+   "Slovácko": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "M. Heča",
+     "Š. Slončík",
+     "J. Behiratche",
+     "Tomáš Král",
+     "Gigli Ndefe",
+     "D. Tetour",
+     "M. Trávník",
+     "P. Blahút",
+     "M. Havlík",
+     "L. Vorlický",
+     "D. Puškáč"
+    ]
+   }
+  },
+  "partita": "Sigma Olomouc - Slovácko"
+ },
+ "1560302": {
+  "titolari": {
+   "Zalaegerszegi TE": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "B. Gundel-Takács",
+     "A. Csonka",
+     "J. Peraza",
+     "Fernando José Vera García",
+     "Calderón",
+     "B. Kiss",
+     "F. Amato",
+     "Marlon",
+     "Max",
+     "Matheus Machado",
+     "Danylo Krevsun"
+    ]
+   },
+   "Budapest Honved": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "O. Hadžikić",
+     "B. Pauljević",
+     "Á. Baki",
+     "I. Pekár",
+     "P. Garcia",
+     "T. Somogyi",
+     "D. Csontos",
+     "K. Kantor",
+     "R. Eddarraj",
+     "P. Pinte",
+     "Alberto Marí"
+    ]
+   }
+  },
+  "partita": "Zalaegerszegi TE - Budapest Honved"
+ },
+ "1558698": {
+  "titolari": {
+   "Anderlecht": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "C. Coosemans",
+     "A. Maamar",
+     "G. Biancone",
+     "L. Pétrot",
+     "L. Augustinsson",
+     "L. Ambros",
+     "M. Stroeykens",
+     "T. Aasgaard",
+     "Jayden Onia Seke",
+     "M. CvetkoviÄ",
+     "A. Bertaccini"
+    ]
+   },
+   "Charleroi": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "M. Koné",
+     "K. Van Den Kerkhof",
+     "A. Ousou",
+     "C. Keita",
+     "M. Nzita",
+     "A. Boukamir",
+     "Y. Khalifi",
+     "P. Pflücke",
+     "J. Romsaas",
+     "F. Situmona Mbemba",
+     "A. Scheidler"
+    ]
+   }
+  },
+  "partita": "Anderlecht - Charleroi"
+ },
+ "1584104": {
+  "titolari": {
+   "SG Sonnenhof Grossaspach": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "M. Reule",
+     "Jan Elias Rahn",
+     "A. Aidonis",
+     "A. Nuraj",
+     "L. Molinari",
+     "Loris Maier",
+     "M. Kunde",
+     "Volkan Celiktas",
+     "L. Öztunalı",
+     "N. Pollex",
+     "T. Rossmann"
+    ]
+   },
+   "Alemannia Aachen": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "M. Riemann",
+     "J. da Silva Kiala",
+     "M. Hanraths",
+     "D. Leonard",
+     "L. Scepanik",
+     "M. Loune",
+     "D. Wiebe",
+     "Matti Wagner",
+     "Georg Ermolaev",
+     "M. Schröers",
+     "L. Köster"
+    ]
+   }
+  },
+  "partita": "SG Sonnenhof Grossaspach - Alemannia Aachen"
+ },
+ "1576263": {
+  "titolari": {
+   "SpVgg Greuther Fürth": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Florian Hellstern",
+     "J. Dehm",
+     "J. Heuer",
+     "Hendry Aron Blank",
+     "G. Itter",
+     "D. Srbeny",
+     "F. Ademi",
+     "D. Arifi",
+     "A. Keller",
+     "F. Klaus",
+     "O. Sillah"
+    ]
+   },
+   "VfL Wolfsburg": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "T. Wellenreuther",
+     "K. Fischer",
+     "H. Wahl",
+     "Cleiton",
+     "A. Zehnter",
+     "Vinicius Souza",
+     "F. Reese",
+     "Bence Dárdai",
+     "A. Bernhardsson",
+     "F. Hornby",
+     "A. Besio"
+    ]
+   }
+  },
+  "partita": "SpVgg Greuther Fürth - VfL Wolfsburg"
+ },
+ "1576261": {
+  "titolari": {
+   "VfL Bochum": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "T. Horn",
+     "S. Klaiber",
+     "M. Steinwender",
+     "Y. Karademir",
+     "M. Wittek",
+     "E. Çokaj",
+     "T. Meyer",
+     "J. Steuckers",
+     "K. Miyoshi",
+     "P. Hofmann",
+     "C. Rasmussen"
+    ]
+   },
+   "1. FC Heidenheim": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Frank  Feller",
+     "Tim Radöhl",
+     "P. Mainka",
+     "T. Siersleben",
+     "M. Heule",
+     "M. Costly",
+     "J. Schöppner",
+     "M. Zrilic",
+     "C. Conteh",
+     "P. Hennrich",
+     "B. Zivzivadze"
+    ]
+   }
+  },
+  "partita": "VfL Bochum - 1. FC Heidenheim"
+ },
+ "1576268": {
+  "titolari": {
+   "VfL Osnabrück": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "J. Krumrey",
+     "T. Janotta",
+     "J. Müller",
+     "N. Wiemann",
+     "P. Kammerbauer",
+     "L. Flach",
+     "A. Beck",
+     "J. Gómez",
+     "I. Badjie",
+     "D. Kyereh",
+     "R. Meißner"
+    ]
+   },
+   "FC St. Pauli": {
+    "modulo": "3-4-1-2",
+    "titolari": [
+     "B. Voll",
+     "D. Nemeth",
+     "M. Mathisen",
+     "T. Ando",
+     "A. Pyrka",
+     "M. Rasmussen",
+     "J. Fujita",
+     "E. Ahlstrand",
+     "B. Hrgota",
+     "M. Kaars",
+     "Abdoulie Ceesay"
+    ]
+   }
+  },
+  "partita": "VfL Osnabrück - FC St. Pauli"
  }
 }
