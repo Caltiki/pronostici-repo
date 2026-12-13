@@ -6230,7 +6230,42 @@
     "partite_squadra": 20,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Napoli": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "V. Milinković-Savić",
+     "G. Di Lorenzo",
+     "S. Beukema",
+     "Amir Rrahmani",
+     "M. Olivera",
+     "K. De Bruyne",
+     "B. Gilmour",
+     "S. McTominay",
+     "Giovane",
+     "R. Højlund",
+     "N. Lang"
+    ]
+   },
+   "AC Milan": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "M. Maignan",
+     "Mario Gila",
+     "K. De Winter",
+     "S. Pavlović",
+     "F. Tomori",
+     "Y. Musah",
+     "L. Modrić",
+     "Diego Moreira",
+     "O. Hutchinson",
+     "C. Pulišić",
+     "Gonçalo Ramos"
+    ]
+   }
+  },
+  "partita": "Napoli - AC Milan"
  },
  "1552854": {
   "assenti": [
@@ -6403,7 +6438,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Lyon": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "D. Greif",
+     "F. Bacher",
+     "M. Niakhaté",
+     "N. Tagliafico",
+     "Z. Athekame",
+     "T. Tessmann",
+     "C. Tolisso",
+     "Abner",
+     "E. Nuamah",
+     "Keito Nakamura",
+     "K. Merah"
+    ]
+   },
+   "Marseille": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "J. de Lange",
+     "T. Weah",
+     "C. Egan-Riley",
+     "N. Aguerd",
+     "U. Garcia",
+     "P. Højbjerg",
+     "T. Nnadi",
+     "A. Harit",
+     "H. Abdelli",
+     "Igor Paixão",
+     "A. Gouiri"
+    ]
+   }
+  },
+  "partita": "Lyon - Marseille"
  },
  "1570490": {
   "assenti": [
@@ -6496,7 +6566,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
    }
-  ]
+  ],
+  "titolari": {
+   "Real Madrid": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "T. Courtois",
+     "F. Valverde",
+     "A. Rüdiger",
+     "D. Huijsen",
+     "Álvaro Fernández",
+     "Bernardo Silva",
+     "E. Camavinga",
+     "A. Güler",
+     "J. Bellingham",
+     "Vinícius Júnior",
+     "Kylian Mbappé"
+    ]
+   },
+   "Osasuna": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "Sergio Herrera",
+     "F. Boyomo",
+     "Catena",
+     "Jorge Herrando",
+     "V. Rosier",
+     "Moncayola",
+     "Lucas Torró",
+     "Diego Rico",
+     "Aimar Oroz",
+     "Raul Moro",
+     "A. Budimir"
+    ]
+   }
+  },
+  "partita": "Real Madrid - Osasuna"
  },
  "1556186": {
   "titolari": {
@@ -9988,5 +10093,227 @@
    }
   },
   "partita": "Rapid - Uta Arad"
+ },
+ "1639815": {
+  "titolari": {
+   "Independiente del Valle": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "G. Villar",
+     "J. Espinoza",
+     "Andy René Velasco García",
+     "A. Gómez",
+     "G. Cortéz",
+     "Jesús Adrian Carabalí Yubi",
+     "Y. Vásquez",
+     "Hans Stalin Peralta Montezuma",
+     "Y. Ochoa",
+     "E. Quintero",
+     "D. Reasco"
+    ]
+   },
+   "Barcelona SC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "J. Angulo",
+     "A. Rangel",
+     "J. Báez",
+     "C. Medina",
+     "J. Perlaza",
+     "M. Lugo",
+     "J. Intriago",
+     "B. Castillo",
+     "D. Díaz",
+     "Jefferson Wila",
+     "Yordi Vernaza"
+    ]
+   }
+  },
+  "partita": "Independiente del Valle - Barcelona SC"
+ },
+ "1654206": {
+  "titolari": {
+   "Real Potosí": {
+    "modulo": "5-4-1",
+    "titolari": [
+     "C. Martinez",
+     "J. Alipaz",
+     "E. Velasquez",
+     "K. Villegas",
+     "S. Severiche",
+     "G. Anazgo",
+     "J. Rojas",
+     "I. Cárdenas",
+     "R. Terrazas",
+     "B. Condori",
+     "L. Alí"
+    ]
+   },
+   "Always Ready": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Baroja",
+     "C. Rodriguez",
+     "R. Gómez",
+     "A. Rambal",
+     "C. Medina",
+     "A. Quiroga",
+     "Darío Torrico",
+     "J. Amoroso",
+     "J. Uzeda",
+     "J. Maraude",
+     "E. Triverio"
+    ]
+   }
+  },
+  "partita": "Real Potosí - Always Ready"
+ },
+ "1654207": {
+  "titolari": {
+   "San Antonio Bulo Bulo": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "L. Giossa",
+     "C. Ricaldez",
+     "Hallysson Padilha",
+     "L. Yanarico",
+     "Wagner Vidal",
+     "J. Magallanes",
+     "S. Villamíl",
+     "Alexis Medina",
+     "A. Terrazas",
+     "C. Preciado",
+     "S. Guerra"
+    ]
+   },
+   "Bolívar": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "C. Lampe",
+     "L. Paz",
+     "F. Mena",
+     "X. Arreaga",
+     "Jesús Sagredo",
+     "D. Romero",
+     "E. Vaca",
+     "C. Melgar",
+     "J. Velásquez",
+     "D. Asprilla",
+     "B. Arce"
+    ]
+   }
+  },
+  "partita": "San Antonio Bulo Bulo - Bolívar"
+ },
+ "1651760": {
+  "titolari": {
+   "UTS Rabat": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Reda Asmama",
+     "Imran Douieb",
+     "Mehdi Ashabi",
+     "Tahar El Khalej",
+     "Anas Nanah",
+     "Adam Chakir",
+     "Omar Arjoune",
+     "Hamza Regragui",
+     "Mouad Dahak",
+     "Nacer Moustaghfir",
+     "Redouan Ait Lamkadem"
+    ]
+   },
+   "FAR Rabat": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Ahmed Reda Tagnaouti",
+     "Nadir  Lougmani",
+     "Marouane Louadni",
+     "Nabil Marmouk",
+     "Jamal Ech-Chammakh",
+     "Fallou Formose Mendy",
+     "Anas Bach",
+     "Salaheddine Errahouli",
+     "Khalid Ait Ouarkhane",
+     "Ahmed Hammoudan",
+     "Mohssine Bourika"
+    ]
+   }
+  },
+  "partita": "UTS Rabat - FAR Rabat"
+ },
+ "1570068": {
+  "titolari": {
+   "Valladolid": {
+    "modulo": "4-1-3-2",
+    "titolari": [
+     "Álvaro Aceves",
+     "Iván Alejo",
+     "Miguel Rubio",
+     "David Torres",
+     "Clerc",
+     "Dani Pérez",
+     "T. Ojeda",
+     "Víctor Fernández",
+     "J. Ponceau",
+     "Juanmi Latasa",
+     "Adrian Arnuncio"
+    ]
+   },
+   "Tenerife": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Dani Martín",
+     "César Álvarez",
+     "Jorge Moreno",
+     "A. Landázuri",
+     "R. Jureškin",
+     "Gerard Valentín",
+     "M. Pittón",
+     "N. Viereck",
+     "Nacho Gil",
+     "C. Gomis",
+     "Juanjo"
+    ]
+   }
+  },
+  "partita": "Valladolid - Tenerife"
+ },
+ "1575567": {
+  "titolari": {
+   "FC Porto": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Diogo Costa",
+     "Alberto Baio",
+     "J. Bednarek",
+     "J. Kiwior",
+     "Martim Fernandes",
+     "Victor Mow Froholdt",
+     "A. Varela",
+     "Gabri Veiga",
+     "Pepê Aquino",
+     "André Silva",
+     "O. Pietuszewski"
+    ]
+   },
+   "Estrela": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Léo Linck",
+     "S. Leković",
+     "Patrick Luan",
+     "Bernardo Schappo",
+     "L. Mincarelli Davin",
+     "Joan Jordán",
+     "K. Höög Jansson",
+     "Alisson",
+     "L. Zvonarek",
+     "I. Stoica",
+     "L. Antonetti"
+    ]
+   }
+  },
+  "partita": "FC Porto - Estrela"
  }
 }
