@@ -2478,7 +2478,6 @@
   "assenti": [
    "K. Potulski (FSV Mainz 05)",
    "Silas (FSV Mainz 05)",
-   "D. Kohr (FSV Mainz 05)",
    "D. Scherhant (SC Freiburg)"
   ],
   "assenti_peso": [
@@ -2508,21 +2507,6 @@
     "gol": 0,
     "ass": 0,
     "voto": 6.5,
-    "gol_squadra": 32,
-    "partite_squadra": 14,
-    "quota_gol": 0
-   },
-   {
-    "nome": "D. Kohr",
-    "squadra": "FSV Mainz 05",
-    "tipo": "Questionable",
-    "motivo": "Foot Injury",
-    "pres": 2,
-    "tit": 2,
-    "min": 170,
-    "gol": 0,
-    "ass": 1,
-    "voto": 8.3,
     "gol_squadra": 32,
     "partite_squadra": 14,
     "quota_gol": 0
@@ -2690,11 +2674,13 @@
    "L. Schouten (AZ Alkmaar)",
    "K. Smit (AZ Alkmaar)",
    "Weslley Patati (AZ Alkmaar)",
+   "D. Fonville (NEC Nijmegen)",
    "B. Nuytinck (NEC Nijmegen)",
    "P. Sandler (NEC Nijmegen)",
    "P. Schuurs (NEC Nijmegen)",
    "A. Thomas (NEC Nijmegen)",
-   "T. Chery (NEC Nijmegen)"
+   "T. Chery (NEC Nijmegen)",
+   "T. Storm (NEC Nijmegen)"
   ],
   "assenti_peso": [
    {
@@ -2711,6 +2697,36 @@
     "gol_squadra": 41,
     "partite_squadra": 25,
     "quota_gol": 20
+   },
+   {
+    "nome": "T. Storm",
+    "squadra": "NEC Nijmegen",
+    "tipo": "Questionable",
+    "motivo": "Injury",
+    "pres": 19,
+    "tit": 16,
+    "min": 1472,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.52,
+    "gol_squadra": 41,
+    "partite_squadra": 25,
+    "quota_gol": 0
+   },
+   {
+    "nome": "D. Fonville",
+    "squadra": "NEC Nijmegen",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 18,
+    "tit": 18,
+    "min": 1457,
+    "gol": 0,
+    "ass": 1,
+    "voto": 6.28,
+    "gol_squadra": 41,
+    "partite_squadra": 25,
+    "quota_gol": 0
    },
    {
     "nome": "L. Schouten",
@@ -2745,7 +2761,7 @@
    {
     "nome": "Weslley Patati",
     "squadra": "AZ Alkmaar",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Injury",
     "pres": 13,
     "tit": 8,
@@ -2895,7 +2911,9 @@
    "H. Evjen (Bodo/Glimt)",
    "A. Mikkelsen (Bodo/Glimt)",
    "F. Carstensen (Sarpsborg 08 FF)",
-   "C. Niyukuri (Sarpsborg 08 FF)"
+   "C. Niyukuri (Sarpsborg 08 FF)",
+   "M. Opoku (Sarpsborg 08 FF)",
+   "O. Skarsem (Sarpsborg 08 FF)"
   ],
   "assenti_peso": [
    {
@@ -2914,6 +2932,21 @@
     "quota_gol": 6
    },
    {
+    "nome": "O. Skarsem",
+    "squadra": "Sarpsborg 08 FF",
+    "tipo": "Questionable",
+    "motivo": "Injury",
+    "pres": 17,
+    "tit": 14,
+    "min": 1247,
+    "gol": 3,
+    "ass": 0,
+    "voto": 7.05,
+    "gol_squadra": 35,
+    "partite_squadra": 29,
+    "quota_gol": 9
+   },
+   {
     "nome": "H. Evjen",
     "squadra": "Bodo/Glimt",
     "tipo": "Missing Fixture",
@@ -2927,6 +2960,21 @@
     "gol_squadra": 85,
     "partite_squadra": 39,
     "quota_gol": 6
+   },
+   {
+    "nome": "M. Opoku",
+    "squadra": "Sarpsborg 08 FF",
+    "tipo": "Questionable",
+    "motivo": "Injury",
+    "pres": 10,
+    "tit": 3,
+    "min": 329,
+    "gol": 0,
+    "ass": 1,
+    "voto": 5.92,
+    "gol_squadra": 35,
+    "partite_squadra": 29,
+    "quota_gol": 0
    },
    {
     "nome": "A. Mikkelsen",
@@ -3537,8 +3585,8 @@
  },
  "1494831": {
   "assenti": [
-   "E. B. Garnas (Lillestrom)",
    "D. Bassi (Lillestrom)",
+   "E. B. Garnas (Lillestrom)",
    "Felix Va (Lillestrom)",
    "T. Olsen (Lillestrom)",
    "D. Braut (Tromso)",
@@ -3625,7 +3673,7 @@
    {
     "nome": "D. Bassi",
     "squadra": "Lillestrom",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Injury",
     "pres": 10,
     "tit": 7,
@@ -4081,14 +4129,31 @@
  },
  "1494834": {
   "assenti": [
+   "D. Dashaev (Start)",
    "J. Meyer (Start)",
+   "S. Mvoue (Start)",
+   "E. Reitan (Start)",
    "K. Tonnesen (Start)",
    "M. Ugland (Start)",
-   "S. Mvoue (Start)",
    "I. H. Aalberg (Kristiansund BK)",
    "S. Skeide (Kristiansund BK)"
   ],
   "assenti_peso": [
+   {
+    "nome": "E. Reitan",
+    "squadra": "Start",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury",
+    "pres": 27,
+    "tit": 27,
+    "min": 2265,
+    "gol": 2,
+    "ass": 0,
+    "voto": 6.53,
+    "gol_squadra": 31,
+    "partite_squadra": 29,
+    "quota_gol": 6
+   },
    {
     "nome": "M. Ugland",
     "squadra": "Start",
@@ -4107,7 +4172,7 @@
    {
     "nome": "S. Mvoue",
     "squadra": "Start",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Muscle Injury",
     "pres": 21,
     "tit": 20,
@@ -4118,6 +4183,21 @@
     "gol_squadra": 31,
     "partite_squadra": 29,
     "quota_gol": 6
+   },
+   {
+    "nome": "D. Dashaev",
+    "squadra": "Start",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury",
+    "pres": 16,
+    "tit": 10,
+    "min": 1026,
+    "gol": 1,
+    "ass": 3,
+    "voto": 6.54,
+    "gol_squadra": 31,
+    "partite_squadra": 29,
+    "quota_gol": 3
    },
    {
     "nome": "S. Skeide",
@@ -4219,8 +4299,8 @@
  "1494835": {
   "assenti": [
    "S. Bjorshol (Viking)",
-   "N. D'Agostino (Viking)",
    "M. Roseth (Viking)",
+   "N. D'Agostino (Viking)",
    "M. Johnsgard (Ham-Kam)",
    "L. Mares (Ham-Kam)",
    "M. Ofkir (Ham-Kam)",
@@ -4260,7 +4340,7 @@
    {
     "nome": "S. Bjorshol",
     "squadra": "Viking",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Knee Injury",
     "pres": 14,
     "tit": 4,
@@ -4303,13 +4383,13 @@
     "quota_gol": 2
    },
    {
-    "nome": "N. D'Agostino",
+    "nome": "M. Roseth",
     "squadra": "Viking",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
    },
    {
-    "nome": "M. Roseth",
+    "nome": "N. D'Agostino",
     "squadra": "Viking",
     "tipo": "Questionable",
     "motivo": "Knee Injury"
@@ -4357,15 +4437,30 @@
    "J. Oosterwolde (Fenerbahçe)",
    "A. Batagov (Trabzonspor)",
    "F. Gluda Dju (Trabzonspor)",
-   "R. Malinovskyi (Trabzonspor)",
-   "A. Simsir (Trabzonspor)",
-   "O. Yokuslu (Trabzonspor)"
+   "O. Yokuslu (Trabzonspor)",
+   "M. Salah (Trabzonspor)",
+   "A. Simsir (Trabzonspor)"
   ],
   "assenti_peso": [
    {
+    "nome": "M. Salah",
+    "squadra": "Trabzonspor",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 21,
+    "tit": 20,
+    "min": 1609,
+    "gol": 13,
+    "ass": 7,
+    "voto": 7.84,
+    "gol_squadra": 41,
+    "partite_squadra": 21,
+    "quota_gol": 32
+   },
+   {
     "nome": "A. Simsir",
     "squadra": "Trabzonspor",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Injury",
     "pres": 13,
     "tit": 8,
@@ -4406,21 +4501,6 @@
     "gol_squadra": 53,
     "partite_squadra": 26,
     "quota_gol": 4
-   },
-   {
-    "nome": "R. Malinovskyi",
-    "squadra": "Trabzonspor",
-    "tipo": "Missing Fixture",
-    "motivo": "Inactive",
-    "pres": 5,
-    "tit": 3,
-    "min": 217,
-    "gol": 0,
-    "ass": 0,
-    "voto": 5.82,
-    "gol_squadra": 41,
-    "partite_squadra": 21,
-    "quota_gol": 0
    },
    {
     "nome": "J. Oosterwolde",
@@ -5131,31 +5211,15 @@
    "A. Barrenetxea (Real Sociedad)",
    "A. Odriozola (Real Sociedad)",
    "I. Zubeldia (Real Sociedad)",
-   "A. Abqar (Getafe)",
    "S. Boselli (Getafe)",
    "D. Carvajal (Getafe)",
    "D. Dakonam (Getafe)",
    "K. Femenia (Getafe)",
    "Juanmi (Getafe)",
-   "R. Terrats (Getafe)",
+   "O. Mangala (Getafe)",
    "C. Uche (Getafe)"
   ],
   "assenti_peso": [
-   {
-    "nome": "R. Terrats",
-    "squadra": "Getafe",
-    "tipo": "Missing Fixture",
-    "motivo": "Yellow Cards",
-    "pres": 21,
-    "tit": 19,
-    "min": 1558,
-    "gol": 3,
-    "ass": 1,
-    "voto": 6.94,
-    "gol_squadra": 19,
-    "partite_squadra": 24,
-    "quota_gol": 16
-   },
    {
     "nome": "D. Dakonam",
     "squadra": "Getafe",
@@ -5170,6 +5234,21 @@
     "gol_squadra": 19,
     "partite_squadra": 24,
     "quota_gol": 0
+   },
+   {
+    "nome": "O. Mangala",
+    "squadra": "Getafe",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury",
+    "pres": 18,
+    "tit": 13,
+    "min": 1230,
+    "gol": 1,
+    "ass": 0,
+    "voto": 6.48,
+    "gol_squadra": 19,
+    "partite_squadra": 24,
+    "quota_gol": 5
    },
    {
     "nome": "I. Zubeldia",
@@ -5247,21 +5326,6 @@
     "quota_gol": 0
    },
    {
-    "nome": "A. Abqar",
-    "squadra": "Getafe",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury",
-    "pres": 7,
-    "tit": 4,
-    "min": 315,
-    "gol": 0,
-    "ass": 0,
-    "voto": 4.6,
-    "gol_squadra": 19,
-    "partite_squadra": 24,
-    "quota_gol": 0
-   },
-   {
     "nome": "A. Odriozola",
     "squadra": "Real Sociedad",
     "tipo": "Missing Fixture",
@@ -5324,7 +5388,6 @@
    "S. Musah (Werder Bremen)",
    "M. N'Diaye (Werder Bremen)",
    "J. Stage (Werder Bremen)",
-   "N. Stark (Werder Bremen)",
    "K. Topp (Werder Bremen)",
    "M. Weiser (Werder Bremen)",
    "R. Andrich (Bayer Leverkusen)",
@@ -5486,21 +5549,6 @@
     "gol": 0,
     "ass": 0,
     "voto": null,
-    "gol_squadra": 30,
-    "partite_squadra": 14,
-    "quota_gol": 0
-   },
-   {
-    "nome": "N. Stark",
-    "squadra": "Werder Bremen",
-    "tipo": "Missing Fixture",
-    "motivo": "Illness",
-    "pres": 0,
-    "tit": 0,
-    "min": 0,
-    "gol": 0,
-    "ass": 0,
-    "voto": 0.0,
     "gol_squadra": 30,
     "partite_squadra": 14,
     "quota_gol": 0
@@ -5741,20 +5789,57 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
    }
-  ]
+  ],
+  "titolari": {
+   "Crystal Palace": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "D. Henderson",
+     "C. Richards",
+     "A. Disasi",
+     "J. Canvot",
+     "Óscar Mingueza",
+     "D. Kamada",
+     "A. Wharton",
+     "B. Chilwell",
+     "D. Osorio",
+     "Yeremy Pino",
+     "J. Mateta"
+    ]
+   },
+   "Manchester United": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "S. Lammens",
+     "Diogo Dalot",
+     "H. Maguire",
+     "A. Heaven",
+     "L. Shaw",
+     "Y. Tielemans",
+     "Andrey Santos",
+     "B. Mbeumo",
+     "Bruno Fernandes",
+     "M. Mount",
+     "J. Zirkzee"
+    ]
+   }
+  },
+  "partita": "Crystal Palace - Manchester United"
  },
  "1552252": {
   "assenti": [
-   "S. Berghuis (Ajax)",
-   "D. Blind (Ajax)",
-   "Caio Henrique (Ajax)",
    "K. Dolberg (Ajax)",
-   "Marcos Leonardo (Ajax)",
    "J. Mokio (Ajax)",
    "M. ter Stegen (Ajax)",
    "O. Wijndal (Ajax)",
+   "S. Berghuis (Ajax)",
+   "D. Blind (Ajax)",
+   "Caio Henrique (Ajax)",
+   "Marcos Leonardo (Ajax)",
    "J. Amofa (Cambuur)",
-   "S. Vink (Cambuur)"
+   "S. Vink (Cambuur)",
+   "I. Hamache (Cambuur)",
+   "N. Souren (Cambuur)"
   ],
   "assenti_peso": [
    {
@@ -5788,6 +5873,36 @@
     "quota_gol": 5
    },
    {
+    "nome": "N. Souren",
+    "squadra": "Cambuur",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 16,
+    "tit": 16,
+    "min": 1361,
+    "gol": 1,
+    "ass": 1,
+    "voto": 6.62,
+    "gol_squadra": 34,
+    "partite_squadra": 17,
+    "quota_gol": 3
+   },
+   {
+    "nome": "I. Hamache",
+    "squadra": "Cambuur",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 16,
+    "tit": 15,
+    "min": 1237,
+    "gol": 7,
+    "ass": 4,
+    "voto": 7.25,
+    "gol_squadra": 34,
+    "partite_squadra": 17,
+    "quota_gol": 21
+   },
+   {
     "nome": "O. Wijndal",
     "squadra": "Ajax",
     "tipo": "Missing Fixture",
@@ -5805,7 +5920,7 @@
    {
     "nome": "S. Berghuis",
     "squadra": "Ajax",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Inactive",
     "pres": 17,
     "tit": 14,
@@ -5820,7 +5935,7 @@
    {
     "nome": "Caio Henrique",
     "squadra": "Ajax",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Thigh Injury",
     "pres": 12,
     "tit": 8,
@@ -5835,7 +5950,7 @@
    {
     "nome": "Marcos Leonardo",
     "squadra": "Ajax",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Inactive",
     "pres": 19,
     "tit": 5,
@@ -5880,7 +5995,7 @@
    {
     "nome": "D. Blind",
     "squadra": "Ajax",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Inactive",
     "pres": 9,
     "tit": 5,
@@ -5907,7 +6022,42 @@
     "partite_squadra": 17,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Ajax": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "M. Paes",
+     "A. Gaaei",
+     "A. Bouwman",
+     "Y. Baas",
+     "Lucas Rosa",
+     "D. Klaassen",
+     "S. Amrabat",
+     "J. Brandt",
+     "Rayane Bounida",
+     "T. Arokodare",
+     "O. Gloukh"
+    ]
+   },
+   "Cambuur": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "T. Jansen",
+     "D. Bouah",
+     "I. Baouf",
+     "B. van Duijl",
+     "M. Costarelli",
+     "Daan Visser",
+     "M. Maertens",
+     "J. Çeka",
+     "R. El Arguioui",
+     "Iwan Henstra",
+     "N. Binder"
+    ]
+   }
+  },
+  "partita": "Ajax - Cambuur"
  },
  "1550234": {
   "assenti": [
@@ -6094,25 +6244,9 @@
    "M. Ouedraogo (Lyon)",
    "P. Sulc (Lyon)",
    "D. Cornelius (Marseille)",
-   "Emerson (Marseille)",
-   "P. Hojbjerg (Marseille)"
+   "Emerson (Marseille)"
   ],
   "assenti_peso": [
-   {
-    "nome": "P. Hojbjerg",
-    "squadra": "Marseille",
-    "tipo": "Missing Fixture",
-    "motivo": "Back Injury",
-    "pres": 14,
-    "tit": 13,
-    "min": 1189,
-    "gol": 2,
-    "ass": 0,
-    "voto": 7.4,
-    "gol_squadra": 30,
-    "partite_squadra": 19,
-    "quota_gol": 7
-   },
    {
     "nome": "T. Morton",
     "squadra": "Lyon",
