@@ -467,7 +467,42 @@
     "partite_squadra": 16,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Juventus": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "G. Vicario",
+     "P. Kalulu",
+     "Bremer",
+     "J. Lucumí",
+     "Z. Çelik",
+     "W. McKennie",
+     "T. Koopmeiners",
+     "A. Cambiaso",
+     "Francisco Conceição",
+     "Kerim-Sam Alajbegović",
+     "N. Woltemade"
+    ]
+   },
+   "Monza": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "D. Thiam",
+     "E. Kouadio",
+     "J. Ziółkowski",
+     "A. Carboni",
+     "I. Touré",
+     "L. Colombo",
+     "M. Pessina",
+     "Ricardo Mangas",
+     "Dany Mota",
+     "Jay Robinson",
+     "Gustavo Varela"
+    ]
+   }
+  },
+  "partita": "Juventus - Monza"
  },
  "1557512": {
   "assenti": [
@@ -622,7 +657,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
    }
-  ]
+  ],
+  "titolari": {
+   "Hull City": {
+    "modulo": "5-3-2",
+    "titolari": [
+     "K. Tzolakis",
+     "L. Coyle",
+     "S. Ajayi",
+     "J. Egan",
+     "N. Mendy",
+     "R. Giles",
+     "M. Crooks",
+     "L. Gourna-Douath",
+     "R. Slater",
+     "O. McBurnie",
+     "S. Thomas"
+    ]
+   },
+   "Tottenham": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Kinský",
+     "Pedro Porro",
+     "T. Adarabioyo",
+     "M. van de Ven",
+     "A. Robertson",
+     "A. Gray",
+     "R. Bentancur",
+     "M. Kudus",
+     "J. Maddison",
+     "L. Williams-Barnett",
+     "D. Solanke"
+    ]
+   }
+  },
+  "partita": "Hull City - Tottenham"
  },
  "1570487": {
   "assenti": [
@@ -763,7 +833,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Hamstring Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Espanyol": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "Ángel Fortuño",
+     "C. Riedel",
+     "V. Drkušić",
+     "Q. Hartman",
+     "Alejandro Santiago Vargas",
+     "Javier Hernandez",
+     "Edu Expósito",
+     "Bryan Zaragoza",
+     "Roger Hinojo",
+     "Roberto Fernández",
+     "Marcos Fernández"
+    ]
+   },
+   "Celta Vigo": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "I. Radu",
+     "Javi Rodríguez",
+     "Yoel Lago",
+     "Marcos Alonso",
+     "Javi Rueda",
+     "Hugo Burcio",
+     "Aleix Febas",
+     "Javi Galán",
+     "Ferran Jutglà",
+     "Pablo Durán",
+     "Hugo Álvarez"
+    ]
+   }
+  },
+  "partita": "Espanyol - Celta Vigo"
  },
  "1565557": {
   "titolari": {
@@ -1638,5 +1743,79 @@
    }
   },
   "partita": "Eldense - FC Andorra"
+ },
+ "1552557": {
+  "titolari": {
+   "Sochaux": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "M. Jeannin",
+     "B. Youssouf",
+     "A. Vitelli",
+     "S. Agouzoul",
+     "Dylan Tavares",
+     "L. Deedson",
+     "B. Diawara",
+     "J. Masson",
+     "D. Tebili Koukougnon",
+     "Honoré Bayanginisa",
+     "K. Djoco"
+    ]
+   },
+   "Montpellier": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "S. Ngapandouetnbu",
+     "A. Sissoko",
+     "J. Laporte",
+     "Y. Mouanga",
+     "T. Sainte-Luce",
+     "T. Chennahi",
+     "F. Tardieu",
+     "J. Hatchi",
+     "Hichem Abderrebi",
+     "N. Mukiele",
+     "M. Camara"
+    ]
+   }
+  },
+  "partita": "Sochaux - Montpellier"
+ },
+ "1575564": {
+  "titolari": {
+   "Benfica": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Trubin",
+     "A. Bah",
+     "A. Circati",
+     "C. Lenglet",
+     "S. Dahl",
+     "F. Aursnes",
+     "João Palhinha",
+     "A. Schjelderup",
+     "C. Echeverri",
+     "G. Prestianni",
+     "V. Pavlidis"
+    ]
+   },
+   "SC Braga": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Bernardo Fontes",
+     "Víctor Gómez",
+     "A. Barišić",
+     "Sergio Barcia",
+     "Diogo Travassos",
+     "João Moutinho",
+     "J. Gorby",
+     "Pau Victor",
+     "Ricardo Horta",
+     "Gabriel Silva",
+     "J. Milošević"
+    ]
+   }
+  },
+  "partita": "Benfica - SC Braga"
  }
 }
