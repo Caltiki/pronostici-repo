@@ -125,8 +125,7 @@
   "Sel": "Over",
   "Prob": 79.9,
   "Equa": 1.25,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2027-01-02",
@@ -169,7 +168,8 @@
   "Sel": "Over",
   "Prob": 79.9,
   "Equa": 1.25,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2027-01-02",
@@ -716,8 +716,7 @@
   "Sel": "1X + Under 4.5",
   "Prob": 63.3,
   "Equa": 1.58,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2027-01-02",
@@ -886,7 +885,8 @@
   "Sel": "Gol",
   "Prob": 60.1,
   "Equa": 1.66,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2027-01-02",
@@ -2465,6 +2465,27 @@
  },
  {
   "Data": "2027-01-02",
+  "Ora": "15:00",
+  "Campionato": "Italy: Serie A",
+  "Partita": "Fiorentina - Lazio",
+  "Casa": "Fiorentina",
+  "Ospite": "Lazio",
+  "Linea_OU": 2.75,
+  "Gol_attesi": 2.99,
+  "Margine": 4.8,
+  "Movimento": null,
+  "Principale": "si",
+  "Schedina": "si",
+  "Fonte": "OddsAPI",
+  "Gruppo": "Gol NoGol",
+  "Mercato": "BTTS",
+  "Sel": "NoGol",
+  "Prob": 39.9,
+  "Equa": 2.51,
+  "Rif_Book": "Pinnacle"
+ },
+ {
+  "Data": "2027-01-02",
   "Ora": "21:00",
   "Campionato": "France: Ligue 1",
   "Partita": "Troyes - Rennes",
@@ -2927,14 +2948,14 @@
  },
  {
   "Data": "2027-01-02",
-  "Ora": "15:00",
-  "Campionato": "Italy: Serie A",
-  "Partita": "Fiorentina - Lazio",
-  "Casa": "Fiorentina",
-  "Ospite": "Lazio",
+  "Ora": "14:00",
+  "Campionato": "Spain: Laliga",
+  "Partita": "Rayo Vallecano - Atlético Madrid",
+  "Casa": "Rayo Vallecano",
+  "Ospite": "Atlético Madrid",
   "Linea_OU": 2.75,
   "Gol_attesi": 2.99,
-  "Margine": 4.8,
+  "Margine": 4.9,
   "Movimento": null,
   "Principale": "si",
   "Schedina": "si",
@@ -2948,11 +2969,11 @@
  },
  {
   "Data": "2027-01-02",
-  "Ora": "14:00",
+  "Ora": "18:30",
   "Campionato": "Spain: Laliga",
-  "Partita": "Rayo Vallecano - Atlético Madrid",
-  "Casa": "Rayo Vallecano",
-  "Ospite": "Atlético Madrid",
+  "Partita": "Real Sociedad - CA Osasuna",
+  "Casa": "Real Sociedad",
+  "Ospite": "CA Osasuna",
   "Linea_OU": 2.75,
   "Gol_attesi": 2.99,
   "Margine": 4.9,
