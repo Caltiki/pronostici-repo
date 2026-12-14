@@ -626,7 +626,8 @@
   "Sel": "X2 + Over 1.5",
   "Prob": 77.5,
   "Equa": 1.29,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-18",
@@ -768,8 +769,7 @@
   "Sel": "2",
   "Prob": 75.4,
   "Equa": 1.33,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2026-12-18",
@@ -7210,27 +7210,6 @@
   "Sel": "X",
   "Prob": 15.3,
   "Equa": 6.54,
-  "Rif_Book": "Pinnacle"
- },
- {
-  "Data": "2026-12-18",
-  "Ora": "20:45",
-  "Campionato": "Italy: Serie A",
-  "Partita": "Lecce - Inter Milan",
-  "Casa": "Lecce",
-  "Ospite": "Inter Milan",
-  "Linea_OU": 3.25,
-  "Gol_attesi": 3.33,
-  "Margine": 3.6,
-  "Movimento": null,
-  "Principale": "si",
-  "Schedina": "si",
-  "Fonte": "OddsAPI",
-  "Gruppo": "1X2",
-  "Mercato": "1X2",
-  "Sel": "X",
-  "Prob": 14.7,
-  "Equa": 6.8,
   "Rif_Book": "Pinnacle"
  }
 ]

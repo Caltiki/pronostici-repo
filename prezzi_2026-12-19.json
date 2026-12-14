@@ -826,7 +826,8 @@
   "Sel": "1X + Over 1.5",
   "Prob": 73.9,
   "Equa": 1.35,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-19",
@@ -996,8 +997,7 @@
   "Sel": "1",
   "Prob": 70.4,
   "Equa": 1.42,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2026-12-19",
@@ -2162,7 +2162,8 @@
   "Sel": "X2 + Under 4.5",
   "Prob": 60.4,
   "Equa": 1.65,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-19",
@@ -2183,8 +2184,7 @@
   "Sel": "1X + Over 1.5",
   "Prob": 60.3,
   "Equa": 1.66,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2026-12-19",
@@ -7644,27 +7644,6 @@
   "Sel": "X",
   "Prob": 19.8,
   "Equa": 5.05,
-  "Rif_Book": "Pinnacle"
- },
- {
-  "Data": "2026-12-19",
-  "Ora": "16:00",
-  "Campionato": "England: Premier League",
-  "Partita": "Bournemouth - Coventry City",
-  "Casa": "Bournemouth",
-  "Ospite": "Coventry City",
-  "Linea_OU": 3.0,
-  "Gol_attesi": 3.16,
-  "Margine": 3.7,
-  "Movimento": null,
-  "Principale": "si",
-  "Schedina": "si",
-  "Fonte": "OddsAPI",
-  "Gruppo": "1X2",
-  "Mercato": "1X2",
-  "Sel": "X",
-  "Prob": 18.5,
-  "Equa": 5.41,
   "Rif_Book": "Pinnacle"
  }
 ]
