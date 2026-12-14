@@ -226,11 +226,10 @@
    "A. Milik (Juventus)",
    "K. Thuram (Juventus)",
    "K. Yildiz (Juventus)",
-   "E. Akinsanmiro (Monza)",
    "S. Birindelli (Monza)",
-   "C. Ngonge (Monza)",
    "P. Ciurria (Monza)",
-   "L. Lucchesi (Monza)"
+   "L. Lucchesi (Monza)",
+   "C. Ngonge (Monza)"
   ],
   "assenti_peso": [
    {
@@ -266,7 +265,7 @@
    {
     "nome": "L. Lucchesi",
     "squadra": "Monza",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Knee Injury",
     "pres": 15,
     "tit": 12,
@@ -274,21 +273,6 @@
     "gol": 0,
     "ass": 0,
     "voto": 6.45,
-    "gol_squadra": 25,
-    "partite_squadra": 16,
-    "quota_gol": 0
-   },
-   {
-    "nome": "E. Akinsanmiro",
-    "squadra": "Monza",
-    "tipo": "Missing Fixture",
-    "motivo": "Injury",
-    "pres": 11,
-    "tit": 9,
-    "min": 792,
-    "gol": 0,
-    "ass": 1,
-    "voto": 6.2,
     "gol_squadra": 25,
     "partite_squadra": 16,
     "quota_gol": 0
@@ -401,7 +385,7 @@
    {
     "nome": "P. Ciurria",
     "squadra": "Monza",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Injury",
     "pres": 0,
     "tit": 0,
@@ -710,5 +694,42 @@
     "motivo": "Hamstring Injury"
    }
   ]
+ },
+ "1565557": {
+  "titolari": {
+   "Obolon'-Brovar": {
+    "modulo": "4-4-1-1",
+    "titolari": [
+     "K. Barantsov",
+     "P. Polehenko",
+     "V. Ermakov",
+     "K. Prokopchuk",
+     "Y. Shevchenko",
+     "S. Sukhanov",
+     "M. Chekh",
+     "D. Myshnov",
+     "A. Matkevych",
+     "O. Slobodyan",
+     "D. Teslyuk"
+    ]
+   },
+   "Epitsentr Dunayivtsi": {
+    "modulo": "4-3-2-1",
+    "titolari": [
+     "N. Fedotov",
+     "I. Kyryukhantsev",
+     "vitalii horin",
+     "Nil Coch",
+     "O. Klymets",
+     "V. Sydun",
+     "Y. Zaporozhets",
+     "A. Lipovuz",
+     "A. Kozak",
+     "K. Kovalets",
+     "M. Evpak"
+    ]
+   }
+  },
+  "partita": "Obolon'-Brovar - Epitsentr Dunayivtsi"
  }
 }
