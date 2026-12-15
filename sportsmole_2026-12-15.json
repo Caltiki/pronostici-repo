@@ -1,5 +1,565 @@
 [
  {
+  "Casa": "Adelaide United",
+  "Ospite": "Brisbane Roar",
+  "Ora": "09:30",
+  "Data": "2026-12-15",
+  "Lega": "Australian A-League",
+  "Giornata": "Gameweek 9",
+  "P1": 40.05,
+  "PX": 23.66,
+  "P2": 36.32,
+  "P_GG": 62.6,
+  "P_NG": 37.4,
+  "P_O15": 82.84,
+  "P_U15": 17.16,
+  "P_O25": 62.27,
+  "P_U25": 37.73,
+  "P_O35": 40.31,
+  "P_U35": 59.69,
+  "P_O45": 24.85,
+  "P_U45": 75.15,
+  "PT1": 34.52,
+  "PTX": 39.79,
+  "PT2": 25.69,
+  "P_Primo_Casa": 54.38,
+  "P_Nessun_Gol": 4.41,
+  "P_Primo_Ospite": 41.21,
+  "Esatto": "1-1",
+  "P_Esatto": 10.21,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     8.44
+    ],
+    [
+     "1-0",
+     6.65
+    ],
+    [
+     "2-0",
+     5.39
+    ],
+    [
+     "3-1",
+     4.63
+    ],
+    [
+     "3-2",
+     3.71
+    ],
+    [
+     "3-0",
+     3.13
+    ],
+    [
+     "Other",
+     8.12
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.21
+    ],
+    [
+     "2-2",
+     6.64
+    ],
+    [
+     "0-0",
+     4.41
+    ],
+    [
+     "3-3",
+     1.99
+    ],
+    [
+     "Other",
+     0.4
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.94
+    ],
+    [
+     "0-1",
+     6.15
+    ],
+    [
+     "0-2",
+     4.95
+    ],
+    [
+     "1-3",
+     4.2
+    ],
+    [
+     "2-3",
+     3.42
+    ],
+    [
+     "0-3",
+     2.46
+    ],
+    [
+     "Other",
+     7.21
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 67.25,
+   "equal_8": 10.03,
+   "under_8": 22.72,
+   "over_9": 56.25,
+   "equal_9": 11.0,
+   "under_9": 32.75,
+   "over_10.5": 45.17,
+   "under_10.5": 54.83
+  },
+  "Linee_Casa": {
+   "over_1.5": 45.87,
+   "under_1.5": 54.13,
+   "over_2.5": 21.98,
+   "under_2.5": 78.02,
+   "over_3.5": 8.52,
+   "under_3.5": 91.48
+  },
+  "Linee_Ospite": {
+   "over_0.5": 72.35,
+   "under_0.5": 27.65,
+   "over_1.5": 42.92,
+   "under_1.5": 57.08,
+   "over_2.5": 19.68,
+   "under_2.5": 80.32,
+   "over_3.5": 7.61,
+   "under_3.5": 92.39
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Dec 15, 2026 8.30am",
+  "Url": "https://www.sportsmole.co.uk/football/a-league/adelaide-united-vs-brisbane-roar_game_264501.html",
+  "Url_Preview": "",
+  "Id": "264501"
+ },
+ {
+  "Casa": "Al Hazem",
+  "Ospite": "Al Quadisiya",
+  "Ora": "15:50",
+  "Data": "2026-12-15",
+  "Lega": "Saudi Pro League",
+  "Giornata": "Gameweek 16",
+  "P1": 6.12,
+  "PX": 12.03,
+  "P2": 81.81,
+  "P_GG": 48.76,
+  "P_NG": 51.24,
+  "P_O15": 87.43,
+  "P_U15": 12.57,
+  "P_O25": 69.17,
+  "P_U25": 30.83,
+  "P_O35": 50.79,
+  "P_U35": 49.21,
+  "P_O45": 39.18,
+  "P_U45": 60.82,
+  "PT1": 11.36,
+  "PTX": 32.54,
+  "PT2": 56.1,
+  "P_Primo_Casa": 20.68,
+  "P_Nessun_Gol": 2.74,
+  "P_Primo_Ospite": 76.58,
+  "Esatto": "0-2",
+  "P_Esatto": 12.25,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     1.74
+    ],
+    [
+     "2-1",
+     1.16
+    ],
+    [
+     "Other",
+     0.72
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     5.26
+    ],
+    [
+     "2-2",
+     3.11
+    ],
+    [
+     "0-0",
+     2.74
+    ],
+    [
+     "Other",
+     0.19
+    ]
+   ],
+   "ospite": [
+    [
+     "0-2",
+     12.25
+    ],
+    [
+     "0-3",
+     9.72
+    ],
+    [
+     "0-1",
+     8.06
+    ],
+    [
+     "1-3",
+     7.7
+    ],
+    [
+     "1-2",
+     7.5
+    ],
+    [
+     "2-3",
+     3.62
+    ],
+    [
+     "Other",
+     32.96
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 75.07,
+   "equal_8": 8.25,
+   "under_8": 16.67,
+   "over_9": 65.41,
+   "equal_9": 9.67,
+   "under_9": 24.93,
+   "over_10.5": 54.98,
+   "under_10.5": 45.02
+  },
+  "Linee_Casa": {
+   "over_1.5": 12.04,
+   "under_1.5": 87.96,
+   "over_2.5": 3.41,
+   "under_2.5": 96.59,
+   "over_3.5": 0.91,
+   "under_3.5": 99.09
+  },
+  "Linee_Ospite": {
+   "over_0.5": 94.02,
+   "under_0.5": 5.98,
+   "over_1.5": 78.74,
+   "under_1.5": 21.26,
+   "over_2.5": 54.93,
+   "under_2.5": 45.07,
+   "over_3.5": 33.15,
+   "under_3.5": 66.85
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Dec 15, 2026 2.50pm",
+  "Url": "https://www.sportsmole.co.uk/football/saudi-pro-league/al-hazm-vs-al-quadisiya_game_263865.html",
+  "Url_Preview": "",
+  "Id": "263865"
+ },
+ {
+  "Casa": "Al-Ahli",
+  "Ospite": "Al Ettifaq",
+  "Ora": "18:30",
+  "Data": "2026-12-15",
+  "Lega": "Saudi Pro League",
+  "Giornata": "Gameweek 16",
+  "P1": 68.96,
+  "PX": 18.86,
+  "P2": 12.17,
+  "P_GG": 55.02,
+  "P_NG": 44.98,
+  "P_O15": 82.87,
+  "P_U15": 17.13,
+  "P_O25": 62.41,
+  "P_U25": 37.59,
+  "P_O35": 41.59,
+  "P_U35": 58.41,
+  "P_O45": 27.96,
+  "P_U45": 72.04,
+  "PT1": 50.59,
+  "PTX": 34.64,
+  "PT2": 14.77,
+  "P_Primo_Casa": 67.2,
+  "P_Nessun_Gol": 4.32,
+  "P_Primo_Ospite": 28.48,
+  "Esatto": "2-0",
+  "P_Esatto": 10.29,
+  "Esatti": {
+   "casa": [
+    [
+     "2-0",
+     10.29
+    ],
+    [
+     "2-1",
+     10.0
+    ],
+    [
+     "1-0",
+     9.35
+    ],
+    [
+     "3-0",
+     7.68
+    ],
+    [
+     "3-1",
+     7.47
+    ],
+    [
+     "3-2",
+     3.88
+    ],
+    [
+     "Other",
+     20.3
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     8.52
+    ],
+    [
+     "2-2",
+     4.93
+    ],
+    [
+     "0-0",
+     4.32
+    ],
+    [
+     "Other",
+     0.12
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     3.46
+    ],
+    [
+     "1-2",
+     3.12
+    ],
+    [
+     "0-2",
+     1.65
+    ],
+    [
+     "2-3",
+     1.4
+    ],
+    [
+     "1-3",
+     1.23
+    ],
+    [
+     "Other",
+     1.3
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 62.49,
+   "equal_8": 11.17,
+   "under_8": 26.34,
+   "over_9": 50.67,
+   "equal_9": 11.82,
+   "under_9": 37.51,
+   "over_10.5": 39.25,
+   "under_10.5": 60.75
+  },
+  "Linee_Casa": {
+   "over_1.5": 67.03,
+   "under_1.5": 32.97,
+   "over_2.5": 40.41,
+   "under_2.5": 59.59,
+   "over_3.5": 20.42,
+   "under_3.5": 79.58
+  },
+  "Linee_Ospite": {
+   "over_0.5": 48.06,
+   "under_0.5": 51.94,
+   "over_1.5": 18.61,
+   "under_1.5": 81.39,
+   "over_2.5": 5.03,
+   "under_2.5": 94.97,
+   "over_3.5": 1.42,
+   "under_3.5": 98.58
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Dec 15, 2026 5.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/saudi-pro-league/al-ahli-vs-al-ittifaq_game_263868.html",
+  "Url_Preview": "",
+  "Id": "263868"
+ },
+ {
+  "Casa": "Europa FC",
+  "Ospite": "Malaga",
+  "Ora": "19:00",
+  "Data": "2026-12-15",
+  "Lega": "Copa del Rey - 16th Finals",
+  "Giornata": "",
+  "P1": 26.63,
+  "PX": 24.04,
+  "P2": 49.33,
+  "P_GG": 57.14,
+  "P_NG": 42.86,
+  "P_O15": 77.86,
+  "P_U15": 22.14,
+  "P_O25": 55.66,
+  "P_U25": 44.34,
+  "P_O35": 34.01,
+  "P_U35": 65.99,
+  "P_O45": 20.42,
+  "P_U45": 79.58,
+  "PT1": 21.93,
+  "PTX": 42.82,
+  "PT2": 35.25,
+  "P_Primo_Casa": 36.79,
+  "P_Nessun_Gol": 6.1,
+  "P_Primo_Ospite": 57.11,
+  "Esatto": "1-1",
+  "P_Esatto": 10.53,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     6.51
+    ],
+    [
+     "2-1",
+     6.18
+    ],
+    [
+     "2-0",
+     3.85
+    ],
+    [
+     "3-1",
+     2.66
+    ],
+    [
+     "3-2",
+     2.38
+    ],
+    [
+     "3-0",
+     1.39
+    ],
+    [
+     "Other",
+     3.67
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.53
+    ],
+    [
+     "0-0",
+     6.1
+    ],
+    [
+     "2-2",
+     5.7
+    ],
+    [
+     "3-3",
+     1.44
+    ],
+    [
+     "Other",
+     0.27
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     9.66
+    ],
+    [
+     "0-1",
+     9.55
+    ],
+    [
+     "0-2",
+     7.8
+    ],
+    [
+     "1-3",
+     5.24
+    ],
+    [
+     "0-3",
+     4.43
+    ],
+    [
+     "2-3",
+     3.27
+    ],
+    [
+     "Other",
+     9.39
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 59.6,
+   "equal_8": 10.95,
+   "under_8": 29.44,
+   "over_9": 48.29,
+   "equal_9": 11.32,
+   "under_9": 40.4,
+   "over_10.5": 37.53,
+   "under_10.5": 62.47
+  },
+  "Linee_Casa": {
+   "over_1.5": 30.81,
+   "under_1.5": 69.19,
+   "over_2.5": 11.81,
+   "under_2.5": 88.19,
+   "over_3.5": 3.94,
+   "under_3.5": 96.06
+  },
+  "Linee_Ospite": {
+   "over_0.5": 78.5,
+   "under_0.5": 21.5,
+   "over_1.5": 49.58,
+   "under_1.5": 50.42,
+   "over_2.5": 24.04,
+   "under_2.5": 75.96,
+   "over_3.5": 9.66,
+   "under_3.5": 90.34
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Dec 15, 2026 6.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/copa-del-rey/europa-fc-vs-malaga_game_271389.html",
+  "Url_Preview": "",
+  "Id": "271389"
+ },
+ {
   "Casa": "Zamora CF",
   "Ospite": "Real Betis",
   "Ora": "19:00",
@@ -290,6 +850,300 @@
   "Id": "259205"
  },
  {
+  "Casa": "Barrow",
+  "Ospite": "Forest Green Rovers",
+  "Ora": "20:45",
+  "Data": "2026-12-15",
+  "Lega": "National League",
+  "Giornata": "Gameweek 14",
+  "P1": 46.21,
+  "PX": 25.32,
+  "P2": 28.46,
+  "P_GG": 58.28,
+  "P_NG": 41.72,
+  "P_O15": 78.09,
+  "P_U15": 21.91,
+  "P_O25": 54.86,
+  "P_U25": 45.19,
+  "P_O35": 32.42,
+  "P_U35": 67.58,
+  "P_O45": 18.75,
+  "P_U45": 81.25,
+  "PT1": 34.11,
+  "PTX": 42.21,
+  "PT2": 23.68,
+  "P_Primo_Casa": 53.93,
+  "P_Nessun_Gol": 5.84,
+  "P_Primo_Ospite": 40.23,
+  "Esatto": "1-1",
+  "P_Esatto": 11.9,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     9.8
+    ],
+    [
+     "1-0",
+     9.01
+    ],
+    [
+     "2-0",
+     7.16
+    ],
+    [
+     "3-1",
+     4.91
+    ],
+    [
+     "3-0",
+     4.06
+    ],
+    [
+     "3-2",
+     3.31
+    ],
+    [
+     "Other",
+     7.96
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.9
+    ],
+    [
+     "2-2",
+     5.88
+    ],
+    [
+     "0-0",
+     5.84
+    ],
+    [
+     "3-3",
+     1.47
+    ],
+    [
+     "Other",
+     0.23
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     7.06
+    ],
+    [
+     "1-2",
+     6.9
+    ],
+    [
+     "0-2",
+     4.17
+    ],
+    [
+     "1-3",
+     2.87
+    ],
+    [
+     "2-3",
+     2.31
+    ],
+    [
+     "0-3",
+     1.69
+    ],
+    [
+     "Other",
+     3.47
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 72.76,
+   "equal_8": 8.8,
+   "under_8": 18.44,
+   "over_9": 62.65,
+   "equal_9": 10.11,
+   "under_9": 27.24,
+   "over_10.5": 51.97,
+   "under_10.5": 48.03
+  },
+  "Linee_Casa": {
+   "over_1.5": 47.09,
+   "under_1.5": 52.91,
+   "over_2.5": 21.94,
+   "under_2.5": 78.06,
+   "over_3.5": 8.19,
+   "under_3.5": 91.81
+  },
+  "Linee_Ospite": {
+   "over_0.5": 65.97,
+   "under_0.5": 34.03,
+   "over_1.5": 32.3,
+   "under_1.5": 67.7,
+   "over_2.5": 12.04,
+   "under_2.5": 87.96,
+   "over_3.5": 3.7,
+   "under_3.5": 96.3
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Dec 15, 2026 7.45pm",
+  "Url": "https://www.sportsmole.co.uk/football/national-league/barrow-vs-forest-green-rovers_game_270329.html",
+  "Url_Preview": "",
+  "Id": "270329"
+ },
+ {
+  "Casa": "Colchester United",
+  "Ospite": "Port Vale",
+  "Ora": "20:45",
+  "Data": "2026-12-15",
+  "Lega": "League Two",
+  "Giornata": "Gameweek 9",
+  "P1": 45.42,
+  "PX": 26.15,
+  "P2": 28.39,
+  "P_GG": 54.16,
+  "P_NG": 45.84,
+  "P_O15": 75.02,
+  "P_U15": 24.98,
+  "P_O25": 50.71,
+  "P_U25": 49.29,
+  "P_O35": 29.19,
+  "P_U35": 70.81,
+  "P_O45": 16.28,
+  "P_U45": 83.72,
+  "PT1": 32.4,
+  "PTX": 44.0,
+  "PT2": 23.6,
+  "P_Primo_Casa": 54.02,
+  "P_Nessun_Gol": 6.96,
+  "P_Primo_Ospite": 39.02,
+  "Esatto": "1-1",
+  "P_Esatto": 12.23,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     10.3
+    ],
+    [
+     "2-1",
+     9.19
+    ],
+    [
+     "2-0",
+     7.6
+    ],
+    [
+     "3-1",
+     4.69
+    ],
+    [
+     "3-0",
+     3.84
+    ],
+    [
+     "3-2",
+     2.81
+    ],
+    [
+     "Other",
+     7.0
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.23
+    ],
+    [
+     "0-0",
+     6.96
+    ],
+    [
+     "2-2",
+     5.52
+    ],
+    [
+     "3-3",
+     1.22
+    ],
+    [
+     "Other",
+     0.23
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     7.7
+    ],
+    [
+     "1-2",
+     6.89
+    ],
+    [
+     "0-2",
+     4.46
+    ],
+    [
+     "1-3",
+     2.71
+    ],
+    [
+     "2-3",
+     2.1
+    ],
+    [
+     "0-3",
+     1.61
+    ],
+    [
+     "Other",
+     2.92
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 59.58,
+   "equal_8": 11.23,
+   "under_8": 29.19,
+   "over_9": 47.97,
+   "equal_9": 11.6,
+   "under_9": 40.42,
+   "over_10.5": 36.97,
+   "under_10.5": 63.03
+  },
+  "Linee_Casa": {
+   "over_1.5": 44.2,
+   "under_1.5": 55.8,
+   "over_2.5": 19.79,
+   "under_2.5": 80.21,
+   "over_3.5": 7.23,
+   "under_3.5": 92.77
+  },
+  "Linee_Ospite": {
+   "over_0.5": 64.28,
+   "under_0.5": 35.72,
+   "over_1.5": 30.47,
+   "under_1.5": 69.53,
+   "over_2.5": 10.79,
+   "under_2.5": 89.21,
+   "over_3.5": 3.15,
+   "under_3.5": 96.85
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Dec 15, 2026 7.45pm",
+  "Url": "https://www.sportsmole.co.uk/football/league-two/colchester-united-vs-port-vale_game_259196.html",
+  "Url_Preview": "",
+  "Id": "259196"
+ },
+ {
   "Casa": "Doncaster Rovers",
   "Ospite": "Oxford United",
   "Ora": "20:45",
@@ -574,6 +1428,594 @@
   "Url": "https://www.sportsmole.co.uk/football/league-one/peterborough-united-vs-notts-county_game_259200.html",
   "Url_Preview": "https://www.sportsmole.co.uk/football/peterborough-united/preview/peterborough-vs-notts-county-prediction-team-news-lineups_611134.html",
   "Id": "259200"
+ },
+ {
+  "Casa": "Salisbury",
+  "Ospite": "Dorking Wanderers",
+  "Ora": "20:45",
+  "Data": "2026-12-15",
+  "Lega": "National League South",
+  "Giornata": "Gameweek 16",
+  "P1": 41.3,
+  "PX": 24.93,
+  "P2": 33.77,
+  "P_GG": 61.18,
+  "P_NG": 38.82,
+  "P_O15": 82.16,
+  "P_U15": 17.84,
+  "P_O25": 61.5,
+  "P_U25": 38.45,
+  "P_O35": 39.5,
+  "P_U35": 60.5,
+  "P_O45": 24.2,
+  "P_U45": 75.8,
+  "PT1": 33.41,
+  "PTX": 38.55,
+  "PT2": 28.04,
+  "P_Primo_Casa": 49.63,
+  "P_Nessun_Gol": 4.88,
+  "P_Primo_Ospite": 45.49,
+  "Esatto": "1-1",
+  "P_Esatto": 10.36,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     8.65
+    ],
+    [
+     "1-0",
+     6.86
+    ],
+    [
+     "2-0",
+     5.59
+    ],
+    [
+     "3-1",
+     4.46
+    ],
+    [
+     "3-2",
+     3.33
+    ],
+    [
+     "3-0",
+     3.32
+    ],
+    [
+     "Other",
+     9.09
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.36
+    ],
+    [
+     "2-2",
+     6.89
+    ],
+    [
+     "0-0",
+     4.88
+    ],
+    [
+     "3-3",
+     2.16
+    ],
+    [
+     "Other",
+     0.65
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.66
+    ],
+    [
+     "0-1",
+     6.12
+    ],
+    [
+     "0-2",
+     4.7
+    ],
+    [
+     "1-3",
+     3.95
+    ],
+    [
+     "2-3",
+     3.28
+    ],
+    [
+     "0-3",
+     2.38
+    ],
+    [
+     "Other",
+     5.69
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 63.86,
+   "equal_8": 9.63,
+   "under_8": 26.5,
+   "over_9": 53.57,
+   "equal_9": 10.29,
+   "under_9": 36.14,
+   "over_10.5": 43.38,
+   "under_10.5": 56.62
+  },
+  "Linee_Casa": {
+   "over_1.5": 47.42,
+   "under_1.5": 52.58,
+   "over_2.5": 23.01,
+   "under_2.5": 76.99,
+   "over_3.5": 9.74,
+   "under_3.5": 90.26
+  },
+  "Linee_Ospite": {
+   "over_0.5": 70.28,
+   "under_0.5": 29.72,
+   "over_1.5": 40.69,
+   "under_1.5": 59.31,
+   "over_2.5": 18.11,
+   "under_2.5": 81.89,
+   "over_3.5": 6.34,
+   "under_3.5": 93.66
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Dec 15, 2026 7.45pm",
+  "Url": "https://www.sportsmole.co.uk/football/national-league-south/salisbury-vs-dorking-wanderers_game_270331.html",
+  "Url_Preview": "",
+  "Id": "270331"
+ },
+ {
+  "Casa": "Torquay United",
+  "Ospite": "Dover Athletic",
+  "Ora": "20:45",
+  "Data": "2026-12-15",
+  "Lega": "National League South",
+  "Giornata": "Gameweek 16",
+  "P1": 54.44,
+  "PX": 22.75,
+  "P2": 22.82,
+  "P_GG": 58.01,
+  "P_NG": 41.99,
+  "P_O15": 81.11,
+  "P_U15": 18.89,
+  "P_O25": 59.85,
+  "P_U25": 40.15,
+  "P_O35": 36.91,
+  "P_U35": 63.09,
+  "P_O45": 23.03,
+  "P_U45": 76.97,
+  "PT1": 44.79,
+  "PTX": 36.9,
+  "PT2": 18.31,
+  "P_Primo_Casa": 62.09,
+  "P_Nessun_Gol": 4.94,
+  "P_Primo_Ospite": 32.97,
+  "Esatto": "1-1",
+  "P_Esatto": 10.35,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     10.0
+    ],
+    [
+     "1-0",
+     8.91
+    ],
+    [
+     "2-0",
+     7.99
+    ],
+    [
+     "3-1",
+     5.83
+    ],
+    [
+     "3-0",
+     5.45
+    ],
+    [
+     "3-2",
+     3.56
+    ],
+    [
+     "Other",
+     12.7
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.35
+    ],
+    [
+     "2-2",
+     5.69
+    ],
+    [
+     "0-0",
+     4.94
+    ],
+    [
+     "3-3",
+     1.46
+    ],
+    [
+     "Other",
+     0.3
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     6.11
+    ],
+    [
+     "0-1",
+     5.04
+    ],
+    [
+     "0-2",
+     2.92
+    ],
+    [
+     "1-3",
+     2.35
+    ],
+    [
+     "2-3",
+     2.2
+    ],
+    [
+     "0-3",
+     1.39
+    ],
+    [
+     "Other",
+     2.81
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 70.38,
+   "equal_8": 9.9,
+   "under_8": 19.72,
+   "over_9": 59.15,
+   "equal_9": 11.22,
+   "under_9": 29.62,
+   "over_10.5": 47.56,
+   "under_10.5": 52.44
+  },
+  "Linee_Casa": {
+   "over_1.5": 55.18,
+   "under_1.5": 44.82,
+   "over_2.5": 29.3,
+   "under_2.5": 70.7,
+   "over_3.5": 13.0,
+   "under_3.5": 87.0
+  },
+  "Linee_Ospite": {
+   "over_0.5": 60.01,
+   "under_0.5": 39.99,
+   "over_1.5": 28.79,
+   "under_1.5": 71.21,
+   "over_2.5": 10.51,
+   "under_2.5": 89.49,
+   "over_3.5": 3.11,
+   "under_3.5": 96.89
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Dec 15, 2026 7.45pm",
+  "Url": "https://www.sportsmole.co.uk/football/national-league-south/torquay-united-vs-dover-athletic_game_270330.html",
+  "Url_Preview": "",
+  "Id": "270330"
+ },
+ {
+  "Casa": "Weston-super-Mare",
+  "Ospite": "Billericay Town",
+  "Ora": "20:45",
+  "Data": "2026-12-15",
+  "Lega": "National League South",
+  "Giornata": "Gameweek 13",
+  "P1": 43.68,
+  "PX": 25.82,
+  "P2": 30.5,
+  "P_GG": 56.13,
+  "P_NG": 43.87,
+  "P_O15": 76.86,
+  "P_U15": 23.14,
+  "P_O25": 54.15,
+  "P_U25": 45.85,
+  "P_O35": 31.85,
+  "P_U35": 68.15,
+  "P_O45": 18.34,
+  "P_U45": 81.66,
+  "PT1": 32.07,
+  "PTX": 43.35,
+  "PT2": 24.58,
+  "P_Primo_Casa": 54.96,
+  "P_Nessun_Gol": 6.47,
+  "P_Primo_Ospite": 38.57,
+  "Esatto": "1-1",
+  "P_Esatto": 11.6,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     9.38
+    ],
+    [
+     "2-1",
+     9.16
+    ],
+    [
+     "2-0",
+     6.72
+    ],
+    [
+     "3-1",
+     4.5
+    ],
+    [
+     "3-0",
+     3.7
+    ],
+    [
+     "3-2",
+     3.12
+    ],
+    [
+     "Other",
+     7.1
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.6
+    ],
+    [
+     "0-0",
+     6.47
+    ],
+    [
+     "2-2",
+     5.96
+    ],
+    [
+     "3-3",
+     1.41
+    ],
+    [
+     "Other",
+     0.38
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.52
+    ],
+    [
+     "0-1",
+     7.29
+    ],
+    [
+     "0-2",
+     4.4
+    ],
+    [
+     "1-3",
+     3.05
+    ],
+    [
+     "2-3",
+     2.4
+    ],
+    [
+     "0-3",
+     1.91
+    ],
+    [
+     "Other",
+     3.93
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 63.96,
+   "equal_8": 10.44,
+   "under_8": 25.6,
+   "over_9": 52.81,
+   "equal_9": 11.15,
+   "under_9": 36.04,
+   "over_10.5": 41.86,
+   "under_10.5": 58.14
+  },
+  "Linee_Casa": {
+   "over_1.5": 44.45,
+   "under_1.5": 55.55,
+   "over_2.5": 20.21,
+   "under_2.5": 79.79,
+   "over_3.5": 7.48,
+   "under_3.5": 92.52
+  },
+  "Linee_Ospite": {
+   "over_0.5": 66.63,
+   "under_0.5": 33.37,
+   "over_1.5": 34.08,
+   "under_1.5": 65.92,
+   "over_2.5": 13.08,
+   "under_2.5": 86.92,
+   "over_3.5": 4.31,
+   "under_3.5": 95.69
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Dec 15, 2026 7.45pm",
+  "Url": "https://www.sportsmole.co.uk/football/national-league-south/weston-super-mare-vs-billericay-town_game_270332.html",
+  "Url_Preview": "",
+  "Id": "270332"
+ },
+ {
+  "Casa": "Antequera",
+  "Ospite": "Villarreal",
+  "Ora": "21:00",
+  "Data": "2026-12-15",
+  "Lega": "Copa del Rey - 16th Finals",
+  "Giornata": "",
+  "P1": 31.19,
+  "PX": 23.89,
+  "P2": 44.92,
+  "P_GG": 56.19,
+  "P_NG": 43.81,
+  "P_O15": 78.56,
+  "P_U15": 21.44,
+  "P_O25": 56.62,
+  "P_U25": 43.38,
+  "P_O35": 34.11,
+  "P_U35": 65.89,
+  "P_O45": 20.41,
+  "P_U45": 79.59,
+  "PT1": 23.23,
+  "PTX": 43.66,
+  "PT2": 33.11,
+  "P_Primo_Casa": 38.14,
+  "P_Nessun_Gol": 5.78,
+  "P_Primo_Ospite": 56.08,
+  "Esatto": "1-1",
+  "P_Esatto": 10.58,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     7.18
+    ],
+    [
+     "1-0",
+     7.17
+    ],
+    [
+     "2-0",
+     4.44
+    ],
+    [
+     "3-1",
+     3.24
+    ],
+    [
+     "3-2",
+     2.62
+    ],
+    [
+     "3-0",
+     2.25
+    ],
+    [
+     "Other",
+     4.3
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.58
+    ],
+    [
+     "0-0",
+     5.78
+    ],
+    [
+     "2-2",
+     5.61
+    ],
+    [
+     "3-3",
+     1.56
+    ],
+    [
+     "Other",
+     0.36
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     9.42
+    ],
+    [
+     "0-1",
+     8.5
+    ],
+    [
+     "0-2",
+     6.91
+    ],
+    [
+     "1-3",
+     4.86
+    ],
+    [
+     "0-3",
+     3.66
+    ],
+    [
+     "2-3",
+     3.29
+    ],
+    [
+     "Other",
+     8.28
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 59.04,
+   "equal_8": 11.64,
+   "under_8": 29.32,
+   "over_9": 47.04,
+   "equal_9": 12.0,
+   "under_9": 40.96,
+   "over_10.5": 35.74,
+   "under_10.5": 64.27
+  },
+  "Linee_Casa": {
+   "over_1.5": 34.85,
+   "under_1.5": 65.15,
+   "over_2.5": 14.33,
+   "under_2.5": 85.67,
+   "over_3.5": 4.66,
+   "under_3.5": 95.34
+  },
+  "Linee_Ospite": {
+   "over_0.5": 76.07,
+   "under_0.5": 23.93,
+   "over_1.5": 46.57,
+   "under_1.5": 53.43,
+   "over_2.5": 22.01,
+   "under_2.5": 77.99,
+   "over_3.5": 8.64,
+   "under_3.5": 91.36
+  },
+  "WeSay": "",
+  "WeSay_Segno": "",
+  "Ora_Sito": "Dec 15, 2026 8.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/copa-del-rey/antequera-vs-villarreal_game_271392.html",
+  "Url_Preview": "",
+  "Id": "271392"
  },
  {
   "Casa": "Bologna",
