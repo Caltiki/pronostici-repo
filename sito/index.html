@@ -2014,16 +2014,22 @@
   /* la fascia dietro la barra delle sezioni (su PC resta in cima mentre si
      scorre): prima era del colore del fondo, sul blu faceva una striscia
      chiara. Ora e' del blu dello sfondo in alto, dove la barra si ferma */
-  /* (253) IL PULSANTE SCELTO SI DEVE VEDERE SUL BLU (15/12): era azzurro
-     velato, sullo sfondo nuovo si confondeva con lo sfondo stesso. Ora pieno
-     in blu notte con la scritta bianca, come la barra delle sezioni; gli
-     altri restano bianchi. */
-  :root[data-theme="light"] .chips button[aria-pressed="true"],
-  :root[data-theme="light"] .chip-calo.attivo {
-    background: #0a2a52; border-color: #0a2a52; color: #fff;
-    box-shadow: 0 4px 12px rgba(10,42,82,.28);
+  /* (254) I PULSANTI COME LA BARRA DELLE SEZIONI (15/12, Max): sullo
+     sfondo blu i pulsanti bianchi e quello scelto in blu notte non
+     facevano sistema con la barra in alto. Ora sono come lei: blu del sito
+     con la scritta chiara, e quello scelto bianco con la scritta blu, lo
+     stesso del tasto acceso della barra. Vale per tutte le file di
+     pulsanti del tema chiaro (giorni, viste, filtri, schede). */
+  :root[data-theme="light"] .chips button {
+    background: var(--evidenza); border-color: var(--evidenza); color: #eef4fb;
+    box-shadow: 0 6px 16px -8px rgba(8,55,99,.55);
   }
-  :root[data-theme="light"] .chips button[aria-pressed="true"]:hover { background: #0d3566; color: #fff; }
+  :root[data-theme="light"] .chips button:hover { background: #0d5699; border-color: #0d5699; color: #fff; }
+  :root[data-theme="light"] .chips button[aria-pressed="true"],
+  :root[data-theme="light"] .chips button[aria-pressed="true"]:hover {
+    background: #fff; border-color: #fff; color: #072f57; box-shadow: 0 6px 18px rgba(0,0,0,.22);
+  }
+  :root[data-theme="light"] .chips button:disabled { opacity: .45; }
   :root[data-theme="light"] .sez-guscio::before {
     background: #5a9ade; box-shadow: 0 0 0 100vmax #5a9ade;
   }
