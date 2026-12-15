@@ -2014,6 +2014,16 @@
   /* la fascia dietro la barra delle sezioni (su PC resta in cima mentre si
      scorre): prima era del colore del fondo, sul blu faceva una striscia
      chiara. Ora e' del blu dello sfondo in alto, dove la barra si ferma */
+  /* (253) IL PULSANTE SCELTO SI DEVE VEDERE SUL BLU (15/12): era azzurro
+     velato, sullo sfondo nuovo si confondeva con lo sfondo stesso. Ora pieno
+     in blu notte con la scritta bianca, come la barra delle sezioni; gli
+     altri restano bianchi. */
+  :root[data-theme="light"] .chips button[aria-pressed="true"],
+  :root[data-theme="light"] .chip-calo.attivo {
+    background: #0a2a52; border-color: #0a2a52; color: #fff;
+    box-shadow: 0 4px 12px rgba(10,42,82,.28);
+  }
+  :root[data-theme="light"] .chips button[aria-pressed="true"]:hover { background: #0d3566; color: #fff; }
   :root[data-theme="light"] .sez-guscio::before {
     background: #5a9ade; box-shadow: 0 0 0 100vmax #5a9ade;
   }
