@@ -2157,8 +2157,9 @@
      (0,73rem su PC, 0,7rem sul telefono, grassetto), non piu' 0,78rem. */
   .chips button { font-size: .73rem; font-weight: 700; }
   @media (max-width: 560px) {
-    .chips button { font-size: .7rem; padding-left: 10px !important; padding-right: 10px !important; }
-    .chips select:is(.giorni-altri, .chips-menu) { padding-left: 10px !important; padding-right: 26px !important; background-position: right 8px center !important; }
+    .chips { gap: 6px; }
+    .chips button { font-size: .7rem; padding-left: 9px !important; padding-right: 9px !important; }
+    .chips select:is(.giorni-altri, .chips-menu) { padding-left: 9px !important; padding-right: 22px !important; background-position: right 7px center !important; }
   }
   /* (259) ANCHE RICERCHE E TENDINE come i pulsanti (15/12, Max): stessa
      scritta (0,73rem su PC, 0,7rem sul telefono) e altezza vicina a quella
@@ -2174,6 +2175,7 @@
      quello acceso. Le regole generali delle tendine (259) qui non valgono. */
   .chips select:is(.giorni-altri, .chips-menu) {
     flex: 0 0 auto; width: auto; max-width: 13rem; cursor: pointer;
+    field-sizing: content;   /* (264) larga quanto la scritta scelta, non quanto la voce piu' lunga */
     font-size: .73rem !important; font-weight: 700 !important; line-height: 1.3;
     padding: 8px 30px 8px 13px !important; border-radius: 9px; border: 1px solid;
     -webkit-appearance: none; appearance: none;
@@ -2946,19 +2948,25 @@
     if (!altri.length) return chipsHtml(vicini.map(function (x) { return [x, etichettaData(x)]; }), attivo, attr);
     var dopo = altri.filter(function (d) { return d > o; }).sort();
     var prima = altri.filter(function (d) { return d < o; }).sort().reverse();
-    var scelta = altri.indexOf(attivo) >= 0;
-    var opz = function (lista) {
-      return lista.map(function (d) { return '<option value="' + esc(d) + '"' + (d === attivo ? " selected" : "") + ">" + esc(etichettaData(d)) + "</option>"; }).join("");
+    // (264) DUE TENDINE, Max: "Altri giorni" non si capiva. "Giorni
+    // precedenti" prima di Ieri e "Giorni prossimi" dopo Domani; si accende
+    // quella che contiene il giorno scelto. Sul telefono le scritte sono
+    // corte ("Precedenti", "Prossimi") perche' la fila stia nello schermo.
+    var corto = window.innerWidth <= 560;
+    var tendina = function (lista, nome) {
+      if (!lista.length) return "";
+      var sc = lista.indexOf(attivo) >= 0;
+      return '<select class="giorni-altri' + (sc ? " scelto" : "") + '" aria-label="' + esc(nome) + '">' +
+        (sc ? "" : '<option value="" selected>' + esc(corto ? nome.replace(/^Giorni /, "").replace(/^./, function (c) { return c.toUpperCase(); }) : nome) + "</option>") +
+        lista.map(function (d) { return '<option value="' + esc(d) + '"' + (d === attivo ? " selected" : "") + ">" + esc(etichettaData(d)) + "</option>"; }).join("") +
+        "</select>";
     };
-    var sel = '<select class="giorni-altri' + (scelta ? " scelto" : "") + '" aria-label="Altri giorni">' +
-      (scelta ? "" : '<option value="" selected>Altri giorni</option>') +
-      (dopo.length ? '<optgroup label="Prossimi giorni">' + opz(dopo) + "</optgroup>" : "") +
-      (prima.length ? '<optgroup label="Giorni precedenti">' + opz(prima) + "</optgroup>" : "") + "</select>";
     var nascosti = altri.map(function (d) {
       return '<button type="button" hidden ' + attr + '="' + esc(d) + '" aria-pressed="' + (d === attivo) + '"></button>';
     }).join("");
     return chipsHtml(vicini.map(function (x) { return [x, etichettaData(x)]; }), attivo, attr)
-      .replace(/<\/div>$/, sel + nascosti + "</div>");
+      .replace('role="group">', 'role="group">' + tendina(prima, "Giorni precedenti"))
+      .replace(/<\/div>$/, tendina(dopo, "Giorni prossimi") + nascosti + "</div>");
   }
   document.addEventListener("change", function (e) {
     var sl = e.target;
