@@ -1989,6 +1989,34 @@
       var(--sfondo);
     background-size: auto, auto, 32px 32px, 32px 32px, auto;
   }
+
+  /* (252) SFONDO DEL TEMA CHIARO PIU' VIVACE (15/12, scelta "C" di Max):
+     sfumato pieno dal blu del sito in alto all'azzurro chiaro in basso,
+     fermo mentre la pagina scorre (le schede ci passano sopra), con la
+     griglia sottile in bianco. Il blu in alto e' un po' piu' chiaro di quello
+     della prova (#4a8fd6 invece di #2f6fb6): cosi' le scritte che stanno
+     direttamente sullo sfondo (titolo, descrizioni, conteggi, date) si
+     leggono in blu notte dall'alto in basso. Per lo stesso motivo il grigio
+     dei testi secondari diventa piu' scuro; nelle schede bianche cambia poco. */
+  :root[data-theme="light"] { --sfondo: #cfe1f6; --tenue: #34445e; }
+  :root[data-theme="light"] body {
+    background:
+      linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px),
+      linear-gradient(160deg, #4a8fd6 0%, #6aaae6 30%, #a6cdf1 62%, #d9eaf9 100%);
+    background-size: 32px 32px, 32px 32px, auto;
+    background-attachment: fixed;
+  }
+  :root[data-theme="light"] header.testa h1, :root[data-theme="light"] header.testa h1 .acc { color: #0a2a52; }
+  :root[data-theme="light"] header.testa p, :root[data-theme="light"] .descr,
+  :root[data-theme="light"] .conta, :root[data-theme="light"] #aggiornato { color: #0d2340; }
+  :root[data-theme="light"] .descr { border-left-color: rgba(10,42,82,.55); }
+  /* la fascia dietro la barra delle sezioni (su PC resta in cima mentre si
+     scorre): prima era del colore del fondo, sul blu faceva una striscia
+     chiara. Ora e' del blu dello sfondo in alto, dove la barra si ferma */
+  :root[data-theme="light"] .sez-guscio::before {
+    background: #5a9ade; box-shadow: 0 0 0 100vmax #5a9ade;
+  }
 </style>
 </head>
 <body>
