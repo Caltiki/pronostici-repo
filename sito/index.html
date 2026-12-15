@@ -1622,7 +1622,9 @@
     text-transform: uppercase; white-space: nowrap; vertical-align: middle;
   }
   /* (150) piu' piccolo: e' un'indicazione, non il titolo della riga */
-  .fonte-q.pin { font-size: .56rem; padding: 0 5px; }
+  /* (260) tutte le etichette di fonte piccole come quella di Pinnacle
+     (Max, 15/12): "piu' book", "Betfair", "book 105" erano piu' grandi */
+  .fonte-q, .fonte-q.pin { font-size: .56rem; padding: 0 5px; }
   :root[data-theme="light"] .timbro-pin { border-color: #a36b00; color: #a36b00; }
   /* Il live nelle giocate in attesa. */
   .reg-live:empty { display: none; }
