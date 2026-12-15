@@ -9119,7 +9119,19 @@
       var perNome = function (nome, lega) {
         var q = normNome(nome), lg = normNome(lega), tq = tipo(nome) + "|" + tipo(lega).replace("B", "");
         if (!q) return null;
-        var stessa = leghe.filter(function (l) { var n = normNome(l.nome); return lg && n && (n === lg || lg.indexOf(n) >= 0 || n.indexOf(lg) >= 0); });
+        // (242) le stesse parole in un altro ordine sono lo stesso campionato:
+        // la scheda dice "Prva Liga Serbia", Campionati "Serbia Prva Liga"
+        // (15/12, FK Backa Topola senza link perche' la lega non si trovava
+        // e fuori dalla lega vale solo il nome identico, "TSC Backa Topola")
+        var parole = function (t) { return normNome(t).split(" ").filter(Boolean); };
+        var pl = parole(lega);
+        var stessa = leghe.filter(function (l) {
+          var n = normNome(l.nome);
+          if (!(lg && n)) return false;
+          if (n === lg || lg.indexOf(n) >= 0 || n.indexOf(lg) >= 0) return true;
+          var pn = parole(l.nome), corte = pn.length <= pl.length ? pn : pl, lunghe = corte === pn ? pl : pn;
+          return corte.length >= 2 && corte.every(function (w) { return lunghe.indexOf(w) >= 0; });
+        });
         var best = null, secondo = 0;
         stessa.forEach(function (l) {
           for (var id in (l.sq || {})) {
