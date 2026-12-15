@@ -2169,33 +2169,33 @@
   /* (261) la tendina "Altri giorni" nella fila dei giorni, fatta come un
      pulsante: spenta come i pulsanti spenti, accesa (giorno scelto) come
      quello acceso. Le regole generali delle tendine (259) qui non valgono. */
-  .chips select.giorni-altri {
+  .chips select:is(.giorni-altri, .chips-menu) {
     flex: 0 0 auto; width: auto; max-width: 13rem; cursor: pointer;
     font-size: .73rem !important; font-weight: 700 !important; line-height: 1.3;
     padding: 8px 30px 8px 13px !important; border-radius: 9px; border: 1px solid;
     -webkit-appearance: none; appearance: none;
     background-repeat: no-repeat !important; background-position: right 10px center !important; background-size: 10px 6px !important;
   }
-  @media (max-width: 560px) { .chips select.giorni-altri { font-size: .7rem !important; } }
-  :root[data-theme="light"] .chips select.giorni-altri {
+  @media (max-width: 560px) { .chips select:is(.giorni-altri, .chips-menu) { font-size: .7rem !important; } }
+  :root[data-theme="light"] .chips select:is(.giorni-altri, .chips-menu) {
     background-color: var(--evidenza) !important; border-color: var(--evidenza) !important; color: #eef4fb !important;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23eef4fb'/%3E%3C/svg%3E") !important;
     box-shadow: 0 6px 16px -8px rgba(8,55,99,.55);
   }
-  :root[data-theme="light"] .chips select.giorni-altri.scelto {
+  :root[data-theme="light"] .chips select:is(.giorni-altri, .chips-menu).scelto {
     background-color: #fff !important; border-color: #fff !important; color: #072f57 !important;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23072f57'/%3E%3C/svg%3E") !important;
     box-shadow: 0 6px 18px rgba(0,0,0,.22);
   }
-  :root:not([data-theme="light"]) .chips select.giorni-altri {
+  :root:not([data-theme="light"]) .chips select:is(.giorni-altri, .chips-menu) {
     background-color: #0c4580 !important; border-color: #1f62a8 !important; color: #e8f1fc !important;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23e8f1fc'/%3E%3C/svg%3E") !important;
   }
-  :root:not([data-theme="light"]) .chips select.giorni-altri.scelto {
+  :root:not([data-theme="light"]) .chips select:is(.giorni-altri, .chips-menu).scelto {
     background-color: #5ea8ff !important; border-color: #5ea8ff !important; color: #06182e !important;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%2306182e'/%3E%3C/svg%3E") !important;
   }
-  .chips select.giorni-altri option, .chips select.giorni-altri optgroup { color: #151a22; background: #fff; font-weight: 600; }
+  .chips select:is(.giorni-altri, .chips-menu) option, .chips select:is(.giorni-altri, .chips-menu) optgroup { color: #151a22; background: #fff; font-weight: 600; }
 </style>
 </head>
 <body>
@@ -2959,13 +2959,49 @@
   }
   document.addEventListener("change", function (e) {
     var sl = e.target;
-    if (!sl || !sl.classList || !sl.classList.contains("giorni-altri") || !sl.value) return;
+    if (!sl || !sl.classList || !(sl.classList.contains("giorni-altri") || sl.classList.contains("chips-menu")) || !sl.value) return;
     var fila = sl.parentNode;
     var b = fila && [].filter.call(fila.querySelectorAll("button[hidden]"), function (x) {
       return [].some.call(x.attributes, function (a) { return /^data-/.test(a.name) && a.value === sl.value; });
     })[0];
     if (b) b.click();
   });
+  // (262) UNA FILA DI PULSANTI CON UNA TENDINA DENTRO (Campionati, 15/12):
+  // i pulsanti piu' usati restano pulsanti, gli altri vanno in una tendina
+  // a gruppi che si accende come un pulsante quando la scelta e' sua. Stesso
+  // trucco della tendina dei giorni: ogni voce ha il suo pulsante nascosto,
+  // la tendina lo "clicca" e la pagina non cambia niente.
+  //   prima / dopo: [valore, etichetta] dei pulsanti prima e dopo la tendina
+  //   gruppi: [[titolo, [[valore, etichetta], ...]], ...]
+  function chipsMenuHtml(prima, gruppi, dopo, attivo, attr, nome) {
+    var voci = [];
+    gruppi.forEach(function (g) { voci = voci.concat(g[1]); });
+    var scelta = voci.some(function (v) { return v[0] === attivo; });
+    var sel = '<select class="chips-menu' + (scelta ? " scelto" : "") + '" aria-label="' + esc(nome) + '">' +
+      '<option value=""' + (scelta ? "" : " selected") + ">" + esc(nome) + "</option>" +
+      gruppi.map(function (g) {
+        return '<optgroup label="' + esc(g[0]) + '">' + g[1].map(function (v) {
+          return '<option value="' + esc(v[0]) + '"' + (v[0] === attivo ? " selected" : "") + ">" + esc(v[1]) + "</option>";
+        }).join("") + "</optgroup>";
+      }).join("") + "</select>";
+    var nascosti = voci.map(function (v) {
+      return '<button type="button" hidden ' + attr + '="' + esc(v[0]) + '" aria-pressed="' + (v[0] === attivo) + '"></button>';
+    }).join("");
+    var a = chipsHtml(prima, attivo, attr), b = chipsHtml(dopo, attivo, attr);
+    var dentro = function (h) { return h.replace(/^<div class="chips" role="group">/, "").replace(/<\/div>$/, ""); };
+    return '<div class="chips" role="group">' + dentro(a) + sel + dentro(b) + nascosti + "</div>";
+  }
+  // dopo un clic su un pulsante della fila, la tendina si accende o si
+  // spegne (le pagine che non ridisegnano la fila aggiornano solo aria-pressed)
+  function allineaMenu(fila) {
+    var sl = fila && fila.querySelector("select.chips-menu");
+    if (!sl) return;
+    var att = [].filter.call(fila.querySelectorAll("button[hidden]"), function (x) { return x.getAttribute("aria-pressed") === "true"; })[0];
+    var v = "";
+    if (att) [].some.call(att.attributes, function (a) { if (/^data-/.test(a.name)) { v = a.value; return true; } return false; });
+    sl.value = v;
+    sl.classList.toggle("scelto", !!v);
+  }
   function chipsHtml(voci, attivo, attr) {
     return '<div class="chips" role="group">' + voci.map(function (v) {
       return '<button type="button" ' + attr + '="' + esc(v[0]) + '" aria-pressed="' +
@@ -11087,6 +11123,15 @@
   var CAMP_SCHEDE = [["classifica", "Classifica"], ["stat", "Statistiche"], ["gol", "Gol e Over"], ["minuti", "Quando segna"],
     ["giocatori", "Giocatori"], ["xpts", "Punti attesi"], ["forma", "Forma"], ["ptft", "1° tempo"], ["angoli", "Angoli e cartellini"],
     ["serie", "Serie"], ["prossime", "Calendario"], ["quote", "Contro le quote"], ["assenti", "Assenti"], ["xg", "xG →"]];
+  // (262) come stanno nella fila: pulsanti e tendina "Statistiche" a gruppi
+  // la tendina subito dopo Classifica: sul telefono restano in vista tutte e due
+  var CAMP_PRIMA = [["classifica", "Classifica"]];
+  var CAMP_GRUPPI = [
+    ["Gol", [["gol", "Gol e Over"], ["minuti", "Quando segna"], ["ptft", "1° tempo"]]],
+    ["Rendimento", [["stat", "Statistiche"], ["forma", "Forma"], ["serie", "Serie"], ["xpts", "Punti attesi"], ["quote", "Contro le quote"]]],
+    ["Altro", [["angoli", "Angoli e cartellini"], ["assenti", "Assenti"]]]
+  ];
+  var CAMP_DOPO = [["prossime", "Calendario"], ["giocatori", "Giocatori"], ["xg", "xG \u2192"]];
   var CAMP_VISTE = [["t", "Totale"], ["c", "In casa"], ["f", "Fuori"]];
   // (173) CAMPIONATI SENZA PAESE NEL NOME: a stagione finita il nome viene
   // dallo storico, che non ha il paese ("Serie C" era quella brasiliana).
@@ -11135,7 +11180,9 @@
         '<div class="strumenti xgs"><select id="camp-lega" aria-label="Campionato">' + leghe.map(function (l) {
           return '<option value="' + esc(l.id) + '"' + (String(l.id) === String(CAMP.lega) ? " selected" : "") + ">" + esc(l.nome) + "</option>";
         }).join("") + "</select></div>" +
-        '<div class="chips-scorri">' + chipsHtml(CAMP_SCHEDE, CAMP.scheda, "data-cscheda") +
+        // (262) le 14 schede in una fila corta: Classifica, Calendario e
+        // Giocatori come pulsanti, le statistiche in una tendina a gruppi
+        '<div class="chips-scorri">' + chipsMenuHtml(CAMP_PRIMA, CAMP_GRUPPI, CAMP_DOPO, CAMP.scheda, "data-cscheda", "Statistiche") +
         '<span class="freccia-chips prima" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></span>' +
         '<span class="freccia-chips dopo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span></div>' +
         '<div id="camp-corpo">' + messaggio("vuoto", "Carico&hellip;") + "</div>";
@@ -11147,11 +11194,12 @@
           if (b.dataset.cscheda === "xg") { CAMP.versoXG = true; location.hash = "#xg"; return; }
           CAMP.scheda = b.dataset.cscheda; CAMP.ordine = null; CAMP.squadra = null;
           $cont.querySelectorAll("[data-cscheda]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+          allineaMenu(b.parentNode);
           scriviHash(); corpoCampionato();
         });
       });
       frecceChips($cont.querySelector(".chips-scorri"));
-      var att = $cont.querySelector('[data-cscheda][aria-pressed="true"]');
+      var att = $cont.querySelector('[data-cscheda][aria-pressed="true"]:not([hidden])') || $cont.querySelector("select.chips-menu.scelto");
       if (att && att.scrollIntoView) try { att.scrollIntoView({ block: "nearest", inline: "center" }); } catch (e) {}
       corpoCampionato();
     }).catch(function () {
