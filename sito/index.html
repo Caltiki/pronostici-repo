@@ -5046,7 +5046,12 @@
   function fonteQuotaHtml(f, r) {
     var n = r ? nomeQuotaDi(r) : NOMI_QUOTA[f] || (eAltroBook(f) ? f : null);
     if (!n) return "";
-    return '<span class="fonte-q' + (f === "Pinnacle" ? " pin" : "") + '" title="Quota e margine di ' + esc(n) + '">' + esc(n) + "</span>";
+    // (257) l'etichetta di Pinnacle e' una sola: anche quando la quota di
+    // Pinnacle arriva da The Odds API (giorni lontani) e' quella ambra di
+    // Pinnacle, non la blu delle altre fonti; da dove arriva lo dice il titolo
+    var pin = f === "Pinnacle" || /^pinnacle$/i.test(String(n));
+    return '<span class="fonte-q' + (pin ? " pin" : "") + '" title="Quota e margine di ' + esc(n) +
+      (f === "OddsAPI" ? " (da The Odds API)" : "") + '">' + esc(n) + "</span>";
   }
   // (174) LE QUOTE DEI TUOI BOOK (17/11). betexplorer_<data>.json, scritto
   // dal PC (betexplorer_quote.py), ha le quote 1X2 di Sisal e Lottomatica,
