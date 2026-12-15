@@ -351,6 +351,11 @@
   .strumenti input[type="search"]:focus {
     outline: none;
   }
+  /* (250) la panoramica: ricerca su una riga, sotto giorno, probabilita' e ordine */
+  .strumenti.pano-str { flex-wrap: wrap; }
+  .strumenti.pano-str input[type="search"] { flex-basis: 100%; }
+  .strumenti.pano-str select { flex: 1 1 30%; min-width: 0; }
+  .pano-quando { font-weight: 700; }
   .strumenti select {
     border: 1px solid var(--bordo); background: var(--scheda); color: var(--testo);
     border-radius: var(--raggio-sm); padding: 9px 8px; font-size: .85rem;
@@ -2286,7 +2291,7 @@
   var MK_ORDINI = [["file", "Per orario"], ["prob", "Per probabilit\u00e0"], ["mov", "Per movimento"], ["margine", "Per margine"]];
   // (136) "Mercato" era AsianOdds, tolto il 12/11 (quote passate a
   // pagamento): il mercato adesso e' Pinnacle, nella sua pagina.
-  var GRUPPO_PRONOSTICI_TUTTI = [["prezzi", "Pronostici"], ["wdw", "FootyStats"], ["pin", "Mosse Pinnacle"]];
+  var GRUPPO_PRONOSTICI_TUTTI = [["prezzi", "Pronostici"], ["pano", "Tutti i giorni"], ["wdw", "FootyStats"], ["pin", "Mosse Pinnacle"]];
   // (135) FootballPark tolto: il suo workflow e' spento dall'11/11 e la
   // fonte non serviva. I vecchi indirizzi #fp portano ai Pronostici.
   // Il tasto FootyStats compare solo quando i dati ci sono davvero
@@ -2465,6 +2470,7 @@
       return;
     }
     if (p[0] === "giocate") { stato.sez = "giocate"; return; }
+    if (p[0] === "pano") { stato.sez = "pano"; return; }      // (250) la panoramica
     if (p[0] === "sistema") { stato.sez = "prezzi"; return; }      // (237) pagina tolta: i vecchi link portano ai Pronostici
     if (p[0] === "live") { stato.sez = "live"; return; }
     if (p[0] === "camp") {
@@ -2521,7 +2527,7 @@
       h += "/" + ELO.vista + (ELO.vista === "partite" && ELO.data ? "/" + ELO.data : "");
     } else if (stato.sez === "cerca") {
       h += "/" + encodeURIComponent(CERCA.q || "");
-    } else if (stato.sez === "best" || stato.sez === "giocate" || stato.sez === "live") {
+    } else if (stato.sez === "best" || stato.sez === "giocate" || stato.sez === "live" || stato.sez === "pano") {
       // una pagina sola, senza giornata: tiene sempre oggi e i giorni dopo
     } else if (stato.sez === "xg") {
       h += "/" + encodeURIComponent(XG.lega || "") + "/" + (XG.fonte || "");
@@ -2799,13 +2805,195 @@
     var liscio = !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
     nav.scrollTo({ left: Math.max(0, meta), behavior: liscio ? "smooth" : "auto" });
   }
+  // (250) PANORAMICA: TUTTI I PRONOSTICI DI TUTTI I GIORNI FUTURI (15/12).
+  // Max: "un paginone per avere un occhio generale su tutto". Le stesse
+  // righe della pagina Pronostici (prezzi_<data>.json, stesse probabilita' e
+  // quote eque), da oggi all'ultimo giorno pubblicato, in un elenco solo:
+  // una riga per pronostico. Filtri: categoria (1X2, Under/Over, Gol/NoGol,
+  // Combinate) e dentro ogni categoria i suoi esiti (Over 2.5, Esito 1...),
+  // giorno, probabilita' minima, ricerca. Ordini: probabilita', orario,
+  // quota equa, e quota Sisal/Lottomatica contro l'equa (dove il server
+  // le ha: oggi e domani). Le righe si aprono come nei Pronostici.
+  var PANO = { cat: "", sub: "", giorno: "", min: 0, ordine: "prob", limite: 100, righe: null, date: [], letto: null };
+  var PANO_CAT = [["", "Tutti"], ["1X2", "1X2"], ["Under Over", "Under / Over"], ["Gol NoGol", "Gol / NoGol"], ["Combo", "Combinate"]];
+  var PANO_ORDINI = [["prob", "Per probabilità"], ["ora", "Per orario"], ["equa", "Per quota"], ["valore", "Per valore"]];
+  var PANO_MIN = [[0, "Tutte le %"], [50, "Dal 50%"], [60, "Dal 60%"], [70, "Dal 70%"], [80, "Dal 80%"], [90, "Dal 90%"]];
+  function panoValore(r) {
+    var eq = num(r.Equa), m = null;
+    if (!eq) return null;
+    BEX_BOOK.forEach(function (b) { var x = quotaBook(r, b); if (x && (m == null || x.q > m)) m = x.q; });
+    return m == null ? null : m / eq - 1;
+  }
+  function panoOrdineSub(a, b) {
+    var o = function (t) {
+      var m = /^Esito ([1X2])$/.exec(t);
+      if (m) return "0" + "1X2".indexOf(m[1]);
+      m = /^(Over|Under) (\d+(?:\.\d+)?)$/.exec(t);
+      if (m) return "1" + (10 + parseFloat(m[2])).toFixed(2) + (m[1] === "Over" ? "a" : "b");
+      return "2" + t;
+    };
+    return o(a).localeCompare(o(b));
+  }
+  function panoCarica() {
+    var t = Math.floor(Date.now() / 600000);
+    if (PANO.righe && PANO.letto === t) return Promise.resolve(PANO.righe);
+    return Promise.all([leggi("prezzi_index.json"), caricaLoghi()]).then(function (a) {
+      var o = oggi(), date = ((a[0] && a[0].date) || []).filter(function (x) { return x >= o; }).sort();
+      PANO.date = date;
+      var fatti = 0, $s = document.getElementById("pano-stato");
+      return Promise.all(date.map(function (d) {
+        var c = leggi("prezzi_" + d + ".json").catch(function () { return []; }).then(function (r) {
+          r = (Array.isArray(r) ? r : []).map(function (x) { var y = {}; for (var k in x) y[k] = x[k]; if (!y.Data) y.Data = d; return y; });
+          // esiti, AsianOdds, quote fresche e S+W solo per oggi e domani:
+          // per i giorni dopo non cambiano niente e costano file in piu'
+          return d <= giornoRoma(1) ? arricchisciPrezzi(r, d) : r;
+        });
+        if (d <= giornoRoma(1)) c = c.then(function (r) { return conRisultati("prezzi", r, d); });
+        c = c.then(function (r) { return conIdSquadre(r, d); }).then(function (r) { return conBex(r, d); });
+        return c.catch(function () { return []; }).then(function (r) {
+          fatti++;
+          if ($s && $s.isConnected) $s.textContent = "Carico i giorni: " + fatti + " su " + date.length + "…";
+          return r || [];
+        });
+      })).then(function (giorni) {
+        PANO.righe = [].concat.apply([], giorni);
+        PANO.letto = t;
+        document.getElementById("aggiornato").textContent = testoAggiornato(NOMI_AGG.prezzi || "", a[0] && (a[0].updated || a[0].aggiornato));
+        return PANO.righe;
+      });
+    });
+  }
+  function disegnaPanoramica() {
+    ultime = null;
+    var testa = chipsHtml(gruppoPronostici("pano"), "pano", "data-gruppo") +
+      '<p class="descr">Tutti i pronostici di tutti i giorni futuri, uno per riga: le stesse probabilità e quote eque della pagina Pronostici. ' +
+      "Scegli la categoria e, dentro, l’esito; tocca una riga per aprirla. “Per valore” mette in cima le quote Sisal e Lottomatica " +
+      "più sopra la quota equa: il server le ha solo per oggi e domani.</p>" +
+      '<div id="pano-filtri"></div><div id="pano-righe">' + messaggio("vuoto", '<span id="pano-stato">Carico&hellip;</span>') + "</div>";
+    $cont.innerHTML = testa;
+    $cont.querySelectorAll("[data-gruppo]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        if (b.dataset.gruppo === "pano") return;
+        stato.sez = b.dataset.gruppo; stato.cerca = ""; stato.limite = PASSO; disegna();
+      });
+    });
+    panoCarica().then(function () {
+      if (stato.sez !== "pano") return;
+      panoFiltri();
+      panoRighe();
+    }).catch(function (e) {
+      var $r = document.getElementById("pano-righe");
+      if ($r) $r.innerHTML = messaggio("errore", "Non riesco a leggere i pronostici (" + esc(e.message) + "). Riprova fra qualche minuto.");
+    });
+  }
+  function panoFiltri() {
+    var $f = document.getElementById("pano-filtri");
+    if (!$f) return;
+    var tutte = PANO.righe || [];
+    var nCat = {};
+    tutte.forEach(function (r) { var g = String(r.Gruppo || ""); nCat[g] = (nCat[g] || 0) + 1; });
+    var cat = PANO_CAT.filter(function (c) { return !c[0] || nCat[c[0]]; }).map(function (c) { return [c[0], c[1] + " (" + (c[0] ? nCat[c[0]] : tutte.length) + ")"]; });
+    var h = chipsHtml(cat, PANO.cat, "data-pcat");
+    if (PANO.cat) {
+      var nSub = {};
+      tutte.forEach(function (r) { if (String(r.Gruppo || "") === PANO.cat) { var e = etichettaSel(r); nSub[e] = (nSub[e] || 0) + 1; } });
+      var subs = Object.keys(nSub).sort(panoOrdineSub);
+      if (PANO.sub && !nSub[PANO.sub]) PANO.sub = "";
+      if (subs.length > 1) h += chipsHtml([["", "Tutti"]].concat(subs.map(function (s) { return [s, s + " (" + nSub[s] + ")"]; })), PANO.sub, "data-psub");
+    }
+    h += '<div class="strumenti pano-str">' +
+      '<input type="search" id="cerca" placeholder="Squadra o campionato" value="' + esc(stato.cerca) + '" autocomplete="off">' +
+      '<select id="pano-giorno" aria-label="Giorno"><option value="">Tutti i giorni</option>' + PANO.date.map(function (d) {
+        return '<option value="' + d + '"' + (d === PANO.giorno ? " selected" : "") + ">" + esc(etichettaData(d)) + "</option>";
+      }).join("") + "</select>" +
+      '<select id="pano-min" aria-label="Probabilità minima">' + PANO_MIN.map(function (m) {
+        return '<option value="' + m[0] + '"' + (m[0] === PANO.min ? " selected" : "") + ">" + m[1] + "</option>";
+      }).join("") + "</select>" +
+      '<select id="pano-ordine" aria-label="Ordine">' + PANO_ORDINI.map(function (o) {
+        return '<option value="' + o[0] + '"' + (o[0] === PANO.ordine ? " selected" : "") + ">" + esc(o[1]) + "</option>";
+      }).join("") + "</select></div>";
+    $f.innerHTML = h;
+    $f.querySelectorAll("[data-pcat]").forEach(function (b) {
+      b.addEventListener("click", function () { PANO.cat = b.dataset.pcat; PANO.sub = ""; PANO.limite = 100; panoFiltri(); panoRighe(); });
+    });
+    $f.querySelectorAll("[data-psub]").forEach(function (b) {
+      b.addEventListener("click", function () { PANO.sub = b.dataset.psub; PANO.limite = 100; panoFiltri(); panoRighe(); });
+    });
+    var tm = null, c = document.getElementById("cerca");
+    c.addEventListener("input", function () { clearTimeout(tm); tm = setTimeout(function () { stato.cerca = c.value.trim(); PANO.limite = 100; panoRighe(); }, 150); });
+    document.getElementById("pano-giorno").addEventListener("change", function (e) { PANO.giorno = e.target.value; PANO.limite = 100; panoRighe(); });
+    document.getElementById("pano-min").addEventListener("change", function (e) { PANO.min = Number(e.target.value) || 0; PANO.limite = 100; panoRighe(); });
+    document.getElementById("pano-ordine").addEventListener("change", function (e) { PANO.ordine = e.target.value; PANO.limite = 100; panoRighe(); });
+  }
+  function panoRighe() {
+    var $r = document.getElementById("pano-righe");
+    if (!$r) return;
+    var q = (stato.cerca || "").toLowerCase();
+    var v = (PANO.righe || []).filter(function (r) {
+      if (PANO.cat && String(r.Gruppo || "") !== PANO.cat) return false;
+      if (PANO.sub && etichettaSel(r) !== PANO.sub) return false;
+      if (PANO.giorno && r.Data !== PANO.giorno) return false;
+      if (PANO.min && !((num(r.Prob) || 0) >= PANO.min)) return false;
+      return !q || trovaCerca(testoCerca(r), q);
+    });
+    var quando = function (r) { return String(r.Data || "") + " " + String(r.Ora || ""); };
+    var o = PANO.ordine;
+    v.sort(function (a, b) {
+      if (o === "ora") return quando(a).localeCompare(quando(b)) || (num(b.Prob) || 0) - (num(a.Prob) || 0);
+      if (o === "equa") return (num(b.Equa) || 0) - (num(a.Equa) || 0) || quando(a).localeCompare(quando(b));
+      if (o === "valore") {
+        var x = panoValore(a), y = panoValore(b);
+        if (x == null && y == null) return (num(b.Prob) || 0) - (num(a.Prob) || 0);
+        if (x == null) return 1;
+        if (y == null) return -1;
+        return y - x;
+      }
+      return (num(b.Prob) || 0) - (num(a.Prob) || 0) || quando(a).localeCompare(quando(b));
+    });
+    var partite = {};
+    v.forEach(function (r) { partite[r.Data + "|" + r.Casa + "|" + r.Ospite] = 1; });
+    var conQ = o === "valore" ? v.filter(function (r) { return panoValore(r) != null; }).length : 0;
+    if (!v.length) {
+      $r.innerHTML = messaggio("vuoto", (PANO.righe || []).length ? "Nessun pronostico con questi filtri." : "Nessun pronostico pubblicato da oggi in avanti.");
+      return;
+    }
+    var mostrate = v.slice(0, PANO.limite);
+    var h = '<p class="conta">' + v.length + " pronostici su " + Object.keys(partite).length + " partite" +
+      (PANO.giorno ? "" : " · " + PANO.date.length + " giorni") +
+      (o === "valore" ? " · " + conQ + " con la quota Sisal o Lottomatica (in cima, dal più sopra l’equa)" : "") + "</p>" +
+      '<div class="lista">' + mostrate.map(function (r, i) {
+        var g = etichettaData(r.Data);
+        var x = rigaPrezzo(r, i).replace('<div class="riga', '<div data-giorno="' + esc(r.Data) + '" class="riga compatta')
+          .replace('<div class="alto"><span>', '<div class="alto"><span class="pano-quando">' + esc(g) + " · ");
+        return conAggancio(spuntaRisultato(x, r), "prezzi", r);
+      }).join("") + "</div>";
+    if (v.length > mostrate.length) h += '<button type="button" class="altre" id="pano-altre">Mostra altre ' +
+      Math.min(100, v.length - mostrate.length) + " (ne restano " + (v.length - mostrate.length) + ")</button>";
+    $r.innerHTML = h;
+    var a = document.getElementById("pano-altre");
+    if (a) a.addEventListener("click", function () { PANO.limite += 100; panoRighe(); });
+    $r.querySelectorAll("details").forEach(function (det) {
+      det.addEventListener("toggle", function () {
+        var w = det.closest("[data-giorno]");
+        if (det.open && w) riempiAggancio(det, w.getAttribute("data-giorno"));
+      });
+    });
+    $r.querySelectorAll("input[data-chiave]").forEach(function (cb) {
+      cb.addEventListener("change", function () {
+        var k = cb.dataset.chiave, r = mostrate[Number(cb.dataset.i)];
+        if (cb.checked) scelte[k] = r; else delete scelte[k];
+        cb.closest(".riga").classList.toggle("scelta", cb.checked);
+        aggiornaMultipla();
+      });
+    });
+  }
   function disegna() {
     SALTO_ORA = true;                     // (227) al primo disegno, all'ora di adesso
     // (156) la pagina in cui si e' (per lo stile delle card larghe)
     $cont.setAttribute("data-sez", stato.sez || "");
     scriviHash();
     document.querySelectorAll("nav.sezioni button[data-sez]").forEach(function (b) {
-      var accesa = (stato.sez === "accordo" || stato.sez === "sm") ? "consensus" : (stato.sez === "mercato" || stato.sez === "modello") ? "pin" : (stato.sez === "wdw" || stato.sez === "hp" || stato.sez === "fp") ? "prezzi" :
+      var accesa = stato.sez === "pano" ? "prezzi" : (stato.sez === "accordo" || stato.sez === "sm") ? "consensus" : (stato.sez === "mercato" || stato.sez === "modello") ? "pin" : (stato.sez === "wdw" || stato.sez === "hp" || stato.sez === "fp") ? "prezzi" :
         stato.sez === "xg" ? (CAMP.versoXG ? "camp" : "poisson") : stato.sez;
       b.setAttribute("aria-current", String(b.dataset.sez === accesa));
     });
@@ -2820,6 +3008,7 @@
     if (stato.sez === "cal") return disegnaCalendario();
     if (stato.sez === "camp") return disegnaCampionati();
     if (stato.sez === "elo") return disegnaElo();
+    if (stato.sez === "pano") return disegnaPanoramica();
     return disegnaGiornata(stato.sez);
   }
 
