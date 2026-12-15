@@ -354,7 +354,7 @@
   /* (250) la panoramica: ricerca su una riga, sotto giorno, probabilita' e ordine */
   .strumenti.pano-str { flex-wrap: wrap; }
   .strumenti.pano-str input[type="search"] { flex-basis: 100%; }
-  .strumenti.pano-str select { flex: 1 1 30%; min-width: 0; }
+  .strumenti.pano-str select { flex: 1 1 40%; min-width: 0; }
   .pano-quando { font-weight: 700; }
   .strumenti select {
     border: 1px solid var(--bordo); background: var(--scheda); color: var(--testo);
@@ -2814,15 +2814,22 @@
   // giorno, probabilita' minima, ricerca. Ordini: probabilita', orario,
   // quota equa, e quota Sisal/Lottomatica contro l'equa (dove il server
   // le ha: oggi e domani). Le righe si aprono come nei Pronostici.
-  var PANO = { cat: "", sub: "", giorno: "", min: 0, ordine: "prob", limite: 100, righe: null, date: [], letto: null };
+  var PANO = { cat: "", sub: "", giorno: "", min: 0, calo: false, ordine: "prob", limite: 100, righe: null, date: [], letto: null };
   var PANO_CAT = [["", "Tutti"], ["1X2", "1X2"], ["Under Over", "Under / Over"], ["Gol NoGol", "Gol / NoGol"], ["Combo", "Combinate"]];
-  var PANO_ORDINI = [["prob", "Per probabilità"], ["ora", "Per orario"], ["equa", "Per quota"], ["valore", "Per valore"]];
+  var PANO_ORDINI = [["prob", "Per probabilità"], ["ora", "Per orario"], ["equa", "Per quota"], ["valore", "Per valore"], ["calo", "Per calo"]];
   var PANO_MIN = [[0, "Tutte le %"], [50, "Dal 50%"], [60, "Dal 60%"], [70, "Dal 70%"], [80, "Dal 80%"], [90, "Dal 90%"]];
   function panoValore(r) {
     var eq = num(r.Equa), m = null;
     if (!eq) return null;
     BEX_BOOK.forEach(function (b) { var x = quotaBook(r, b); if (x && (m == null || x.q > m)) m = x.q; });
     return m == null ? null : m / eq - 1;
+  }
+  // (251) quanto e' sceso, in punti di probabilita': Pinnacle dalla prima
+  // lettura (Mov_Sel), o Sisal/Lottomatica dall'apertura (1/q - 1/a)
+  function panoCalo(r) {
+    var c = inCaloAperto(r) ? prezzoInCalo(r) : null;
+    if (!c) return null;
+    return c.tipo === "pin" ? c.d : (1 / c.q - 1 / c.a) * 100;
   }
   function panoOrdineSub(a, b) {
     var o = function (t) {
@@ -2868,7 +2875,8 @@
     var testa = chipsHtml(gruppoPronostici("pano"), "pano", "data-gruppo") +
       '<p class="descr">Tutti i pronostici di tutti i giorni futuri, uno per riga: le stesse probabilità e quote eque della pagina Pronostici. ' +
       "Scegli la categoria e, dentro, l’esito; tocca una riga per aprirla. “Per valore” mette in cima le quote Sisal e Lottomatica " +
-      "più sopra la quota equa: il server le ha solo per oggi e domani.</p>" +
+      "più sopra la quota equa: il server le ha solo per oggi e domani. “Solo in calo”: gli esiti la cui quota scende " +
+      "(Pinnacle di almeno 2 punti dalla prima lettura, o Sisal/Lottomatica del 5% dall’apertura), partite non ancora iniziate.</p>" +
       '<div id="pano-filtri"></div><div id="pano-righe">' + messaggio("vuoto", '<span id="pano-stato">Carico&hellip;</span>') + "</div>";
     $cont.innerHTML = testa;
     $cont.querySelectorAll("[data-gruppo]").forEach(function (b) {
@@ -2909,6 +2917,8 @@
       '<select id="pano-min" aria-label="Probabilità minima">' + PANO_MIN.map(function (m) {
         return '<option value="' + m[0] + '"' + (m[0] === PANO.min ? " selected" : "") + ">" + m[1] + "</option>";
       }).join("") + "</select>" +
+      '<select id="pano-calo" aria-label="Quote in calo"><option value="">Tutte le quote</option><option value="1"' + (PANO.calo ? " selected" : "") +
+        ">\u25bc Solo in calo (" + (PANO.righe || []).filter(function (r) { return panoCalo(r) != null; }).length + ")</option></select>" +
       '<select id="pano-ordine" aria-label="Ordine">' + PANO_ORDINI.map(function (o) {
         return '<option value="' + o[0] + '"' + (o[0] === PANO.ordine ? " selected" : "") + ">" + esc(o[1]) + "</option>";
       }).join("") + "</select></div>";
@@ -2923,6 +2933,13 @@
     c.addEventListener("input", function () { clearTimeout(tm); tm = setTimeout(function () { stato.cerca = c.value.trim(); PANO.limite = 100; panoRighe(); }, 150); });
     document.getElementById("pano-giorno").addEventListener("change", function (e) { PANO.giorno = e.target.value; PANO.limite = 100; panoRighe(); });
     document.getElementById("pano-min").addEventListener("change", function (e) { PANO.min = Number(e.target.value) || 0; PANO.limite = 100; panoRighe(); });
+    document.getElementById("pano-calo").addEventListener("change", function (e) {
+      PANO.calo = !!e.target.value;
+      // acceso il filtro, dal calo piu' forte; spento, si torna alla probabilita'
+      if (PANO.calo && PANO.ordine === "prob") PANO.ordine = "calo";
+      else if (!PANO.calo && PANO.ordine === "calo") PANO.ordine = "prob";
+      PANO.limite = 100; panoFiltri(); panoRighe();
+    });
     document.getElementById("pano-ordine").addEventListener("change", function (e) { PANO.ordine = e.target.value; PANO.limite = 100; panoRighe(); });
   }
   function panoRighe() {
@@ -2934,12 +2951,17 @@
       if (PANO.sub && etichettaSel(r) !== PANO.sub) return false;
       if (PANO.giorno && r.Data !== PANO.giorno) return false;
       if (PANO.min && !((num(r.Prob) || 0) >= PANO.min)) return false;
+      if (PANO.calo && panoCalo(r) == null) return false;
       return !q || trovaCerca(testoCerca(r), q);
     });
     var quando = function (r) { return String(r.Data || "") + " " + String(r.Ora || ""); };
     var o = PANO.ordine;
     v.sort(function (a, b) {
       if (o === "ora") return quando(a).localeCompare(quando(b)) || (num(b.Prob) || 0) - (num(a.Prob) || 0);
+      if (o === "calo") {
+        var c1 = panoCalo(a), c2 = panoCalo(b);
+        return (c2 == null ? -1 : c2) - (c1 == null ? -1 : c1) || quando(a).localeCompare(quando(b));
+      }
       if (o === "equa") return (num(b.Equa) || 0) - (num(a.Equa) || 0) || quando(a).localeCompare(quando(b));
       if (o === "valore") {
         var x = panoValore(a), y = panoValore(b);
