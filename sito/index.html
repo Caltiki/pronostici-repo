@@ -12314,7 +12314,16 @@
       var lk = sito[String(x.id)];
       if (typeof lk === "string") det.push('<p><a class="apri-scheda" href="' + esc(lk) + '">Tutto su questa partita →</a></p>');
       var st = statoCal(x, segno);
-      return '<div class="riga"><details><summary>' +
+      // (247) LA ✓/✗ GRIGIA SULLE PARTITE FINITE, come nelle altre pagine
+      // (spuntaRisultato): il segno nel quadratino e' il piu' probabile per
+      // l'Elo; ✓ se e' uscito, ✗ se no. Vale per i giorni passati e per le
+      // partite gia' finite di oggi.
+      var stE = String(x.stato || "").toUpperCase();
+      var finE = (stE === "FT" || stE === "AET" || stE === "PEN") && x.gc != null && x.go != null && /^[1X2]$/.test(segno);
+      var okE = finE && segno === (num(x.gc) > num(x.go) ? "1" : num(x.gc) < num(x.go) ? "2" : "X");
+      var tE = okE ? "segno dell'Elo uscito" : "segno dell'Elo non uscito";
+      return '<div class="riga' + (finE ? ' finita"><span class="spunta esito proposta" title="' + tE + '" aria-label="' + tE + '">' +
+          (okE ? "\u2713" : "\u2717") + "</span>" : '">') + "<details><summary>" +
         '<span class="segno">' + esc(segno) + "</span>" +
         '<div class="corpo"><div class="alto">' + (x.ora ? "<span><b>" + esc(x.ora) + "</b></span>" : "") +
           (x.lega ? '<span class="chip chip-lega" data-lega="' + esc(x.lega) + '" title="Tocca: solo le partite di questo campionato">' + esc(x.lega) + "</span>" : "") + (r.pin ? timbroPin(r.pin) : "") + (st.html ? " " + st.html : "") + "</div>" +
