@@ -12173,13 +12173,31 @@
       .formatToParts(d).forEach(function (x) { p[x.type] = x.value; });
     return p.year + "-" + p.month + "-" + p.day + " " + p.hour + ":" + p.minute;
   }
+  // (249) IL PAESE DI OGNI CAMPIONATO DELL'ELO (15/12): "Premier Division" o
+  // "Primera Division" da soli non dicono di dove sono. Prima dal file
+  // dell'Elo (campionati_paese, da leghe.json dello storico); se manca, dai
+  // nomi di campionati_index.json ("Algeria Ligue 1" -> "Algeria"), che pero'
+  // ha solo i campionati con la pagina. "" se non si sa.
+  function paesiElo(r, ci) {
+    var perId = {};
+    ((ci && ci.campionati) || []).forEach(function (c) { if (c && c.id != null) perId[String(c.id)] = String(c.nome || ""); });
+    return (r.campionati || []).map(function (n, k) {
+      var p = r.campionati_paese ? r.campionati_paese[k] : "";
+      if (p) return p === "World" ? "Internazionali" : p;
+      var id = r.campionati_id ? r.campionati_id[k] : null, pieno = id != null ? perId[String(id)] : "";
+      n = String(n || "");
+      if (pieno && n && pieno.length > n.length && pieno.slice(-n.length - 1) === " " + n) return pieno.slice(0, -n.length - 1);
+      return "";
+    });
+  }
   function caricaElo() {
     if (ELO.dati && ELO.info) return Promise.resolve();
     var t = Math.floor(Date.now() / 3600000);
     return Promise.all([
       leggiUrl(BASE + "elo_rating.json?t=" + t, "elo_rating"),
       leggiUrl(BASE + "elo_info.json?t=" + t, "elo_info"),
-      leggiUrl(BASE + "elo_confronto.json?t=" + t, "elo_confronto").catch(function () { return null; })
+      leggiUrl(BASE + "elo_confronto.json?t=" + t, "elo_confronto").catch(function () { return null; }),
+      leggiUrl(BASE + "campionati_index.json?t=" + Math.floor(Date.now() / 600000), "campionati_index").catch(function () { return null; })
     ]).then(function (a) {
       ELO.confronto = a[2];
       var r = a[0] || {}, per = {};
@@ -12187,7 +12205,8 @@
         per[String(s[0])] = { id: s[0], nome: s[1], elo: s[2], partite: s[3], ultima: s[4], camp: (r.campionati || [])[s[5]] || "", pos: i + 1,
           campId: r.campionati_id ? r.campionati_id[s[5]] : null };
       });
-      ELO.dati = { per: per, lista: r.squadre || [], campionati: r.campionati || [], calcolato: r.aggiornato || utcARoma(r.calcolato), ultima: r.ultima_partita };
+      ELO.dati = { per: per, lista: r.squadre || [], campionati: r.campionati || [], calcolato: r.aggiornato || utcARoma(r.calcolato), ultima: r.ultima_partita,
+        paesi: paesiElo(r, a[3]) };
       ELO.info = a[1] || {};
     });
   }
@@ -12402,12 +12421,22 @@
       conta[k] = (conta[k] || 0) + 1;
       if (!prima[k]) prima[k] = s[1];
     });
-    Object.keys(conta).forEach(function (k) { var n = D.campionati[+k]; quanti[n] = (quanti[n] || 0) + 1; });
-    var nomeC = function (k) { var n = D.campionati[+k]; return n + (quanti[n] > 1 ? " \u00b7 " + prima[k] : ""); };
-    var camps = Object.keys(conta).sort(function (a, b) { return nomeC(a).localeCompare(nomeC(b)); });
+    // (249) la tendina divisa per paese; due campionati con lo stesso nome
+    // nello stesso paese (o senza paese) si distinguono con la prima squadra
+    var paeseC = function (k) { return (D.paesi && D.paesi[+k]) || ""; };
+    Object.keys(conta).forEach(function (k) { var n = paeseC(k) + "|" + D.campionati[+k]; quanti[n] = (quanti[n] || 0) + 1; });
+    var nomeC = function (k) { var n = D.campionati[+k]; return n + (quanti[paeseC(k) + "|" + n] > 1 ? " \u00b7 " + prima[k] : ""); };
+    var gruppi = {};
+    Object.keys(conta).forEach(function (k) { var g = paeseC(k) || "Altri campionati"; (gruppi[g] = gruppi[g] || []).push(k); });
+    var ordG = Object.keys(gruppi).sort(function (a, b) {
+      var pa = a === "Altri campionati" ? 2 : a === "Internazionali" ? 1 : 0, pb = b === "Altri campionati" ? 2 : b === "Internazionali" ? 1 : 0;
+      return pa - pb || a.localeCompare(b);
+    });
     $c.innerHTML = '<div class="strumenti"><input type="search" id="cerca-elo" placeholder="Squadra" value="' + esc(ELO.cerca) + '" autocomplete="off">' +
-      '<select id="camp-elo" aria-label="Campionato"><option value="">Tutti i campionati</option>' + camps.map(function (c) {
-        return '<option value="' + esc(c) + '"' + (c === ELO.camp ? " selected" : "") + ">" + esc(nomeC(c)) + " (" + conta[c] + ")</option>";
+      '<select id="camp-elo" aria-label="Campionato"><option value="">Tutti i campionati</option>' + ordG.map(function (g) {
+        return '<optgroup label="' + esc(g) + '">' + gruppi[g].sort(function (a, b) { return nomeC(a).localeCompare(nomeC(b)); }).map(function (c) {
+          return '<option value="' + esc(c) + '"' + (c === ELO.camp ? " selected" : "") + ">" + esc(nomeC(c)) + " (" + conta[c] + ")</option>";
+        }).join("") + "</optgroup>";
       }).join("") + "</select></div>" + '<div id="elo-lista"></div>';
     var disegnaL = function () {
       var q = ELO.cerca.trim().toLowerCase();
@@ -12419,7 +12448,7 @@
         '<div class="elo-tab">' + v.slice(0, ELO.quante).map(function (s) {
           var pos = ELO.dati.per[String(s[0])].pos;
           return '<div class="elo-r"><span class="m">' + pos + "</span><span>" + logoId(s[1], s[0], false, D.campionati[s[5]]) + "<b>" + esc(s[1]) + "</b>" +
-            '<br><span class="piccolo">' + esc(D.campionati[s[5]] || "") + " · " + s[3] + " partite · ultima " + esc(String(s[4]).slice(8, 10) + "/" + String(s[4]).slice(5, 7)) + "</span></span>" +
+            '<br><span class="piccolo">' + esc([(D.paesi && D.paesi[s[5]]) || "", D.campionati[s[5]] || ""].filter(Boolean).join(" \u00b7 ")) + " · " + s[3] + " partite · ultima " + esc(String(s[4]).slice(8, 10) + "/" + String(s[4]).slice(5, 7)) + "</span></span>" +
             '<span class="r"><b class="q">' + f0(s[2]) + "</b></span></div>";
         }).join("") + "</div>" +
         (v.length > ELO.quante ? '<button type="button" class="chip chip-link" id="elo-altre">Mostra altre ' + Math.min(100, v.length - ELO.quante) + "</button>" : "");
