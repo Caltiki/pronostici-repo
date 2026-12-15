@@ -2155,6 +2155,15 @@
      (0,73rem su PC, 0,7rem sul telefono, grassetto), non piu' 0,78rem. */
   .chips button { font-size: .73rem; font-weight: 700; }
   @media (max-width: 560px) { .chips button { font-size: .7rem; } }
+  /* (259) ANCHE RICERCHE E TENDINE come i pulsanti (15/12, Max): stessa
+     scritta (0,73rem su PC, 0,7rem sul telefono) e altezza vicina a quella
+     dei pulsanti, invece di 0,85rem e 44 px. */
+  main select, main input[type="search"] {
+    font-size: .73rem !important; font-weight: 700; min-height: 0 !important;
+    padding-top: 9px !important; padding-bottom: 9px !important; line-height: 1.3;
+  }
+  main input[type="search"] { font-weight: 600; }
+  @media (max-width: 560px) { main select, main input[type="search"] { font-size: .7rem !important; } }
 </style>
 </head>
 <body>
