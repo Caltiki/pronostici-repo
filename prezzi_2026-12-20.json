@@ -235,28 +235,6 @@
  },
  {
   "Data": "2026-12-20",
-  "Ora": "15:00",
-  "Campionato": "England: Premier League",
-  "Partita": "Nottingham Forest - Everton",
-  "Casa": "Nottingham Forest",
-  "Ospite": "Everton",
-  "Linea_OU": 2.25,
-  "Gol_attesi": 2.33,
-  "Margine": 3.1,
-  "Movimento": null,
-  "Principale": "si",
-  "Schedina": "si",
-  "Fonte": "OddsAPI",
-  "Gruppo": "Under Over",
-  "Mercato": "OU 3.5",
-  "Sel": "Under",
-  "Prob": 79.3,
-  "Equa": 1.26,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
- },
- {
-  "Data": "2026-12-20",
   "Ora": "18:30",
   "Campionato": "Spain: Laliga",
   "Partita": "Getafe - Levante",
@@ -404,7 +382,8 @@
   "Sel": "Over",
   "Prob": 73.8,
   "Equa": 1.36,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-20",
@@ -829,7 +808,8 @@
   "Sel": "1X + Under 4.5",
   "Prob": 67.0,
   "Equa": 1.49,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-20",
@@ -1295,8 +1275,7 @@
   "Sel": "1X + Under 4.5",
   "Prob": 61.0,
   "Equa": 1.64,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2026-12-20",
@@ -4383,6 +4362,27 @@
   "Sel": "NoGol",
   "Prob": 34.4,
   "Equa": 2.91,
+  "Rif_Book": "Pinnacle"
+ },
+ {
+  "Data": "2026-12-20",
+  "Ora": "12:30",
+  "Campionato": "Italy: Serie A",
+  "Partita": "Fiorentina - Bologna",
+  "Casa": "Fiorentina",
+  "Ospite": "Bologna",
+  "Linea_OU": 2.5,
+  "Gol_attesi": 2.63,
+  "Margine": 3.1,
+  "Movimento": null,
+  "Principale": "si",
+  "Schedina": "si",
+  "Fonte": "OddsAPI",
+  "Gruppo": "Under Over",
+  "Mercato": "OU 1.5",
+  "Sel": "Under",
+  "Prob": 26.2,
+  "Equa": 3.81,
   "Rif_Book": "Pinnacle"
  },
  {
