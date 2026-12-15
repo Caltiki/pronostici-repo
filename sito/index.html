@@ -2030,6 +2030,52 @@
     background: #fff; border-color: #fff; color: #072f57; box-shadow: 0 6px 18px rgba(0,0,0,.22);
   }
   :root[data-theme="light"] .chips button:disabled { opacity: .45; }
+  /* (255) TUTTI I TASTI DELLO STESSO COLORE (15/12, Max): dopo i pulsanti
+     delle file (254), anche gli altri tasti del tema chiaro prendono il
+     blu della barra con la scritta chiara: "Tutto su questa partita",
+     "Mostra altre", "indietro", i tasti-link, le icone in testata, quelli
+     della multipla e del costruttore, "Quote in calo". Quello acceso,
+     dove c'e', e' bianco con la scritta blu come nella barra. I link nel
+     testo (sottolineati), i riquadri ✓/✗ e la riga "N eventi" della
+     multipla (che apre l'elenco) restano come sono. */
+  :root[data-theme="light"] a.apri-scheda,
+  :root[data-theme="light"] .altre,
+  :root[data-theme="light"] .indietro,
+  :root[data-theme="light"] a.chip.chip-link,
+  :root[data-theme="light"] button.chip.chip-link,
+  :root[data-theme="light"] header.testa .giocate-btn,
+  :root[data-theme="light"] header.testa .tema,
+  :root[data-theme="light"] .costruttore button.primo,
+  :root[data-theme="light"] .multipla button:not(.m-eventi),
+  :root[data-theme="light"] .altrove button.vai-altrove,
+  :root[data-theme="light"] .calo-filtro .chip-calo {
+    background: var(--evidenza) !important; border-color: var(--evidenza) !important; color: #eef4fb !important;
+    box-shadow: 0 6px 16px -8px rgba(8,55,99,.55);
+  }
+  :root[data-theme="light"] a.apri-scheda:hover,
+  :root[data-theme="light"] .altre:hover,
+  :root[data-theme="light"] .indietro:hover,
+  :root[data-theme="light"] a.chip.chip-link:hover,
+  :root[data-theme="light"] button.chip.chip-link:hover,
+  :root[data-theme="light"] header.testa .giocate-btn:hover,
+  :root[data-theme="light"] header.testa .tema:hover,
+  :root[data-theme="light"] .costruttore button.primo:hover,
+  :root[data-theme="light"] .multipla button:not(.m-eventi):hover,
+  :root[data-theme="light"] .altrove button.vai-altrove:hover,
+  :root[data-theme="light"] .calo-filtro .chip-calo:hover { background: #0d5699 !important; border-color: #0d5699 !important; color: #fff !important; }
+  :root[data-theme="light"] .multipla .reg-modo button[aria-pressed="true"],
+  :root[data-theme="light"] .multipla .reg-modo button[aria-pressed="true"]:hover {
+    background: #fff !important; border-color: #fff !important; color: #072f57 !important; box-shadow: 0 6px 18px rgba(0,0,0,.22);
+  }
+  :root[data-theme="light"] .altrove button.vai-altrove b,
+  :root[data-theme="light"] .altrove button.vai-altrove > span:last-child { color: #dbe7f5 !important; }
+  /* "Quote in calo": il triangolo resta rosso chiaro; acceso, bianco con la scritta rossa */
+  :root[data-theme="light"] .calo-filtro .chip-calo { color: #ffd9d9 !important; }
+  :root[data-theme="light"] .calo-filtro .chip-calo.attivo,
+  :root[data-theme="light"] .calo-filtro .chip-calo.attivo:hover {
+    background: #fff !important; border-color: #fff !important; color: var(--male) !important; box-shadow: 0 6px 18px rgba(0,0,0,.22);
+  }
+  :root[data-theme="light"] .multipla button:disabled, :root[data-theme="light"] .calo-filtro .chip-calo:disabled { opacity: .45; }
   :root[data-theme="light"] .sez-guscio::before {
     background: #5a9ade; box-shadow: 0 0 0 100vmax #5a9ade;
   }
