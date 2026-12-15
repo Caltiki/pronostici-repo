@@ -2079,6 +2079,73 @@
   :root[data-theme="light"] .sez-guscio::before {
     background: #5a9ade; box-shadow: 0 0 0 100vmax #5a9ade;
   }
+  /* (256) TEMA SCURO RIFATTO SUL MODELLO DEL CHIARO (15/12, Max: "non mi
+     piace tanto la versione dark"). Era nero con la griglia e pulsanti
+     grigi, staccato dal chiaro nuovo. Ora e' la sua versione di notte:
+     sfumato blu notte dal blu della barra in alto al quasi nero in basso,
+     fermo mentre si scorre; schede in blu scuro invece che grigie; i
+     pulsanti e i tasti nel blu della barra con la scritta chiara, quello
+     acceso azzurro come il tasto acceso della barra. Colori di ✓/✗, salita,
+     calo e barre invariati. */
+  :root:not([data-theme="light"]) {
+    --sfondo: #0a1a30; --scheda: #10233d; --bordo: rgba(150,190,255,.13); --tenue: #9fb2cc;
+    --carta: linear-gradient(145deg, #142a4b, #0f213b);
+  }
+  html:not([data-theme="light"]) { background: #0a1a30; }
+  :root:not([data-theme="light"]) body {
+    background:
+      linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px),
+      linear-gradient(160deg, #164578 0%, #0f305a 32%, #0b1f3b 68%, #08152a 100%);
+    background-size: 32px 32px, 32px 32px, auto;
+    background-attachment: fixed;
+  }
+  :root:not([data-theme="light"]) .sez-guscio::before { background: #154274; box-shadow: 0 0 0 100vmax #154274; }
+  :root:not([data-theme="light"]) .descr { color: #c3d2e6; border-left-color: rgba(94,168,255,.6); }
+  :root:not([data-theme="light"]) .chips button,
+  :root:not([data-theme="light"]) a.apri-scheda,
+  :root:not([data-theme="light"]) .altre,
+  :root:not([data-theme="light"]) .indietro,
+  :root:not([data-theme="light"]) a.chip.chip-link,
+  :root:not([data-theme="light"]) button.chip.chip-link,
+  :root:not([data-theme="light"]) header.testa .giocate-btn,
+  :root:not([data-theme="light"]) header.testa .tema,
+  :root:not([data-theme="light"]) .costruttore button.primo,
+  :root:not([data-theme="light"]) .multipla button:not(.m-eventi),
+  :root:not([data-theme="light"]) .altrove button.vai-altrove,
+  :root:not([data-theme="light"]) .calo-filtro .chip-calo {
+    background: #0c4580 !important; border-color: #1f62a8 !important; color: #e8f1fc !important;
+    box-shadow: 0 6px 16px -8px rgba(0,0,0,.6);
+  }
+  :root:not([data-theme="light"]) .chips button:hover,
+  :root:not([data-theme="light"]) a.apri-scheda:hover,
+  :root:not([data-theme="light"]) .altre:hover,
+  :root:not([data-theme="light"]) .indietro:hover,
+  :root:not([data-theme="light"]) a.chip.chip-link:hover,
+  :root:not([data-theme="light"]) button.chip.chip-link:hover,
+  :root:not([data-theme="light"]) header.testa .giocate-btn:hover,
+  :root:not([data-theme="light"]) header.testa .tema:hover,
+  :root:not([data-theme="light"]) .costruttore button.primo:hover,
+  :root:not([data-theme="light"]) .multipla button:not(.m-eventi):hover,
+  :root:not([data-theme="light"]) .altrove button.vai-altrove:hover,
+  :root:not([data-theme="light"]) .calo-filtro .chip-calo:hover { background: #1158a3 !important; color: #fff !important; }
+  :root:not([data-theme="light"]) .chips button[aria-pressed="true"],
+  :root:not([data-theme="light"]) .chips button[aria-pressed="true"]:hover,
+  :root:not([data-theme="light"]) .multipla .reg-modo button[aria-pressed="true"] {
+    background: #5ea8ff !important; border-color: #5ea8ff !important; color: #06182e !important; box-shadow: 0 6px 18px rgba(0,0,0,.35);
+  }
+  :root:not([data-theme="light"]) .calo-filtro .chip-calo { color: #ffc2c5 !important; }
+  :root:not([data-theme="light"]) .calo-filtro .chip-calo.attivo {
+    background: #ff6b72 !important; border-color: #ff6b72 !important; color: #1a0608 !important;
+  }
+  :root:not([data-theme="light"]) .altrove button.vai-altrove b,
+  :root:not([data-theme="light"]) .altrove button.vai-altrove > span:last-child { color: #dbe7f5 !important; }
+  :root:not([data-theme="light"]) .chips button:disabled { opacity: .45; }
+  /* ricerche e tendine: erano quasi nere, sul blu sembravano buchi */
+  :root:not([data-theme="light"]) input[type="search"],
+  :root:not([data-theme="light"]) select {
+    background: #0e2747 !important; border-color: rgba(150,190,255,.24) !important; color: #e8f1fc !important;
+  }
 </style>
 </head>
 <body>
