@@ -1902,6 +1902,9 @@
       padding: 10px 12px; border: 1px solid var(--bordo); border-radius: var(--raggio); background: var(--scheda); box-shadow: var(--ombra); }
     #contenuto .elo-barra > .chips { margin: 0; padding: 0 14px 0 0; flex-wrap: wrap; overflow: visible; }
     #contenuto .elo-barra > .chips + .chips { padding-left: 14px; border-left: 1px solid var(--bordo); }
+    /* (246) i giorni precedenti, aperti, su una riga loro sotto i giorni */
+    #contenuto .elo-barra > .chips.giorni-vecchi { flex-basis: 100%; padding-left: 0; border-left: 0; }
+    #contenuto .elo-barra > .chips.giorni-vecchi:not([hidden]) + .chips { padding-left: 0; border-left: 0; }
     #contenuto .elo-barra > .strumenti { flex: 1 1 340px; margin: 0 0 0 4px; }
     #contenuto .elo-barra > .strumenti input[type="search"], #contenuto .elo-barra > .strumenti select { min-height: 38px; }
     .elo-tab { columns: 2; column-gap: 40px; }
@@ -12211,7 +12214,8 @@
         var conId = lista.filter(function (x) { return x.ic != null && x.io != null; }).length;
         // (200) giorno, filtro, ricerca e ordine in una barra sola: su PC
         // stanno in fila, sul telefono restano uno sotto l'altro come prima
-        $c.innerHTML = '<div class="elo-barra">' + chipsHtml(date.map(function (x) { return [x, etichettaData(x)]; }), d, "data-edata") +
+        // (246) i giorni prima di ieri sotto "Giorni precedenti", come nelle altre pagine
+        $c.innerHTML = '<div class="elo-barra">' + chipsDateHtml(date, d, "data-edata") +
           chipsHtml([["sito", "Sul sito"], ["tutte", "Tutte"]], ELO.filtro, "data-efiltro") +
           '<div class="strumenti"><input type="search" id="cerca-elo" placeholder="Squadra o campionato" value="' + esc(ELO.cerca) + '" autocomplete="off">' +
           '<select id="ordine-elo" aria-label="Ordine">' + ELO_ORDINI.map(function (o) {
@@ -12220,6 +12224,16 @@
           (conId ? "" : messaggio("avviso", "Il calendario di questo giorno non ha ancora i numeri delle squadre: arrivano col prossimo giro di Pinnacle.")) +
           '<div id="elo-lista"></div>';
         $c.querySelectorAll("[data-edata]").forEach(function (x) { x.addEventListener("click", function () { ELO.data = x.dataset.edata; disegna(); }); });
+        // (245) LA RIGA DEI GIORNI SI APRE SUL GIORNO SCELTO (15/12): coi 21
+        // giorni passati, sul telefono la riga partiva dal primo (24/11) e
+        // oggi restava fuori, in fondo a destra. Si scorre solo la riga, in
+        // orizzontale (scrollIntoView puo' muovere anche la pagina); su PC la
+        // riga va a capo e non scorre, quindi non cambia niente.
+        var attE = $c.querySelector('[data-edata][aria-pressed="true"]');
+        if (attE && attE.parentNode) {
+          var rgE = attE.parentNode, bA = attE.getBoundingClientRect(), bR = rgE.getBoundingClientRect();
+          rgE.scrollLeft += (bA.left - bR.left) - (rgE.clientWidth - bA.width) / 2;
+        }
         $c.querySelectorAll("[data-efiltro]").forEach(function (x) {
           x.addEventListener("click", function () {
             ELO.filtro = x.dataset.efiltro;
