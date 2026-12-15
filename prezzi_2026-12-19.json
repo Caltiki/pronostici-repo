@@ -2561,8 +2561,7 @@
   "Mercato": "Esito + Gol",
   "Sel": "X2 + Under 4.5",
   "Prob": 74.2,
-  "Equa": 1.35,
-  "InSchedina": "si"
+  "Equa": 1.35
  },
  {
   "Data": "2026-12-19",
@@ -3090,7 +3089,8 @@
   "Mercato": "Esito + Gol",
   "Sel": "1X + Over 2.5",
   "Prob": 71.1,
-  "Equa": 1.41
+  "Equa": 1.41,
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-19",
@@ -4579,7 +4579,8 @@
   "Mercato": "1X2",
   "Sel": "2",
   "Prob": 66.2,
-  "Equa": 1.51
+  "Equa": 1.51,
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-19",
@@ -5266,8 +5267,7 @@
   "Mercato": "BTTS",
   "Sel": "NoGol",
   "Prob": 64.4,
-  "Equa": 1.55,
-  "InSchedina": "si"
+  "Equa": 1.55
  },
  {
   "Data": "2026-12-19",
@@ -26768,26 +26768,6 @@
  },
  {
   "Data": "2026-12-19",
-  "Ora": "14:00",
-  "Campionato": "Turkey 1. Lig",
-  "Partita": "Kayserispor - Boluspor",
-  "Casa": "Kayserispor",
-  "Ospite": "Boluspor",
-  "Linea_OU": "",
-  "Gol_attesi": 3.77,
-  "Margine": 3.1,
-  "Movimento": null,
-  "Principale": "",
-  "Schedina": "si",
-  "Fonte": "FootyMetrics",
-  "Gruppo": "Gol NoGol",
-  "Mercato": "BTTS",
-  "Sel": "Gol",
-  "Prob": 35.6,
-  "Equa": 2.81
- },
- {
-  "Data": "2026-12-19",
   "Ora": "18:30",
   "Campionato": "Spain La Liga 2",
   "Partita": "Burgos - Girona",
@@ -27773,6 +27753,26 @@
   "Sel": "X",
   "Prob": 21.3,
   "Equa": 4.69
+ },
+ {
+  "Data": "2026-12-19",
+  "Ora": "06:00",
+  "Campionato": "Japan J1 League",
+  "Partita": "Mito Hollyhock - FC Tokyo",
+  "Casa": "Mito Hollyhock",
+  "Ospite": "FC Tokyo",
+  "Linea_OU": "",
+  "Gol_attesi": 2.76,
+  "Margine": 4.8,
+  "Movimento": null,
+  "Principale": "si",
+  "Schedina": "si",
+  "Fonte": "FootyMetrics",
+  "Gruppo": "1X2",
+  "Mercato": "1X2",
+  "Sel": "X",
+  "Prob": 21.2,
+  "Equa": 4.72
  },
  {
   "Data": "2026-12-19",
