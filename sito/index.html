@@ -1641,6 +1641,10 @@
   table.xgt th:nth-child(2) { text-align: left; }
   table.xgt td:first-child, table.xgt th:first-child { width: 1.6em; color: var(--tenue); }
   table.xgt td.sq > div { display: flex; align-items: center; gap: 6px; }
+  /* (248) il nome della squadra porta alla sua pagina */
+  table.xgt td.sq a.sq-link { display: flex; align-items: center; gap: inherit; min-width: 0; color: inherit; text-decoration: none; }
+  table.xgt td.sq a.sq-link span { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--evidenza) 35%, transparent); text-underline-offset: 3px; }
+  table.xgt td.sq a.sq-link:hover span { text-decoration-color: var(--evidenza); }
   table.xgt td.sq span { min-width: 0; overflow-wrap: anywhere; }
   table.xgt td.sq small { display: block; color: var(--tenue); font-size: .72rem; }
   table.xgt td.piu { color: var(--buono); font-weight: 700; }
@@ -10740,6 +10744,7 @@
         var t = document.getElementById("sq-torna");
         if (t) t.addEventListener("click", function () { CAMP.squadra = null; scriviHash(); corpoCampionato(); window.scrollTo(0, 0); });
         assentiSquadra(D, CAMP.squadra);
+        linkProssime();
         return;
       }
       var f = CAMP_DISEGNA[CAMP.scheda] || CAMP_DISEGNA.classifica;
@@ -10762,8 +10767,51 @@
     });
   }
   function nomeSq(D, id) { var s = D.squadre && D.squadre[String(id)]; return s ? s.nome : "?"; }
+  // (248) IL NOME DELLA SQUADRA NELLE TABELLE DEI CAMPIONATI E' UN LINK
+  // alla sua pagina (#camp/<campionato>/squadra/<numero>), come il nome
+  // nella testata della scheda partita. Vale per tutte le tabelle che
+  // passano da qui: classifica, statistiche, gol, minuti, punti attesi, forma.
   function cellaSq(D, id) {
-    return '<td class="sq"><div>' + logoId(nomeSq(D, id), id, false, D.nome) + "<span>" + esc(nomeSq(D, id)) + "</span></div></td>";
+    var dentro = logoId(nomeSq(D, id), id, false, D.nome) + "<span>" + esc(nomeSq(D, id)) + "</span>";
+    var L = D && D.id != null ? D.id : CAMP.lega;
+    if (L == null || id == null || id === "") return '<td class="sq"><div>' + dentro + "</div></td>";
+    return '<td class="sq"><div><a class="sq-link" href="#camp/' + esc(String(L)) + "/squadra/" + esc(String(id)) +
+      '" title="Pagina della squadra">' + dentro + "</a></div></td>";
+  }
+  // (248) LE PROSSIME PARTITE DELLA SQUADRA CHE SONO SUL SITO portano alla
+  // loro scheda. Il file del campionato ha solo data, avversaria e casa o
+  // fuori: la partita si cerca per nomi nel giorno, prima col numero della
+  // partita (partite_api + alias della scheda, come linkSchede), poi coi
+  // nomi della scheda. Se non c'e' resta il nome senza link.
+  function linkProssime() {
+    var els = [].slice.call(document.querySelectorAll(".prox-sq[data-d]"));
+    if (!els.length) return;
+    var giorni = {}, t = Math.floor(Date.now() / 600000);
+    els.forEach(function (e) { giorni[e.getAttribute("data-d")] = true; });
+    Object.keys(giorni).forEach(function (d) {
+      Promise.all([leggi("partite_api_" + d + ".json").catch(function () { return null; }),
+                   leggiUrl(BASE + "scheda_" + d + ".json?t=" + t, "scheda_" + d).catch(function () { return null; })]).then(function (a) {
+        var mappa = a[0] && typeof a[0] === "object" ? a[0] : {}, sch = a[1], sito = {};
+        if (!sch) return;
+        for (var k in mappa) sito[String(mappa[k])] = true;
+        linkSchede(sito, mappa, sch, d);
+        var al = sch.alias || {}, nomi = {}, PRE = ["prezzi", "consensusmedio", "asianodds", "poisson", "consensus", "fpnet"];
+        (sch.partite || []).forEach(function (p) { if (p && p.Casa && p.Ospite) nomi[p.Casa + "|" + p.Ospite] = true; });
+        els.forEach(function (e) {
+          if (e.getAttribute("data-d") !== d || !e.isConnected) return;
+          var kk = e.getAttribute("data-k"), f = mappa[kk], lk = f != null && typeof sito[String(f)] === "string" ? sito[String(f)] : null;
+          for (var j = 0; !lk && j < PRE.length; j++) if (al[PRE[j] + "|" + kk] != null) lk = "#scheda/" + d + "/" + encodeURIComponent(PRE[j] + "|" + kk);
+          if (!lk && nomi[kk]) lk = "#scheda/" + d + "/" + encodeURIComponent("nomi|" + kk);
+          if (!lk) return;
+          var aEl = document.createElement("a");
+          aEl.className = "hero-link";
+          aEl.href = lk;
+          aEl.title = "Apri la partita sul sito";
+          aEl.innerHTML = e.innerHTML + " \u2192";
+          e.replaceWith(aEl);
+        });
+      });
+    });
   }
   function badgeForma(s) {
     return String(s || "").split("").map(function (x) { return '<span class="fm fm-' + x.toLowerCase() + '">' + esc(x) + "</span>"; }).join("");
@@ -11183,7 +11231,9 @@
         var d = Math.round(mio) - Math.round(e);
         elo = Math.round(mio) + "–" + Math.round(e) + ' <span class="' + (d > 0 ? "piu" : d < 0 ? "meno" : "") + '">(' + (d > 0 ? "+" : d < 0 ? "−" : "") + Math.abs(d) + ")</span>";
       } else if (e) elo = "avv. " + Math.round(e);
-      return [esc(String(x[0]).slice(8, 10) + "/" + String(x[0]).slice(5, 7)), x[2] === "c" ? "casa" : "fuori", esc(nomeSq(D, x[1])), elo];
+      var kP = x[2] === "c" ? nomeSq(D, id) + "|" + nomeSq(D, x[1]) : nomeSq(D, x[1]) + "|" + nomeSq(D, id);
+      return [esc(String(x[0]).slice(8, 10) + "/" + String(x[0]).slice(5, 7)), x[2] === "c" ? "casa" : "fuori",
+        '<span class="prox-sq" data-d="' + esc(String(x[0]).slice(0, 10)) + '" data-k="' + esc(kP) + '">' + esc(nomeSq(D, x[1])) + "</span>", elo];
     }), [1, 2]) + (P.elo_medio ? notaPiccola("Elo medio delle prossime avversarie: " + P.elo_medio + (sq.elo ? " (la squadra: " + Math.round(sq.elo) + ")" : "") + ".") : ""));
 
     h += '<div id="sq-assenti"></div>';
