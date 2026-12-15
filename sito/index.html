@@ -2867,6 +2867,15 @@
         });
       });
       date.sort();
+      // (243) MERCATO PINNACLE, I GIORNI PASSATI (15/12): dal 15/12
+      // apifootball.py tiene pinnacle_<data>.json 30 giorni e li elenca in
+      // "passate" (in "date" resta da oggi in avanti, come legge Kodi). Il
+      // file del giorno passato ha le quote congelate al via; il risultato
+      // lo aggiunge conRisultati come nelle altre pagine.
+      if (sez === "pin" && Array.isArray(ix.passate)) {
+        ix.passate.forEach(function (x) { if (x < oggi() && date.indexOf(x) < 0) date.push(x); });
+        date.sort();
+      }
       // (229) il modello: modello_info elenca solo le giornate di questo giro,
       // ma i file restano 30 giorni. Gli ultimi 7 giorni (dal 25/11, quando
       // e' partito) si aggiungono: li' c'e' il risultato con la ✓/✗.
@@ -2930,6 +2939,8 @@
           .then(function (a) { return righeDellaGiornata(a[0], passate[d]); });
       if (conf.arricchisci) carica = carica.then(function (righe) { return conf.arricchisci(righe, d); });
       carica = carica.then(function (righe) { return conRisultati(sez, righe, d); });
+      // (244) i numeri delle squadre dal file Pinnacle del giorno, per gli stemmi
+      carica = carica.then(function (righe) { return conIdSquadre(righe, d); });
       // (174) le quote Sisal/Lottomatica da BetExplorer, se ci sono
       if (sez === "prezzi") carica = carica.then(function (righe) { return conBex(righe, d); });
       // (180) le probabilita' 1X2 di xGaura su tutte le partite
@@ -8221,8 +8232,41 @@
     return nome ? '<span class="chip chip-lega" data-lega="' + esc(nome) +
       '" title="Tocca: solo le partite di questo campionato">' + esc(nome) + "</span>" : "";
   }
+  // (244) GLI STEMMI COL NUMERO DELLA SQUADRA ANCHE DOVE LA RIGA NON CE
+  // L'HA (15/12). I file dei Pronostici (e di quasi tutte le pagine) hanno
+  // solo i nomi: lo stemma si cercava per nome in stemmi_api.json, che non
+  // conosce molte giovanili e squadre minori ("Estrela U23", "Fleetwood
+  // Town U21"). Il file Pinnacle del giorno invece ha ID_Casa/ID_Ospite e
+  // per quei numeri lo stemma c'e' (stemmi_id.json). Qui si ricorda, per
+  // ogni partita "Casa|Ospite", il numero delle due squadre: lo riempiono
+  // conIdSquadre (pagine a giornate, anche per numero della partita quando
+  // la fonte scrive i nomi a modo suo) e caricaPinGlobale. Senza numero si
+  // resta allo stemma per nome, come prima.
+  var ID_COPPIA = {};
+  function segnaIdCoppia(casa, ospite, ic, io) {
+    if (casa && ospite && (ic != null || io != null)) ID_COPPIA[casa + "|" + ospite] = [ic, io];
+  }
+  function conIdSquadre(righe, d) {
+    if (!Array.isArray(righe) || !righe.length || !d) return righe;
+    return leggiUrl(BASE + "pinnacle_" + d + ".json?t=" + Math.floor(Date.now() / 600000), "pinnacle_" + d)
+      .then(function (lista) {
+        var perId = {};
+        (Array.isArray(lista) ? lista : []).forEach(function (p) {
+          if (!p) return;
+          segnaIdCoppia(p.Casa, p.Ospite, p.ID_Casa, p.ID_Ospite);
+          if (p.ID_API != null) perId[String(p.ID_API)] = p;
+        });
+        righe.forEach(function (r) {
+          var p = r && r.ID_API != null ? perId[String(r.ID_API)] : null;
+          if (p && r.Casa && r.Ospite && !ID_COPPIA[r.Casa + "|" + r.Ospite]) segnaIdCoppia(r.Casa, r.Ospite, p.ID_Casa, p.ID_Ospite);
+        });
+        return righe;
+      }, function () { return righe; });
+  }
   function partitaHtml(casa, ospite, testo, dove) {
     if (!casa || !ospite) return esc(testo || "");
+    var ids = ID_COPPIA[casa + "|" + ospite];
+    if (ids) return partitaHtmlId(casa, ospite, ids[0], ids[1], dove);
     // data-lc: la chiave per i LIVE (vedi aggiornaLive), "Casa|Ospite" come
     // li scrive il file. Non costa niente se i live sono spenti.
     return '<span class="sq" data-lc="' + esc(casa + "|" + ospite) + '">' + logo(casa, false, dove) + esc(casa) +
@@ -12122,20 +12166,46 @@
   var ELO_ORDINI = [["ora", "Per orario"], ["scarto", "Elo contro Pinnacle"], ["diff", "Per differenza di Elo"], ["fav", "Per favorita"]];
   function eloPartite() {
     var $c = document.getElementById("elo-corpo");
-    Promise.all([indiceCalendario(), caricaPinGlobale().catch(function () { return null; })]).then(function (a) {
-      var date = (a[0].date || []).filter(function (d) { return d >= oggi(); }).sort();
+    // (243) I GIORNI PASSATI (15/12): elo_passate.json (elo_pubblica.py) ha,
+    // per gli ultimi 21 giorni, l'Elo e le probabilita' 1X2 di PRIMA della
+    // partita e il risultato. Il rating di oggi conosce gia' quei risultati:
+    // usarlo per i giorni passati farebbe sembrare l'Elo piu' bravo di quanto
+    // e' stato. Per oggi e i giorni dopo resta tutto come prima.
+    Promise.all([indiceCalendario(), caricaPinGlobale().catch(function () { return null; }),
+      leggiUrl(BASE + "elo_passate.json?t=" + Math.floor(Date.now() / 600000), "elo_passate").catch(function () { return null; })]).then(function (a) {
+      var pas = a[2] && a[2].giorni ? a[2] : null;
+      var date = (a[0].date || []).filter(function (d) { return d >= oggi(); });
+      if (pas) Object.keys(pas.giorni).forEach(function (x) { if (x < oggi() && pas.giorni[x].length && date.indexOf(x) < 0) date.push(x); });
+      date.sort();
       if (!date.length) throw new Error("nessuna data");
-      if (date.indexOf(ELO.data) < 0) ELO.data = date[0];
-      var d = ELO.data, t = Math.floor(Date.now() / 600000);
+      if (date.indexOf(ELO.data) < 0) ELO.data = date.indexOf(oggi()) >= 0 ? oggi() : date.filter(function (x) { return x >= oggi(); })[0] || date[date.length - 1];
+      var d = ELO.data, t = Math.floor(Date.now() / 600000), passato = d < oggi() && pas && pas.giorni[d];
       return Promise.all([
-        leggiUrl(BASE + "calendario_" + d + ".json?t=" + t, "calendario_" + d),
+        passato ? null : leggiUrl(BASE + "calendario_" + d + ".json?t=" + t, "calendario_" + d),
         leggi("partite_api_" + d + ".json").catch(function () { return {}; }),
         leggi("scheda_" + d + ".json").catch(function () { return null; }),
-        caricaFinite(d)
+        passato ? null : caricaFinite(d),
+        passato ? leggiUrl(BASE + "pinnacle_" + d + ".json?t=" + t, "pinnacle_" + d).catch(function () { return null; }) : null
       ]).then(function (b) {
         if (stato.sez !== "elo" || ELO.vista !== "partite" || ELO.data !== d) return;
-        var lista = sistemaStati(Array.isArray(b[0]) ? b[0] : [], d, b[3]), sito = {};
+        var lista, sito = {};
+        if (passato) {
+          var pinD = {};
+          (Array.isArray(b[4]) ? b[4] : []).forEach(function (r) { if (r && r.ID_API != null) pinD[String(r.ID_API)] = r; });
+          var nomiL = {};
+          (ELO.dati.lista || []).forEach(function (s0) { var q0 = ELO.dati.per[String(s0[0])]; if (q0 && q0.campId != null && q0.camp) nomiL[String(q0.campId)] = q0.camp; });
+          var cp = pas.campi || [];
+          lista = pas.giorni[d].map(function (v) {
+            var o = {}; cp.forEach(function (k, i) { o[k] = v[i]; });
+            return { id: o.id, ora: o.ora || "", lega: o.lega || nomiL[String(o.lega_id)] || "", li: o.lega_id, casa: o.casa, ospite: o.ospite,
+              ic: o.casa_id, io: o.ospite_id, stato: "FT", gc: o.gc, go: o.go,
+              _pre: [o.p1, o.pX, o.p2].some(function (z) { return z == null; }) ? null : [100 * o.p1, 100 * o.pX, 100 * o.p2],
+              _elo: [o.elo_casa, o.elo_ospite], _pin: pinD[String(o.id)] || null };
+          });
+        } else lista = sistemaStati(Array.isArray(b[0]) ? b[0] : [], d, b[3]);
         for (var k in (b[1] || {})) sito[String(b[1][k])] = true;
+        // nei giorni passati senza partite_api il filtro "Sul sito" non avrebbe niente da mostrare
+        ELO.ignoraSito = !!passato && !Object.keys(sito).length;
         // (137) "Tutto su questa partita": stesso aggancio del Calendario
         linkSchede(sito, b[1] || {}, b[2], d);
         var conId = lista.filter(function (x) { return x.ic != null && x.io != null; }).length;
@@ -12174,7 +12244,13 @@
     var righe = lista.map(function (x) {
       var c = ELO.dati.per[String(x.ic)], o = ELO.dati.per[String(x.io)];
       var p = c && o && eloConfrontabile(c, o) ? eloProb(c.elo, o.elo, lg, x.li) : null;
-      var pin = PIN_G.perId[String(x.id)] || null;
+      if (x._elo) {
+        // (243) giorno passato: l'Elo e le probabilita' di prima della partita
+        c = x._elo[0] != null ? { elo: x._elo[0], pos: null, camp: c ? c.camp : "" } : null;
+        o = x._elo[1] != null ? { elo: x._elo[1], pos: null, camp: o ? o.camp : "" } : null;
+        p = x._pre;
+      }
+      var pin = x._pin || PIN_G.perId[String(x.id)] || null;
       var pp = pin ? [num(pin["P1 Shin"]), num(pin["PX Shin"]), num(pin["P2 Shin"])] : null;
       if (pp && pp.some(function (v) { return v == null; })) pp = null;
       var sc = null;
@@ -12184,7 +12260,7 @@
       }
       return { x: x, c: c, o: o, p: p, pin: pin, pp: pp, sc: sc };
     }).filter(function (r) {
-      if (ELO.filtro === "sito" && !sito[String(r.x.id)]) return false;
+      if (ELO.filtro === "sito" && !ELO.ignoraSito && !sito[String(r.x.id)]) return false;
       if (q && !trovaCerca([r.x.casa, r.x.ospite, r.x.lega].join(" "), q)) return false;
       return true;
     });
@@ -12199,13 +12275,24 @@
     var diversi = righe.filter(function (r) { return !r.p && r.c && r.o; }).length;
     var h = '<p class="conta">' + righe.length + (righe.length === 1 ? " partita" : " partite") + " · " + conElo + " con l’Elo di tutte e due" +
       (diversi ? " · " + diversi + " fra campionati diversi" : "") + "</p>";
+    // (243) giorno passato: quante volte il segno piu' probabile per l'Elo e' uscito
+    var pass = righe.filter(function (r) { return r.x._elo && r.p && r.x.gc != null && r.x.go != null; });
+    if (pass.length) {
+      var prese = pass.filter(function (r) {
+        var sg = [0, 1, 2].reduce(function (a2, b2) { return r.p[b2] > r.p[a2] ? b2 : a2; }, 0);
+        return sg === (r.x.gc > r.x.go ? 0 : r.x.gc === r.x.go ? 1 : 2);
+      }).length;
+      h += '<p class="descr">Elo e probabilità di <b>prima</b> della partita, salvati la mattina dopo prima di contare il risultato. ' +
+        "Segno più probabile per l’Elo uscito in <b>" + prese + " partite su " + pass.length + "</b> (" + Math.round(100 * prese / pass.length) + "%)." +
+        (ELO.ignoraSito ? " Per questo giorno si vedono tutte le partite." : "") + "</p>";
+    }
     if (!righe.length) h += messaggio("vuoto", "Nessuna partita con questi filtri.");
     h += righe.map(function (r) {
       var x = r.x, p = r.p, segno = p ? "1X2"[[0, 1, 2].reduce(function (a2, b2) { return p[b2] > p[a2] ? b2 : a2; }, 0)] : "–";
       var det = [];
       det.push("<p>" + esc(x.lega || "") + "</p>");
-      det.push("<p><b>" + esc(x.casa) + "</b>: " + (r.c ? "Elo " + ev(r.c.elo) + " · " + r.c.pos + "° di " + ELO.dati.lista.length + (r.c.camp ? " · " + esc(r.c.camp) : "") : "non nello storico") + "</p>");
-      det.push("<p><b>" + esc(x.ospite) + "</b>: " + (r.o ? "Elo " + ev(r.o.elo) + " · " + r.o.pos + "° di " + ELO.dati.lista.length + (r.o.camp ? " · " + esc(r.o.camp) : "") : "non nello storico") + "</p>");
+      det.push("<p><b>" + esc(x.casa) + "</b>: " + (r.c ? "Elo " + ev(r.c.elo) + (x._elo ? " prima della partita" : "") + (r.c.pos ? " · " + r.c.pos + "° di " + ELO.dati.lista.length : "") + (r.c.camp ? " · " + esc(r.c.camp) : "") : "non nello storico") + "</p>");
+      det.push("<p><b>" + esc(x.ospite) + "</b>: " + (r.o ? "Elo " + ev(r.o.elo) + (x._elo ? " prima della partita" : "") + (r.o.pos ? " · " + r.o.pos + "° di " + ELO.dati.lista.length : "") + (r.o.camp ? " · " + esc(r.o.camp) : "") : "non nello storico") + "</p>");
       if (p) det.push("<p>Elo: <span class=nw><b class=seg>1</b> " + pvE(p[0]) + "</span>" + " · <span class=nw><b class=seg>X</b> " + pvE(p[1]) + "</span>" + " · <span class=nw><b class=seg>2</b> " + pvE(p[2]) + "</span>" + " — equa <span class=nw><b class=seg>1</b> " + qv(100 / p[0]) + "</span>" + " · <span class=nw><b class=seg>X</b> " + qv(100 / p[1]) + "</span>" + " · <span class=nw><b class=seg>2</b> " + qv(100 / p[2]) + "</span>" + "</p>");
       if (r.pp) det.push("<p>Pinnacle senza margine: <span class=nw><b class=seg>1</b> " + pv(r.pp[0]) + "</span>" + " · <span class=nw><b class=seg>X</b> " + pv(r.pp[1]) + "</span>" + " · <span class=nw><b class=seg>2</b> " + pv(r.pp[2]) + "</span>" + "</p>");
       if (r.sc) det.push("<p>Scarto più grande: sul " + "1X2"[r.sc.i] + " l’Elo dice " + (r.sc.v > 0 ? "+" : "−") + f0(Math.abs(r.sc.v)) + " punti rispetto a Pinnacle. " +
@@ -12544,6 +12631,7 @@
           PIN_G.perId[String(r.ID_API)] = r;
           PIN_G.lista.push(r);
           PIN_G.perNome[(r.Casa || "") + "|" + (r.Ospite || "")] = r;
+          segnaIdCoppia(r.Casa, r.Ospite, r.ID_Casa, r.ID_Ospite);
         });
         applicaFresche(lista, x[3]);
         for (var k in mappa) {
