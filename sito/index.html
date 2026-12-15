@@ -356,6 +356,10 @@
   .strumenti.pano-str input[type="search"] { flex-basis: 100%; }
   .strumenti.pano-str select { flex: 1 1 40%; min-width: 0; }
   .pano-quando { font-weight: 700; }
+  .pano-come { margin: 4px 0 0; }
+  .pano-come > summary { cursor: pointer; font-size: .8rem; font-weight: 700; color: var(--evidenza); padding-left: 14px; }
+  :root[data-theme="light"] .pano-come > summary { color: #0d2340; }
+  .pano-come > .descr { margin-top: 6px; }
   .strumenti select {
     border: 1px solid var(--bordo); background: var(--scheda); color: var(--testo);
     border-radius: var(--raggio-sm); padding: 9px 8px; font-size: .85rem;
@@ -2146,6 +2150,11 @@
   :root:not([data-theme="light"]) select {
     background: #0e2747 !important; border-color: rgba(150,190,255,.24) !important; color: #e8f1fc !important;
   }
+  /* (258) I PULSANTI DELLE FILE COME QUELLI DELLA BARRA (15/12, Max: "sono
+     piu' grandi di quelli della barra sopra"): stessa scritta della barra
+     (0,73rem su PC, 0,7rem sul telefono, grassetto), non piu' 0,78rem. */
+  .chips button { font-size: .73rem; font-weight: 700; }
+  @media (max-width: 560px) { .chips button { font-size: .7rem; } }
 </style>
 </head>
 <body>
@@ -3030,10 +3039,14 @@
   function disegnaPanoramica() {
     ultime = null;
     var testa = chipsHtml(gruppoPronostici("pano"), "pano", "data-gruppo") +
-      '<p class="descr">Tutti i pronostici di tutti i giorni futuri, uno per riga: le stesse probabilità e quote eque della pagina Pronostici. ' +
-      "Scegli la categoria e, dentro, l’esito; tocca una riga per aprirla. “Per valore” mette in cima le quote Sisal e Lottomatica " +
-      "più sopra la quota equa: il server le ha solo per oggi e domani. “Solo in calo”: gli esiti la cui quota scende " +
-      "(Pinnacle di almeno 2 punti dalla prima lettura, o Sisal/Lottomatica del 5% dall’apertura), partite non ancora iniziate.</p>" +
+      // (258) descrizione corta: sul telefono quella lunga occupava mezza pagina;
+      // il resto si apre a richiesta
+      '<p class="descr">Tutti i pronostici dei giorni futuri, uno per riga, con le probabilit\u00e0 della pagina Pronostici. ' +
+      "Scegli la categoria e l\u2019esito; tocca una riga per aprirla.</p>" +
+      '<details class="pano-come"><summary>Valore e quote in calo: come si leggono</summary><p class="descr">' +
+      "\u201cPer valore\u201d mette in cima le quote Sisal e Lottomatica pi\u00f9 sopra la quota equa: il server le ha solo per oggi e domani. " +
+      "\u201cSolo in calo\u201d: gli esiti la cui quota scende (Pinnacle di almeno 2 punti dalla prima lettura, o Sisal/Lottomatica del 5% " +
+      "dall\u2019apertura), partite non ancora iniziate.</p></details>" +
       '<div id="pano-filtri"></div><div id="pano-righe">' + messaggio("vuoto", '<span id="pano-stato">Carico&hellip;</span>') + "</div>";
     $cont.innerHTML = testa;
     $cont.querySelectorAll("[data-gruppo]").forEach(function (b) {
@@ -3080,6 +3093,14 @@
         return '<option value="' + o[0] + '"' + (o[0] === PANO.ordine ? " selected" : "") + ">" + esc(o[1]) + "</option>";
       }).join("") + "</select></div>";
     $f.innerHTML = h;
+    // (258) ogni fila si apre sul pulsante scelto: ridisegnando, la fila
+    // tornava all'inizio e la categoria scelta poteva restare fuori schermo
+    $f.querySelectorAll(".chips").forEach(function (fila) {
+      var a = fila.querySelector('[aria-pressed="true"]');
+      if (!a) return;
+      var bA = a.getBoundingClientRect(), bR = fila.getBoundingClientRect();
+      if (bA.left < bR.left || bA.right > bR.right) fila.scrollLeft += (bA.left - bR.left) - (fila.clientWidth - bA.width) / 2;
+    });
     $f.querySelectorAll("[data-pcat]").forEach(function (b) {
       b.addEventListener("click", function () { PANO.cat = b.dataset.pcat; PANO.sub = ""; PANO.limite = 100; panoFiltri(); panoRighe(); });
     });
