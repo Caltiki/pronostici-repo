@@ -169,7 +169,7 @@
   .riga.calo .ce-book .calo-ok b { color: var(--buono); }
   .riga.calo .ce-giudizio { color: var(--tenue); font-size: .8rem; }
   .riga.calo .calo-esito.valore .ce-giudizio { color: var(--buono); font-weight: 600; }
-  button.chip-link[data-vai-calo] { border: 0; background: none; padding: 0; color: var(--evidenza); font: inherit; text-decoration: underline; cursor: pointer; }
+  button.chip-link[data-vai-calo] { border: 0; background: none; padding: 0; color: var(--evidenza); font: inherit; font-size: .78rem; text-decoration: underline; cursor: pointer; }
   .costr-lista .bex-scarto { font-weight: 600; }
   .costr-lista .bex-scarto.su { color: var(--buono); }
   .costr-lista .bex-scarto.giu { color: var(--male); }
@@ -2156,7 +2156,10 @@
      piu' grandi di quelli della barra sopra"): stessa scritta della barra
      (0,73rem su PC, 0,7rem sul telefono, grassetto), non piu' 0,78rem. */
   .chips button { font-size: .73rem; font-weight: 700; }
-  @media (max-width: 560px) { .chips button { font-size: .7rem; } }
+  @media (max-width: 560px) {
+    .chips button { font-size: .7rem; padding-left: 10px !important; padding-right: 10px !important; }
+    .chips select:is(.giorni-altri, .chips-menu) { padding-left: 10px !important; padding-right: 26px !important; background-position: right 8px center !important; }
+  }
   /* (259) ANCHE RICERCHE E TENDINE come i pulsanti (15/12, Max): stessa
      scritta (0,73rem su PC, 0,7rem sul telefono) e altezza vicina a quella
      dei pulsanti, invece di 0,85rem e 44 px. */
@@ -2374,7 +2377,7 @@
   // "Tutte le partite" e' la prima e la pagina d'apertura: il menu
   // completo della giornata. La Schedina viene dopo.
   var PE_VISTE = [
-    ["partite", "Tutte le partite",
+    ["partite", "Tutte",     // (263) era "Tutte le partite": con la tendina Mercati la fila non stava sul telefono
      "Un pronostico per partita: il pi\u00f9 probabile fra quelli dal 60% in su con quota equa almeno 1.40. " +
      "Le partite che non ne hanno uno cos\u00ec restano al loro posto ma in grigio: aprendole vedi comunque le loro probabilit\u00e0. " +
      "Tocca una partita per vedere le altre probabilit\u00e0 e aggiungerle alla multipla."],
@@ -3002,6 +3005,20 @@
     sl.value = v;
     sl.classList.toggle("scelto", !!v);
   }
+  // (263) LE VISTE PER MERCATO (1X2, Combinate, Gol/NoGol, Under/Over) in
+  // una tendina "Mercati", come le schede di Campionati (Max, 15/12): sul
+  // telefono la fila delle viste dei Pronostici usciva dallo schermo. Le
+  // altre viste restano pulsanti; dove le viste per mercato non ci sono la
+  // fila e' quella di prima.
+  var VISTE_IN_MENU = ["1x2", "combo", "btts", "ou"];
+  function chipsVisteHtml(viste, attivo) {
+    var dentro = viste.filter(function (v) { return VISTE_IN_MENU.indexOf(v[0]) >= 0; });
+    if (dentro.length < 2) return chipsHtml(viste, attivo, "data-vista");
+    var fuori = viste.filter(function (v) { return VISTE_IN_MENU.indexOf(v[0]) < 0; });
+    var i = viste.indexOf(dentro[0]);
+    var prima = fuori.filter(function (v) { return viste.indexOf(v) < i; }), dopo = fuori.filter(function (v) { return viste.indexOf(v) > i; });
+    return chipsMenuHtml(prima, [["Mercati", dentro]], dopo, attivo, "data-vista", "Mercati");
+  }
   function chipsHtml(voci, attivo, attr) {
     return '<div class="chips" role="group">' + voci.map(function (v) {
       return '<button type="button" ' + attr + '="' + esc(v[0]) + '" aria-pressed="' +
@@ -3419,7 +3436,7 @@
         (sez === "pin" || sez === "mercato" || sez === "modello" ? chipsHtml(GRUPPO_MERCATO, sez, "data-gruppo") : "") +
         (sez === "poisson" ? chipsHtml(GRUPPO_POISSON, sez, "data-gruppo") : "") +
         chipsDateHtml(date, d, "data-data") +
-        (viste.length > 1 ? chipsHtml(viste, vista[0], "data-vista") : "") +
+        (viste.length > 1 ? chipsVisteHtml(viste, vista[0]) : "") +
         (vista[2] ? '<p class="descr">' + esc(vista[2]) + "</p>" : "") +
         (sez === "poisson" ? notaCampo(ix) : "") +
         strumentiHtml(ordini, stato.ordine[sez]);
