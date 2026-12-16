@@ -470,6 +470,30 @@
     27.4,
     36.2,
     "09:07"
+   ],
+   "1629174": [
+    29.9,
+    30.8,
+    39.3,
+    "11:08"
+   ],
+   "1654613": [
+    29.5,
+    30.2,
+    40.3,
+    "11:08"
+   ],
+   "1629175": [
+    45.5,
+    31.5,
+    23.0,
+    "11:08"
+   ],
+   "1654614": [
+    14.3,
+    21.5,
+    64.1,
+    "11:08"
    ]
   }
  },
@@ -477,7 +501,8 @@
   "data": "2026-12-16",
   "id": [
    "1554067",
-   "1633963"
+   "1633963",
+   "1629176"
   ]
  },
  "infortuni": "2026-12-16 07:07",
@@ -502,11 +527,7 @@
   "Total - Home",
   "Total Corners (1st Half)"
  ],
- "stat_tentativi": {
-  "1598781": 2,
-  "1656654": 2,
-  "1656655": 2
- },
+ "stat_tentativi": {},
  "statistiche_viste": [
   "Ball Possession",
   "Blocked Shots",
@@ -531,53 +552,53 @@
  "bookmakers": "2026-12-16 07:07",
  "confronto_book": {
   "William Hill": [
-   4991,
-   4662.562957556345,
-   52328.029171316746
+   5003,
+   4675.689800589116,
+   52468.62850490789
   ],
   "Bet365": [
-   4915,
-   5862.904046180206,
-   39994.86605690294
+   4926,
+   5879.085521325097,
+   40098.80136678802
   ],
   "Marathonbet": [
-   5186,
-   4386.535472680975,
-   45289.60003505529
+   5198,
+   4400.241647688761,
+   45418.048101274195
   ],
   "Betfair": [
-   4712,
-   3239.159303950693,
-   41599.78402936298
+   4723,
+   3247.272052094245,
+   41716.93186605201
   ],
   "BetVictor": [
-   4619,
-   4066.2573800914556,
-   44072.055457759016
+   4628,
+   4073.776731939111,
+   44152.18525633531
   ],
   "SBO": [
-   3999,
-   5809.021036573244,
-   54446.33918863155
+   4006,
+   5823.195499113103,
+   54553.12970413151
   ],
   "1xBet": [
-   5142,
-   4426.948157285291,
-   38454.79166491368
+   5154,
+   4440.181961731286,
+   38567.25471174131
   ],
   "Betano": [
-   5030,
-   5164.81790672928,
-   34123.40048407869
+   5041,
+   5174.260852594839,
+   34221.038716341085
   ],
   "Dafabet": [
-   3691,
-   3596.5947347167976,
-   23315.843071961088
+   3699,
+   3604.4999969690966,
+   23371.09094555606
   ],
   "media dei book": [
-   5177,
-   3815.0774473698584,
+   5189,
+   3823.7126446080697,
    0.0
   ]
  },
@@ -598,22 +619,22 @@
  "esempio_giocatore": "{\"player\": {\"id\": 178, \"name\": \"Lucas Moura\", \"firstname\": \"Lucas\", \"lastname\": \"Rodrigues Moura da Silva\", \"age\": 33, \"birth\": {\"date\": \"1992-08-13\", \"place\": \"São Paulo\", \"country\": \"Brazil\"}, \"nationality\": \"Brazil\", \"height\": \"172\", \"weight\": \"72\", \"injured\": false, \"photo\": \"https://media.api-sports.io/football/players/178.png\"}, \"statistics\": [{\"team\": {\"id\": 126, \"name\": \"Sao Paulo\", \"logo\": \"https://media.api-sports.io/football/teams/126.png\"}, \"league\": {\"id\": 475, \"name\": \"Paulista - A1\", \"country\": \"Brazil\", \"logo\": \"https://media.api-sports.io/football/leagues/475.png\", \"flag\": \"https://media.api-sports.io/flags/br.svg\", \"season\": 2026}, \"games\": {\"appearences\": 9, \"lineups\": 7, \"minutes\": 604, \"number\": 7, \"position\": \"Attacker\", \"rating\": \"6.78\", \"captain\": false}, \"substitutes\": {\"in\": 2, \"out\": 7, \"bench\": 2}, \"shots\": {\"total\": 6, \"on\": 5}, \"goals\": {\"total\": 2, \"conceded\": 0, \"assists\": 0, \"saves\": null}, \"passes\": {\"total\": 159, \"key\": 9, \"accuracy\": null}, \"tackles\": {\"total\": 7, \"blocks\": null, \"interceptions\": 2}, \"duels\": {\"total\": 80, \"won\": 34}, \"dribbles\": {\"attempts\": 16, \"success\": 8, \"past\": null}, \"fouls\": {\"drawn\": 11, \"committed\": 4}, \"cards\": {\"yellow\": 1, \"yellowred\": 0, \"red\": 0}, \"penalty\": {\"won\": null, \"commited\": null, \"scored\": 0, \"missed\": 0, \"saved\": null}}, {\"team\": {\"id\": 126, \"name\": \"Sao Paulo\", \"logo\": \"https://media.api-sports.io/football/teams/126.png\"}, \"league\": {\"id\": 71, \"name\": \"Serie A\", \"country\": \"Brazil\", \"logo\": \"https://media.api-sports.io/football/leagues/71.png\", \"flag\": \"https://media.api-sports.io/flags/br.svg\", \"season\": 2026}, \"games\": {\"appearences\": 13, \"lineups\": 6, \"minutes\": 623, \"number\": 7, \"position\": \"Attacker\", \"rating\": \"6.76\", \"captain\": false}, \"substitutes\": {\"in\": 7, \"out\": 5, \"bench\": 7}, \"shots\": {\"total\": 12, \"on\": 7}, \"goals\": {\"total\": 2, \"conceded\": 0, \"assists\": 1, \"saves\": 0}, \"passes\": {\"total\": 220, \"key\": 9, \"accuracy\": 75}, \"tackles\": {\"total\": 9, \"blocks\": 0, \"interceptions\": 1}, \"duels\": {\"total\": 86, \"won\": 39}, \"dribbles\": {\"attempts\": 11, \"success\": 6, \"past\": null}, \"fouls\": {\"drawn\": 14, \"committed\": 9}, \"cards\": {\"yellow\": 1, \"yellowred\": 0, \"red\": 0}, \"penalty\": {\"won\": 0, \"commited\": 0, \"scored\": 1, \"missed\": 0, \"saved\": null}}]}",
  "costo_giro": {
   "data": "2026-12-16",
-  "oggi": 10,
+  "oggi": 11,
   "pieno": 30
  },
  "consumo_altri": {
   "data": "2026-12-16",
   "per_ora": 122,
-  "fine_restanti": 6464,
-  "fine_ora": "2026-12-16 09:08"
+  "fine_restanti": 6259,
+  "fine_ora": "2026-12-16 11:08"
  },
  "scorta": {
-  "ora": "2026-12-16 09:07",
-  "scorta": 3391,
-  "restanti": 6453,
-  "giri_rimasti": 12,
+  "ora": "2026-12-16 11:08",
+  "scorta": 3115,
+  "restanti": 6247,
+  "giri_rimasti": 11,
   "pieni_rimasti": 3,
-  "restanti_fine": 6386,
-  "margine": 3073
+  "restanti_fine": 6162,
+  "margine": 3144
  }
 }
