@@ -1525,6 +1525,15 @@
   .mov-griglia b.seg { justify-self: start; }
   .mov-griglia i { font-style: normal; margin-left: 3px; }
   .mov-griglia i.uguale { color: var(--tenue); font-weight: 700; }
+  /* (266) sul telefono la griglia prima/apertura-ora non deve finire sotto il
+     numero a destra (Mercato: "punti mossi"): etichetta e spazi piu' stretti,
+     e la scritta sotto il numero va a capo invece di allargare la colonna */
+  @media (max-width: 560px) {
+    .riga .numero span { display: block; max-width: 76px; margin-left: auto; white-space: normal; line-height: 1.15; }
+    .mov-griglia { column-gap: 5px; }
+    .mov-griglia .et { letter-spacing: 0; font-size: .6rem; }
+    .mov-griglia i { margin-left: 1px; }
+  }
   .mov-riga .giu { color: #4ade80; font-weight: 800; }
   .mov-riga .su { color: #ff5470; font-weight: 800; }
   .mov-riga .fermo { font-weight: 600; }
