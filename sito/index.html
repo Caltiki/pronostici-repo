@@ -1533,6 +1533,10 @@
     .mov-griglia { column-gap: 5px; }
     .mov-griglia .et { letter-spacing: 0; font-size: .6rem; }
     .mov-griglia i { margin-left: 1px; }
+    /* (268) con la colonna della spunta (partite di oggi) la griglia e' piu'
+       larga della colonna centrale: il numero a destra sale in alto, e la
+       griglia, piu' sotto, passa sotto di lui senza toccarlo */
+    .riga:has(> .spunta) summary:has(.mov-griglia) > .numero { align-self: flex-start; margin-top: 4px; }
   }
   .mov-riga .giu { color: #4ade80; font-weight: 800; }
   .mov-riga .su { color: #ff5470; font-weight: 800; }
