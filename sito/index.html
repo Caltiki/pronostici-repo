@@ -9724,12 +9724,25 @@
         // e fuori dalla lega vale solo il nome identico, "TSC Backa Topola")
         var parole = function (t) { return normNome(t).split(" ").filter(Boolean); };
         var pl = parole(lega);
+        // (267) IL GIRONE NON CONTA (17/12, Desenzano senza link): AsianOdds
+        // scrive "Italy: Serie C - Group C" anche per le squadre del girone
+        // A, i Campionati "Italy Serie C - Girone A". Senza girone e gruppo
+        // finale i tre gironi sono lo stesso campionato, e la squadra si
+        // cerca in tutti e tre (il vincitore deve restare netto).
+        var senzaGirone = function (t) {
+          return normNome(t).replace(/\b(group|girone|grupo|gruppe|groupe|grupa|zone|conference|division|div)\s+[a-z0-9]{1,2}$/, "").trim();
+        };
+        var lgS = senzaGirone(lega), plS = lgS.split(" ").filter(Boolean);
         var stessa = leghe.filter(function (l) {
           var n = normNome(l.nome);
           if (!(lg && n)) return false;
           if (n === lg || lg.indexOf(n) >= 0 || n.indexOf(lg) >= 0) return true;
           var pn = parole(l.nome), corte = pn.length <= pl.length ? pn : pl, lunghe = corte === pn ? pl : pn;
-          return corte.length >= 2 && corte.every(function (w) { return lunghe.indexOf(w) >= 0; });
+          if (corte.length >= 2 && corte.every(function (w) { return lunghe.indexOf(w) >= 0; })) return true;
+          var nS = senzaGirone(l.nome);
+          if (!(nS && lgS) || (nS === n && lgS === lg)) return false;
+          var a = nS.split(" "), c2 = a.length <= plS.length ? a : plS, l2 = c2 === a ? plS : a;
+          return c2.length >= 2 && c2.every(function (w) { return l2.indexOf(w) >= 0; });
         });
         var best = null, secondo = 0;
         stessa.forEach(function (l) {
@@ -9743,7 +9756,39 @@
         if (best && best.v >= 0.7 && best.v - secondo >= 0.1) return best;
         var esatti = [];
         leghe.forEach(function (l) { for (var id in (l.sq || {})) if (normNome(l.sq[id]) === q) esatti.push({ id: id, L: String(l.id) }); });
-        return esatti.length === 1 ? esatti[0] : null;
+        if (esatti.length === 1) return esatti[0];
+        // (267) IL NOME CORTO DENTRO QUELLO LUNGO, a parole intere
+        // ("Dortmund" in "Borussia Dortmund", "Desenzano" in "Desenzano
+        // Calvina"): solo nel campionato della partita o, se non c'e' (coppe
+        // nazionali), nello stesso paese; una squadra sola. Provato il 17/12
+        // su 2.168 squadre di Pinnacle e AsianOdds: +108 link, nessuno
+        // sbagliato. Fuori dal campionato no: "Hearts" in Scozia e' Heart Of
+        // Midlothian, non Kelty Hearts della League Two.
+        var bx = function (t) { return nomeBex(t).split(" ").filter(Boolean); };
+        var pq = bx(nome), uno = function (o) { var k = Object.keys(o); return k.length === 1 ? o[k[0]] : null; };
+        if (!pq.length || pq.join(" ").length < 4) return null;
+        var paese = normNome(lega).split(" ")[0];
+        var dove2 = stessa.length ? stessa : leghe.filter(function (l) { return normNome(l.nome).split(" ")[0] === paese; });
+        var tn = tipo(nome), cont = {}, inv = {}, ug = {};
+        dove2.forEach(function (l) {
+          for (var id in (l.sq || {})) {
+            if (tipo(l.sq[id]) !== tn) continue;
+            var ps = bx(l.sq[id]);
+            if (pq.every(function (w) { return ps.indexOf(w) >= 0; })) cont[id] = { id: id, L: String(l.id) };
+            // al contrario ("York City" e' "York") solo nello stesso campionato
+            if (stessa.length && ps.length && ps.join(" ").length >= 4 && ps.every(function (w) { return pq.indexOf(w) >= 0; })) inv[id] = { id: id, L: String(l.id) };
+          }
+        });
+        var t1 = uno(cont) || uno(inv);
+        if (t1) return t1;
+        // coppe internazionali (nessun campionato del paese): lo stesso nome
+        // senza FC/SC/FK, una sola squadra in tutti i campionati
+        if (!dove2.length) {
+          var q2 = nomeBex(nome);
+          leghe.forEach(function (l) { for (var id in (l.sq || {})) if (tipo(l.sq[id]) === tn && nomeBex(l.sq[id]) === q2) ug[id] = { id: id, L: String(l.id) }; });
+          return uno(ug);
+        }
+        return null;
       };
       el.forEach(function (n) {
         if (!n.getAttribute("data-sqid") || !dove[n.getAttribute("data-sqid")]) {
