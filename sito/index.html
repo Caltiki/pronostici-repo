@@ -7694,12 +7694,13 @@
   // eque: "Quota equa dal mattino: 1 1,92 → 1,82", solo per i segni mossi.
   // Sono quote senza margine, ricavate dalle probabilita': Pinnacle la
   // mattina salva le probabilita', non le quote.
-  function movimentoHtml(d, quando, pAdesso) {
+  function movimentoHtml(d, quando, pAdesso, da) {
     if (!d) return "";
+    da = da || "dal mattino";
     var q = quando ? " (" + esc(quando) + ")" : "";
     var h = diffHtml(d);
-    if (!h) return "Probabilità ferma dal mattino" + q;
-    var out = "Probabilità dal mattino" + q + ": " + h + " punti";
+    if (!h) return "Probabilità ferma " + da + q;
+    var out = "Probabilità " + da + q + ": " + h + " punti";
     if (pAdesso) {
       var eq = ["1", "X", "2"].map(function (s, i) {
         var a = pAdesso[i], v = d[i];
@@ -7707,7 +7708,7 @@
         var prima = 100 / (a - v), ora = 100 / a;
         return '<span class="' + (ora < prima ? "mv-su" : "mv-giu") + '">' + s + " " + f2(prima).replace(".", ",") + " \u2192 " + f2(ora).replace(".", ",") + "</span>";
       }).filter(Boolean);
-      if (eq.length) out += ".<br>Quota equa dal mattino: " + eq.join(" \u00b7 ");
+      if (eq.length) out += ".<br>Quota equa " + da + ": " + eq.join(" \u00b7 ");
     }
     return out;
   }
@@ -9909,8 +9910,25 @@
     // Le due barre solo se dal mattino qualcosa si e' mosso (mezzo punto).
     var dm = mt ? [pr[0] - mt[0], pr[1] - mt[1], pr[2] - mt[2]] : null;
     var mosso = dm && dm.some(function (v) { return Math.abs(v) >= 0.5; });
-    h += (mosso ? tripla("mattino", mt[0], mt[1], mt[2], "t-pin") + tripla("ora", pr[0], pr[1], pr[2], "t-pin") : tripla("Pinnacle", pr[0], pr[1], pr[2], "t-pin")) + legenda();
-    if (mt) h += "<p>" + movimentoHtml(dm, mt[3] || "", pr) + ".</p>";
+    // (268) L'APERTURA VERA DI PINNACLE (AsianOdds), quando c'e': le barre
+    // apertura/ora e le quote vere dall'apertura, al posto del mattino.
+    // Il "book 105" di AsianOdds qui sotto e' lo stesso Pinnacle (chiave
+    // 82, verificato il 17/12): con l'apertura non si ripete.
+    var ao = pr.every(function (v) { return v != null; }) ? aoApertura(r) : null;
+    if (ao) {
+      var da = [pr[0] - ao.p[0], pr[1] - ao.p[1], pr[2] - ao.p[2]];
+      h += tripla("apertura", ao.p[0], ao.p[1], ao.p[2], "t-pin") + tripla("ora", pr[0], pr[1], pr[2], "t-pin") + legenda();
+      h += "<p>" + movimentoHtml(da, "", pr, "dall\u2019apertura") + ".</p>";
+      var qa = [["1", ao.q[0], r.Q1], ["X", ao.q[1], r.QX], ["2", ao.q[2], r.Q2]].filter(function (x) { return num(x[1]) != null && num(x[2]) != null; });
+      if (qa.length) h += "<p>Quote dall\u2019apertura: " + qa.map(function (x) {
+        var a0 = num(x[1]), a1 = num(x[2]);
+        return '<span class="nw"><b class="seg">' + x[0] + "</b> " + f2(a0) + " \u2192 " +
+          '<span class="' + (a1 < a0 ? "mv-su" : a1 > a0 ? "mv-giu" : "") + '">' + f2(a1) + "</span></span>";
+      }).join(" \u00b7 ") + '<br><span class="piccolo">Apertura di Pinnacle letta da AsianOdds.</span></p>';
+    } else {
+      h += (mosso ? tripla("mattino", mt[0], mt[1], mt[2], "t-pin") + tripla("ora", pr[0], pr[1], pr[2], "t-pin") : tripla("Pinnacle", pr[0], pr[1], pr[2], "t-pin")) + legenda();
+      if (mt) h += "<p>" + movimentoHtml(dm, mt[3] || "", pr) + ".</p>";
+    }
     var q = [["1", r.Q1], ["X", r.QX], ["2", r.Q2]].filter(function (x) { return num(x[1]) != null; });
     var marg = num(r.Margine), fid = fiducia(marg);
     if (q.length) h += "<p>Quote: " + q.map(function (x) { return x[0] + " " + qv(x[1]); }).join(" · ") +
@@ -9921,7 +9939,7 @@
     if (pg != null) gg.push("Gol " + pv(pg));
     if (gg.length) h += "<p>" + gg.join(" · ") + "</p>";
     if (fid) h += "<p>Margine del book " + mv(marg) + ": " + fid[1] + ".</p>";
-    if (a) {
+    if (a && !ao) {
       var s = [num(a["P1 Shin"]), num(a["PX Shin"]), num(a["P2 Shin"])];
       if (s[0] == null) s = [num(a.P1), num(a.PX), num(a.P2)];
       if (s[0] != null && p.Ao) {
@@ -10173,7 +10191,10 @@
       // Pinnacle prima di disegnare (98): Il mercato e i "% book" delle
       // fonti partono da li' quando c'e'. Se il file non si legge, la scheda
       // si disegna lo stesso con AsianOdds o FootyMetrics.
-      return trovaPinnacle(d, p.Casa, p.Ospite, p.Ora, p.ID_API).catch(function () { return null; }).then(function (t) {
+      // (268) anche le aperture AsianOdds, per il mercato dall'apertura
+      return Promise.all([trovaPinnacle(d, p.Casa, p.Ospite, p.Ora, p.ID_API).catch(function () { return null; }),
+        caricaAoApre()]).then(function (z) {
+        var t = z[0];
         if (stato.sez !== "scheda" || SCHEDA.data !== d || SCHEDA.chiave !== al) return;
         p.Pin = t && t.r ? t.r : null;
         p.PinX = t ? t.x : null;
