@@ -7881,7 +7881,23 @@
       // un'altra partita.
       if (!id) {
         var pulisci = function (t) { return String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, ""); };
-        var simile = function (a, b) { a = pulisci(a); b = pulisci(b); return a.length >= 3 && b.length >= 3 && (a === b || a.indexOf(b) >= 0 || b.indexOf(a) >= 0); };
+        var simile0 = function (a, b) { a = pulisci(a); b = pulisci(b); return a.length >= 3 && b.length >= 3 && (a === b || a.indexOf(b) >= 0 || b.indexOf(a) >= 0); };
+        // (268) LE SECONDE SQUADRE SCRITTE IN MODI DIVERSI: "AZ Reserves" e'
+        // "Jong AZ", "PSV Reserves" e' "Jong PSV U21" (17/12: schede
+        // dell'Eerste Divisie senza quote). Tolte le parole da squadra B,
+        // il nome che resta deve combaciare, e devono esserlo tutte e due.
+        var RIS = /\b(jong|reserves?|res|ii|b|u21|u23|u19)\b/g;
+        var riserva = function (t) {
+          var x = " " + String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ") + " ";
+          var e = RIS.test(x); RIS.lastIndex = 0;
+          return { e: e, base: x.replace(RIS, " ").replace(/\b(fc|sc|cf|ac|afc)\b/g, " ").replace(/[^a-z0-9]/g, "") };
+        };
+        var simile = function (a, b) {
+          if (simile0(a, b)) return true;
+          var ra = riserva(a), rb = riserva(b);
+          return ra.e && rb.e && ra.base.length >= 2 && rb.base.length >= 2 &&
+            (ra.base === rb.base || ra.base.indexOf(rb.base) >= 0 || rb.base.indexOf(ra.base) >= 0);
+        };
         var min = function (t) { var m = /(\d{1,2}):(\d{2})/.exec(t || ""); return m ? +m[1] * 60 + +m[2] : null; };
         var mo = min(ora);
         var cand = lista.filter(function (y) {
@@ -13510,10 +13526,13 @@
     var best = null, out = null;
     l.forEach(function (a) {
       if (!a || a.Ora !== r.Ora) return;
-      var v = (simile(r.Casa, a.Casa) + simile(r.Ospite, a.Ospite)) / 2;
-      if (!best || v > best.v) best = { v: v, a: a };
+      var sc = simile(r.Casa, a.Casa), so = simile(r.Ospite, a.Ospite), v = (sc + so) / 2;
+      if (!best || v > best.v) best = { v: v, a: a, una: Math.max(sc, so) };
     });
-    if (best && best.v >= BEX_SOGLIA) {
+    // (268) anche con una sola squadra uguale e l'altra scritta diversa
+    // ("MVV - FC OSS" / "Maastricht - Oss", "The New Saints" / "TNS"):
+    // stesso orario e le quote di adesso vicine dicono gia' che e' lei
+    if (best && (best.v >= BEX_SOGLIA || best.una >= 0.75)) {
       var a = best.a, qa = [num(a["Q1 Apre"]), num(a["QX Apre"]), num(a["Q2 Apre"])],
         qc = [num(a.Q1), num(a.QX), num(a.Q2)], qr = [num(r.Q1), num(r.QX), num(r.Q2)];
       var tutte = function (v) { return v != null && v > 1; };
