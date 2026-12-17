@@ -2608,7 +2608,7 @@
     ["tutte", "Tutte le partite", "Tutte le partite del sito quotate da Pinnacle: quote, margine e probabilit\u00e0 senza margine."],
     // (202) QUOTE IN CALO: un esito per riga, non una partita
     ["calo", "Quote in calo",
-     "Gli esiti 1X2 che Pinnacle ha accorciato di almeno 2 punti di probabilit\u00e0 dalla prima lettura, nelle partite non ancora iniziate. " +
+     "Gli esiti 1X2 che Pinnacle ha accorciato di almeno 2 punti di probabilit\u00e0 dall\u2019apertura (letta da AsianOdds, dove c\u2019\u00e8) o dalla prima lettura, nelle partite non ancora iniziate. " +
      "Accanto, Sisal e Lottomatica adesso e alla loro apertura. Un calo su Pinnacle \u00e8 un'informazione, ma \u00e8 gi\u00e0 nel suo prezzo: " +
      "conviene solo dove il book italiano paga ancora pi\u00f9 della quota equa nuova (in verde). Quelle righe stanno in cima."],
     // (209) IL NOSTRO MODELLO CONTRO PINNACLE (modello_misto.py)
@@ -7425,7 +7425,7 @@
         var x = quotaBook({ _bex: r._bex, Mercato: "1X2", Sel: s }, bk);
         if (x) books.push({ b: bk, q: x.q, a: x.a });
       });
-      out.push({ s: s, d: d, eq: eq, eq0: 100 / b.p[i], q: Q[i], q0: b.q && b.q[i] != null ? b.q[i] : null, t: b.t,
+      out.push({ s: s, d: d, eq: eq, eq0: 100 / b.p[i], q: Q[i], q0: b.q && b.q[i] != null ? b.q[i] : null, t: b.t, ao: !!b.ao,
         books: books, valore: books.some(function (x) { return x.q > eq; }) });
     }
     return out;
@@ -7755,9 +7755,9 @@
         '<div class="ce-giudizio">' + giudizio + "</div></div>";
     }).join("");
     var top = cal[0];
-    var quando = top && top.t ? top.t.slice(8, 10) + "/" + top.t.slice(5, 7) + " " + top.t.slice(11, 16) : "";
+    var quando = top && top.t && !top.ao ? top.t.slice(8, 10) + "/" + top.t.slice(5, 7) + " " + top.t.slice(11, 16) : "";
     var det = ["<p>" + esc(r.Lega || "") + "</p>",
-      "<p>Dalla prima lettura di Pinnacle" + (quando ? " (" + esc(quando) + ")" : "") + " a adesso" + (r.Letto ? " (" + esc(String(r.Letto).slice(11, 16)) + ")" : "") +
+      "<p>" + (top && top.ao ? "Dall'apertura di Pinnacle (letta da AsianOdds)" : "Dalla prima lettura di Pinnacle" + (quando ? " (" + esc(quando) + ")" : "")) + " a adesso" + (r.Letto ? " (" + esc(String(r.Letto).slice(11, 16)) + ")" : "") +
       ". Le quote eque sono senza margine; quelle di Sisal e Lottomatica vengono da BetExplorer, con l'apertura del book.</p>"];
     if (r._form) det.push(formazioneHtml(r._form));
     return '<div class="riga calo"><details><summary>' +
@@ -13328,11 +13328,78 @@
   // punto di probabilita'). Doppia freccia da 3 punti in su.
   var PRO_FRECCE = null;
   function proFrecce() {
-    if (!PRO_FRECCE) PRO_FRECCE = leggiUrl(BASE + "apifootball_pro.json?t=" + Math.floor(Date.now() / 600000), "apifootball_pro.json")
-      .catch(function () { return null; });
+    if (!PRO_FRECCE) PRO_FRECCE = Promise.all([
+      leggiUrl(BASE + "apifootball_pro.json?t=" + Math.floor(Date.now() / 600000), "apifootball_pro.json")
+        .catch(function () { return null; }),
+      caricaAoApre()]).then(function (a) { return a[0]; });
     return PRO_FRECCE;
   }
+  // (265) L'APERTURA VERA DI PINNACLE, DA ASIANODDS (17/12). La "prima"
+  // delle frecce era la prima lettura del nostro fornitore, che sui
+  // campionati minori arriva spesso il giorno stesso: Pinnacle aveva aperto
+  // uno o due giorni prima. Dal 17/12 il server legge da AsianOdds le quote
+  // di Pinnacle (bookmaker 82) con l'apertura, per un migliaio di partite.
+  // Quando la partita c'e' (stesso orario, nomi simili come per
+  // BetExplorer, e le quote di adesso dei due file vicine: e' lo stesso
+  // book), la base del movimento e' l'apertura; altrimenti resta la prima
+  // lettura. In prova: APERTURA_AO = false torna a prima.
+  var APERTURA_AO = true, AO_APRE = {}, AO_APRE_P = null, AO_APRE_SCARTO = 0.15;
+  function isoPiu(d, n) {
+    return new Date(Date.parse(d + "T12:00:00Z") + n * 86400000).toISOString().slice(0, 10);
+  }
+  function caricaAoApre() {
+    if (!APERTURA_AO) return Promise.resolve(null);
+    if (!AO_APRE_P) AO_APRE_P = leggi("asianodds_index.json").catch(function () { return null; }).then(function (ix) {
+      var da = isoPiu(oggi(), -1), a = isoPiu(oggi(), 10);
+      var date = (ix && Array.isArray(ix.date) ? ix.date : []).filter(function (d) { return d >= da && d <= a; });
+      return Promise.all(date.map(function (d) {
+        return leggi("asianodds_" + d + ".json").catch(function () { return null; }).then(function (l) {
+          AO_APRE[d] = Array.isArray(l) ? l : [];
+        });
+      }));
+    }).catch(function () { return null; });
+    return AO_APRE_P;
+  }
+  // probabilita' senza margine col metodo di Shin, come "P1 Shin" del file
+  // Pinnacle: la barra "ora" e la base devono essere calcolate allo stesso modo
+  function shinProb(q) {
+    var pi = q.map(function (v) { return 1 / v; }), S = pi.reduce(function (x, y) { return x + y; }, 0);
+    var pz = function (z) { return pi.map(function (x) { return (Math.sqrt(z * z + 4 * (1 - z) * x * x / S) - z) / (2 * (1 - z)); }); };
+    if (!(S > 1)) return pi.map(function (x) { return 100 * x / S; });
+    var lo = 0, hi = 0.5;
+    for (var i = 0; i < 60; i++) {
+      var z = (lo + hi) / 2, s = pz(z).reduce(function (x, y) { return x + y; }, 0);
+      if (s > 1) lo = z; else hi = z;
+    }
+    return pz((lo + hi) / 2).map(function (x) { return 100 * x; });
+  }
+  function aoApertura(r) {
+    if (!APERTURA_AO || !r || !r.Data || !r.Ora) return null;
+    var l = AO_APRE[r.Data];
+    if (!l) return null;                 // non ancora caricato: niente cache
+    if ("_aoAp" in r) return r._aoAp;
+    var best = null, out = null;
+    l.forEach(function (a) {
+      if (!a || a.Ora !== r.Ora) return;
+      var v = (simile(r.Casa, a.Casa) + simile(r.Ospite, a.Ospite)) / 2;
+      if (!best || v > best.v) best = { v: v, a: a };
+    });
+    if (best && best.v >= BEX_SOGLIA) {
+      var a = best.a, qa = [num(a["Q1 Apre"]), num(a["QX Apre"]), num(a["Q2 Apre"])],
+        qc = [num(a.Q1), num(a.QX), num(a.Q2)], qr = [num(r.Q1), num(r.QX), num(r.Q2)];
+      var tutte = function (v) { return v != null && v > 1; };
+      var vicine = qc.every(tutte) && qr.every(tutte) &&
+        qc.every(function (v, i) { return Math.abs(v / qr[i] - 1) <= AO_APRE_SCARTO; });
+      var marg = qa.every(tutte) ? qa.reduce(function (x, y) { return x + 1 / y; }, 0) - 1 : null;
+      if (vicine && marg != null && marg > 0 && marg < 0.15)
+        out = { p: shinProb(qa), q: qa, t: "0000-00-00 00:00", ao: true };
+    }
+    r._aoAp = out;
+    return out;
+  }
   function baseMovimento(r, pro) {
+    var ao = aoApertura(r);
+    if (ao) return ao;
     var basi = [];
     var pr = r.Prima;
     if (Array.isArray(pr) && num(pr[0]) != null && pr[3]) basi.push({ p: [num(pr[0]), num(pr[1]), num(pr[2])], t: String(pr[3]), q: [num(pr[4]), num(pr[5]), num(pr[6])] });
@@ -13363,8 +13430,9 @@
         "(" + f0(b.p[i]) + "\u2192" + f0(ora[i]) + "%)");
     }
     var quando = b.t.slice(8, 10) + "/" + b.t.slice(5, 7) + " " + b.t.slice(11, 16);
-    return { pz: pz, titolo: "Movimento dalla prima lettura (" + quando + ") a ora: " + tit.join(" \u00b7 ") +
-      ". Freccia gi\u00f9 = quota scesa, su = salita, = ferma." };
+    return { pz: pz, et: b.ao ? "apertura" : "prima",
+      titolo: "Movimento " + (b.ao ? "dall'apertura di Pinnacle (letta da AsianOdds)" : "dalla prima lettura (" + quando + ")") +
+      " a ora: " + tit.join(" \u00b7 ") + ". Freccia gi\u00f9 = quota scesa, su = salita, = ferma." };
   }
   // (152) Le frecce dentro l'etichetta Pinnacle ("PINNACLE 1\u2193 X= 2\u2191"),
   // e nella pagina Pinnacle, che l'etichetta non ce l'ha, accanto ai numeri
@@ -13431,7 +13499,7 @@
         (p.q0 != null && f2(p.q0) !== f2(p.q1) ? "\u2248" : "="); };
       return '<div class="mov-riga mov-griglia" title="' + esc(x.titolo) + '">' +
         '<span></span>' + x.pz.map(function (p) { return '<b class="seg">' + p.seg + "</b>"; }).join("") +
-        '<span class="et">prima</span>' + x.pz.map(function (p) { return '<span class="ap">' + f2(p.q0 != null ? p.q0 : p.q1) + "</span>"; }).join("") +
+        '<span class="et">' + (x.et || "prima") + "</span>" + x.pz.map(function (p) { return '<span class="ap">' + f2(p.q0 != null ? p.q0 : p.q1) + "</span>"; }).join("") +
         '<span class="et">ora</span>' + x.pz.map(function (p) {
           return '<span class="' + p.c + '">' + f2(p.q1) + '<i class="' + (p.c === "fermo" ? "uguale" : "fr") + '">' + fr(p) + "</i></span>";
         }).join("") + "</div>";
