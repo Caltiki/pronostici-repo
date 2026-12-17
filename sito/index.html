@@ -3433,7 +3433,13 @@
         return;
       }
       DATE_SEZ[sez] = date.slice();
-      if (date.indexOf(stato.data[sez]) < 0) stato.data[sez] = dataIniziale(date);
+      // (266) "TUTTI I GIORNI" NELLA PAGINA ASIANODDS (Max, 17/12): con Gold
+      // le partite sono un migliaio su una ventina di giornate. Un tasto in
+      // piu' accanto ai giorni le mette tutte in una lista, con gli stessi
+      // filtri e gli stessi ordini (orario = giorno e ora).
+      var futuriTutti = sez === "mercato" ? date.filter(function (x) { return x >= oggi(); }) : [];
+      var tuttiOk = futuriTutti.length > 1;
+      if (date.indexOf(stato.data[sez]) < 0 && !(tuttiOk && stato.data[sez] === "tutti")) stato.data[sez] = dataIniziale(date);
       var d = stato.data[sez];
       scriviHash();
 
@@ -3443,7 +3449,9 @@
         ((sez === "prezzi" || sez === "wdw" || sez === "hp" || sez === "fp") && gruppoPronostici(sez).length > 1 ? chipsHtml(gruppoPronostici(sez), sez, "data-gruppo") : "") +
         (sez === "pin" || sez === "mercato" || sez === "modello" ? chipsHtml(GRUPPO_MERCATO, sez, "data-gruppo") : "") +
         (sez === "poisson" ? chipsHtml(GRUPPO_POISSON, sez, "data-gruppo") : "") +
-        chipsDateHtml(date, d, "data-data") +
+        (tuttiOk ? chipsDateHtml(date, d, "data-data").replace(/<\/div>$/,
+          '<button type="button" data-data="tutti" aria-pressed="' + (d === "tutti") + '">Tutti</button></div>')
+          : chipsDateHtml(date, d, "data-data")) +
         (viste.length > 1 ? chipsVisteHtml(viste, vista[0]) : "") +
         (vista[2] ? '<p class="descr">' + esc(vista[2]) + "</p>" : "") +
         (sez === "poisson" ? notaCampo(ix) : "") +
@@ -3454,12 +3462,23 @@
 
       var carica = sez === "sure"
         ? Promise.all([caricaFavoriti(d), caricaLoghi()]).then(function (a) { return a[0]; })
+        : d === "tutti"
+        ? Promise.all([Promise.all(futuriTutti.map(function (x) {
+            return leggi(prefisso + x + ".json").catch(function () { return []; })
+              .then(function (r) { return righeDellaGiornata(r); })
+              .then(function (r) {
+                r = (Array.isArray(r) ? r : []).map(function (y) { var z = {}; for (var k in y) z[k] = y[k]; if (!z.Data) z.Data = x; return z; });
+                return conIdSquadre(r, x);
+              }).catch(function () { return []; });
+          })), caricaLoghi()]).then(function (a) { return [].concat.apply([], a[0]); })
         : Promise.all([leggi((passate[d] || prefisso) + d + ".json"), caricaLoghi()])
           .then(function (a) { return righeDellaGiornata(a[0], passate[d]); });
       if (conf.arricchisci) carica = carica.then(function (righe) { return conf.arricchisci(righe, d); });
-      carica = carica.then(function (righe) { return conRisultati(sez, righe, d); });
-      // (244) i numeri delle squadre dal file Pinnacle del giorno, per gli stemmi
-      carica = carica.then(function (righe) { return conIdSquadre(righe, d); });
+      if (d !== "tutti") {
+        carica = carica.then(function (righe) { return conRisultati(sez, righe, d); });
+        // (244) i numeri delle squadre dal file Pinnacle del giorno, per gli stemmi
+        carica = carica.then(function (righe) { return conIdSquadre(righe, d); });
+      }
       // (174) le quote Sisal/Lottomatica da BetExplorer, se ci sono
       // (265) il movimento dall'apertura AsianOdds, dove c'e'
       if (sez === "prezzi") carica = carica.then(function (righe) { return conMovAo(righe, d); });
@@ -3714,6 +3733,7 @@
       mostrate.map(function (r, i) {
         var h = SEZ[sez].riga(r, i), e = ESITO_SEZ[sez] ? ESITO_SEZ[sez](r) : null;
         if (sez === "prezzi" && VISTE_MERCATO[vista]) h = h.replace('<div class="riga', '<div class="riga compatta');
+        if (data === "tutti" && r.Data) h = h.replace('<div class="alto"><span>', '<div class="alto"><span class="pano-quando">' + esc(etichettaData(r.Data)) + '</span><span>');
         if (e) h = coloraRis(h, e.esito);
         return conAggancio(spuntaRisultato(h, r), sez, r);
       }).join("") + "</div>";
