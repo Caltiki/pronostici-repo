@@ -3145,7 +3145,7 @@
           return d <= giornoRoma(1) ? arricchisciPrezzi(r, d) : r;
         });
         if (d <= giornoRoma(1)) c = c.then(function (r) { return conRisultati("prezzi", r, d); });
-        c = c.then(function (r) { return conIdSquadre(r, d); }).then(function (r) { return conBex(r, d); });
+        c = c.then(function (r) { return conIdSquadre(r, d); }).then(function (r) { return conMovAo(r, d); }).then(function (r) { return conBex(r, d); });
         return c.catch(function () { return []; }).then(function (r) {
           fatti++;
           if ($s && $s.isConnected) $s.textContent = "Carico i giorni: " + fatti + " su " + date.length + "…";
@@ -3168,7 +3168,7 @@
       "Scegli la categoria e l\u2019esito; tocca una riga per aprirla.</p>" +
       '<details class="pano-come"><summary>Valore e quote in calo: come si leggono</summary><p class="descr">' +
       "\u201cPer valore\u201d mette in cima le quote Sisal e Lottomatica pi\u00f9 sopra la quota equa: il server le ha solo per oggi e domani. " +
-      "\u201cSolo in calo\u201d: gli esiti la cui quota scende (Pinnacle di almeno 2 punti dalla prima lettura, o Sisal/Lottomatica del 5% " +
+      "\u201cSolo in calo\u201d: gli esiti la cui quota scende (Pinnacle di almeno 2 punti dall\u2019apertura, letta da AsianOdds, o dalla prima lettura, o Sisal/Lottomatica del 5% " +
       "dall\u2019apertura), partite non ancora iniziate.</p></details>" +
       '<div id="pano-filtri"></div><div id="pano-righe">' + messaggio("vuoto", '<span id="pano-stato">Carico&hellip;</span>') + "</div>";
     $cont.innerHTML = testa;
@@ -3461,6 +3461,8 @@
       // (244) i numeri delle squadre dal file Pinnacle del giorno, per gli stemmi
       carica = carica.then(function (righe) { return conIdSquadre(righe, d); });
       // (174) le quote Sisal/Lottomatica da BetExplorer, se ci sono
+      // (265) il movimento dall'apertura AsianOdds, dove c'e'
+      if (sez === "prezzi") carica = carica.then(function (righe) { return conMovAo(righe, d); });
       if (sez === "prezzi") carica = carica.then(function (righe) { return conBex(righe, d); });
       // (180) le probabilita' 1X2 di xGaura su tutte le partite
       if (sez === "prezzi") carica = carica.then(function (righe) { return conXgp(righe, d); });
@@ -4310,7 +4312,7 @@
       var p = num(r.Prob), eq = num(r.Equa), eq0 = p != null && p - c.d > 0 ? 100 / (p - c.d) : null;
       return '<div class="calo-riga">\u25bc ' + sel + " in calo su Pinnacle: quota equa " +
         (eq0 != null && eq != null ? f2(eq0) + " \u2192 " + f2(eq) : "") +
-        ' <span class="piccolo">(probabilit\u00e0 +' + f1(c.d) + " punti dalla prima lettura)</span></div>";
+        ' <span class="piccolo">(probabilit\u00e0 +' + f1(c.d) + (r._movAo ? " punti dall\u2019apertura)" : " punti dalla prima lettura)") + "</span></div>";
     }
     return '<div class="calo-riga">\u25bc ' + sel + " in calo su " + esc(c.b) + ": " + f2(c.a) + " \u2192 " + f2(c.q) +
       ' <span class="piccolo">(dall\u2019apertura del book)</span></div>';
@@ -13372,6 +13374,38 @@
       if (s > 1) lo = z; else hi = z;
     }
     return pz((lo + hi) / 2).map(function (x) { return 100 * x; });
+  }
+  // (265) "SOLO IN CALO" E "PER CALO" DALL'APERTURA. Mov_Sel arriva da
+  // prezzi_equi.py, misurato dalla prima lettura. Dove la partita ha
+  // l'apertura di Pinnacle da AsianOdds si rifa' qui, con le stesse regole
+  // del server (movimento_sel): 1/X/2 il segno, 1X/X2/12 la somma dei due,
+  // le combo con la parte 1X2. Probabilita' di adesso: quelle del file
+  // Pinnacle del giorno, le stesse delle frecce. Il valore del server resta
+  // in _movPrima. Con APERTURA_AO = false non si tocca niente.
+  function conMovAo(righe, d) {
+    if (!APERTURA_AO || !Array.isArray(righe) || !righe.length || !d) return righe;
+    return Promise.all([caricaAoApre(),
+      leggiUrl(BASE + "pinnacle_" + d + ".json?t=" + Math.floor(Date.now() / 600000), "pinnacle_" + d).catch(function () { return null; })
+    ]).then(function (a) {
+      var perId = {};
+      (Array.isArray(a[1]) ? a[1] : []).forEach(function (x) { if (x && x.ID_API != null) perId[String(x.ID_API)] = x; });
+      righe.forEach(function (r) {
+        if (!r || r.ID_API == null || r._movAo) return;
+        var pin = perId[String(r.ID_API)], ao = pin ? aoApertura(pin) : null;
+        if (!ao) return;
+        var ora = [num(pin["P1 Shin"]), num(pin["PX Shin"]), num(pin["P2 Shin"])];
+        if (ora.some(function (v) { return v == null; })) return;
+        var mov = { "1": ora[0] - ao.p[0], "X": ora[1] - ao.p[1], "2": ora[2] - ao.p[2] };
+        var sg = String(r.Sel || "").split("+")[0].trim(), m = null;
+        if (sg === "1" || sg === "X" || sg === "2") m = mov[sg];
+        else if (sg === "1X" || sg === "X2" || sg === "12") m = mov[sg[0]] + mov[sg[1]];
+        if (m == null || !isFinite(m)) return;
+        r._movPrima = r.Mov_Sel;
+        r.Mov_Sel = Math.round(m * 10) / 10;
+        r._movAo = true;
+      });
+      return righe;
+    }, function () { return righe; });
   }
   function aoApertura(r) {
     if (!APERTURA_AO || !r || !r.Data || !r.Ora) return null;
