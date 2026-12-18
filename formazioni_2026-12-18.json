@@ -639,7 +639,6 @@
    "M. Neuer (Bayern München)",
    "I. Saibari (Bayern München)",
    "J. Urbig (Bayern München)",
-   "L. Karl (Bayern München)",
    "S. Alvero (Werder Bremen)",
    "O. Deman (Werder Bremen)",
    "M. Friedl (Werder Bremen)",
@@ -711,21 +710,6 @@
     "gol_squadra": 65,
     "partite_squadra": 22,
     "quota_gol": 3
-   },
-   {
-    "nome": "L. Karl",
-    "squadra": "Bayern München",
-    "tipo": "Questionable",
-    "motivo": "Injury",
-    "pres": 21,
-    "tit": 13,
-    "min": 1085,
-    "gol": 4,
-    "ass": 4,
-    "voto": 6.75,
-    "gol_squadra": 65,
-    "partite_squadra": 22,
-    "quota_gol": 6
    },
    {
     "nome": "O. Deman",
@@ -1299,5 +1283,42 @@
    }
   },
   "partita": "RANS Nusantara - Persis Solo"
+ },
+ "1555577": {
+  "titolari": {
+   "Hapoel Katamon": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "N. Zamir",
+     "H. S. Melman",
+     "N. Malmud",
+     "T. Haimovich",
+     "O. Nadir",
+     "C. Tiéhi",
+     "I. Madmon",
+     "E. Chilufya",
+     "V. Damaşcan",
+     "S. Zuberu",
+     "N. Vrasana"
+    ]
+   },
+   "Hapoel Petah Tikva": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "O. Katz",
+     "S. Israeli",
+     "A. Moucketou-Moussounda",
+     "O. Israelov",
+     "Y. Nassar",
+     "T. Altman",
+     "B. Gontran",
+     "H. Keyta",
+     "N. Cohen",
+     "R. Levy",
+     "E. Bille"
+    ]
+   }
+  },
+  "partita": "Hapoel Katamon - Hapoel Petah Tikva"
  }
 }
