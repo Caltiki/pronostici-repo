@@ -1519,25 +1519,42 @@
   :root[data-theme="light"] .mov-cal .su { color: #d6283f; }
   .mov-riga { margin-top: 3px; font-size: .86rem; font-variant-numeric: tabular-nums; line-height: 1.5; }
   .mov-riga .ap { color: var(--tenue); }
-  .mov-griglia { display: inline-grid; grid-template-columns: auto repeat(3, auto); column-gap: 10px; row-gap: 0; align-items: baseline; line-height: 1.35; }
-  .mov-griglia .et { color: var(--tenue); font-size: .66rem; text-transform: uppercase; letter-spacing: .03em; }
-  .mov-griglia b.seg { font-size: .8rem; padding: 0 4px; }
-  .mov-griglia b.seg { justify-self: start; }
-  .mov-griglia i { font-style: normal; margin-left: 3px; }
+  .mov-griglia { display: inline-grid; grid-template-columns: auto repeat(3, minmax(4.4em, auto)); column-gap: 14px; row-gap: 2px; align-items: baseline; line-height: 1.35; }
+  /* (269) PIU' LEGGIBILE: ogni casella e' numero + spazio fisso per la
+     freccia, allineati a destra: le tre colonne stanno in fila anche
+     quando una quota ha due frecce e l'altra nessuna. Etichette in chiaro. */
+  .mov-griglia > * { justify-self: end; text-align: right; white-space: nowrap; }
+  .mov-griglia .et { justify-self: start; text-align: left; color: var(--tenue); font-size: .78rem; }
+  .mov-griglia b.seg { font-size: .8rem; padding: 0 5px; }
+  .mov-griglia i { font-style: normal; display: inline-block; width: 1.35em; text-align: left; margin-left: 2px; letter-spacing: -1px; }
   .mov-griglia i.uguale { color: var(--tenue); font-weight: 700; }
   /* (266) sul telefono la griglia prima/apertura-ora non deve finire sotto il
      numero a destra (Mercato: "punti mossi"): etichetta e spazi piu' stretti,
      e la scritta sotto il numero va a capo invece di allargare la colonna */
   @media (max-width: 560px) {
     .riga .numero span { display: block; max-width: 76px; margin-left: auto; white-space: normal; line-height: 1.15; }
-    .mov-griglia { column-gap: 5px; }
-    .mov-griglia .et { letter-spacing: 0; font-size: .6rem; }
-    .mov-griglia i { margin-left: 1px; }
+    .mov-griglia { column-gap: 6px; grid-template-columns: auto repeat(3, minmax(3.5em, auto)); }
+    .mov-griglia .et { font-size: .72rem; }
+    .mov-griglia i { margin-left: 1px; width: 1.25em; }
     /* (268) con la colonna della spunta (partite di oggi) la griglia e' piu'
        larga della colonna centrale: il numero a destra sale in alto, e la
        griglia, piu' sotto, passa sotto di lui senza toccarlo */
     .riga:has(> .spunta) summary:has(.mov-griglia) > .numero { align-self: flex-start; margin-top: 4px; }
+    /* (269) lo stesso per tutte le righe con la griglia (Mercato senza la
+       spunta, "Tutti"): misurato a 393 e 360 px, la griglia toccava il
+       numero in 21 righe su 69 e in 69 su 69 */
+    .riga summary:has(.mov-griglia) > .numero { align-self: flex-start; margin-top: 4px; }
   }
+  .pin-tab { border-collapse: collapse; margin: 4px 0 2px; font-variant-numeric: tabular-nums; font-size: .92rem; }
+  .pin-tab th, .pin-tab td { padding: 3px 0 3px 18px; text-align: right; white-space: nowrap; }
+  .pin-tab th:first-child, .pin-tab td.et { padding-left: 0; text-align: left; color: var(--tenue); font-size: .8rem; font-weight: 400; }
+  .pin-tab tr + tr td { border-top: 1px solid var(--bordo, rgba(127,127,127,.18)); }
+  .pin-tab .giu { color: #4ade80; font-weight: 800; }
+  .pin-tab .su { color: #ff5470; font-weight: 800; }
+  .pin-tab .fermo { color: var(--tenue); }
+  .pin-nota { margin: 2px 0 8px; font-size: .76rem; color: var(--tenue); line-height: 1.35; }
+  :root[data-theme="light"] .pin-tab .giu { color: #15803d; }
+  :root[data-theme="light"] .pin-tab .su { color: #d6283f; }
   .mov-riga .giu { color: #4ade80; font-weight: 800; }
   .mov-riga .su { color: #ff5470; font-weight: 800; }
   .mov-riga .fermo { font-weight: 600; }
@@ -7920,6 +7937,8 @@
   function pinInfoHtml(r, x, data) {
     if (!r) return "";
     var p = [num(r["P1 Shin"]), num(r["PX Shin"]), num(r["P2 Shin"])];
+    var tab = pinTabHtml(r, x, data, p);
+    if (tab) return tab;
     var out = [];
     if (num(r.Q1) != null) out.push("<p><b>Quote Pinnacle</b>: <span class=nw><b class=seg>1</b> " + qv(r.Q1) + "</span>" + " · <span class=nw><b class=seg>X</b> " + qv(r.QX) + "</span>" + " · <span class=nw><b class=seg>2</b> " + qv(r.Q2) + "</span>" +
       (num(r.Margine) != null ? " (margine " + mv(r.Margine) + ")" : "") + "</p>");
@@ -7927,6 +7946,35 @@
     var mt = x ? pinMattino(x.pro, data || r.Data, r.ID_API) : null;
     if (mt && p[0] != null) out.push("<p>" + movimentoHtml([p[0] - mt[0], p[1] - mt[1], p[2] - mt[2]], mt[3] || "", p) + ".</p>");
     return out.join("");
+  }
+  // (269) LA TABELLINA PINNACLE: righe Quota / Probabilita' (senza margine)
+  // / variazione in punti dalla stessa base delle frecce della riga
+  // (l'apertura letta da AsianOdds se c'e', se no la lettura del mattino).
+  // Prima erano quattro frasi di numeri colorati una sotto l'altra.
+  function pinTabHtml(r, x, data, p) {
+    var q = [num(r.Q1), num(r.QX), num(r.Q2)];
+    if (q.some(function (v) { return v == null; }) || p[0] == null) return "";
+    var ao = aoApertura(r), base = null, et = "";
+    if (ao) { base = ao.p; et = "dall\u2019apertura"; }
+    else {
+      var mt = x ? pinMattino(x.pro, data || r.Data, r.ID_API) : null;
+      if (mt) { base = mt; et = "dal mattino" + (mt[3] ? " (" + esc(mt[3]) + ")" : ""); }
+    }
+    var cella = function (v) { return "<td>" + v + "</td>"; };
+    var righe = [
+      "<tr><th></th>" + ["1", "X", "2"].map(function (s) { return '<th><b class="seg">' + s + "</b></th>"; }).join("") + "</tr>",
+      '<tr><td class="et">Quota</td>' + q.map(function (v) { return cella(f2(v)); }).join("") + "</tr>",
+      '<tr><td class="et">Probabilit\u00e0</td>' + p.map(function (v) { return cella(pv(v)); }).join("") + "</tr>"];
+    if (base) {
+      righe.push('<tr><td class="et">Punti ' + et + "</td>" + p.map(function (v, i) {
+        var d = v - base[i];
+        if (Math.abs(d) < 0.5) return '<td class="fermo">=</td>';
+        return '<td class="' + (d > 0 ? "giu" : "su") + '">' + (d > 0 ? "+" : "\u2212") + Math.abs(d).toFixed(1).replace(".", ",") + "</td>";
+      }).join("") + "</tr>");
+    }
+    return '<table class="pin-tab">' + righe.join("") + "</table>" +
+      '<p class="pin-nota">Pinnacle' + (num(r.Margine) != null ? " \u00b7 margine " + f1(num(r.Margine)).replace(".", ",") + "%" : "") +
+      " \u00b7 probabilit\u00e0 senza margine" + (base ? " \u00b7 verde = pi\u00f9 probabile di prima" : "") + "</p>";
   }
   function riempiInfoApi(det, data) {
     var box = det.querySelector(".info-api");
@@ -13650,8 +13698,8 @@
       var fr = function (p) { return p.c === "giu" ? (p.f.length > 1 ? "\u2193\u2193" : "\u2193") : p.c === "su" ? (p.f.length > 1 ? "\u2191\u2191" : "\u2191") :
         (p.q0 != null && f2(p.q0) !== f2(p.q1) ? "\u2248" : "="); };
       return '<div class="mov-riga mov-griglia" title="' + esc(x.titolo) + '">' +
-        '<span></span>' + x.pz.map(function (p) { return '<b class="seg">' + p.seg + "</b>"; }).join("") +
-        '<span class="et">' + (x.et || "prima") + "</span>" + x.pz.map(function (p) { return '<span class="ap">' + f2(p.q0 != null ? p.q0 : p.q1) + "</span>"; }).join("") +
+        '<span></span>' + x.pz.map(function (p) { return '<span><b class="seg">' + p.seg + '</b><i></i></span>'; }).join("") +
+        '<span class="et">' + (x.et || "prima") + "</span>" + x.pz.map(function (p) { return '<span class="ap">' + f2(p.q0 != null ? p.q0 : p.q1) + "<i></i></span>"; }).join("") +
         '<span class="et">ora</span>' + x.pz.map(function (p) {
           return '<span class="' + p.c + '">' + f2(p.q1) + '<i class="' + (p.c === "fermo" ? "uguale" : "fr") + '">' + fr(p) + "</i></span>";
         }).join("") + "</div>";
