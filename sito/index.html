@@ -10000,32 +10000,43 @@
     // Il "book 105" di AsianOdds qui sotto e' lo stesso Pinnacle (chiave
     // 82, verificato il 17/12): con l'apertura non si ripete.
     var ao = pr.every(function (v) { return v != null; }) ? aoApertura(r) : null;
+    // (269) UNA TABELLA al posto di quattro righe di numeri colorati:
+    // quote apertura e ora, probabilita' senza margine, variazione in
+    // punti, quota equa. Le barre sopra restano.
+    var qOra = [num(r.Q1), num(r.QX), num(r.Q2)], base = null, etb = "", qBase = null;
     if (ao) {
-      var da = [pr[0] - ao.p[0], pr[1] - ao.p[1], pr[2] - ao.p[2]];
+      base = ao.p; qBase = ao.q; etb = "apertura";
       h += tripla("apertura", ao.p[0], ao.p[1], ao.p[2], "t-pin") + tripla("ora", pr[0], pr[1], pr[2], "t-pin") + legenda();
-      h += "<p>" + movimentoHtml(da, "", pr, "dall\u2019apertura") + ".</p>";
-      var qa = [["1", ao.q[0], r.Q1], ["X", ao.q[1], r.QX], ["2", ao.q[2], r.Q2]].filter(function (x) { return num(x[1]) != null && num(x[2]) != null; });
-      if (qa.length) h += "<p>Quote dall\u2019apertura: " + qa.map(function (x) {
-        var a0 = num(x[1]), a1 = num(x[2]);
-        return '<span class="nw"><b class="seg">' + x[0] + "</b> " + f2(a0) + " \u2192 " +
-          '<span class="' + (a1 < a0 ? "mv-su" : a1 > a0 ? "mv-giu" : "") + '">' + f2(a1) + "</span></span>";
-      }).join(" \u00b7 ") + '<br><span class="piccolo">Apertura di Pinnacle letta da AsianOdds' +
-        (limiteHtml(ao) ? ". Ora Pinnacle accetta al massimo " + limiteHtml(ao).replace("limite di puntata ", "") +
-          ": pi\u00f9 \u00e8 alto, pi\u00f9 il prezzo \u00e8 consolidato" : "") + ".</span></p>";
     } else {
       h += (mosso ? tripla("mattino", mt[0], mt[1], mt[2], "t-pin") + tripla("ora", pr[0], pr[1], pr[2], "t-pin") : tripla("Pinnacle", pr[0], pr[1], pr[2], "t-pin")) + legenda();
-      if (mt) h += "<p>" + movimentoHtml(dm, mt[3] || "", pr) + ".</p>";
+      if (mt) { base = [mt[0], mt[1], mt[2]]; etb = "mattino" + (mt[3] ? " (" + esc(mt[3]) + ")" : ""); }
     }
-    var q = [["1", r.Q1], ["X", r.QX], ["2", r.Q2]].filter(function (x) { return num(x[1]) != null; });
     var marg = num(r.Margine), fid = fiducia(marg);
-    if (q.length) h += "<p>Quote: " + q.map(function (x) { return x[0] + " " + qv(x[1]); }).join(" · ") +
-      (marg != null ? " (margine " + mv(marg) + ")" : "") + "</p>";
+    var tr = function (et, cel) { return '<tr><td class="et">' + et + "</td>" + cel.join("") + "</tr>"; };
+    var righeT = ["<tr><th></th>" + ["1", "X", "2"].map(function (x) { return '<th><b class="seg">' + x + "</b></th>"; }).join("") + "</tr>"];
+    if (qBase) righeT.push(tr("Quota " + etb, qBase.map(function (v) { return "<td>" + (v ? f2(v) : "") + "</td>"; })));
+    if (qOra.some(function (v) { return v != null; })) righeT.push(tr("Quota ora", qOra.map(function (v, i) {
+      var c = qBase && v && qBase[i] ? (v < qBase[i] - 0.004 ? "giu" : v > qBase[i] + 0.004 ? "su" : "") : "";
+      return '<td class="' + c + '">' + (v ? f2(v) : "") + "</td>";
+    })));
+    righeT.push(tr("Probabilit\u00e0 ora", pr.map(function (v) { return "<td><b>" + (v != null ? pv(v) : "") + "</b></td>"; })));
+    if (base) righeT.push(tr("Dal" + (etb.indexOf("apertura") === 0 ? "l\u2019" : " ") + etb, pr.map(function (v, i) {
+      var d = v - base[i];
+      if (!(Math.abs(d) >= 0.5)) return '<td class="fermo">=</td>';
+      return '<td class="' + (d > 0 ? "giu" : "su") + '">' + (d > 0 ? "+" : "\u2212") + Math.abs(d).toFixed(1).replace(".", ",") + "</td>";
+    })));
+    righeT.push(tr("Quota equa", pr.map(function (v) { return "<td>" + (v > 0 ? f2(100 / v) : "") + "</td>"; })));
+    h += '<table class="pin-tab">' + righeT.join("") + "</table>";
     var L = num(r.OU), po = num(r["P Over"]), pg = num(r["P Gol"]);
     var gg = [];
     if (L != null && po != null) gg.push("Over " + L + " " + pv(po));
     if (pg != null) gg.push("Gol " + pv(pg));
-    if (gg.length) h += "<p>" + gg.join(" · ") + "</p>";
-    if (fid) h += "<p>Margine del book " + mv(marg) + ": " + fid[1] + ".</p>";
+    var nota = [];
+    if (marg != null) nota.push("margine " + mv(marg) + (fid ? ": " + fid[1] : ""));
+    if (limiteHtml(ao)) nota.push('<span title="Quanto Pinnacle accetta adesso: pi\u00f9 \u00e8 alto, pi\u00f9 il prezzo \u00e8 consolidato">' + limiteHtml(ao) + "</span>");
+    if (ao) nota.push("apertura da AsianOdds");
+    if (base) nota.push("verde = pi\u00f9 probabile");
+    h += '<p class="pin-nota">' + (gg.length ? "<b>" + gg.join(" \u00b7 ") + "</b> \u00b7 " : "") + nota.join(" \u00b7 ") + "</p>";
     if (a && !ao) {
       var s = [num(a["P1 Shin"]), num(a["PX Shin"]), num(a["P2 Shin"])];
       if (s[0] == null) s = [num(a.P1), num(a.PX), num(a.P2)];
