@@ -36,8 +36,8 @@
   "Gruppo": "1X2",
   "Mercato": "1X2",
   "Sel": "1",
-  "Prob": 80.5,
-  "Equa": 1.24
+  "Prob": 82.0,
+  "Equa": 1.22
  },
  {
   "Data": "2027-03-08",
@@ -98,8 +98,8 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "1X + Over 1.5",
-  "Prob": 78.6,
-  "Equa": 1.27,
+  "Prob": 79.2,
+  "Equa": 1.26,
   "InSchedina": "si"
  },
  {
@@ -119,8 +119,8 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "1X + Under 4.5",
-  "Prob": 73.3,
-  "Equa": 1.36
+  "Prob": 73.9,
+  "Equa": 1.35
  },
  {
   "Data": "2027-03-08",
@@ -139,8 +139,8 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "1 + Over 1.5",
-  "Prob": 69.5,
-  "Equa": 1.44
+  "Prob": 70.9,
+  "Equa": 1.41
  },
  {
   "Data": "2027-03-08",
@@ -159,8 +159,8 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "X2 + Over 1.5",
-  "Prob": 67.9,
-  "Equa": 1.47
+  "Prob": 68.5,
+  "Equa": 1.46
  },
  {
   "Data": "2027-03-08",
@@ -179,8 +179,8 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "X2 + Under 4.5",
-  "Prob": 67.6,
-  "Equa": 1.48
+  "Prob": 68.2,
+  "Equa": 1.47
  },
  {
   "Data": "2027-03-08",
@@ -219,8 +219,8 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "1X + Under 4.5",
-  "Prob": 63.8,
-  "Equa": 1.57
+  "Prob": 63.9,
+  "Equa": 1.56
  },
  {
   "Data": "2027-03-08",
@@ -239,8 +239,28 @@
   "Gruppo": "1X2",
   "Mercato": "1X2",
   "Sel": "2",
-  "Prob": 61.5,
-  "Equa": 1.63
+  "Prob": 62.6,
+  "Equa": 1.6
+ },
+ {
+  "Data": "2027-03-08",
+  "Ora": "14:30",
+  "Campionato": "Russia: Premier League",
+  "Partita": "Zenit - Orenburg",
+  "Casa": "Zenit",
+  "Ospite": "Orenburg",
+  "Linea_OU": 3.0,
+  "Gol_attesi": 3.16,
+  "Margine": 1.8,
+  "Movimento": 0.8,
+  "Principale": "",
+  "Schedina": "si",
+  "Fonte": "AsianOdds",
+  "Gruppo": "Gol NoGol",
+  "Mercato": "BTTS",
+  "Sel": "NoGol",
+  "Prob": 61.7,
+  "Equa": 1.62
  },
  {
   "Data": "2027-03-08",
@@ -261,26 +281,6 @@
   "Sel": "Over",
   "Prob": 61.2,
   "Equa": 1.64
- },
- {
-  "Data": "2027-03-08",
-  "Ora": "14:30",
-  "Campionato": "Russia: Premier League",
-  "Partita": "Zenit - Orenburg",
-  "Casa": "Zenit",
-  "Ospite": "Orenburg",
-  "Linea_OU": 3.0,
-  "Gol_attesi": 3.16,
-  "Margine": 1.8,
-  "Movimento": 0.8,
-  "Principale": "",
-  "Schedina": "si",
-  "Fonte": "AsianOdds",
-  "Gruppo": "Gol NoGol",
-  "Mercato": "BTTS",
-  "Sel": "NoGol",
-  "Prob": 59.5,
-  "Equa": 1.68
  },
  {
   "Data": "2027-03-08",
@@ -319,8 +319,28 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "1X + Over 2.5",
-  "Prob": 58.2,
-  "Equa": 1.72
+  "Prob": 58.7,
+  "Equa": 1.7
+ },
+ {
+  "Data": "2027-03-08",
+  "Ora": "14:30",
+  "Campionato": "Russia: Premier League",
+  "Partita": "Zenit - Orenburg",
+  "Casa": "Zenit",
+  "Ospite": "Orenburg",
+  "Linea_OU": 3.0,
+  "Gol_attesi": 3.16,
+  "Margine": 1.8,
+  "Movimento": 0.8,
+  "Principale": "",
+  "Schedina": "si",
+  "Fonte": "AsianOdds",
+  "Gruppo": "Combo",
+  "Mercato": "Esito + Gol",
+  "Sel": "1X + NoGol",
+  "Prob": 58.7,
+  "Equa": 1.7
  },
  {
   "Data": "2027-03-08",
@@ -358,29 +378,9 @@
   "Fonte": "AsianOdds",
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
-  "Sel": "1X + NoGol",
+  "Sel": "1 + Over 2.5",
   "Prob": 56.2,
   "Equa": 1.78
- },
- {
-  "Data": "2027-03-08",
-  "Ora": "14:30",
-  "Campionato": "Russia: Premier League",
-  "Partita": "Zenit - Orenburg",
-  "Casa": "Zenit",
-  "Ospite": "Orenburg",
-  "Linea_OU": 3.0,
-  "Gol_attesi": 3.16,
-  "Margine": 1.8,
-  "Movimento": 0.8,
-  "Principale": "",
-  "Schedina": "si",
-  "Fonte": "AsianOdds",
-  "Gruppo": "Combo",
-  "Mercato": "Esito + Gol",
-  "Sel": "1 + Over 2.5",
-  "Prob": 55.4,
-  "Equa": 1.81
  },
  {
   "Data": "2027-03-08",
@@ -399,8 +399,28 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "X2 + Under 4.5",
-  "Prob": 54.7,
+  "Prob": 54.5,
   "Equa": 1.83
+ },
+ {
+  "Data": "2027-03-08",
+  "Ora": "14:30",
+  "Campionato": "Russia: Premier League",
+  "Partita": "Zenit - Orenburg",
+  "Casa": "Zenit",
+  "Ospite": "Orenburg",
+  "Linea_OU": 3.0,
+  "Gol_attesi": 3.16,
+  "Margine": 1.8,
+  "Movimento": 0.8,
+  "Principale": "",
+  "Schedina": "si",
+  "Fonte": "AsianOdds",
+  "Gruppo": "Combo",
+  "Mercato": "Esito + Gol",
+  "Sel": "1 + NoGol",
+  "Prob": 54.5,
+  "Equa": 1.84
  },
  {
   "Data": "2027-03-08",
@@ -416,11 +436,11 @@
   "Principale": "",
   "Schedina": "si",
   "Fonte": "AsianOdds",
-  "Gruppo": "Gol NoGol",
-  "Mercato": "BTTS",
-  "Sel": "Gol",
-  "Prob": 53.4,
-  "Equa": 1.87
+  "Gruppo": "Combo",
+  "Mercato": "Esito + Gol",
+  "Sel": "2 + Over 1.5",
+  "Prob": 53.2,
+  "Equa": 1.88
  },
  {
   "Data": "2027-03-08",
@@ -456,31 +476,11 @@
   "Principale": "",
   "Schedina": "si",
   "Fonte": "AsianOdds",
-  "Gruppo": "Combo",
-  "Mercato": "Esito + Gol",
-  "Sel": "2 + Over 1.5",
-  "Prob": 52.3,
-  "Equa": 1.91
- },
- {
-  "Data": "2027-03-08",
-  "Ora": "14:30",
-  "Campionato": "Russia: Premier League",
-  "Partita": "Zenit - Orenburg",
-  "Casa": "Zenit",
-  "Ospite": "Orenburg",
-  "Linea_OU": 3.0,
-  "Gol_attesi": 3.16,
-  "Margine": 1.8,
-  "Movimento": 0.8,
-  "Principale": "",
-  "Schedina": "si",
-  "Fonte": "AsianOdds",
-  "Gruppo": "Combo",
-  "Mercato": "Esito + Gol",
-  "Sel": "1 + NoGol",
-  "Prob": 51.9,
-  "Equa": 1.93
+  "Gruppo": "Gol NoGol",
+  "Mercato": "BTTS",
+  "Sel": "Gol",
+  "Prob": 52.8,
+  "Equa": 1.89
  },
  {
   "Data": "2027-03-08",
@@ -499,8 +499,8 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "X2 + Over 2.5",
-  "Prob": 47.7,
-  "Equa": 2.1
+  "Prob": 48.2,
+  "Equa": 2.07
  },
  {
   "Data": "2027-03-08",
@@ -519,8 +519,8 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "1X + Over 1.5",
-  "Prob": 47.1,
-  "Equa": 2.12
+  "Prob": 47.3,
+  "Equa": 2.11
  },
  {
   "Data": "2027-03-08",
@@ -539,7 +539,7 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "1X + Under 2.5",
-  "Prob": 43.1,
+  "Prob": 43.2,
   "Equa": 2.32
  },
  {
@@ -559,8 +559,8 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "2 + Over 2.5",
-  "Prob": 41.8,
-  "Equa": 2.39
+  "Prob": 42.5,
+  "Equa": 2.35
  },
  {
   "Data": "2027-03-08",
@@ -579,28 +579,8 @@
   "Gruppo": "1X2",
   "Mercato": "1X2",
   "Sel": "1",
-  "Prob": 41.3,
-  "Equa": 2.42
- },
- {
-  "Data": "2027-03-08",
-  "Ora": "17:00",
-  "Campionato": "Russia: Premier League",
-  "Partita": "FK Rostov - Baltika",
-  "Casa": "FK Rostov",
-  "Ospite": "Baltika",
-  "Linea_OU": 2.25,
-  "Gol_attesi": 2.33,
-  "Margine": 1.6,
-  "Movimento": 1.2,
-  "Principale": "",
-  "Schedina": "si",
-  "Fonte": "AsianOdds",
-  "Gruppo": "Combo",
-  "Mercato": "Esito + Gol",
-  "Sel": "X2 + Over 1.5",
-  "Prob": 38.7,
-  "Equa": 2.58
+  "Prob": 41.5,
+  "Equa": 2.41
  },
  {
   "Data": "2027-03-08",
@@ -619,8 +599,28 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "X2 + NoGol",
-  "Prob": 38.6,
-  "Equa": 2.59
+  "Prob": 39.5,
+  "Equa": 2.53
+ },
+ {
+  "Data": "2027-03-08",
+  "Ora": "17:00",
+  "Campionato": "Russia: Premier League",
+  "Partita": "FK Rostov - Baltika",
+  "Casa": "FK Rostov",
+  "Ospite": "Baltika",
+  "Linea_OU": 2.25,
+  "Gol_attesi": 2.33,
+  "Margine": 1.6,
+  "Movimento": 1.2,
+  "Principale": "",
+  "Schedina": "si",
+  "Fonte": "AsianOdds",
+  "Gruppo": "Combo",
+  "Mercato": "Esito + Gol",
+  "Sel": "X2 + Over 1.5",
+  "Prob": 38.5,
+  "Equa": 2.6
  },
  {
   "Data": "2027-03-08",
@@ -639,8 +639,8 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "X2 + Under 2.5",
-  "Prob": 38.5,
-  "Equa": 2.59
+  "Prob": 38.4,
+  "Equa": 2.6
  },
  {
   "Data": "2027-03-08",
@@ -659,8 +659,8 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "1X + Under 2.5",
-  "Prob": 35.7,
-  "Equa": 2.8
+  "Prob": 36.0,
+  "Equa": 2.78
  },
  {
   "Data": "2027-03-08",
@@ -679,8 +679,8 @@
   "Gruppo": "Combo",
   "Mercato": "Esito + Gol",
   "Sel": "X2 + Under 2.5",
-  "Prob": 35.5,
-  "Equa": 2.82
+  "Prob": 35.7,
+  "Equa": 2.8
  },
  {
   "Data": "2027-03-08",
