@@ -7951,14 +7951,30 @@
   // / variazione in punti dalla stessa base delle frecce della riga
   // (l'apertura letta da AsianOdds se c'e', se no la lettura del mattino).
   // Prima erano quattro frasi di numeri colorati una sotto l'altra.
+  // (269) IL LIMITE DI PUNTATA di Pinnacle letto da AsianOdds ("Max" sulla
+  // loro pagina): quanto Pinnacle accetta adesso. Basso = prezzo ancora da
+  // scoprire, si muove facilmente; alto = prezzo consolidato.
+  function limiteTxt(v) {
+    if (v == null || !(v > 0)) return "";
+    return String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+  }
+  function limiteHtml(ao) {
+    if (!ao || !(ao.max > 0)) return "";
+    return "limite di puntata " + limiteTxt(ao.max) + (ao.maxAh > 0 && ao.maxAh !== ao.max ? " (asiatico " + limiteTxt(ao.maxAh) + ")" : "");
+  }
   function pinTabHtml(r, x, data, p) {
     var q = [num(r.Q1), num(r.QX), num(r.Q2)];
     if (q.some(function (v) { return v == null; }) || p[0] == null) return "";
+    // la STESSA base delle frecce della riga (baseMovimento): apertura
+    // AsianOdds, se no la prima lettura, se no il mattino
     var ao = aoApertura(r), base = null, et = "";
-    if (ao) { base = ao.p; et = "dall\u2019apertura"; }
-    else {
-      var mt = x ? pinMattino(x.pro, data || r.Data, r.ID_API) : null;
-      if (mt) { base = mt; et = "dal mattino" + (mt[3] ? " (" + esc(mt[3]) + ")" : ""); }
+    var bm = baseMovimento(r, x ? x.pro : null);
+    if (bm) {
+      base = bm.p;
+      var t = String(bm.t || "");
+      if (bm.ao) et = "dall\u2019apertura";
+      else if (bm.q) et = "dalla prima lettura" + (t.length >= 16 ? " (" + t.slice(8, 10) + "/" + t.slice(5, 7) + " " + t.slice(11, 16) + ")" : "");
+      else et = "dal mattino" + (t.length >= 16 ? " (" + t.slice(11, 16) + ")" : "");
     }
     var cella = function (v) { return "<td>" + v + "</td>"; };
     var righe = [
@@ -7974,6 +7990,7 @@
     }
     return '<table class="pin-tab">' + righe.join("") + "</table>" +
       '<p class="pin-nota">Pinnacle' + (num(r.Margine) != null ? " \u00b7 margine " + f1(num(r.Margine)).replace(".", ",") + "%" : "") +
+      (limiteHtml(ao) ? " \u00b7 " + limiteHtml(ao) : "") +
       " \u00b7 probabilit\u00e0 senza margine" + (base ? " \u00b7 + = pi\u00f9 probabile, cio\u00e8 quota scesa" : "") + "</p>";
   }
   function riempiInfoApi(det, data) {
@@ -9992,7 +10009,9 @@
         var a0 = num(x[1]), a1 = num(x[2]);
         return '<span class="nw"><b class="seg">' + x[0] + "</b> " + f2(a0) + " \u2192 " +
           '<span class="' + (a1 < a0 ? "mv-su" : a1 > a0 ? "mv-giu" : "") + '">' + f2(a1) + "</span></span>";
-      }).join(" \u00b7 ") + '<br><span class="piccolo">Apertura di Pinnacle letta da AsianOdds.</span></p>';
+      }).join(" \u00b7 ") + '<br><span class="piccolo">Apertura di Pinnacle letta da AsianOdds' +
+        (limiteHtml(ao) ? ". Ora Pinnacle accetta al massimo " + limiteHtml(ao).replace("limite di puntata ", "") +
+          ": pi\u00f9 \u00e8 alto, pi\u00f9 il prezzo \u00e8 consolidato" : "") + ".</span></p>";
     } else {
       h += (mosso ? tripla("mattino", mt[0], mt[1], mt[2], "t-pin") + tripla("ora", pr[0], pr[1], pr[2], "t-pin") : tripla("Pinnacle", pr[0], pr[1], pr[2], "t-pin")) + legenda();
       if (mt) h += "<p>" + movimentoHtml(dm, mt[3] || "", pr) + ".</p>";
@@ -13592,7 +13611,8 @@
         qc.every(function (v, i) { return Math.abs(v / qr[i] - 1) <= AO_APRE_SCARTO; });
       var marg = qa.every(tutte) ? qa.reduce(function (x, y) { return x + 1 / y; }, 0) - 1 : null;
       if (vicine && marg != null && marg > 0 && marg < 0.15)
-        out = { p: shinProb(qa), q: qa, t: "0000-00-00 00:00", ao: true };
+        out = { p: shinProb(qa), q: qa, t: "0000-00-00 00:00", ao: true,
+                max: num(a["Max 1X2"]), maxAh: num(a["Max AH"]) };
     }
     r._aoAp = out;
     return out;
@@ -13630,7 +13650,7 @@
         "(" + f0(b.p[i]) + "\u2192" + f0(ora[i]) + "%)");
     }
     var quando = b.t.slice(8, 10) + "/" + b.t.slice(5, 7) + " " + b.t.slice(11, 16);
-    return { pz: pz, et: b.ao ? "apertura" : "prima",
+    return { pz: pz, et: b.ao ? "apertura" : b.q ? "prima" : "mattino",
       titolo: "Movimento " + (b.ao ? "dall'apertura di Pinnacle (letta da AsianOdds)" : "dalla prima lettura (" + quando + ")") +
       " a ora: " + tit.join(" \u00b7 ") + ". Freccia gi\u00f9 = quota scesa, su = salita, = ferma." };
   }
