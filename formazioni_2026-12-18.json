@@ -190,8 +190,11 @@
  "1584502": {
   "assenti": [
    "S. Ballet (Amed)",
+   "K. Demirtas (Amed)",
+   "B. Kizildemir (Amed)",
    "A. T. Bulbul (Amed)",
    "E. Krasniqi (Amed)",
+   "M. Yesil (Amed)",
    "F. Bayir (Göztepe)",
    "G. Bayrakdar (Göztepe)",
    "E. Bekiroglu (Göztepe)",
@@ -245,6 +248,21 @@
     "quota_gol": 8
    },
    {
+    "nome": "M. Yesil",
+    "squadra": "Amed",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 13,
+    "tit": 7,
+    "min": 662,
+    "gol": 0,
+    "ass": 1,
+    "voto": 6.82,
+    "gol_squadra": 33,
+    "partite_squadra": 15,
+    "quota_gol": 0
+   },
+   {
     "nome": "F. Anjorin",
     "squadra": "Göztepe",
     "tipo": "Questionable",
@@ -285,6 +303,36 @@
     "gol": 0,
     "ass": 0,
     "voto": 6.44,
+    "gol_squadra": 33,
+    "partite_squadra": 15,
+    "quota_gol": 0
+   },
+   {
+    "nome": "K. Demirtas",
+    "squadra": "Amed",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 1,
+    "tit": 0,
+    "min": 12,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.6,
+    "gol_squadra": 33,
+    "partite_squadra": 15,
+    "quota_gol": 0
+   },
+   {
+    "nome": "B. Kizildemir",
+    "squadra": "Amed",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 1,
+    "tit": 0,
+    "min": 9,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.7,
     "gol_squadra": 33,
     "partite_squadra": 15,
     "quota_gol": 0
@@ -354,7 +402,8 @@
    "G. Frimpong (Kasımpaşa)",
    "K. Mouanga (Kasımpaşa)",
    "M. Asensio (Fenerbahçe)",
-   "J. Oosterwolde (Fenerbahçe)"
+   "J. Oosterwolde (Fenerbahçe)",
+   "M. Yandas (Fenerbahçe)"
   ],
   "assenti_peso": [
    {
@@ -418,6 +467,21 @@
     "quota_gol": 0
    },
    {
+    "nome": "M. Yandas",
+    "squadra": "Fenerbahçe",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 3,
+    "tit": 0,
+    "min": 38,
+    "gol": 0,
+    "ass": 0,
+    "voto": 5.13,
+    "gol_squadra": 56,
+    "partite_squadra": 27,
+    "quota_gol": 0
+   },
+   {
     "nome": "K. Corekci",
     "squadra": "Kasımpaşa",
     "tipo": "Missing Fixture",
@@ -470,6 +534,7 @@
   "assenti": [
    "D. Birligea (Frosinone)",
    "I. Monterisi (Frosinone)",
+   "O. Fayed (Frosinone)",
    "A. Furlanetto (Lazio)",
    "A. Pedraza (Lazio)",
    "J. Sutalo (Lazio)"
@@ -536,6 +601,21 @@
     "quota_gol": 5
    },
    {
+    "nome": "O. Fayed",
+    "squadra": "Frosinone",
+    "tipo": "Questionable",
+    "motivo": "Muscle Injury",
+    "pres": 4,
+    "tit": 0,
+    "min": 85,
+    "gol": 0,
+    "ass": 0,
+    "voto": 5.22,
+    "gol_squadra": 40,
+    "partite_squadra": 16,
+    "quota_gol": 0
+   },
+   {
     "nome": "A. Furlanetto",
     "squadra": "Lazio",
     "tipo": "Missing Fixture",
@@ -581,21 +661,37 @@
  "1552268": {
   "assenti": [
    "G. Caschili (Telstar)",
-   "E. Demircan (Telstar)",
    "T. Owusu (Telstar)",
+   "E. Demircan (Telstar)",
    "J. Seedorf (Telstar)",
-   "M. Delanghe (Willem II)",
+   "S. Valk (Telstar)",
    "J. Hoogma (Willem II)",
    "A. Lachkar (Willem II)",
-   "T. Didillon Hodl (Willem II)",
    "F. Stam (Willem II)",
+   "M. Delanghe (Willem II)",
+   "T. Didillon Hodl (Willem II)",
    "U. van Aalst (Willem II)"
   ],
   "assenti_peso": [
    {
+    "nome": "S. Valk",
+    "squadra": "Telstar",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 14,
+    "tit": 14,
+    "min": 1260,
+    "gol": 1,
+    "ass": 1,
+    "voto": 6.71,
+    "gol_squadra": 20,
+    "partite_squadra": 17,
+    "quota_gol": 5
+   },
+   {
     "nome": "F. Stam",
     "squadra": "Willem II",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Leg Injury",
     "pres": 15,
     "tit": 14,
@@ -610,7 +706,7 @@
    {
     "nome": "T. Owusu",
     "squadra": "Telstar",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Injury",
     "pres": 14,
     "tit": 14,
@@ -640,7 +736,7 @@
    {
     "nome": "M. Delanghe",
     "squadra": "Willem II",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Injury",
     "pres": 12,
     "tit": 12,
@@ -670,7 +766,7 @@
    {
     "nome": "G. Caschili",
     "squadra": "Telstar",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Injury",
     "pres": 9,
     "tit": 6,
@@ -742,8 +838,8 @@
    "K. Laimer (Bayern München)",
    "J. Musiala (Bayern München)",
    "M. Neuer (Bayern München)",
+   "A. Pavlovic (Bayern München)",
    "I. Saibari (Bayern München)",
-   "J. Urbig (Bayern München)",
    "S. Alvero (Werder Bremen)",
    "O. Deman (Werder Bremen)",
    "M. Friedl (Werder Bremen)",
@@ -756,6 +852,21 @@
    "M. Weiser (Werder Bremen)"
   ],
   "assenti_peso": [
+   {
+    "nome": "A. Pavlovic",
+    "squadra": "Bayern München",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury",
+    "pres": 20,
+    "tit": 18,
+    "min": 1557,
+    "gol": 5,
+    "ass": 3,
+    "voto": 7.16,
+    "gol_squadra": 65,
+    "partite_squadra": 22,
+    "quota_gol": 8
+   },
    {
     "nome": "J. Kimmich",
     "squadra": "Bayern München",
@@ -844,21 +955,6 @@
     "voto": 7.0,
     "gol_squadra": 30,
     "partite_squadra": 15,
-    "quota_gol": 0
-   },
-   {
-    "nome": "J. Urbig",
-    "squadra": "Bayern München",
-    "tipo": "Missing Fixture",
-    "motivo": "Head Injury",
-    "pres": 12,
-    "tit": 11,
-    "min": 1006,
-    "gol": 0,
-    "ass": 0,
-    "voto": 6.43,
-    "gol_squadra": 65,
-    "partite_squadra": 22,
     "quota_gol": 0
    },
    {
@@ -1980,5 +2076,189 @@
    }
   },
   "partita": "Energie Cottbus - Holstein Kiel"
+ },
+ "1565335": {
+  "titolari": {
+   "CFR 1907 Cluj": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "Árpád Tordai",
+     "Renato Pantalon",
+     "Cristian Ignat",
+     "Simão Rocha",
+     "Christopher Braun",
+     "Ervin Omić",
+     "Ovidiu Perianu",
+     "Alin Fică",
+     "Mário Camora",
+     "Andrei Cordea",
+     "Andres Șfaiț"
+    ]
+   },
+   "Corvinul Hunedoara": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Adrian Frânculescu",
+     "Flavius Iacob",
+     "Mihajlo Ivančević",
+     "Antoniu Manolache",
+     "Alexandru Neacșa",
+     "Andrej Fábry",
+     "Ion Cărăruș",
+     "Roger Ferreira",
+     "Nicolae Pîrvulescu",
+     "Emmanuel Yeboah",
+     "Ángel Gillard"
+    ]
+   }
+  },
+  "partita": "CFR 1907 Cluj - Corvinul Hunedoara"
+ },
+ "1584122": {
+  "titolari": {
+   "FC Viktoria Köln": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "A. Schulz",
+     "M. Sponsel",
+     "T. Eisenhuth",
+     "C. Greger",
+     "P. Fallmann",
+     "T. Duman",
+     "Niklas Swider",
+     "V. Boboy",
+     "N. Castelle",
+     "D. Otto",
+     "L. Wolf"
+    ]
+   },
+   "Waldhof Mannheim": {
+    "modulo": "4-2-2-2",
+    "titolari": [
+     "T. Nijhuis",
+     "L. Klünter",
+     "C. Kammerknecht",
+     "Oluwaseun God Power Osaro Ogbemudia",
+     "Owono Darnell Keumo",
+     "J. Rieckmann",
+     "M. Thalhammer",
+     "Favour Okeke",
+     "V. Thill",
+     "L. Bierschenk",
+     "T. Boyd"
+    ]
+   }
+  },
+  "partita": "FC Viktoria Köln - Waldhof Mannheim"
+ },
+ "1555106": {
+  "titolari": {
+   "FC WIL 1900": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "G. Muslija",
+     "T. Seferovic",
+     "Y. Schmid",
+     "Isaiah Okafor",
+     "L. Schreiber",
+     "D. Kaïba",
+     "N. Rupp",
+     "A. Rexhaj",
+     "T. Staubli",
+     "L. Breedijk",
+     "Y. Allou"
+    ]
+   },
+   "Stade Lausanne-Ouchy": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "L. Seji",
+     "N. Sutter",
+     "T. Barbet",
+     "I. Kaloga",
+     "N. Lusuena",
+     "B. Conus",
+     "T. Bouchlarhem",
+     "C. Sow",
+     "M. Sartoretti",
+     "R. Dantas"
+    ]
+   }
+  },
+  "partita": "FC WIL 1900 - Stade Lausanne-Ouchy"
+ },
+ "1555104": {
+  "titolari": {
+   "Rapperswil": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Omerovic",
+     "J. Ambassa",
+     "C. May",
+     "G. Padula",
+     "B. Morgado",
+     "V. Hamdiu",
+     "A. Charveys",
+     "A. Bakayoko",
+     "S. Diarrassouba",
+     "A. Susnja",
+     "N. Mupemba"
+    ]
+   },
+   "Étoile Carouge": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "Lionel Huwiler",
+     "V. Felder",
+     "I. Strohbach",
+     "G. Zrankeon",
+     "F. Hoxha",
+     "B. Céspedes",
+     "Ó. Correia",
+     "R. Alves",
+     "T. Escorza",
+     "O. Sene",
+     "Itaitinga"
+    ]
+   }
+  },
+  "partita": "Rapperswil - Étoile Carouge"
+ },
+ "1555105": {
+  "titolari": {
+   "Stade Nyonnais": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "M. Mazzeo",
+     "R. Ouchard",
+     "E. Brandy",
+     "S. Fankhauser",
+     "R. Correia",
+     "Florian Hysenaj",
+     "L. Ribeiro",
+     "E. Akichi",
+     "Mardochee Miguel",
+     "R. Londja",
+     "M. Regillo"
+    ]
+   },
+   "Yverdon Sport": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "S. Enzler",
+     "L. Pos",
+     "J. Gnakpa",
+     "A. Baron",
+     "V. Kongsro",
+     "M. Okuka",
+     "B. Toma",
+     "L. Bittarelli",
+     "V. Fazliu",
+     "J. Okita",
+     "S. Demhasaj"
+    ]
+   }
+  },
+  "partita": "Stade Nyonnais - Yverdon Sport"
  }
 }
