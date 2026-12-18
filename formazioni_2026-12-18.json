@@ -1270,7 +1270,42 @@
     "partite_squadra": 22,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Cambridge United": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "J. Eastwood",
+     "L. Bennett",
+     "Cathal Séan Heffernan Andrews",
+     "P. Bauer",
+     "Callum Perry",
+     "D. Ball",
+     "S. McLoughlin",
+     "B. Knight",
+     "Callum stead",
+     "S. Kaikai",
+     "G. Yahyai"
+    ]
+   },
+   "Stevenage": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "T. Setford",
+     "T. Vancooten",
+     "C. Piergianni",
+     "L. Freestone",
+     "J. Pattenden",
+     "D. Phillips",
+     "L. Thompson",
+     "S. Earley",
+     "O. Sanderson",
+     "P. Patterson",
+     "J. Magennis"
+    ]
+   }
+  },
+  "partita": "Cambridge United - Stevenage"
  },
  "1550243": {
   "assenti": [
@@ -1404,7 +1439,42 @@
     "partite_squadra": 16,
     "quota_gol": 8
    }
-  ]
+  ],
+  "titolari": {
+   "Lecce": {
+    "modulo": "5-3-2",
+    "titolari": [
+     "W. Falcone",
+     "A. Dembélé",
+     "Danilo Veiga",
+     "Kialonda Gaspar",
+     "J. Siebert",
+     "A. Gallo",
+     "L. Coulibaly",
+     "O. Ngom",
+     "Y. Maleh",
+     "W. Geubbels",
+     "A. Ahmed Fatah"
+    ]
+   },
+   "Inter": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "I. Provedel",
+     "B. Pavard",
+     "M. Akanji",
+     "Y. Bisseck",
+     "D. Spence",
+     "N. Barella",
+     "A. Stanković",
+     "H. Mkhitaryan",
+     "F. Dimarco",
+     "F. Esposito",
+     "Lautaro Martínez"
+    ]
+   }
+  },
+  "partita": "Lecce - Inter"
  },
  "1563345": {
   "assenti": [
@@ -1442,7 +1512,42 @@
     "partite_squadra": 23,
     "quota_gol": 3
    }
-  ]
+  ],
+  "titolari": {
+   "West Brom": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "M. O’Leary",
+     "G. Campbell",
+     "C. Mepham",
+     "N. Phillips",
+     "C. Styles",
+     "Harry Whitwell",
+     "R. Nzingoula",
+     "J. Molumby",
+     "T. Bany",
+     "J. Morgan",
+     "F. Myhre"
+    ]
+   },
+   "Sheffield Utd": {
+    "modulo": "3-1-4-2",
+    "titolari": [
+     "M. Cooper",
+     "J. Tanganga",
+     "L. Kitching",
+     "R. Norrington-Davies",
+     "K. Phillips",
+     "H. Choudhury",
+     "Sydie Peck",
+     "J. Riedewald",
+     "H. Burrows",
+     "B. Brereton",
+     "J. Ayew"
+    ]
+   }
+  },
+  "partita": "West Brom - Sheffield Utd"
  },
  "1622884": {
   "titolari": {
@@ -2836,5 +2941,597 @@
    }
   },
   "partita": "Hellas Verona - Cremonese"
+ },
+ "1576036": {
+  "titolari": {
+   "Airbus UK": {
+    "modulo": "",
+    "titolari": [
+     "O. Calland",
+     "L. Fallon",
+     "N. Williams",
+     "G. Peers",
+     "Sean Moscrop",
+     "Oliver Lancely",
+     "Kieran Evans",
+     "J. Evans",
+     "B. Diau",
+     "K. Cooke",
+     "Sam Rickett"
+    ]
+   },
+   "Llandudno": {
+    "modulo": "",
+    "titolari": [
+     "J. Torrance",
+     "Iwan Cartwright",
+     "K. Edwards",
+     "Liam Higgins",
+     "Jayden Lloyd",
+     "B. Maher",
+     "J. Pownall",
+     "Ross Weaver",
+     "Marc Richard Williams",
+     "A. Stephens",
+     "C. Stephens"
+    ]
+   }
+  },
+  "partita": "Airbus UK - Llandudno"
+ },
+ "1576037": {
+  "titolari": {
+   "Ammanford AFC": {
+    "modulo": "",
+    "titolari": [
+     "C. Bell",
+     "M. Delaney",
+     "J. Evans",
+     "J. Hopkins",
+     "A. Orme",
+     "H. Rowe",
+     "L. Martin",
+     "B. Sauane",
+     "C. Shirt",
+     "C. Thomas",
+     "S. Woodhouse"
+    ]
+   },
+   "Barry Town": {
+    "modulo": "",
+    "titolari": [
+     "G. Ratcliffe",
+     "D. Barton",
+     "O. Brain",
+     "J. Crosbie",
+     "O. Cuddihy",
+     "E. Dugan",
+     "M. George",
+     "R. Schwank",
+     "J. Shaw",
+     "D. Smith",
+     "E. Williams"
+    ]
+   }
+  },
+  "partita": "Ammanford AFC - Barry Town"
+ },
+ "1558707": {
+  "titolari": {
+   "Antwerp": {
+    "modulo": "4-4-1-1",
+    "titolari": [
+     "T. Nozawa",
+     "S. Renders",
+     "Y. Tsunashima",
+     "Álvaro Cortés Moyano",
+     "A. Ibrahim",
+     "Carlos Mejia",
+     "A. Vermeeren",
+     "B. Deuff",
+     "I. Salah",
+     "S. Porozo",
+     "Luis Narh"
+    ]
+   },
+   "OH Leuven": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "D. van den Heuvel",
+     "E. Pletinckx",
+     "N. Dussenne",
+     "R. Nyakossi",
+     "D. Opoku",
+     "W. George",
+     "S. Schrijvers",
+     "T. Ogiwara",
+     "W. Balikwisha",
+     "R. Mirisola",
+     "E. Addai"
+    ]
+   }
+  },
+  "partita": "Antwerp - OH Leuven"
+ },
+ "1576038": {
+  "titolari": {
+   "Briton Ferry": {
+    "modulo": "",
+    "titolari": [
+     "O. Anderson",
+     "W. Fuller",
+     "T. Walters",
+     "D. Packer",
+     "R. Owen",
+     "J. Lloyd",
+     "I. Jones",
+     "T. Jenkins",
+     "A. Gammond",
+     "L. Bates",
+     "T. Price"
+    ]
+   },
+   "Caernarfon Town": {
+    "modulo": "",
+    "titolari": [
+     "C. Roberts",
+     "S. Bradley",
+     "J. Canavan",
+     "H. Charsley",
+     "A. Cieślewicz",
+     "Z. Clarke",
+     "J. Piggott",
+     "R. Sears",
+     "N. Edwards",
+     "C. Marriott",
+     "B. Nash"
+    ]
+   }
+  },
+  "partita": "Briton Ferry - Caernarfon Town"
+ },
+ "1576040": {
+  "titolari": {
+   "Cardiff MET": {
+    "modulo": "",
+    "titolari": [
+     "Arron Davies",
+     "J. Clarke",
+     "A. Wildig",
+     "S. Snaith",
+     "J. Payne",
+     "L. Mwandwe",
+     "S. Jones",
+     "Joel Edwards",
+     "Spencer Dymond-Hall",
+     "C. Craven",
+     "J. Veale"
+    ]
+   },
+   "GAP Connah S Quay FC": {
+    "modulo": "",
+    "titolari": [
+     "C. Renshaw",
+     "D. Cowan",
+     "F. Deane",
+     "J. Ferguson",
+     "H. Franklin",
+     "J. Hodkin",
+     "A. Sharif",
+     "Callum West",
+     "J. Jones",
+     "A. McCoy",
+     "F. Redshaw"
+    ]
+   }
+  },
+  "partita": "Cardiff MET - GAP Connah S Quay FC"
+ },
+ "1653653": {
+  "titolari": {
+   "Clermont Foot": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "Massamba N'Diaye",
+     "Ibrahim Coulibaly",
+     "Ivan M'Bahia",
+     "Ethan Kena Kabeya",
+     "El Hadj Koné",
+     "Jean Grillot",
+     "Maïdine Douane",
+     "Rominigue Kouamé",
+     "Abdellah Baallal",
+     "Florian Bianchini",
+     "Jean Nyindong Tsamouna"
+    ]
+   },
+   "RED Star FC 93": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Yanis Benchaouch",
+     "Matthieu Huard",
+     "Dylan Durivaux",
+     "Elyaz Zidane",
+     "Leonardo Buta",
+     "Kemo Cissé",
+     "Samuel Renel",
+     "Islamdine Halifa",
+     "Damien Durand",
+     "Kevin Cabral",
+     "Ilija Despotovic"
+    ]
+   }
+  },
+  "partita": "Clermont Foot - RED Star FC 93"
+ },
+ "1576041": {
+  "titolari": {
+   "Colwyn Bay": {
+    "modulo": "",
+    "titolari": [
+     "J. Williams",
+     "M. Halstead",
+     "E. Roberts",
+     "N. Peate",
+     "J. Kenny",
+     "G. Hughes",
+     "S. Forde",
+     "L. Sirrell",
+     "C. Bratley",
+     "J. Davies",
+     "A. Edwards"
+    ]
+   },
+   "The New Saints": {
+    "modulo": "",
+    "titolari": [
+     "J. Williams",
+     "J. Bodenham",
+     "D. Davies",
+     "Eoin Farrell",
+     "R. Hughes",
+     "J. Lock",
+     "D. Redmond",
+     "D. Simeu",
+     "D. Williams",
+     "N. Shepperd",
+     "Bradley Jamie Ethan Young"
+    ]
+   }
+  },
+  "partita": "Colwyn Bay - The New Saints"
+ },
+ "1576042": {
+  "titolari": {
+   "Flint Town United": {
+    "modulo": "",
+    "titolari": [
+     "M. Burke",
+     "B. Woollam",
+     "T. Owolabi",
+     "J. Thorn",
+     "Jack Flint",
+     "H. Dean",
+     "N. Kane",
+     "H. McGahey",
+     "Lassana Mendes",
+     "I. Modi",
+     "H. Owen"
+    ]
+   },
+   "Trefelin": {
+    "modulo": "",
+    "titolari": [
+     "S. Coughlan",
+     "Bayan Aman",
+     "K. Georgievsky",
+     "D. Horgan-Evans",
+     "S. MacDonald",
+     "K. Owen",
+     "Louis Phillips",
+     "R. Piper",
+     "C. Saunders",
+     "M. Thomas",
+     "Lewys Ware"
+    ]
+   }
+  },
+  "partita": "Flint Town United - Trefelin"
+ },
+ "1576043": {
+  "titolari": {
+   "Penybont": {
+    "modulo": "",
+    "titolari": [
+     "A. Baker",
+     "N. Wood",
+     "C. Venables",
+     "M. Weaver",
+     "A. Pennock",
+     "M. Davies",
+     "R. Hill",
+     "J. Leko",
+     "T. Mehew",
+     "M. Melbourne",
+     "Eduino Vaz"
+    ]
+   },
+   "Holywell": {
+    "modulo": "",
+    "titolari": [
+     "A. Swindell",
+     "T. Bibby",
+     "Jake cooke",
+     "M. Davies",
+     "O. Davies",
+     "R. Edwards",
+     "D. McGiveron",
+     "H. Morris",
+     "J. Sconce",
+     "Jack Tierney",
+     "M. Yonsian"
+    ]
+   }
+  },
+  "partita": "Penybont - Holywell"
+ },
+ "1653675": {
+  "titolari": {
+   "Stade Bordelais": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Anthony Loustallot",
+     "Robin Lavignette",
+     "Omar Sané",
+     "Cheikhtidiane Samb",
+     "Ely Dia",
+     "Mathieu Blasco",
+     "Gaëtan Lacroix",
+     "Hakim Daifi",
+     "Santiago Ciganda",
+     "Thomas Inizan",
+     "Ludovic Gasparotto"
+    ]
+   },
+   "Lorient": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Bingourou Kamara",
+     "Srđan Kuzmić",
+     "Isaak Touré",
+     "Nosa Edward Obaretin",
+     "Arsène Kouassi",
+     "Gabin Bernardeau",
+     "Alec Georgen",
+     "Noah Mbamba",
+     "Théo Le Bris",
+     "Mamadou Koné",
+     "Isak Jensen"
+    ]
+   }
+  },
+  "partita": "Stade Bordelais - Lorient"
+ },
+ "1653680": {
+  "titolari": {
+   "Versailles": {
+    "modulo": "3-4-1-2",
+    "titolari": [
+     "Nathan Yavorsky",
+     "Raphael Calvet",
+     "Bilal Cissé",
+     "Abdourahmane Barry",
+     "Jérémi Santini",
+     "Romain Basque",
+     "Jordan Leborgne",
+     "Emric Goumot",
+     "Ali Ouchen",
+     "Cedric Odzoumo",
+     "Shelton Guillaume"
+    ]
+   },
+   "Nantes": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Maxime Dupé",
+     "Fodé Doucouré",
+     "Frédéric Guilbert",
+     "Lucas Perrin",
+     "Kelvin Amian",
+     "Johann Lepenant",
+     "Ryad Hachem",
+     "Dehmaine Tabibou",
+     "Ibrahima Sissoko",
+     "Mathieu Cafaro",
+     "Thomas Robinet"
+    ]
+   }
+  },
+  "partita": "Versailles - Nantes"
+ },
+ "1657494": {
+  "titolari": {
+   "FUS Rabat": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Ayoub Lakred",
+     "Faraji Karmoune",
+     "Fernando Chamboco",
+     "Abderahmane Arkide",
+     "Anderson Cruz",
+     "Issam Naji",
+     "Abdessamad Mahir",
+     "Anas Serrhat",
+     "Mohamed Bakhkhach",
+     "Mountassir Lahtimi",
+     "Déo Bassinga"
+    ]
+   },
+   "Difaa EL Jadida": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "Babacar Niasse",
+     "Zakaria Oubraim",
+     "Israel Usulor Nwachukwu",
+     "Anass Moulhami",
+     "Hamza Malki",
+     "Yassine El Ouatki",
+     "Mouad Mouchtanim",
+     "Achraf Al Idrissi",
+     "Brahim El Idrissi Bouzidi",
+     "Ibra Lo",
+     "Abderrazak Ennakouss"
+    ]
+   }
+  },
+  "partita": "FUS Rabat - Difaa EL Jadida"
+ },
+ "1580964": {
+  "titolari": {
+   "Marseille W": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "E. Burns",
+     "Bea",
+     "C. Baltrip-Reyes",
+     "M. Cosson",
+     "L. Fleury",
+     "Nelly Rodrigues",
+     "S. Elisor",
+     "L. Missimo",
+     "M. Garbino",
+     "M. Bourdieu",
+     "C. Lavogez"
+    ]
+   },
+   "Montpellier W": {
+    "modulo": "5-4-1",
+    "titolari": [
+     "S. Durand",
+     "M. Revelli",
+     "G. Gillard",
+     "M. Skurcenski",
+     "A. Jelencic",
+     "S. Haering",
+     "R. Chaine",
+     "M. Torrent",
+     "A. Binaté",
+     "J. Rouquet",
+     "C. Chabod"
+    ]
+   }
+  },
+  "partita": "Marseille W - Montpellier W"
+ },
+ "1653666": {
+  "titolari": {
+   "Pontarlier": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "Lucas Buisson",
+     "Julien Chapit",
+     "Xavier Marques da Rocha",
+     "Mamadou-Lamine Camara",
+     "Emilien Monney",
+     "Thomas Rota",
+     "Reda Tahar",
+     "Jeremie Courtet",
+     "Jordan Renaudin",
+     "Quentin Deniaud",
+     "Virgil Piechocki"
+    ]
+   },
+   "Saint Etienne": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Gautier Larsonneur",
+     "Maxime Bernauer",
+     "Chico Lamba",
+     "Sohaib Nair",
+     "Benjamin Old",
+     "Tamar Svetlin",
+     "Mahmoud Jaber",
+     "Zuriko Davitashvili",
+     "Jakob Breum",
+     "Etienne Mendy",
+     "Irvin Cardona"
+    ]
+   }
+  },
+  "partita": "Pontarlier - Saint Etienne"
+ },
+ "1610800": {
+  "titolari": {
+   "Torreense W": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "Rute Costa",
+     "Núria Mendoza",
+     "E. Tonkin",
+     "N. S. Nunes",
+     "Bruna Ramos",
+     "G. Konst",
+     "D. Rodriguez",
+     "R. Ferreira",
+     "Sophie Hoban",
+     "M. Hayes",
+     "B. Lopes"
+    ]
+   },
+   "Porto W": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "C. Brendle",
+     "Ines Nogueira",
+     "L. Golob",
+     "Daniela Santos",
+     "Fátima Pinto",
+     "E. Turner",
+     "Vania Duarte",
+     "Maria ferreira",
+     "morgan stone",
+     "Maria Pinto Negrao",
+     "A. Kerr"
+    ]
+   }
+  },
+  "partita": "Torreense W - Porto W"
+ },
+ "1576566": {
+  "titolari": {
+   "Academica": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Victor Braga",
+     "Xavi",
+     "Ricardo Teixeira",
+     "Ni",
+     "Hélder Lopes",
+     "J. Sinisterra",
+     "Marcos Paulo",
+     "Hugo Nunes",
+     "Rui Gomes",
+     "A. Coundoul",
+     "A. Mané"
+    ]
+   },
+   "AVS": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Dani Rebollo",
+     "Matheus Pivô",
+     "Bernardo Conde",
+     "Carlos Ponck",
+     "André Sousa",
+     "Roni",
+     "F. Almeida",
+     "Hiago Santos",
+     "Guilherme Neiva",
+     "Rodrigo Pinho",
+     "Talles Wander"
+    ]
+   }
+  },
+  "partita": "Academica - AVS"
  }
 }
