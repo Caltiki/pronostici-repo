@@ -7964,9 +7964,9 @@
     var righe = [
       "<tr><th></th>" + ["1", "X", "2"].map(function (s) { return '<th><b class="seg">' + s + "</b></th>"; }).join("") + "</tr>",
       '<tr><td class="et">Quota</td>' + q.map(function (v) { return cella(f2(v)); }).join("") + "</tr>",
-      '<tr><td class="et">Probabilit\u00e0</td>' + p.map(function (v) { return cella(pv(v)); }).join("") + "</tr>"];
+      '<tr><td class="et">Probabilit\u00e0 ora</td>' + p.map(function (v) { return cella(pv(v)); }).join("") + "</tr>"];
     if (base) {
-      righe.push('<tr><td class="et">Punti ' + et + "</td>" + p.map(function (v, i) {
+      righe.push('<tr><td class="et">Probabilit\u00e0 ' + et + "</td>" + p.map(function (v, i) {
         var d = v - base[i];
         if (Math.abs(d) < 0.5) return '<td class="fermo">=</td>';
         return '<td class="' + (d > 0 ? "giu" : "su") + '">' + (d > 0 ? "+" : "\u2212") + Math.abs(d).toFixed(1).replace(".", ",") + "</td>";
@@ -7974,7 +7974,7 @@
     }
     return '<table class="pin-tab">' + righe.join("") + "</table>" +
       '<p class="pin-nota">Pinnacle' + (num(r.Margine) != null ? " \u00b7 margine " + f1(num(r.Margine)).replace(".", ",") + "%" : "") +
-      " \u00b7 probabilit\u00e0 senza margine" + (base ? " \u00b7 verde = pi\u00f9 probabile di prima" : "") + "</p>";
+      " \u00b7 probabilit\u00e0 senza margine" + (base ? " \u00b7 + = pi\u00f9 probabile, cio\u00e8 quota scesa" : "") + "</p>";
   }
   function riempiInfoApi(det, data) {
     var box = det.querySelector(".info-api");
