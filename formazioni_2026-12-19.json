@@ -411,9 +411,10 @@
   "assenti": [
    "C. Awaziem (Konyaspor)",
    "A. Bosluk (Konyaspor)",
-   "E. Colley (Konyaspor)",
    "A. Demirbag (Konyaspor)",
    "R. Baniya (Konyaspor)",
+   "E. Colley (Konyaspor)",
+   "J. Dompe (Konyaspor)",
    "A. Abdullahi (Eyüpspor)",
    "B. Boutobba (Eyüpspor)",
    "K. Michalak (Eyüpspor)"
@@ -480,6 +481,21 @@
     "quota_gol": 0
    },
    {
+    "nome": "J. Dompe",
+    "squadra": "Konyaspor",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 10,
+    "tit": 6,
+    "min": 567,
+    "gol": 1,
+    "ass": 1,
+    "voto": 7.03,
+    "gol_squadra": 12,
+    "partite_squadra": 15,
+    "quota_gol": 8
+   },
+   {
     "nome": "A. Demirbag",
     "squadra": "Konyaspor",
     "tipo": "Missing Fixture",
@@ -512,7 +528,7 @@
    {
     "nome": "E. Colley",
     "squadra": "Konyaspor",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Knee Injury",
     "pres": 10,
     "tit": 5,
@@ -763,7 +779,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Inactive"
    }
-  ]
+  ],
+  "titolari": {
+   "Sheffield Wednesday": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "J. Lumley",
+     "R. James",
+     "Ricardo",
+     "S. Swinkels",
+     "S. Fusire",
+     "Jaden Heskey",
+     "B. Bannan",
+     "B. Mitchell",
+     "K. Morrison",
+     "J. Lowe",
+     "Mason Paul James Burstow"
+    ]
+   },
+   "Luton": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "N. Bishop",
+     "I. Jones",
+     "M. Andersen",
+     "G. Johnston",
+     "J. Johnson",
+     "L. Walsh",
+     "J. Richards",
+     "Daniel Gore",
+     "J. Clark",
+     "Emilio Lawrence",
+     "N. Wells"
+    ]
+   }
+  },
+  "partita": "Sheffield Wednesday - Luton"
  },
  "1563344": {
   "assenti": [
@@ -771,7 +822,8 @@
    "N. Chikovani (Watford)",
    "B. Davies (Bolton)",
    "S. Dalby (Bolton)",
-   "K. Dong (Bolton)"
+   "K. Dong (Bolton)",
+   "A. Famewo (Bolton)"
   ],
   "assenti_peso": [
    {
@@ -788,6 +840,21 @@
     "gol_squadra": 31,
     "partite_squadra": 21,
     "quota_gol": 23
+   },
+   {
+    "nome": "A. Famewo",
+    "squadra": "Bolton",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury",
+    "pres": 17,
+    "tit": 16,
+    "min": 1216,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.21,
+    "gol_squadra": 31,
+    "partite_squadra": 21,
+    "quota_gol": 0
    },
    {
     "nome": "B. Davies",
@@ -849,7 +916,42 @@
     "partite_squadra": 23,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Watford": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "F. Ravaglia",
+     "J. Ngakia",
+     "M. Pollock",
+     "Branimir Mlačić",
+     "E. Kayembe",
+     "E. Bove",
+     "H. Kyprianou",
+     "K. Baah",
+     "Iker Bravo",
+     "S. Mavididi",
+     "M. Boadu"
+    ]
+   },
+   "Bolton": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "G. Bazunu",
+     "Luca Stephenson",
+     "C. Forino-Joseph",
+     "B. Davies",
+     "M. Conway",
+     "X. Simons",
+     "J. Sheehan",
+     "Ruben Rodrigues",
+     "Gaizka Larrazabal",
+     "S. Iling-Junior",
+     "T. Bair"
+    ]
+   }
+  },
+  "partita": "Watford - Bolton"
  },
  "1563336": {
   "assenti": [
@@ -878,15 +980,66 @@
     "tipo": "Missing Fixture",
     "motivo": "Jumpers Knee"
    }
-  ]
+  ],
+  "titolari": {
+   "Bristol City": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "B. Collins",
+     "G. Tanner",
+     "N. Eile",
+     "R. Atkinson",
+     "Rio Cardines",
+     "J. Knight",
+     "J. Williams",
+     "A. Randell",
+     "S. Twine",
+     "D. Ballard",
+     "S. Bell"
+    ]
+   },
+   "Cardiff": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "N. Trott",
+     "J. Colwill",
+     "K. Bielik",
+     "J. Bagan",
+     "C. Scanlon",
+     "D. Turnbull",
+     "Cian Ashford",
+     "R. Colwill",
+     "J. Moylan",
+     "C. Willock",
+     "Y. Salech"
+    ]
+   }
+  },
+  "partita": "Bristol City - Cardiff"
  },
  "1563335": {
   "assenti": [
    "K. Lamadrid (West Ham)",
+   "E. Austbö (West Ham)",
    "E. Laird (Birmingham)",
    "M. Leonard (Birmingham)"
   ],
   "assenti_peso": [
+   {
+    "nome": "E. Austbö",
+    "squadra": "West Ham",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury",
+    "pres": 17,
+    "tit": 7,
+    "min": 697,
+    "gol": 2,
+    "ass": 2,
+    "voto": 6.76,
+    "gol_squadra": 50,
+    "partite_squadra": 22,
+    "quota_gol": 4
+   },
    {
     "nome": "E. Laird",
     "squadra": "Birmingham",
@@ -906,7 +1059,7 @@
     "nome": "K. Lamadrid",
     "squadra": "West Ham",
     "tipo": "Missing Fixture",
-    "motivo": "Jumpers Knee",
+    "motivo": "Knee Injury",
     "pres": 2,
     "tit": 1,
     "min": 80,
@@ -923,15 +1076,66 @@
     "tipo": "Missing Fixture",
     "motivo": "Achilles Tendon Problems"
    }
-  ]
+  ],
+  "titolari": {
+   "Birmingham": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "J. Beadle",
+     "B. Osayi-Samuel",
+     "P. Neumann",
+     "C. Klarer",
+     "A. Cochrane",
+     "M. Bird",
+     "J. Solis",
+     "P. Roberts",
+     "J. Stansfield",
+     "L. Millar",
+     "A. Priske"
+    ]
+   },
+   "West Ham": {
+    "modulo": "4-4-1-1",
+    "titolari": [
+     "M. Hermansen",
+     "A. Golambeckis",
+     "K. Mavropanos",
+     "Morato",
+     "O. Scarles",
+     "D. Mukasa",
+     "T. Souček",
+     "S. Magassa",
+     "M. Solomon",
+     "Pablo",
+     "J. Ajala"
+    ]
+   }
+  },
+  "partita": "Birmingham - West Ham"
  },
  "1563340": {
   "assenti": [
+   "J. Coburn (Millwall)",
    "M. Luongo (Millwall)",
    "H. Knibbs (Charlton)",
    "C. Sichenje (Charlton)"
   ],
   "assenti_peso": [
+   {
+    "nome": "J. Coburn",
+    "squadra": "Millwall",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury",
+    "pres": 11,
+    "tit": 9,
+    "min": 670,
+    "gol": 4,
+    "ass": 0,
+    "voto": 6.76,
+    "gol_squadra": 31,
+    "partite_squadra": 24,
+    "quota_gol": 13
+   },
    {
     "nome": "H. Knibbs",
     "squadra": "Charlton",
@@ -966,9 +1170,44 @@
     "nome": "M. Luongo",
     "squadra": "Millwall",
     "tipo": "Missing Fixture",
-    "motivo": "Jumpers Knee"
+    "motivo": "Knee Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Millwall": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "L. Jensen",
+     "J. Osei-Tutu",
+     "C. Taylor",
+     "J. Cooper",
+     "M. Sykes",
+     "C. De Norre",
+     "Jenson Metcalfe",
+     "T. Arconte",
+     "L. Cundle",
+     "C. Neghli",
+     "L. Dykes"
+    ]
+   },
+   "Charlton": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Okonkwo",
+     "D. McNamara",
+     "Tyler Bindon",
+     "Billy Dawson Koumetio",
+     "I. Mesík",
+     "C. Coventry",
+     "J. Rankin-Costello",
+     "T. Campbell",
+     "S. Carey",
+     "K. Ahearne-Grant",
+     "M. Godden"
+    ]
+   }
+  },
+  "partita": "Millwall - Charlton"
  },
  "1563343": {
   "assenti": [
@@ -1029,7 +1268,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Rest"
    }
-  ]
+  ],
+  "titolari": {
+   "Swansea": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "L. Vigouroux",
+     "J. Key",
+     "B. Cabango",
+     "S. Welsh",
+     "J. Tymon",
+     "E. Just",
+     "M. Stamenić",
+     "S. Eustáquio",
+     "M. Widell",
+     "Z. Vipotnik",
+     "Eom Ji-Sung"
+    ]
+   },
+   "Preston": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "L. Nicholls",
+     "O. Offiah",
+     "L. Gibson",
+     "A. Hughes",
+     "S. Mills",
+     "G. Docherty",
+     "J. Thompson",
+     "T. Small",
+     "A. Devine",
+     "A. Moran",
+     "D. Burgzorg"
+    ]
+   }
+  },
+  "partita": "Swansea - Preston"
  },
  "1564464": {
   "assenti": [
@@ -1255,7 +1529,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Wound"
    }
-  ]
+  ],
+  "titolari": {
+   "Barnsley": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "C. Slicker",
+     "J. Okedina",
+     "C. O&apos;Riordan",
+     "S. Gale",
+     "A. Kay",
+     "C. McGeehan",
+     "Vimal Yoganathan",
+     "L. Alker",
+     "Patrick Kelly",
+     "R. Cleary",
+     "Royce Brownlie"
+    ]
+   },
+   "Huddersfield": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "M. Young",
+     "J. Low",
+     "I. Bowat",
+     "S. Roughan",
+     "Max Murray",
+     "R. Ledson",
+     "C. Humphreys",
+     "B. Mumba",
+     "D. Sanches Fernandes",
+     "J. Taylor",
+     "A. Fletcher"
+    ]
+   }
+  },
+  "partita": "Barnsley - Huddersfield"
  },
  "1557519": {
   "assenti": [
@@ -1380,13 +1689,50 @@
     "tipo": "Missing Fixture",
     "motivo": "Surgery"
    }
-  ]
+  ],
+  "titolari": {
+   "Brentford": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "C. Kelleher",
+     "M. Kayode",
+     "K. Ajer",
+     "S. van den Berg",
+     "K. Lewis-Potter",
+     "M. Sangaré",
+     "V. Janelt",
+     "D. Ouattara",
+     "M. Damsgaard",
+     "J. Anthony",
+     "Thiago"
+    ]
+   },
+   "Newcastle": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "L. Horníček",
+     "L. Miley",
+     "M. Thiaw",
+     "D. Burn",
+     "L. Hall",
+     "Nico González",
+     "J. Ramsey",
+     "J. Murphy",
+     "Joelinton",
+     "H. Barnes",
+     "M. Fernandez-Pardo"
+    ]
+   }
+  },
+  "partita": "Brentford - Newcastle"
  },
  "1570501": {
   "assenti": [
+   "F. Cardoso (Sevilla)",
    "J. Carmona (Sevilla)",
    "P. Fernandez (Sevilla)",
    "A. Gonzalez (Sevilla)",
+   "N. Guillen (Sevilla)",
    "Marcao (Sevilla)",
    "M. Sierra (Sevilla)",
    "P. Garcia (Racing Santander)",
@@ -1502,6 +1848,21 @@
     "quota_gol": 4
    },
    {
+    "nome": "N. Guillen",
+    "squadra": "Sevilla",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 5,
+    "tit": 3,
+    "min": 176,
+    "gol": 0,
+    "ass": 0,
+    "voto": 5.32,
+    "gol_squadra": 37,
+    "partite_squadra": 17,
+    "quota_gol": 0
+   },
+   {
     "nome": "J. Carmona",
     "squadra": "Sevilla",
     "tipo": "Missing Fixture",
@@ -1527,6 +1888,21 @@
     "gol": 0,
     "ass": 0,
     "voto": 5.36,
+    "gol_squadra": 37,
+    "partite_squadra": 17,
+    "quota_gol": 0
+   },
+   {
+    "nome": "F. Cardoso",
+    "squadra": "Sevilla",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 2,
+    "tit": 0,
+    "min": 18,
+    "gol": 0,
+    "ass": 0,
+    "voto": 4.4,
     "gol_squadra": 37,
     "partite_squadra": 17,
     "quota_gol": 0
@@ -1704,10 +2080,42 @@
    "D. Boloca (Sassuolo)",
    "I. Kone (Sassuolo)",
    "F. Leysen (Sassuolo)",
+   "S. Britschgi (Parma)",
    "Diego Carlos (Parma)",
+   "G. Fabbian (Parma)",
    "L. Valenti (Parma)"
   ],
   "assenti_peso": [
+   {
+    "nome": "S. Britschgi",
+    "squadra": "Parma",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 14,
+    "tit": 9,
+    "min": 845,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.52,
+    "gol_squadra": 12,
+    "partite_squadra": 17,
+    "quota_gol": 0
+   },
+   {
+    "nome": "G. Fabbian",
+    "squadra": "Parma",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 13,
+    "tit": 8,
+    "min": 617,
+    "gol": 1,
+    "ass": 2,
+    "voto": 6.41,
+    "gol_squadra": 12,
+    "partite_squadra": 17,
+    "quota_gol": 8
+   },
    {
     "nome": "V. Adzic",
     "squadra": "Sassuolo",
@@ -2275,6 +2683,7 @@
    "J. Earl (Blackpool)",
    "T. Bloxham (Blackpool)",
    "D. Taylor (Blackpool)",
+   "Finley Munroe (Blackpool)",
    "F. Horsfall (Blackpool)",
    "M. Ihiekwe (Blackpool)"
   ],
@@ -2308,6 +2717,21 @@
     "gol_squadra": 27,
     "partite_squadra": 21,
     "quota_gol": 7
+   },
+   {
+    "nome": "Finley Munroe",
+    "squadra": "Blackpool",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 21,
+    "tit": 13,
+    "min": 1205,
+    "gol": 1,
+    "ass": 1,
+    "voto": 6.81,
+    "gol_squadra": 30,
+    "partite_squadra": 22,
+    "quota_gol": 3
    },
    {
     "nome": "T. Bloxham",
@@ -2433,7 +2857,7 @@
     "nome": "F. Horsfall",
     "squadra": "Blackpool",
     "tipo": "Missing Fixture",
-    "motivo": "Sprained Ankle",
+    "motivo": "Ankle Injury",
     "pres": 1,
     "tit": 0,
     "min": 19,
@@ -2448,25 +2872,26 @@
     "nome": "M. Ihiekwe",
     "squadra": "Blackpool",
     "tipo": "Missing Fixture",
-    "motivo": "Muscle Bruise"
+    "motivo": "Muscle Injury"
    }
   ]
  },
  "1564468": {
   "assenti": [
-   "D. Mitchell (Leyton Orient)",
    "L. Macari (Notts County)",
    "O. O&apos;Neill (Leyton Orient)",
    "N. Oyekunle (Leyton Orient)",
    "O. Dovin (Leyton Orient)",
    "P. Chinedu (Leyton Orient)",
+   "D. Mitchell (Leyton Orient)",
    "E. Acquah (Notts County)",
    "C. Roberts (Notts County)",
    "R. Longelo-Mbule (Notts County)",
    "R. Finneran (Notts County)",
+   "Maziar Kouhyar (Notts County)",
    "B. Enoru (Notts County)",
-   "O. Cooper (Notts County)",
-   "M. Platt (Notts County)"
+   "M. Platt (Notts County)",
+   "O. Cooper (Notts County)"
   ],
   "assenti_peso": [
    {
@@ -2518,7 +2943,7 @@
     "nome": "O. Cooper",
     "squadra": "Notts County",
     "tipo": "Missing Fixture",
-    "motivo": "Sprained Ankle",
+    "motivo": "Ankle Injury",
     "pres": 10,
     "tit": 9,
     "min": 729,
@@ -2533,7 +2958,7 @@
     "nome": "D. Mitchell",
     "squadra": "Leyton Orient",
     "tipo": "Missing Fixture",
-    "motivo": "Muscle Bruise",
+    "motivo": "Inactive",
     "pres": 9,
     "tit": 5,
     "min": 456,
@@ -2558,6 +2983,21 @@
     "gol_squadra": 30,
     "partite_squadra": 23,
     "quota_gol": 7
+   },
+   {
+    "nome": "Maziar Kouhyar",
+    "squadra": "Notts County",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 8,
+    "tit": 2,
+    "min": 308,
+    "gol": 1,
+    "ass": 0,
+    "voto": 6.76,
+    "gol_squadra": 30,
+    "partite_squadra": 21,
+    "quota_gol": 3
    },
    {
     "nome": "R. Longelo-Mbule",
@@ -2629,13 +3069,13 @@
     "nome": "B. Enoru",
     "squadra": "Notts County",
     "tipo": "Missing Fixture",
-    "motivo": "Muscle Bruise"
+    "motivo": "Muscle Injury"
    },
    {
     "nome": "M. Platt",
     "squadra": "Notts County",
     "tipo": "Missing Fixture",
-    "motivo": "Muscle Bruise"
+    "motivo": "Muscle Injury"
    }
   ]
  },
@@ -2888,14 +3328,18 @@
  },
  "1564470": {
   "assenti": [
+   "L. Hutchinson (Leicester)",
    "J. Stolarczyk (Leicester)",
    "B. Nelson (Leicester)",
    "L. Thomas (Leicester)",
-   "L. Hutchinson (Leicester)",
    "W. Smallbone (Leicester)",
+   "O. Aluko (Leicester)",
+   "B. De Cordova-Reid (Leicester)",
+   "W. Burns (Leicester)",
    "C. McFarlane (Leicester)",
-   "P. Lane (Reading)",
-   "R. Williams (Reading)"
+   "R. Williams (Reading)",
+   "Benn David Ward (Reading)",
+   "P. Lane (Reading)"
   ],
   "assenti_peso": [
    {
@@ -2929,6 +3373,21 @@
     "quota_gol": 7
    },
    {
+    "nome": "Benn David Ward",
+    "squadra": "Reading",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 12,
+    "tit": 12,
+    "min": 1072,
+    "gol": 1,
+    "ass": 0,
+    "voto": 7.0,
+    "gol_squadra": 43,
+    "partite_squadra": 23,
+    "quota_gol": 2
+   },
+   {
     "nome": "R. Williams",
     "squadra": "Reading",
     "tipo": "Missing Fixture",
@@ -2944,10 +3403,55 @@
     "quota_gol": 2
    },
    {
+    "nome": "B. De Cordova-Reid",
+    "squadra": "Leicester",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 16,
+    "tit": 7,
+    "min": 672,
+    "gol": 2,
+    "ass": 4,
+    "voto": 6.63,
+    "gol_squadra": 40,
+    "partite_squadra": 23,
+    "quota_gol": 5
+   },
+   {
+    "nome": "O. Aluko",
+    "squadra": "Leicester",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 13,
+    "tit": 8,
+    "min": 619,
+    "gol": 1,
+    "ass": 0,
+    "voto": 6.84,
+    "gol_squadra": 40,
+    "partite_squadra": 23,
+    "quota_gol": 2
+   },
+   {
+    "nome": "W. Burns",
+    "squadra": "Leicester",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 13,
+    "tit": 4,
+    "min": 486,
+    "gol": 1,
+    "ass": 1,
+    "voto": 6.63,
+    "gol_squadra": 40,
+    "partite_squadra": 23,
+    "quota_gol": 2
+   },
+   {
     "nome": "C. McFarlane",
     "squadra": "Leicester",
     "tipo": "Missing Fixture",
-    "motivo": "Sprained Ankle",
+    "motivo": "Ankle Injury",
     "pres": 5,
     "tit": 5,
     "min": 419,
@@ -3209,10 +3713,10 @@
    "S. Sessegnon (AFC Wimbledon)",
    "A. Smith (AFC Wimbledon)",
    "J. Currie (Oxford United)",
-   "Jamie Carson McDonnell (Oxford United)",
-   "S. Dembélé (Oxford United)",
    "M. Helik (Oxford United)",
-   "C. Brannagan (Oxford United)"
+   "C. Brannagan (Oxford United)",
+   "Jamie Carson McDonnell (Oxford United)",
+   "S. Dembélé (Oxford United)"
   ],
   "assenti_peso": [
    {
@@ -3378,6 +3882,7 @@
    "R. Welch (Bradford)",
    "A. Sarcevic (Bradford)",
    "Kieran Morgan (Bradford)",
+   "M. Pennington (Bradford)",
    "T. Wright (Bradford)",
    "B. Pointon (Bradford)",
    "D. Woodman (Bromley)",
@@ -3386,6 +3891,21 @@
    "A. Charles (Bromley)"
   ],
   "assenti_peso": [
+   {
+    "nome": "M. Pennington",
+    "squadra": "Bradford",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 22,
+    "tit": 21,
+    "min": 1803,
+    "gol": 0,
+    "ass": 1,
+    "voto": 7.0,
+    "gol_squadra": 40,
+    "partite_squadra": 26,
+    "quota_gol": 0
+   },
    {
     "nome": "A. Sarcevic",
     "squadra": "Bradford",
@@ -3510,7 +4030,7 @@
     "nome": "A. Charles",
     "squadra": "Bromley",
     "tipo": "Missing Fixture",
-    "motivo": "Jumpers Knee",
+    "motivo": "Knee Injury",
     "pres": 1,
     "tit": 1,
     "min": 66,
@@ -3597,9 +4117,14 @@
   "assenti": [
    "Julio Pleguezuelo (Plymouth)",
    "W. Harding (Plymouth)",
+   "Owen Oseni (Plymouth)",
+   "B. Ibrahim (Plymouth)",
+   "O. Irow (Plymouth)",
+   "M. Ross (Plymouth)",
    "M. Baidoo (Plymouth)",
    "M. Sorinola (Plymouth)",
    "L. Bolton (Mansfield Town)",
+   "F. Blake-Tracy (Mansfield Town)",
    "L. Thompson (Mansfield Town)"
   ],
   "assenti_peso": [
@@ -3617,6 +4142,51 @@
     "gol_squadra": 38,
     "partite_squadra": 23,
     "quota_gol": 0
+   },
+   {
+    "nome": "M. Ross",
+    "squadra": "Plymouth",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 20,
+    "tit": 14,
+    "min": 1248,
+    "gol": 1,
+    "ass": 0,
+    "voto": 6.65,
+    "gol_squadra": 38,
+    "partite_squadra": 23,
+    "quota_gol": 3
+   },
+   {
+    "nome": "B. Ibrahim",
+    "squadra": "Plymouth",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 22,
+    "tit": 10,
+    "min": 1087,
+    "gol": 0,
+    "ass": 2,
+    "voto": 6.64,
+    "gol_squadra": 38,
+    "partite_squadra": 23,
+    "quota_gol": 0
+   },
+   {
+    "nome": "O. Irow",
+    "squadra": "Plymouth",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 18,
+    "tit": 10,
+    "min": 902,
+    "gol": 4,
+    "ass": 0,
+    "voto": 6.93,
+    "gol_squadra": 38,
+    "partite_squadra": 23,
+    "quota_gol": 11
    },
    {
     "nome": "Julio Pleguezuelo",
@@ -3637,7 +4207,7 @@
     "nome": "M. Sorinola",
     "squadra": "Plymouth",
     "tipo": "Missing Fixture",
-    "motivo": "Jumpers Knee",
+    "motivo": "Knee Injury",
     "pres": 15,
     "tit": 8,
     "min": 861,
@@ -3652,13 +4222,28 @@
     "nome": "L. Thompson",
     "squadra": "Mansfield Town",
     "tipo": "Missing Fixture",
-    "motivo": "Muscle Bruise",
+    "motivo": "Muscle Injury",
     "pres": 12,
     "tit": 11,
     "min": 847,
     "gol": 0,
     "ass": 0,
     "voto": 6.46,
+    "gol_squadra": 25,
+    "partite_squadra": 20,
+    "quota_gol": 0
+   },
+   {
+    "nome": "F. Blake-Tracy",
+    "squadra": "Mansfield Town",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 16,
+    "tit": 7,
+    "min": 754,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.61,
     "gol_squadra": 25,
     "partite_squadra": 20,
     "quota_gol": 0
@@ -3679,10 +4264,25 @@
     "quota_gol": 0
    },
    {
+    "nome": "Owen Oseni",
+    "squadra": "Plymouth",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 9,
+    "tit": 4,
+    "min": 317,
+    "gol": 0,
+    "ass": 1,
+    "voto": 6.61,
+    "gol_squadra": 38,
+    "partite_squadra": 23,
+    "quota_gol": 0
+   },
+   {
     "nome": "M. Baidoo",
     "squadra": "Plymouth",
     "tipo": "Missing Fixture",
-    "motivo": "Muscle Bruise"
+    "motivo": "Muscle Injury"
    }
   ]
  },
@@ -4536,7 +5136,7 @@
     "nome": "M. Mudryk",
     "squadra": "Tottenham",
     "tipo": "Missing Fixture",
-    "motivo": "Ankle Injury",
+    "motivo": "Calf Injury",
     "pres": 1,
     "tit": 0,
     "min": 16,
@@ -4964,7 +5564,6 @@
    "M. Locatelli (Juventus)",
    "A. Milik (Juventus)",
    "K. Thuram (Juventus)",
-   "J. Ekhator (Juventus)",
    "K. Yildiz (Juventus)"
   ],
   "assenti_peso": [
@@ -5057,21 +5656,6 @@
     "gol_squadra": 45,
     "partite_squadra": 20,
     "quota_gol": 0
-   },
-   {
-    "nome": "J. Ekhator",
-    "squadra": "Juventus",
-    "tipo": "Questionable",
-    "motivo": "Illness",
-    "pres": 8,
-    "tit": 3,
-    "min": 252,
-    "gol": 3,
-    "ass": 2,
-    "voto": 6.22,
-    "gol_squadra": 45,
-    "partite_squadra": 20,
-    "quota_gol": 7
    },
    {
     "nome": "L. Pellegrini",
@@ -5604,5 +6188,495 @@
    }
   },
   "partita": "Batman Petrolspor - Antalyaspor"
+ },
+ "1593194": {
+  "titolari": {
+   "FC Koln W": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "I. Fuchs",
+     "C. Degen",
+     "K. Hendrich",
+     "M. Hegering",
+     "C. Imping",
+     "L. Feiersinger",
+     "L. Donhauser",
+     "C. Elsen",
+     "V. Leimenstoll",
+     "P. Bremer",
+     "L. Andrade"
+    ]
+   },
+   "Stuttgart W": {
+    "modulo": "3-4-1-2",
+    "titolari": [
+     "L. Giuliani",
+     "G. Stegemann",
+     "Katana Norman",
+     "Tamar Dongus",
+     "M. Rall",
+     "A. AchciÅska",
+     "F. Dongus",
+     "Lenelotte Muller",
+     "V. Wieder",
+     "Rosa Rückert",
+     "N. Billa"
+    ]
+   }
+  },
+  "partita": "FC Koln W - Stuttgart W"
+ },
+ "1598108": {
+  "titolari": {
+   "Rayong FC": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "W. Ganthong",
+     "S. Romphopak",
+     "Lara",
+     "H. Katano",
+     "T. Pimoytha",
+     "Bruno Leite",
+     "P. Phothep",
+     "P. Kaminthong",
+     "C. Pombubpha",
+     "Renan Gorne",
+     "João Felipe"
+    ]
+   },
+   "Bangkok United": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "P. Khammai",
+     "J. Beresford",
+     "S. Thongsong",
+     "Everton",
+     "Lee Ki-Je",
+     "P. A-nan",
+     "W. Pomphan",
+     "P. Autra",
+     "A. Cáceres",
+     "Willian Popp",
+     "Muhsen Al Ghassani"
+    ]
+   }
+  },
+  "partita": "Rayong FC - Bangkok United"
+ },
+ "1598109": {
+  "titolari": {
+   "Chiangrai United": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "A. Worawong",
+     "Zé Ricardo",
+     "Victor Cardozo",
+     "M. Ballini",
+     "T. Inprakhon",
+     "Douglas",
+     "H. Stewart",
+     "S. Thinjom",
+     "Robinho",
+     "Wendell",
+     "Dudu"
+    ]
+   },
+   "Rasi Salai United": {
+    "modulo": "5-4-1",
+    "titolari": [
+     "Gabriel Bernard",
+     "P. Wongsa",
+     "P. Petra",
+     "Thitiphong Photumtha",
+     "N. Orji",
+     "A. Nusonsala",
+     "Nattapon Yongsakool",
+     "S. Kunmee",
+     "Gabriel Davis",
+     "Ricardo Cardoso",
+     "Gilberto Macena"
+    ]
+   }
+  },
+  "partita": "Chiangrai United - Rasi Salai United"
+ },
+ "1548585": {
+  "titolari": {
+   "Rudes": {
+    "modulo": "5-3-2",
+    "titolari": [
+     "L. Rogić",
+     "I. Žutić",
+     "V. Celjak",
+     "M. Stolnik",
+     "S. Bralić",
+     "B. Unušić",
+     "Xavi",
+     "I. Đorić",
+     "N. Skoko",
+     "Cherno Saho",
+     "J. Fernándes"
+    ]
+   },
+   "HNK Gorica": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "R. Josipović",
+     "H. Moustapha",
+     "J. Filipović",
+     "D. Stevanović",
+     "F. Braut",
+     "D. Pavičić",
+     "Ante Kavelj",
+     "B. Bogojević",
+     "L. Vrzić",
+     "J. Pranjić",
+     "P. Mijić"
+    ]
+   }
+  },
+  "partita": "Rudes - HNK Gorica"
+ },
+ "1565340": {
+  "titolari": {
+   "Sepsi OSK Sfantu Gheorghe": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Szilárd Gyenge",
+     "Bogdan Vătăjelu",
+     "Daniel Vîrtej",
+     "Alin Dobrosavlevici",
+     "Fábio Vianna",
+     "Robert Silaghi",
+     "Nicolae Păun",
+     "Doru Andrei",
+     "Hunor Batzula",
+     "Nacho Heras",
+     "Moses Mawa"
+    ]
+   },
+   "Csikszereda": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "Eduard Pap",
+     "Lóránd Pászka",
+     "Attila Csűrös",
+     "Raul Palmeș",
+     "Răzvan Trif",
+     "Szilárd Vereș",
+     "Gabriel Araujo",
+     "Soufiane Jebari",
+     "Szabolcs Nyitra",
+     "Albert Stahl",
+     "Márton Eppel"
+    ]
+   }
+  },
+  "partita": "Sepsi OSK Sfantu Gheorghe - Csikszereda"
+ },
+ "1576276": {
+  "titolari": {
+   "FC St. Pauli": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "B. Voll",
+     "D. Nemeth",
+     "M. Mathisen",
+     "T. Ando",
+     "A. Dźwigała",
+     "J. Fujita",
+     "E. Smith",
+     "E. Ahlstrand",
+     "C. Metcalfe",
+     "B. Hrgota",
+     "Abdoulie Ceesay"
+    ]
+   },
+   "Hertha BSC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "M. Gersbeck",
+     "J. Eitschberger",
+     "L. Gechter",
+     "N. Kolbe",
+     "D. Zeefuik",
+     "K. Sessa",
+     "P. Seguin",
+     "O. Adewumi",
+     "J. Þorsteinsson",
+     "J. Brekalo",
+     "S. Grønning"
+    ]
+   }
+  },
+  "partita": "FC St. Pauli - Hertha BSC"
+ },
+ "1576274": {
+  "titolari": {
+   "Karlsruher SC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "H. Bernat",
+     "Rafael Pinto Pedrosa",
+     "Paul Scholl",
+     "M. Franke",
+     "D. Ofli",
+     "D. H. Zor",
+     "S. Väänänen",
+     "K. Wiethaup",
+     "M. Wanitzek",
+     "V. Bergh",
+     "S. Fukuda"
+    ]
+   },
+   "Dynamo Dresden": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "L. Grill",
+     "J. Sterner",
+     "N. Rapp",
+     "F. Muller",
+     "S. Straudi",
+     "R. Wagner",
+     "T. Raschl",
+     "P. Čović",
+     "N. Hauptmann",
+     "B. Bobzien",
+     "V. Vermeij"
+    ]
+   }
+  },
+  "partita": "Karlsruher SC - Dynamo Dresden"
+ },
+ "1653657": {
+  "titolari": {
+   "Les Ulis": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Sikhou Silla",
+     "Hugues Nawe",
+     "Mamoudou Diallo",
+     "Lucas Larade",
+     "Souleymane Seck",
+     "Coumada Dole",
+     "Mathis Marinho",
+     "Noah Louvet",
+     "Philippe Nana Tonzi",
+     "Tibaut Oberson",
+     "Benito Manene"
+    ]
+   },
+   "St Ouen l'Aumône": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Corentin Michel",
+     "Ryan Omolade",
+     "Mady Yatabaré",
+     "Julian Loungoundji",
+     "Yanis Laban",
+     "Abdallah Lemaangr",
+     "Moussa Dieng",
+     "Jason Jacqueray",
+     "Elijah Boimbo",
+     "Aness Touhami",
+     "Diego Pineiro"
+    ]
+   }
+  },
+  "partita": "Les Ulis - St Ouen l'Aumône"
+ },
+ "1598110": {
+  "titolari": {
+   "Sisaket United": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Steven van Dijk",
+     "Borech",
+     "Pakornkiat Kaena",
+     "I. Honny",
+     "Chutikom Klinjumpasri",
+     "S. Sutthisak",
+     "N. Kamnet",
+     "M. Doucouré",
+     "Patrick",
+     "A. Mermoz",
+     "Jefinho"
+    ]
+   },
+   "Sukhothai FC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "K. Saensuk",
+     "S. Logarwit",
+     "S. Promsupa",
+     "Cláudio",
+     "Jirawat Thongsaengphrao",
+     "Gustavo Apis",
+     "R. Arunyapairot",
+     "A. Moreira",
+     "Barreto",
+     "Rhuan da Silveira Castro",
+     "Jefferson"
+    ]
+   }
+  },
+  "partita": "Sisaket United - Sukhothai FC"
+ },
+ "1576277": {
+  "titolari": {
+   "VfL Wolfsburg": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "T. Wellenreuther",
+     "K. Fischer",
+     "H. Wahl",
+     "Cleiton",
+     "A. Zehnter",
+     "Bence Dárdai",
+     "Vinicius Souza",
+     "F. Reese",
+     "M. Damar",
+     "A. Besio",
+     "F. Hornby"
+    ]
+   },
+   "Arminia Bielefeld": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "J. Kersken",
+     "M. Bauer",
+     "S. Russo",
+     "M. Großer",
+     "H. Koudossou",
+     "M. Wörl",
+     "L. Jensen",
+     "A. Sicker",
+     "M. Momuluh",
+     "J. Grodowski",
+     "J. Rochelt"
+    ]
+   }
+  },
+  "partita": "VfL Wolfsburg - Arminia Bielefeld"
+ },
+ "1641385": {
+  "titolari": {
+   "Ethiopia Nigd Bank": {
+    "modulo": "",
+    "titolari": []
+   }
+  },
+  "partita": "Ethiopia Nigd Bank - Hadiya Hosaena"
+ },
+ "1563917": {
+  "titolari": {
+   "Northampton": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "Z. Jeacock",
+     "J. Donacien",
+     "E. Moore",
+     "J. Guthrie",
+     "T. Fornah",
+     "C. Lemonheigh-Evans",
+     "L. Evans",
+     "J. Maxwell",
+     "O. Dale",
+     "J. O&apos;Brien-Whitmarsh",
+     "E. List"
+    ]
+   },
+   "Exeter City": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "J. Bycroft",
+     "L. Samuel",
+     "E. James",
+     "E. Turns",
+     "L. Woodhouse",
+     "H. Kite",
+     "C. Cummins",
+     "George Birch",
+     "T. Perry",
+     "Ethan Sutherland",
+     "J. Gordon"
+    ]
+   }
+  },
+  "partita": "Northampton - Exeter City"
+ },
+ "1560306": {
+  "titolari": {
+   "Nyiregyhaza": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "B. Tóth",
+     "R. Žiković",
+     "A. Temesvári",
+     "L. Katona",
+     "M. Katona",
+     "B. Manner",
+     "M. Kovács",
+     "C. Mate",
+     "N. Antonov",
+     "M. Kvasina",
+     "B. Katona"
+    ]
+   },
+   "Vasas": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "M. Engedi",
+     "Viktor Hei",
+     "P. Iyinbor",
+     "Dániel Csóka",
+     "Á. Doktorics",
+     "B. Rab",
+     "S. Hidi",
+     "M. Kovácsréti",
+     "J. Urblík",
+     "B. Barkóczi",
+     "B. Pethő"
+    ]
+   }
+  },
+  "partita": "Nyiregyhaza - Vasas"
+ },
+ "1598111": {
+  "titolari": {
+   "Prachuap": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "W. Srathongjan",
+     "J. Phasukihan",
+     "J. Nyholm",
+     "Bernardo Vilar",
+     "Airton",
+     "K. Thawornsak",
+     "Saharat Kanyaroj",
+     "Lucas",
+     "Tailson",
+     "Tauã",
+     "Édgar Méndez"
+    ]
+   },
+   "Uthai Thani": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Caíque",
+     "J. Wachpirom",
+     "Pablo Dias De Souza Almeida",
+     "J. Giraldo",
+     "C. Charalampous",
+     "R. Maikami",
+     "W. Weidersjoe",
+     "A. Doloh",
+     "B. Davis",
+     "T. Buhagiar",
+     "A. Boodjinda"
+    ]
+   }
+  },
+  "partita": "Prachuap - Uthai Thani"
  }
 }
