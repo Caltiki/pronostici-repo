@@ -9572,7 +9572,11 @@
     var fine = "</div></details></div>";
     var i = html.lastIndexOf(fine);
     if (i < 0) return html;
-    return html.slice(0, i) + '<p class="aggancio" data-alias="' + esc(aliasDi(sez, r)) + '" data-ora="' + esc(String(r.Ora || "").slice(0, 5)) + '"></p>' + html.slice(i);
+    // (269) col giorno della partita: nella vista "Tutti" del Mercato la
+    // pagina non ha un giorno solo, e la scheda va cercata in quello giusto
+    var g = /^\d{4}-\d{2}-\d{2}$/.test(String(r.Data || "").slice(0, 10)) ? String(r.Data).slice(0, 10) : "";
+    return html.slice(0, i) + '<p class="aggancio" data-alias="' + esc(aliasDi(sez, r)) + '" data-ora="' + esc(String(r.Ora || "").slice(0, 5)) + '"' +
+      (g ? ' data-giorno="' + g + '"' : "") + "></p>" + html.slice(i);
   }
 
   function collegaAgganci($r, data) {
@@ -9587,6 +9591,7 @@
     var p = det.querySelector(".aggancio");
     if (!p || p.dataset.fatto) return;
     p.dataset.fatto = "1";
+    if (p.dataset.giorno) data = p.dataset.giorno;
     leggi("scheda_" + data + ".json").then(function (s) {
       var al = p.dataset.alias;
       // LA PAGINA PINNACLE (12/11): la scheda non ha righe "pinnacle", ma
