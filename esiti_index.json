@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19 18:13",
+ "aggiornato": "2026-12-19 19:24",
  "date": [
   "2026-12-05",
   "2026-12-06",
@@ -117,17 +117,17 @@
    "righe": 1455
   },
   "2026-12-19": {
-   "presa": 1500,
-   "sbagliata": 1345,
+   "presa": 1535,
+   "sbagliata": 1370,
    "rimborso": 0,
-   "attesa": 2119,
-   "righe": 4964
+   "attesa": 2136,
+   "righe": 5041
   }
  },
  "taratura": {
   "totale": {
-   "righe": 62775,
-   "partite": 6760,
+   "righe": 62835,
+   "partite": 6766,
    "prevista": 54.3,
    "uscita": 54.8,
    "scarto": 0.4,
@@ -135,8 +135,8 @@
   },
   "fasce": [
    {
-    "righe": 10123,
-    "partite": 5709,
+    "righe": 10127,
+    "partite": 5713,
     "prevista": 37.4,
     "uscita": 36.9,
     "scarto": -0.6,
@@ -144,8 +144,8 @@
     "fascia": "35-40%"
    },
    {
-    "righe": 8332,
-    "partite": 4794,
+    "righe": 8336,
+    "partite": 4797,
     "prevista": 42.4,
     "uscita": 43.8,
     "scarto": 1.5,
@@ -153,8 +153,8 @@
     "fascia": "40-45%"
    },
    {
-    "righe": 6404,
-    "partite": 4457,
+    "righe": 6414,
+    "partite": 4463,
     "prevista": 47.3,
     "uscita": 47.5,
     "scarto": 0.2,
@@ -162,35 +162,35 @@
     "fascia": "45-50%"
    },
    {
-    "righe": 9733,
-    "partite": 5307,
-    "prevista": 52.4,
+    "righe": 9747,
+    "partite": 5313,
+    "prevista": 52.5,
     "uscita": 53.2,
     "scarto": 0.8,
     "errore_std": 0.5,
     "fascia": "50-55%"
    },
    {
-    "righe": 8212,
-    "partite": 5082,
+    "righe": 8214,
+    "partite": 5083,
     "prevista": 57.4,
     "uscita": 57.6,
-    "scarto": 0.3,
+    "scarto": 0.2,
     "errore_std": 0.5,
     "fascia": "55-60%"
    },
    {
     "righe": 6114,
-    "partite": 4037,
+    "partite": 4038,
     "prevista": 62.2,
-    "uscita": 62.6,
+    "uscita": 62.5,
     "scarto": 0.3,
     "errore_std": 0.6,
     "fascia": "60-65%"
    },
    {
-    "righe": 4279,
-    "partite": 3110,
+    "righe": 4290,
+    "partite": 3115,
     "prevista": 67.3,
     "uscita": 69.0,
     "scarto": 1.7,
@@ -198,17 +198,17 @@
     "fascia": "65-70%"
    },
    {
-    "righe": 3032,
+    "righe": 3036,
     "partite": 2439,
     "prevista": 72.3,
-    "uscita": 73.9,
+    "uscita": 73.8,
     "scarto": 1.5,
     "errore_std": 0.8,
     "fascia": "70-75%"
    },
    {
-    "righe": 3140,
-    "partite": 2811,
+    "righe": 3149,
+    "partite": 2818,
     "prevista": 77.8,
     "uscita": 76.5,
     "scarto": -1.2,
@@ -216,8 +216,8 @@
     "fascia": "75-80%"
    },
    {
-    "righe": 1939,
-    "partite": 1861,
+    "righe": 1938,
+    "partite": 1860,
     "prevista": 82.6,
     "uscita": 82.2,
     "scarto": -0.4,
@@ -225,8 +225,8 @@
     "fascia": "80-85%"
    },
    {
-    "righe": 591,
-    "partite": 561,
+    "righe": 592,
+    "partite": 562,
     "prevista": 87.3,
     "uscita": 87.5,
     "scarto": 0.2,
@@ -234,11 +234,11 @@
     "fascia": "85-90%"
    },
    {
-    "righe": 402,
-    "partite": 364,
+    "righe": 405,
+    "partite": 366,
     "prevista": 91.7,
-    "uscita": 89.3,
-    "scarto": -2.4,
+    "uscita": 89.1,
+    "scarto": -2.6,
     "errore_std": 1.4,
     "fascia": "90-95%"
    },
@@ -254,17 +254,17 @@
   ],
   "gruppi": [
    {
-    "righe": 35206,
-    "partite": 6615,
-    "prevista": 48.8,
+    "righe": 35242,
+    "partite": 6621,
+    "prevista": 48.9,
     "uscita": 49.7,
     "scarto": 0.8,
     "errore_std": 0.3,
     "nome": "Combo"
    },
    {
-    "righe": 13747,
-    "partite": 6756,
+    "righe": 13759,
+    "partite": 6762,
     "prevista": 68.0,
     "uscita": 68.1,
     "scarto": 0.1,
@@ -272,8 +272,8 @@
     "nome": "Under Over"
    },
    {
-    "righe": 6911,
-    "partite": 6755,
+    "righe": 6917,
+    "partite": 6761,
     "prevista": 52.3,
     "uscita": 52.9,
     "scarto": 0.6,
@@ -281,10 +281,10 @@
     "nome": "1X2"
    },
    {
-    "righe": 6911,
-    "partite": 6755,
+    "righe": 6917,
+    "partite": 6761,
     "prevista": 57.3,
-    "uscita": 56.0,
+    "uscita": 55.9,
     "scarto": -1.3,
     "errore_std": 0.6,
     "nome": "Gol NoGol"
@@ -292,29 +292,29 @@
   ],
   "fonti": [
    {
-    "righe": 57344,
-    "partite": 6049,
+    "righe": 57406,
+    "partite": 6055,
     "prevista": 54.3,
-    "uscita": 54.7,
+    "uscita": 54.8,
     "scarto": 0.5,
     "errore_std": 0.2,
     "nome": "Pinnacle"
    },
    {
-    "righe": 4700,
+    "righe": 4697,
     "partite": 615,
     "prevista": 54.7,
-    "uscita": 53.5,
+    "uscita": 53.6,
     "scarto": -1.2,
     "errore_std": 0.7,
     "nome": "FootyMetrics"
    },
    {
-    "righe": 426,
+    "righe": 427,
     "partite": 55,
-    "prevista": 54.4,
-    "uscita": 63.1,
-    "scarto": 8.8,
+    "prevista": 54.3,
+    "uscita": 62.1,
+    "scarto": 7.8,
     "errore_std": 2.4,
     "nome": "AsianOdds"
    },
