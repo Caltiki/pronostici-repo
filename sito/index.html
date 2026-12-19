@@ -1545,9 +1545,15 @@
        numero in 21 righe su 69 e in 69 su 69 */
     .riga summary:has(.mov-griglia) > .numero { align-self: flex-start; margin-top: 4px; }
   }
-  .pin-tab { border-collapse: collapse; margin: 4px 0 2px; font-variant-numeric: tabular-nums; font-size: .92rem; }
-  .pin-tab th, .pin-tab td { padding: 3px 0 3px 18px; text-align: right; white-space: nowrap; }
-  .pin-tab th:first-child, .pin-tab td.et { padding-left: 0; text-align: left; color: var(--tenue); font-size: .8rem; font-weight: 400; }
+  /* (270) la tabella sta SEMPRE nella card: l'etichetta va a capo, i
+     numeri no. Prima l'etichetta non andava a capo e "Probabilita' dalla
+     prima lettura (18/12 07:08)" allargava la card oltre lo schermo,
+     tagliando la colonna X e il 2 e facendo uscire anche il testo sotto. */
+  .pin-tab { border-collapse: collapse; margin: 4px 0 2px; font-variant-numeric: tabular-nums; font-size: .92rem; width: 100%; max-width: 30rem; }
+  .pin-tab th, .pin-tab td { padding: 3px 0 3px 14px; text-align: right; white-space: nowrap; width: 3.6em; }
+  .pin-tab th:first-child, .pin-tab td.et { padding-left: 0; text-align: left; color: var(--tenue); font-size: .8rem; font-weight: 400; white-space: normal; width: auto; line-height: 1.25; }
+  .pin-tab td.et small { display: block; font-size: .7rem; opacity: .85; }
+  @media (max-width: 480px) { .pin-tab th, .pin-tab td { padding-left: 8px; width: 3.3em; } }
   .pin-tab tr + tr td { border-top: 1px solid var(--bordo, rgba(127,127,127,.18)); }
   .pin-tab .giu { color: #4ade80; font-weight: 800; }
   .pin-tab .su { color: #ff5470; font-weight: 800; }
@@ -7972,9 +7978,9 @@
     if (bm) {
       base = bm.p;
       var t = String(bm.t || "");
-      if (bm.ao) et = "dall\u2019apertura";
-      else if (bm.q) et = "dalla prima lettura" + (t.length >= 16 ? " (" + t.slice(8, 10) + "/" + t.slice(5, 7) + " " + t.slice(11, 16) + ")" : "");
-      else et = "dal mattino" + (t.length >= 16 ? " (" + t.slice(11, 16) + ")" : "");
+      if (bm.ao) et = "Dall\u2019apertura";
+      else if (bm.q) et = "Dalla prima lettura" + (t.length >= 16 ? "<small>" + t.slice(8, 10) + "/" + t.slice(5, 7) + " " + t.slice(11, 16) + "</small>" : "");
+      else et = "Dal mattino" + (t.length >= 16 ? "<small>" + t.slice(11, 16) + "</small>" : "");
     }
     var cella = function (v) { return "<td>" + v + "</td>"; };
     var righe = [
@@ -7982,7 +7988,7 @@
       '<tr><td class="et">Quota</td>' + q.map(function (v) { return cella(f2(v)); }).join("") + "</tr>",
       '<tr><td class="et">Probabilit\u00e0 ora</td>' + p.map(function (v) { return cella(pv(v)); }).join("") + "</tr>"];
     if (base) {
-      righe.push('<tr><td class="et">Probabilit\u00e0 ' + et + "</td>" + p.map(function (v, i) {
+      righe.push('<tr><td class="et">' + et + "</td>" + p.map(function (v, i) {
         var d = v - base[i];
         if (Math.abs(d) < 0.5) return '<td class="fermo">=</td>';
         return '<td class="' + (d > 0 ? "giu" : "su") + '">' + (d > 0 ? "+" : "\u2212") + Math.abs(d).toFixed(1).replace(".", ",") + "</td>";
@@ -10014,7 +10020,7 @@
       h += tripla("apertura", ao.p[0], ao.p[1], ao.p[2], "t-pin") + tripla("ora", pr[0], pr[1], pr[2], "t-pin") + legenda();
     } else {
       h += (mosso ? tripla("mattino", mt[0], mt[1], mt[2], "t-pin") + tripla("ora", pr[0], pr[1], pr[2], "t-pin") : tripla("Pinnacle", pr[0], pr[1], pr[2], "t-pin")) + legenda();
-      if (mt) { base = [mt[0], mt[1], mt[2]]; etb = "mattino" + (mt[3] ? " (" + esc(mt[3]) + ")" : ""); }
+      if (mt) { base = [mt[0], mt[1], mt[2]]; etb = "mattino" + (mt[3] ? "<small>" + esc(mt[3]) + "</small>" : ""); }
     }
     var marg = num(r.Margine), fid = fiducia(marg);
     var tr = function (et, cel) { return '<tr><td class="et">' + et + "</td>" + cel.join("") + "</tr>"; };
