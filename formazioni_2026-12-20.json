@@ -301,6 +301,7 @@
  },
  "1552265": {
   "assenti": [
+   "D. Nejasmic (NEC Nijmegen)",
    "B. Nuytinck (NEC Nijmegen)",
    "P. Sandler (NEC Nijmegen)",
    "P. Schuurs (NEC Nijmegen)",
@@ -310,6 +311,21 @@
    "L. Reischl (ADO Den Haag)"
   ],
   "assenti_peso": [
+   {
+    "nome": "D. Nejasmic",
+    "squadra": "NEC Nijmegen",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 23,
+    "tit": 23,
+    "min": 1952,
+    "gol": 1,
+    "ass": 1,
+    "voto": 7.04,
+    "gol_squadra": 46,
+    "partite_squadra": 27,
+    "quota_gol": 2
+   },
    {
     "nome": "T. Chery",
     "squadra": "NEC Nijmegen",
@@ -870,7 +886,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Rayo Vallecano": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "E. Audero",
+     "A. Rațiu",
+     "P. Ciss",
+     "Mujaid Sadick",
+     "Adrià Pedrosa",
+     "Isi Palazón",
+     "Óscar Valentín",
+     "Unai López",
+     "Jorge de Frutos",
+     "Sergio Camello",
+     "Álvaro García"
+    ]
+   },
+   "Malaga": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Alfonso Herrero",
+     "Diego Murillo",
+     "Fernando Calero",
+     "Ángel Recio",
+     "O. Gonzalez",
+     "David Larrubia",
+     "Rafa Rodríguez",
+     "Pablo Martínez",
+     "Joaquín Muñoz",
+     "Adrián Niño Heredia",
+     "Chupe"
+    ]
+   }
+  },
+  "partita": "Rayo Vallecano - Malaga"
  },
  "1584509": {
   "assenti": [
@@ -956,7 +1007,42 @@
     "partite_squadra": 15,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Samsunspor": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "O. Kocuk",
+     "H. Tan",
+     "S. Eraković",
+     "I. Drapiński",
+     "L. Tómasson",
+     "E. Watt",
+     "S. Onur",
+     "T. Coulibaly",
+     "Y. Sekongo",
+     "Afonso Sousa",
+     "M. Bayo"
+    ]
+   },
+   "Gaziantep FK": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Dadakdeniz",
+     "Sabahattin Destici",
+     "M. Abena",
+     "A. Sylla",
+     "E. Sarıkaya",
+     "O. Özçiçek",
+     "U. Meleke",
+     "V. Gidado",
+     "A. Maxim",
+     "S. Hansen",
+     "S. Dursun"
+    ]
+   }
+  },
+  "partita": "Samsunspor - Gaziantep FK"
  },
  "1552261": {
   "assenti": [
@@ -1113,7 +1199,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Leg Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Cambuur": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "T. Jansen",
+     "D. Bouah",
+     "N. Souren",
+     "B. van Duijl",
+     "M. Costarelli",
+     "Daan Visser",
+     "M. Maertens",
+     "I. Hamache",
+     "J. Çeka",
+     "R. El Arguioui",
+     "N. Binder"
+    ]
+   },
+   "Groningen": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "P. Boevink",
+     "J. Schreuders",
+     "T. Blokzijl",
+     "H. Hateboer",
+     "Wouter Prins",
+     "T. Land",
+     "T. de Jonge",
+     "J. Ondrejka",
+     "T. van Bergen",
+     "P. Clement",
+     "B. Willumsson"
+    ]
+   }
+  },
+  "partita": "Cambuur - Groningen"
  },
  "1552263": {
   "assenti": [
@@ -1284,7 +1405,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Feyenoord": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "F. Kastenmeier",
+     "G. Read",
+     "T. Kraaijeveld",
+     "Mika Màrmol",
+     "Javi López",
+     "C. Vanhoutte",
+     "G. Zechiël",
+     "O. Targhalline",
+     "A. Hadj-Moussa",
+     "S. van Persie",
+     "T. van den Elshout"
+    ]
+   },
+   "Twente": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "J. Drommel",
+     "M. Rosiak",
+     "S. Lemkin",
+     "R. Pröpper",
+     "K. Kurowski",
+     "R. Zerrouki",
+     "D. Weidmann",
+     "F. Thorvaldsen",
+     "Y. Taha",
+     "S. Ørjasæter",
+     "Lucas Vennegoor of Hesselink"
+    ]
+   }
+  },
+  "partita": "Feyenoord - Twente"
  },
  "1557520": {
   "assenti": [
@@ -4756,5 +4912,375 @@
    }
   },
   "partita": "Stuttgart II - FC Saarbrücken"
+ },
+ "1642224": {
+  "titolari": {
+   "SC Delhi": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "N. Fernandes",
+     "Ashutosh Mehta",
+     "Lamgoulen Hangshing",
+     "Manoj Mohammed",
+     "Juan Sebastián Peña Bermúdez",
+     "Lalrinliana Hnamte",
+     "David Richard Ndayishimiye",
+     "A. Lalrochana",
+     "Rodriguinho",
+     "Carlos Fortes",
+     "Mohammed Aimen"
+    ]
+   },
+   "Churchill Brothers": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Sayad Bin Abdul Kadir",
+     "Anil Gaonkar",
+     "G. Bora",
+     "S. Rasheed",
+     "Lalremruata",
+     "K. Fernandes",
+     "D. Salou",
+     "Vincy Barretto",
+     "Sebastian Gutierrez",
+     "T. Dias",
+     "Bogdan Mandić"
+    ]
+   }
+  },
+  "partita": "SC Delhi - Churchill Brothers"
+ },
+ "1603641": {
+  "titolari": {
+   "AEK Larnaca": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Alberto Paleari",
+     "Godswill Ekpolo",
+     "Enric Saborit",
+     "Hrvoje Miličević",
+     "Kostas Pileas",
+     "Amor Layouni",
+     "Sven Köhler",
+     "Jan Repas",
+     "Youssef Amyn",
+     "Nicolas Andereggen",
+     "Riad Bajić"
+    ]
+   },
+   "Nea Salamis": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "Alberto Varo",
+     "Sergio González",
+     "Alexandros Michael",
+     "Florent Hanin",
+     "Giannis Gerolemou",
+     "Alois Confais",
+     "Georgios Christodoulou",
+     "Samuel Grandsir",
+     "Braydon Manu",
+     "Panagiotis Louka",
+     "Christos Giousis"
+    ]
+   }
+  },
+  "partita": "AEK Larnaca - Nea Salamis"
+ },
+ "1570069": {
+  "titolari": {
+   "Albacete": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Diego Mariño",
+     "Lorenzo Aguado",
+     "Lluís López",
+     "Pepe Sánchez",
+     "Carlos Neva",
+     "Alex Rubio",
+     "Antonio Pacheco",
+     "Sergio Ortu",
+     "D. Bernabeu",
+     "Róber",
+     "Higinio Marín"
+    ]
+   },
+   "Mallorca": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Arnau Tenas",
+     "Antonio Sánchez",
+     "David López",
+     "M. Valjent",
+     "Alberto Moreno",
+     "Pablo Torre",
+     "Darder",
+     "Álex Sala",
+     "Josep Cerdà",
+     "Zito Luvumbo",
+     "A. Buksa"
+    ]
+   }
+  },
+  "partita": "Albacete - Mallorca"
+ },
+ "1563912": {
+  "titolari": {
+   "Colchester": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "T. Lo-Tutala",
+     "K. Vincent-Young",
+     "J. Tucker",
+     "F. Terry",
+     "R. Hunt",
+     "Ben Perry",
+     "M. Oni",
+     "H. Anderson",
+     "J. Payne",
+     "M. Sesay",
+     "K. Connelly"
+    ]
+   },
+   "Fleetwood Town": {
+    "modulo": "3-1-4-2",
+    "titolari": [
+     "J. Lynch",
+     "S. Rooney",
+     "R. Bennett",
+     "Conor Haughey",
+     "A. Cannon",
+     "R. Cirino",
+     "A. Murphy",
+     "C. McLean",
+     "Jake Thomas Batty",
+     "C. Evans",
+     "A. Loupalo-Bi"
+    ]
+   }
+  },
+  "partita": "Colchester - Fleetwood Town"
+ },
+ "1555454": {
+  "titolari": {
+   "FC Vaduz": {
+    "modulo": "4-1-2-1-2",
+    "titolari": [
+     "L. Schaffran",
+     "N. Hasler",
+     "L. Celentano",
+     "L. Berisha",
+     "M. Sawadogo",
+     "J. Stark",
+     "C. Konietzke",
+     "Juan Cabrera",
+     "M. Ćoćić",
+     "L. Dalipi",
+     "M. Monsberger"
+    ]
+   },
+   "FC Lugano": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "D. von Ballmoos",
+     "L. Mai",
+     "D. Kelvin",
+     "J. Bichsel",
+     "B. Karimov",
+     "U. Bislimi",
+     "Y. Cimignani",
+     "E. Alioski",
+     "R. Steffen",
+     "A. Ajeti",
+     "E. Pihlström"
+    ]
+   }
+  },
+  "partita": "FC Vaduz - FC Lugano"
+ },
+ "1585872": {
+  "titolari": {
+   "Iğdır FK": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "J. Szumski",
+     "H. Karabey",
+     "A. Öztürk",
+     "L. Kouagba",
+     "B. Moğultay",
+     "D. Erdoğan",
+     "E. Sihlaroğlu",
+     "G. Kaya",
+     "G. Crociata",
+     "F. Afena-Gyan",
+     "S. Gürler"
+    ]
+   },
+   "Vanspor FK": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Damlu",
+     "N. Oularé",
+     "S. Osmanoğlu",
+     "K. Seven",
+     "B. İşçiler",
+     "Ö. Yiğiter",
+     "H. Çiftçi",
+     "R. Živković",
+     "O. Kökçü",
+     "T. Yenne",
+     "İlkan Sever"
+    ]
+   }
+  },
+  "partita": "Iğdır FK - Vanspor FK"
+ },
+ "1593196": {
+  "titolari": {
+   "RB Leipzig W": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "E. Herzog",
+     "L. Veefkind",
+     "A. Norheim",
+     "Z. Mertens",
+     "A. Tuin",
+     "N. Dudek",
+     "S. Pusztai",
+     "M. Kleemann",
+     "N. Van Dijk",
+     "M. Schimmer",
+     "D. Boboy"
+    ]
+   },
+   "1899 Hoffenheim W": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "L. Dick",
+     "L. Gloning",
+     "J. van de Velde",
+     "L. Doorn",
+     "L. Kaut",
+     "V. Ampoorter",
+     "V. Diehm",
+     "N. Bitzer",
+     "L. Natter",
+     "J. Grimm",
+     "M. Steiner"
+    ]
+   }
+  },
+  "partita": "RB Leipzig W - 1899 Hoffenheim W"
+ },
+ "1600406": {
+  "titolari": {
+   "Richards Bay": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Nhlakanipho Ngcobo",
+     "L. Mabuya",
+     "T. Sikhakhane",
+     "S. Mcineka",
+     "S. Khumalo",
+     "W. Ngema",
+     "M. Mthembu",
+     "L. Zikhali",
+     "B. Nashixwa",
+     "N. Xulu",
+     "T. Gumede"
+    ]
+   },
+   "Siwelele": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "J. February",
+     "Y. Mfolozi",
+     "T. Sesane",
+     "Njabulo Ngcobo",
+     "A. Baliti",
+     "T. Letshedi",
+     "S. Kobedi",
+     "T. Potsane",
+     "M. Pule",
+     "C. Saile",
+     "Jaisen Jaren Clifford"
+    ]
+   }
+  },
+  "partita": "Richards Bay - Siwelele"
+ },
+ "1600401": {
+  "titolari": {
+   "Stellenbosch": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "N. Garrow",
+     "T. Lebitso",
+     "S. Msimango",
+     "M. Lebusa",
+     "L. Vena",
+     "D. Matsheke",
+     "Q. Sibande",
+     "C. Butsaka",
+     "G. Palace",
+     "A. Du Preez",
+     "S. Kwayiba"
+    ]
+   },
+   "Mamelodi Sundowns": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "R. Williams",
+     "T. Matuludi",
+     "M. Mvala",
+     "K. Ndamane",
+     "F. Basadien",
+     "S. Mkhulise",
+     "T. Mokoena",
+     "T. Ntsabeleng",
+     "S. Mthanti",
+     "C. Mailula",
+     "I. Rayners"
+    ]
+   }
+  },
+  "partita": "Stellenbosch - Mamelodi Sundowns"
+ },
+ "1600407": {
+  "titolari": {
+   "TS Galaxy": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "Sipho Gift Maseti",
+     "P. Fisher",
+     "K. Mhlongo",
+     "Lennol Mathebula",
+     "S. Ngobeni",
+     "M. Mbunjana",
+     "Junior Zindoga",
+     "Tshepo Kakora",
+     "Anslin Williams",
+     "Seluleko Mahlambi",
+     "V. Letsoalo"
+    ]
+   },
+   "Milford FC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Siphamandla  Hleza",
+     "Thobani Bhengu",
+     "O. Cele",
+     "Mnqobi Mbhele",
+     "S. Mdluli",
+     "C. Mthethwa",
+     "Yanelisa Nomandela",
+     "Khunganani Sigadi",
+     "Thabana Mabena",
+     "M. Zikakayo",
+     "S. Ndlabi"
+    ]
+   }
+  },
+  "partita": "TS Galaxy - Milford FC"
  }
 }
