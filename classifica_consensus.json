@@ -1,19 +1,19 @@
 {
  "medio": {
   "copertura": {
-   "1": 35035,
-   "2": 6255,
-   "3": 4021,
+   "1": 35040,
+   "2": 6257,
+   "3": 4022,
    "4": 2080,
    "5": 868
   },
-  "totale": 48259,
+  "totale": 48267,
   "brier": 0.5766,
-  "brier_clima": 0.6407,
+  "brier_clima": 0.6406,
   "fonti": [
    {
     "nome": "betimate",
-    "partite": 46745,
+    "partite": 46753,
     "brier": 0.5775,
     "brier_media": 0.5762
    },
@@ -31,25 +31,25 @@
    },
    {
     "nome": "soccersite",
-    "partite": 10524,
+    "partite": 10527,
     "brier": 0.59,
     "brier_media": 0.5818
    },
    {
     "nome": "statarea",
-    "partite": 6714,
+    "partite": 6715,
     "brier": 0.6014,
     "brier_media": 0.5955
    }
   ],
   "mercato": {
-   "partite": 13845,
+   "partite": 13848,
    "poche": false,
    "brier": 0.5866,
    "brier_mercato": 0.5737,
-   "diff": 0.0128,
+   "diff": 0.0129,
    "es": 0.0011,
-   "t": 11.71,
+   "t": 11.73,
    "ic": [
     0.0107,
     0.015
@@ -57,10 +57,10 @@
    "per_fonte": [
     {
      "fonte": "Pinnacle",
-     "partite": 8370,
+     "partite": 8372,
      "diff": 0.0126,
      "es": 0.0013,
-     "t": 9.77
+     "t": 9.78
     },
     {
      "fonte": "AsianOdds",
@@ -78,17 +78,17 @@
     },
     {
      "fonte": "FootyMetrics",
-     "partite": 93,
-     "diff": 0.0094,
-     "es": 0.0186,
-     "t": 0.51
+     "partite": 94,
+     "diff": 0.0114,
+     "es": 0.0185,
+     "t": 0.62
     }
    ]
   }
  },
- "aggiornato": "2026-12-20 02:05",
+ "aggiornato": "2026-12-20 05:01",
  "accordo": {
-  "totale": 4725,
+  "totale": 4726,
   "prende": {
    "statarea": {
     "prese": 1965,
@@ -107,24 +107,24 @@
    }
   },
   "mercato": {
-   "partite": 3560,
+   "partite": 3561,
    "poche": false,
    "brier": 0.5804,
    "brier_mercato": 0.5681,
    "diff": 0.0122,
    "es": 0.0021,
-   "t": 5.84,
+   "t": 5.85,
    "ic": [
     0.0081,
-    0.0163
+    0.0164
    ],
    "per_fonte": [
     {
      "fonte": "Pinnacle",
-     "partite": 2049,
+     "partite": 2050,
      "diff": 0.0119,
      "es": 0.0028,
-     "t": 4.33
+     "t": 4.34
     },
     {
      "fonte": "AsianOdds",
