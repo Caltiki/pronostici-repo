@@ -3394,6 +3394,7 @@
     });
   }
   function disegnaGiornata(sez) {
+    if (sez === "mercato") applicaFonteMercato();
     var conf = SEZ[sez];
     var indice = conf.indice, prefisso = conf.prefisso, viste = conf.viste, ordini = conf.ordini;
 
@@ -8195,9 +8196,42 @@
     return true;
   }
 
+  // (272) LA FONTE DEL MERCATO, DA PROVARE FINO AL CAMBIO (20/12). Accanto
+  // ad AsianOdds (Gold fino al 17/1) gira sul server pinnacle_diretto.py,
+  // che legge le quote dal sito di Pinnacle e scrive pinnacledir_<data>.json
+  // con le stesse colonne. Qui si sceglie quale leggere; la scelta resta in
+  // questo browser. Al cambio (pinnacle_diretto.py --nome asianodds) i file
+  // asianodds_ diventano quelli di Pinnacle e il selettore si toglie.
+  var MK_FONTI = { ao: ["AsianOdds", "asianodds_"], pd: ["Pinnacle diretto", "pinnacledir_"] };
+  var MK_FONTE = "ao";
+  try { if (localStorage.getItem("caltiki-mk-fonte") === "pd") MK_FONTE = "pd"; } catch (e) {}
+  function applicaFonteMercato() {
+    var f = MK_FONTI[MK_FONTE] || MK_FONTI.ao;
+    SEZ.mercato.prefisso = f[1];
+    SEZ.mercato.indice = f[1] + "index.json";
+  }
+  function selettoreFonteMercato() {
+    return '<div class="chips mk-fonte" role="group" aria-label="Fonte delle quote">' +
+      Object.keys(MK_FONTI).map(function (k) {
+        return '<button type="button" data-mkfonte="' + k + '" aria-pressed="' + (k === MK_FONTE) + '">' + MK_FONTI[k][0] + "</button>";
+      }).join("") + "</div>" +
+      (MK_FONTE === "pd" ? '<p class="piccolo">Pinnacle diretto, in prova fino al cambio: quote lette dal sito di Pinnacle ogni ora. ' +
+        "L\u2019apertura \u00e8 la prima quota vista (dal 20/12, quindi per le partite gi\u00e0 quotate prima il movimento \u00e8 pi\u00f9 piccolo del vero). " +
+        "Niente Elo di AsianOdds.</p>" : "");
+  }
+  document.addEventListener("click", function (ev) {
+    var t = ev.target && ev.target.closest ? ev.target.closest("[data-mkfonte]") : null;
+    if (!t) return;
+    var k = t.getAttribute("data-mkfonte");
+    if (!MK_FONTI[k] || k === MK_FONTE) return;
+    MK_FONTE = k;
+    try { localStorage.setItem("caltiki-mk-fonte", k); } catch (e) {}
+    applicaFonteMercato();
+    if (stato.sez === "mercato") disegnaGiornata("mercato");
+  });
   function riepilogoMercato(v) {
     var mg = mediana(v.map(function (r) { return num(r.Margine); }));
-    return tessere([
+    return selettoreFonteMercato() + tessere([
       [String(v.length), "partite"],
       [String(v.filter(function (r) { return mkTiene(r, "mov"); }).length), "con movimento notevole", "aomov", function (r) { return mkTiene(r, "mov"); }],
       [mg == null ? "-" : mg.toFixed(1) + "%", "margine mediano"]
