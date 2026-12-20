@@ -7913,11 +7913,15 @@
     var quote = num(r.Q1) != null ? '<div class="sel quote-pin"><span class="q3"><span class=nw><b class=seg>1</b> ' + qv(r.Q1) + '</span>' + " · <span class=nw><b class=seg>X</b> " + qv(r.QX) + "</span>" + " · <span class=nw><b class=seg>2</b> " + qv(r.Q2) + "</span></span>" +
       (num(r.OU) != null && num(r["P Over"]) != null ? '<span class="ov">Over ' + esc(r.OU) + " " + pv(r["P Over"]) + "</span>" : "") + "</div>" : "";
     var top = r.Segno, pt = r._prob != null ? r._prob * 100 : null;
+    var sharpVero = stato.vista.pin === "sharp" && r._aoSeg && r._aoGap != null && Math.abs(r._aoGap) >= AO_SCARTO;
     return '<div class="riga"><details><summary>' +
       // Nella vista "Mosse" il segno e' quello che si e' mosso (anche in
       // giu'): niente ✓/✗ li', non direbbe se la mossa era giusta.
-      '<span class="segno' + (mosse || stato.vista.pin === "modello" || stato.vista.pin === "sharp" ? " mosso" : "") + '">' +
-        esc((mosse ? r._segnoMov : stato.vista.pin === "modello" && r._modSeg ? r._modSeg : stato.vista.pin === "sharp" && r._aoSeg ? r._aoSeg : top) || r.Segno || "?") + "</span>" +
+      // (272) nella vista "Pinnacle vs AsianOdds" il segno dello scarto si
+      // mostra solo da AO_SCARTO punti in su: sotto (0,1 punti, Max 20/12)
+      // sembrava un pronostico e non vuol dire niente. Sotto si vede il favorito.
+      '<span class="segno' + (mosse || stato.vista.pin === "modello" || (sharpVero) ? " mosso" : "") + '">' +
+        esc((mosse ? r._segnoMov : stato.vista.pin === "modello" && r._modSeg ? r._modSeg : sharpVero ? r._aoSeg : top) || r.Segno || "?") + "</span>" +
       '<div class="corpo">' +
       '<div class="alto">' + (r.Ora ? "<span><b>" + esc(r.Ora) + "</b></span>" : "") + golHtml(r) +
         (r.Lega ? '<span class="chip chip-lega" data-lega="' + esc(r.Lega) + '" title="Tocca: solo le partite di questo campionato">' + esc(r.Lega) + "</span>" : "") +
