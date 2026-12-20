@@ -7745,12 +7745,56 @@
   // impiegato. "titolare fisso" e "goleador" sono soglie dichiarate qui
   // sotto, non giudizi: titolare in almeno 7 partite su 10 della squadra,
   // almeno un quinto dei gol della squadra.
+  // (271) I MOTIVI DELLE ASSENZE IN ITALIANO. Il fornitore dei dati li
+  // scrive in inglese ("Missing Fixture", "Knee Injury"): qui si traducono.
+  // Elenco preso dai motivi che compaiono davvero nei file formazioni; un
+  // motivo nuovo "<parte> Injury" o "Broken <parte>" si compone con
+  // PARTI_CORPO, uno mai visto resta in inglese (meglio che inventarlo).
+  var MOTIVI_IT = {
+    "injury": "infortunio", "muscle injury": "infortunio muscolare", "knock": "botta",
+    "knee injury - acl": "rottura del legamento crociato", "acl injury": "rottura del legamento crociato",
+    "inactive": "non disponibile", "red card": "squalificato (espulsione)", "yellow cards": "squalificato (ammonizioni)",
+    "suspended": "squalificato", "suspension": "squalificato", "illness": "malattia", "virus": "virus",
+    "health problems": "problemi di salute", "surgery": "operazione", "disciplinary reasons": "motivi disciplinari",
+    "personal reasons": "motivi personali", "family reasons": "motivi familiari", "coach's decision": "scelta tecnica",
+    "lack of fitness": "condizione fisica", "fitness": "condizione fisica", "rest": "riposo",
+    "loan agreement": "clausola del prestito", "international duty": "impegnato in nazionale",
+    "national selection": "impegnato in nazionale", "concussion": "commozione cerebrale", "bruise": "contusione",
+    "muscle strain": "stiramento", "strain": "stiramento", "sprained ankle": "distorsione alla caviglia",
+    "pregnancy": "maternit\u00e0", "covid-19": "Covid", "unknown": "motivo non comunicato", "doping ban": "squalifica per doping"
+  };
+  var PARTI_CORPO = {
+    knee: "al ginocchio", hamstring: "al bicipite femorale", thigh: "alla coscia", ankle: "alla caviglia",
+    groin: "all\u2019inguine", calf: "al polpaccio", foot: "al piede", leg: "alla gamba", "achilles tendon": "al tendine d\u2019Achille",
+    achilles: "al tendine d\u2019Achille", back: "alla schiena", hip: "all\u2019anca", shoulder: "alla spalla", chest: "al torace",
+    toe: "al dito del piede", face: "al volto", head: "alla testa", hand: "alla mano", wrist: "al polso", arm: "al braccio",
+    elbow: "al gomito", neck: "al collo", finger: "al dito", heel: "al tallone", rib: "alle costole", ribs: "alle costole",
+    nose: "al naso", jaw: "alla mandibola", pelvis: "al bacino", abdominal: "agli addominali", adductor: "agli adduttori",
+    ligament: "ai legamenti", tendon: "al tendine", fibula: "al perone", collarbone: "alla clavicola", metatarsal: "al metatarso",
+    eye: "all\u2019occhio", cheekbone: "allo zigomo", skull: "al cranio", lumbar: "lombare", meniscus: "al menisco", quadriceps: "al quadricipite"
+  };
+  function motivoIt(m) {
+    var t = String(m || "").trim(), k = t.toLowerCase();
+    if (!t) return "";
+    if (MOTIVI_IT[k]) return MOTIVI_IT[k];
+    var x = /^(.+?) injury$/.exec(k);
+    if (x && PARTI_CORPO[x[1]]) return "infortunio " + PARTI_CORPO[x[1]];
+    x = /^(?:broken|fractured) (.+)$/.exec(k);
+    if (x && PARTI_CORPO[x[1]]) return "frattura " + PARTI_CORPO[x[1]];
+    return t;
+  }
+  // "Missing Fixture" = non gioca, "Questionable" = in dubbio
+  function assenzaIt(tipo, motivo) {
+    var m = motivoIt(motivo), dubbio = /question|doubt/i.test(tipo || "");
+    if (!m) return dubbio ? "in dubbio" : (tipo ? "non gioca" : "");
+    return (dubbio ? "in dubbio: " : "") + m;
+  }
   function motivoAssente(a) {
     var m = String(a.motivo || ""), ml = m.toLowerCase();
     var perche = /suspen|red card|yellow card/.test(ml) ? "squalificato" : /injur|knock|surgery/.test(ml) ? "infortunato" :
       /illness|ill\b|sick/.test(ml) ? "malato" : "assente";
     var stato = /question|doubt/i.test(a.tipo || "") ? "in dubbio" : "fuori";
-    return '<span title="' + esc(m || a.tipo || "") + '">' + stato + (perche !== "assente" ? ", " + perche : "") + "</span>";
+    return '<span title="' + esc(assenzaIt(a.tipo, m)) + '">' + stato + (perche !== "assente" ? ", " + perche : "") + "</span>";
   }
   function assentiPesoHtml(lista) {
     var per = {}, ordine = [];
@@ -11759,7 +11803,7 @@
               lista.map(function (r) {
                 var num = r.min != null ? " · " + r.min + "' " + (r.gol ? "· " + r.gol + " gol " : "") + (r.voto ? "· voto " + r.voto : "") : "";
                 return "<li><b>" + esc(r.nome || "?") + "</b>" + (r.squadra ? " <small>(" + esc(r.squadra) + ")</small>" : "") +
-                  (r.tipo || r.motivo ? " – " + esc([r.tipo, r.motivo].filter(Boolean).join(", ")) : "") + '<span class="piccolo">' + esc(num) + "</span></li>";
+                  (r.tipo || r.motivo ? " – " + '<span title="' + esc([r.tipo, r.motivo].filter(Boolean).join(", ")) + '">' + esc(assenzaIt(r.tipo, r.motivo)) + "</span>" : "") + '<span class="piccolo">' + esc(num) + "</span></li>";
               }).join("") + "</ul></div>";
           });
         });
@@ -11992,7 +12036,7 @@
           h += '<div class="scheda"><h4>' + esc(etichettaData(d)) + " " + esc(p.ora || "") + " · " + partitaHtmlId(p.casa, p.ospite, p.ic, p.io, D.nome) + '</h4><ul class="assenti">' +
             lista.map(function (r) {
               return "<li><b>" + esc(r.nome || "?") + "</b>" + (r.squadra ? " <small>(" + esc(r.squadra) + ")</small>" : "") +
-                (r.tipo || r.motivo ? " – " + esc([r.tipo, r.motivo].filter(Boolean).join(", ")) : "") + "</li>";
+                (r.tipo || r.motivo ? " – " + '<span title="' + esc([r.tipo, r.motivo].filter(Boolean).join(", ")) + '">' + esc(assenzaIt(r.tipo, r.motivo)) + "</span>" : "") + "</li>";
             }).join("") + "</ul></div>";
         });
       });
@@ -13965,7 +14009,9 @@
       var fid = g ? g.id : pin ? pin.ID_API : null, d = g ? g.d : pin ? pin.Data : null;
       if (fid == null || !d) return;
       riga.dataset.elo = "1";
-      var dove = el.closest(".partita") || el;
+      // (271) nelle schede col titolo (Assenti dei Campionati) l'Elo va
+      // sotto il titolo, non fra la squadra di casa e l'ospite
+      var dove = el.closest(".partita") || el.closest("h4, h3") || el;
       var detC = riga.classList.contains("compatta") ? riga.querySelector(".dettaglio") : null;
       var metti = function (ic, io, li) {
         var c = ELO.dati.per[String(ic)], o = ELO.dati.per[String(io)];
