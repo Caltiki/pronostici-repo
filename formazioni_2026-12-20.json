@@ -4201,7 +4201,42 @@
     "partite_squadra": 17,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "PSV Eindhoven": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "M. Kovář",
+     "S. Dest",
+     "L. Geertruida",
+     "A. Obispo",
+     "F. Kostić",
+     "K. Sano",
+     "G. Til",
+     "P. Wanner",
+     "E. Bajraktarevic",
+     "R. Pepi",
+     "R. van Bommel"
+    ]
+   },
+   "PEC Zwolle": {
+    "modulo": "5-4-1",
+    "titolari": [
+     "J. Schendelaar",
+     "O. Aertssen",
+     "S. Graves",
+     "T. Velthuis",
+     "N. Viergever",
+     "S. Floranus",
+     "Jan Bürger",
+     "Y. Namli",
+     "Gilles van der Wal",
+     "D. van der Haar",
+     "S. van Hooijdonk"
+    ]
+   }
+  },
+  "partita": "PSV Eindhoven - PEC Zwolle"
  },
  "1550239": {
   "assenti": [
@@ -7694,5 +7729,79 @@
    }
   },
   "partita": "Fortuna Düsseldorf - Rot-Weiß Essen"
+ },
+ "1656987": {
+  "titolari": {
+   "ABB": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "J. Cuellar",
+     "D. Valda",
+     "J. Riascos",
+     "S. Reyes",
+     "Andrés Guillermo",
+     "M. Salazar",
+     "A. Bejarano",
+     "L. Figueroa",
+     "B. Espinoza",
+     "G. Rea",
+     "J. Briceño"
+    ]
+   },
+   "Mineros Potosi": {
+    "modulo": "5-4-1",
+    "titolari": [
+     "R. Hunacota",
+     "Carlos Andrés Villegas Saldaña",
+     "Miguel David Paredes Villalobos",
+     "F. Cambindo",
+     "J. Rodríguez",
+     "D. Mancilla",
+     "Randy De Jesus Barros Rivadeneira",
+     "A. Nunez",
+     "Hernán Pereyra Pedraza",
+     "L. Nava",
+     "Freddy Roca Vivancos"
+    ]
+   }
+  },
+  "partita": "ABB - Mineros Potosi"
+ },
+ "1647739": {
+  "titolari": {
+   "USM Alger": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "O. Benbot",
+     "S. Radouani",
+     "A. Abada",
+     "I. Azzi",
+     "R. Mahrouz",
+     "Dhirar Bensaadallah",
+     "Z. Draoui",
+     "A. Benguit",
+     "F. Boulaya",
+     "A. Khaldi",
+     "M. Ramdaoui"
+    ]
+   },
+   "CS Sfaxien": {
+    "modulo": "3-4-1-2",
+    "titolari": [
+     "A. Dahmen",
+     "H. Mathlouthi",
+     "Kévin Mundeko Zatu",
+     "Youssef Habchia",
+     "H Ouédraogo",
+     "J. Mbé",
+     "G. Sghaier",
+     "Emmanuel Ogbole",
+     "A. Maâloul",
+     "J. Loulendo",
+     "Boua Diarra"
+    ]
+   }
+  },
+  "partita": "USM Alger - CS Sfaxien"
  }
 }
