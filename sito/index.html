@@ -2505,14 +2505,14 @@
   // restava sempre vuota.
   var MK_VISTE = [
     ["tutte", "Tutte",
-     "AsianOdds, piano gratuito: i cinque campionati principali fino a una decina di giorni avanti. Quote all'apertura e adesso, il movimento in punti, " +
-     "le linee Asian handicap e Under/Over e l'Elo del sito. Le barre ambra e il margine sono del book 105, il pi\u00f9 sharp dei dieci bookmaker di AsianOdds; " +
-     "le quote accanto all'etichetta PINNACLE sono di Pinnacle, per confronto. Il prezzo di riferimento resta Pinnacle."],
+     "Le quote Pinnacle lette dal server: tramite AsianOdds (fino al 17/1) o direttamente dal sito di Pinnacle (\u201cPinnacle diretto\u201d, si sceglie sotto). " +
+     "Quote all'apertura e adesso, il movimento in punti, le linee Asian handicap e Under/Over. Le barre ambra sono queste quote senza margine; " +
+     "le quote accanto all'etichetta PINNACLE sono quelle del fornitore dei dati, per confronto (stesso bookmaker, aggiornate con qualche ora di ritardo)."],
     // (221) filtro per probabilita' del favorito, come nelle altre pagine
     ["p60", "Sopra il 60%",
-     "Solo le partite dove l'esito pi\u00f9 probabile per il book 105 (senza margine) supera il 60%, dalla pi\u00f9 probabile."],
+     "Solo le partite dove l'esito pi\u00f9 probabile per Pinnacle (senza margine) supera il 60%, dalla pi\u00f9 probabile."],
     ["p70", "Sopra il 70%",
-     "Solo le partite dove l'esito pi\u00f9 probabile per il book 105 (senza margine) supera il 70%, dalla pi\u00f9 probabile."],
+     "Solo le partite dove l'esito pi\u00f9 probabile per Pinnacle (senza margine) supera il 70%, dalla pi\u00f9 probabile."],
     ["mov", "Movimenti",
      "Solo le partite dove le quote si sono mosse davvero dall'apertura. Un movimento qui arriva quasi sempre dopo quello di Pinnacle: " +
      "guardalo accanto alla pagina Pinnacle, non da solo."]
@@ -2656,10 +2656,12 @@
     // AsianOdds (margine 1,6%, nome non disponibile), sui cinque campionati
     // principali. Di solito stanno a 1-2 punti; da AO_SCARTO in su uno dei
     // due e' indietro o ha una notizia che l'altro non ha ancora.
-    ["sharp", "Pinnacle vs book 105",
-     "Le partite che hanno anche il book 105 di AsianOdds, il prezzo pi\u00f9 sharp che legge il server (margine intorno all'1,6%, il nome il sito non lo d\u00e0): " +
-     "solo i cinque campionati principali. In cima quelle dove i due prezzi sono pi\u00f9 lontani. Di solito stanno a 1-2 punti: " +
-     "da " + AO_SCARTO + " punti in su uno dei due \u00e8 indietro (AsianOdds si legge tre volte al giorno, Pinnacle ogni ora) oppure ha gi\u00e0 una notizia che l'altro non ha."],
+    // (272) dal 6/12 il "105" di AsianOdds e' Pinnacle anche lui (chiave 82,
+    // verificato il 17/12): sono due letture dello stesso book in momenti diversi.
+    ["sharp", "Pinnacle vs AsianOdds",
+     "Le partite che hanno anche le quote Pinnacle lette tramite AsianOdds. \u00c8 lo stesso bookmaker letto in due momenti diversi: " +
+     "in cima quelle dove le due letture sono pi\u00f9 lontane. Da " + AO_SCARTO + " punti in su una delle due \u00e8 indietro " +
+     "(il fornitore dei dati aggiorna con qualche ora di ritardo, AsianOdds si legge tre volte al giorno): il prezzo si \u00e8 mosso nel frattempo."],
     ["mosse", "Si sono mosse",
      "Le partite di oggi che Pinnacle ha mosso di almeno 2 punti dalla prima lettura del mattino, dalla pi\u00f9 mossa. " +
      "Un movimento forte vicino al via vuol dire notizie (formazioni, infortuni) o soldi informati: guarda se il tuo book si \u00e8 gi\u00e0 adeguato."],
@@ -4458,13 +4460,13 @@
   // (211) tema: colori per fonte invece che per segno (blocco BeSoccer)
   // (226) la fonte dall'etichetta, quando chi chiama non la dice
   var TEMA_ETICHETTA = { "Pinnacle": "t-pin", "senza margine": "t-pin", "mattino": "t-pin", "mercato": "t-pin", "Mercato": "t-pin",
-    "book 105": "t-ao", "Elo": "t-elo", "elo": "t-elo", "modello": "t-mod", "xG": "t-xg", "fonti": "t-fonti",
+    "book 105": "t-ao", "AsianOdds": "t-ao", "Pinnacle AO": "t-ao", "Elo": "t-elo", "elo": "t-elo", "modello": "t-mod", "xG": "t-xg", "fonti": "t-fonti",
     "BeSoccer": "t-bs", "FootyStats": "t-fs", "Sports Mole": "t-sm", "migliori": "t-fm" };
   // la fonte del mercato com'e' scritta nei file o in mercatoScheda()
   function temaFonte(f) {
     f = String(f || "");
+    if (/105|asian|altro book/i.test(f)) return "t-ao";      // (272) prima: "Pinnacle (AsianOdds)" e' ambra
     if (/pinnacle/i.test(f)) return "t-pin";
-    if (/105|asian|altro book/i.test(f)) return "t-ao";
     if (/footymetrics|pi\u00f9 book|migliori/i.test(f)) return "t-fm";
     return "t-pin";
   }
@@ -4566,14 +4568,14 @@
       return "Nessuna delle " + n + " partite del " + data + " ha il nostro modello lontano da Pinnacle di " + MOD_SCARTO + " punti o pi\u00f9. " +
         "Il modello esce ogni mattina per le partite del calendario, se le due squadre hanno abbastanza partite alle spalle.";
     if (sez === "pin" && vista === "sharp")
-      return "Nessuna delle " + n + " partite Pinnacle del " + data + " ha anche il book 105: AsianOdds copre solo i cinque campionati principali " +
-        "(Premier League, Liga, Serie A, Bundesliga, Ligue 1), e Pinnacle sul sito va avanti di pochi giorni.";
+      return "Nessuna delle " + n + " partite Pinnacle del " + data + " ha anche le quote di AsianOdds: AsianOdds si legge tre volte al giorno " +
+        "e lascia fuori le partite gi\u00e0 cominciate.";
     if (sez === "pin" && vista === "calo")
       return "Nessun esito accorciato di almeno 2 punti fra le " + n + " partite del " + data + " ancora da giocare. " +
         "Il movimento si misura dalla prima lettura di Pinnacle: per i giorni lontani di solito non c'\u00e8 ancora niente.";
     if (sez === "mercato") {
       if (vista === "mov") return "Nessun movimento notevole fra le " + n + " partite del " + data + ". Prova \u201cTutte\u201d.";
-      if (vista === "p60" || vista === "p70") return "Nessuna delle " + n + " partite del " + data + " ha un esito sopra il " + vista.slice(1) + "% per il book 105. Prova \u201cTutte\u201d.";
+      if (vista === "p60" || vista === "p70") return "Nessuna delle " + n + " partite del " + data + " ha un esito sopra il " + vista.slice(1) + "% per Pinnacle. Prova \u201cTutte\u201d.";
     }
     if (sez === "sure") {
       return "Nessuna delle " + n + " partite quotate del " + data + " ha un favorito sopra il " + esc(vista) + "%. Prova una soglia pi\u00f9 bassa.";
@@ -5230,9 +5232,17 @@
   // (218) DA DOVE VIENE DAVVERO LA QUOTA. AsianOdds dal 25/11 e' il book 105
   // (prima era 1xBet, margine 8-12%: "altro book"). The Odds API porta il
   // nome del book in Rif_Book, e quasi sempre e' PINNACLE, non Betfair.
+  // (272) COME SI CHIAMA LA QUOTA DI ASIANODDS. Fino a fine novembre il
+  // server leggeva il book 105 (1xBet); dal 6/12 la chiave e' la 82, cioe'
+  // Pinnacle (verificato il 17/12). Le righe vecchie restano "book 105".
+  function nomeAO(d, conAltro) {
+    d = String(d || "9999");
+    if (d >= "2026-12-06") return "Pinnacle (AsianOdds)";
+    return d >= "2026-11-25" || !conAltro ? "book 105" : "altro book";
+  }
   function nomeQuotaDi(r) {
     var f = r && r.Fonte;
-    if (f === "AsianOdds") return String(r.Data || "") >= "2026-11-25" ? "book 105" : "altro book";
+    if (f === "AsianOdds") return nomeAO(r.Data, true);
     if (f === "OddsAPI") return r.Rif_Book ? String(r.Rif_Book) : "The Odds API";
     return NOMI_QUOTA[f] || (eAltroBook(f) ? f : null);
   }
@@ -5252,9 +5262,11 @@
     // (257) l'etichetta di Pinnacle e' una sola: anche quando la quota di
     // Pinnacle arriva da The Odds API (giorni lontani) e' quella ambra di
     // Pinnacle, non la blu delle altre fonti; da dove arriva lo dice il titolo
-    var pin = f === "Pinnacle" || /^pinnacle$/i.test(String(n));
+    var pin = f === "Pinnacle" || /^pinnacle( \(asianodds\))?$/i.test(String(n));
+    // (272) Pinnacle letto da AsianOdds: l'etichetta e' quella di Pinnacle
+    var vis = /\(asianodds\)$/i.test(String(n)) ? "Pinnacle" : n;
     return '<span class="fonte-q' + (pin ? " pin" : "") + '" title="Quota e margine di ' + esc(n) +
-      (f === "OddsAPI" ? " (da The Odds API)" : "") + '">' + esc(n) + "</span>";
+      (f === "OddsAPI" ? " (da The Odds API)" : "") + '">' + esc(vis) + "</span>";
   }
   // (174) LE QUOTE DEI TUOI BOOK (17/11). betexplorer_<data>.json, scritto
   // dal PC (betexplorer_quote.py), ha le quote 1X2 di Sisal e Lottomatica,
@@ -7910,7 +7922,7 @@
       '<div class="alto">' + (r.Ora ? "<span><b>" + esc(r.Ora) + "</b></span>" : "") + golHtml(r) +
         (r.Lega ? '<span class="chip chip-lega" data-lega="' + esc(r.Lega) + '" title="Tocca: solo le partite di questo campionato">' + esc(r.Lega) + "</span>" : "") +
         (fid ? '<span class="pill pill-marg ' + fid[0] + '" data-marg="' + fid[0] + '" title="' + esc(fid[1]) + ' \u00b7 tocca: solo queste">margine ' + f1(num(r.Margine)) + "%</span>" : "") +
-        (r._aoGap != null && Math.abs(r._aoGap) >= AO_SCARTO ? '<span class="pill largo">105 lontano ' + f0(Math.abs(r._aoGap)) + " punti</span>" : "") +
+        (r._aoGap != null && Math.abs(r._aoGap) >= AO_SCARTO ? '<span class="pill largo">AsianOdds lontano ' + f0(Math.abs(r._aoGap)) + " punti</span>" : "") +
         (r._form && r._form.titolari ? '<span class="pill stretto">formazioni</span>' : "") +
         (r._form && r._form.assenti && r._form.assenti.length ? '<span class="pill largo">' + r._form.assenti.length + " assenti</span>" : "") + "</div>" +
       '<div class="partita">' + partitaHtmlId(r.Casa, r.Ospite, r.ID_Casa, r.ID_Ospite, campiRiga(r)) + "</div>" +
@@ -7919,10 +7931,10 @@
       // nelle altre pagine; i punti di probabilita' restano nel dettaglio
       tripla("mercato", p[0], p[1], p[2]) +
       (r._mod ? tripla("modello", r._modP[0], r._modP[1], r._modP[2]) : "") +
-      (r._ao ? tripla("book 105", r._aoP[0], r._aoP[1], r._aoP[2]) : "") +
+      (r._ao ? tripla("AsianOdds", r._aoP[0], r._aoP[1], r._aoP[2]) : "") +
       "</div>" +
       (stato.vista.pin === "sharp" && r._aoGap != null
-        ? '<div class="numero"><b>' + (r._aoGap > 0 ? "+" : "\u2212") + f1(Math.abs(r._aoGap)) + "</b><span>105 sul " + esc(r._aoSeg) + "</span></div>"
+        ? '<div class="numero"><b>' + (r._aoGap > 0 ? "+" : "\u2212") + f1(Math.abs(r._aoGap)) + "</b><span>AsianOdds sul " + esc(r._aoSeg) + "</span></div>"
         : stato.vista.pin === "modello" && r._modGap != null
         ? '<div class="numero"><b>' + (r._modGap > 0 ? "+" : "\u2212") + f0(Math.abs(r._modGap)) + "</b><span>modello sul " + esc(r._modSeg) + "</span></div>"
         : mosse || pt == null
@@ -8284,7 +8296,7 @@
     var det = [];
     // (216) il dettaglio comincia col blocco Pinnacle del timbro; da qui in
     // giu' e' tutto del book 105, e va detto
-    det.push("<p>" + (r.Lega ? esc(r.Lega) + " \u00b7 " : "") + '<b style="color:#9a5b00">da qui in gi\u00f9: book 105 (AsianOdds)</b></p>');
+    det.push("<p>" + (r.Lega ? esc(r.Lega) + " \u00b7 " : "") + '<b style="color:#9a5b00">da qui in gi\u00f9: ' + (MK_FONTE === "pd" ? "Pinnacle diretto" : "Pinnacle (AsianOdds)") + '</b></p>');
     var q = [["1", "Q1 Apre", "Q1", "Drift 1"], ["X", "QX Apre", "QX", "Drift X"], ["2", "Q2 Apre", "Q2", "Drift 2"]]
       .map(function (k) {
         var a = num(r[k[1]]), c = num(r[k[2]]), d = num(r[k[3]]);
@@ -8324,17 +8336,17 @@
       '<span class="segno">' + fav + "</span>" +
       '<div class="corpo">' +
       '<div class="alto"><span>' + esc(r.Ora || "") + "</span>" + golHtml(r) + legaRiga(r.Lega) +
-      (fid ? '<span class="pill ' + fid[0] + '">105 \u00b7 margine ' + f1(marg) + "%</span>" : "") +
+      (fid ? '<span class="pill ' + fid[0] + '">margine ' + f1(marg) + "%</span>" : "") +
       (aff ? '<span class="chip">affidabile</span>' : "") + "</div>" +
       '<div class="partita">' + partitaHtml(r.Casa, r.Ospite, "", campiRiga(r)) + "</div>" + sqHtml(r) +
-      '<div class="fonte-105">Book 105 (AsianOdds)</div>' +
+      '<div class="fonte-105">' + (MK_FONTE === "pd" ? "Pinnacle diretto" : "Pinnacle (AsianOdds)") + "</div>" +
       (verso || nota ? '<div class="sel">' + (nota ? '<span class="scarto-grosso">movimento notevole' + (verso ? " " + esc(verso.testo) : "") + "</span>"
         : '<span class="scarto">' + esc(verso.testo.charAt(0).toUpperCase() + verso.testo.slice(1)) + "</span>") + "</div>" : "") +
       (ap && mov && pp ? tripla("apertura", ap[0], ap[1], ap[2], "t-ao") + tripla("ora", pp[0], pp[1], pp[2], "t-ao") : tripla("ora", p1, px, p2, "t-ao")) +
       "</div>" +
       ((stato.vista.mercato === "p60" || stato.vista.mercato === "p70") && mkFav(r) != null
         ? '<div class="numero">' + pB(mkFav(r)) + "<span>sul " + esc(fav) + " \u00b7 equa " + f2(100 / mkFav(r)) + "</span></div>"
-        : '<div class="numero"><b>' + (mov != null ? f1(mov) : "-") + "</b><span>punti mossi dal 105</span></div>") +
+        : '<div class="numero"><b>' + (mov != null ? f1(mov) : "-") + "</b><span>punti mossi dall\u2019apertura</span></div>") +
       "</summary>" +
       '<div class="dettaglio">' + det.join("") + "</div>" +
       "</details></div>";
@@ -9732,7 +9744,7 @@
   }
 
   var NOMI_SCHEDA = {
-    asianodds: "book 105", footymetrics: "FootyMetrics", prezzi: "Probabilit\u00e0 senza margine", poisson: "Gol attesi",
+    asianodds: "Pinnacle (AsianOdds)", footymetrics: "FootyMetrics", prezzi: "Probabilit\u00e0 senza margine", poisson: "Gol attesi",
     accordo: "Statarea + WebPronostici", consenso: "Consenso medio", statarea: "Statarea",
     wp_1x2: "WebPronostici", wp_ou: "WebPronostici", wp_ggng: "WebPronostici", wp_misti: "WebPronostici",
     webpronostici: "WebPronostici", betimate: "Betimate", xgaura: "xGaura", sportytrader: "Sportytrader",
@@ -10137,8 +10149,8 @@
           var d5 = s[i5] - pr[i5];
           if (g5 == null || Math.abs(d5) > Math.abs(g5)) { g5 = d5; sg5 = "1X2"[i5]; }
         }
-        h += tripla("book 105", s[0], s[1], s[2], "t-ao") +
-          "<p>Book 105 (AsianOdds): <span class=nw><b class=seg>1</b> " + pv(s[0]) + "</span> \u00b7 <span class=nw><b class=seg>X</b> " + pv(s[1]) +
+        h += tripla("AsianOdds", s[0], s[1], s[2], "t-ao") +
+          "<p>Pinnacle letto da AsianOdds: <span class=nw><b class=seg>1</b> " + pv(s[0]) + "</span> \u00b7 <span class=nw><b class=seg>X</b> " + pv(s[1]) +
           "</span> \u00b7 <span class=nw><b class=seg>2</b> " + pv(s[2]) + "</span>" + (ma5 != null ? " (margine " + mv(ma5) + ")" : "") + ". " +
           (g5 == null ? "" : Math.abs(g5) >= AO_SCARTO
             ? "<b>Non d'accordo con Pinnacle</b>: " + f1(Math.abs(g5)) + " punti sul " + sg5 + "."
@@ -10177,7 +10189,7 @@
     // della scheda e' AsianOdds dal server) le barre sono ambra, come nella
     // pagina AsianOdds e nel confronto delle fonti: si vede che non e' Pinnacle.
     var e105 = !!a && (!!p.Ao || String(p.PinData || "") >= "2026-11-25");
-    var h = '<div class="scheda"><h3>Il mercato' + (m && m.da !== "Pinnacle" && a && e105 ? " \u00b7 book 105" : "") + "</h3>";
+    var h = '<div class="scheda"><h3>Il mercato' + (m && m.da !== "Pinnacle" && a && e105 ? " \u00b7 " + nomeAO(p.AoAgg || p.PinData) : "") + "</h3>";
     if (!m) {
       return h + '<p class="piccolo">Nessuna quota per questa partita.</p></div>';
     }
@@ -10201,8 +10213,9 @@
       if (a.Notevole) chip.push('<span class="scarto-grosso">movimento notevole</span>');
       if (a.Affidabile) chip.push('<span class="chip">affidabile</span>');
       if (chip.length) h += "<p>" + chip.join(" ") + "</p>";
-      h += '<p class="piccolo">' + (p.Ao ? "Book 105 di AsianOdds, il pi\u00f9 sharp dei dieci che porta, senza margine; letto dal server" + esc(aoOra(p.AoAgg)) + "."
-        : "Un altro book, senza margine.") + " Pinnacle non c’è ancora.</p>";
+      h += '<p class="piccolo">' + (p.Ao ? (nomeAO(p.AoAgg) === "book 105" ? "Book 105 di AsianOdds" : "Pinnacle letto tramite AsianOdds") +
+          ", senza margine; letto dal server" + esc(aoOra(p.AoAgg)) + "."
+        : "Un altro book, senza margine.") + " Il Pinnacle del fornitore dei dati non c’è ancora.</p>";
     } else {
       var or = num(f.Overround);
       h += tripla("migliori", m["1"], m.X, m["2"]) + legenda();
@@ -10276,7 +10289,7 @@
       h += '<p class="avviso">Il consenso medio ha questa partita su ' + cons.length + " righe separate: " +
         "le fonti la scrivono con nomi diversi e il consenso non le ha unite. Qui sono messe insieme.</p>";
     }
-    if (m) h += tripla(m.da === "Pinnacle" ? "Pinnacle" : m.da === "book 105" ? "book 105" : "mercato", m["1"], m.X, m["2"], temaFonte(m.da));
+    if (m) h += tripla(m.da === "Pinnacle" ? "Pinnacle" : m.da === "book 105" ? "AsianOdds" : "mercato", m["1"], m.X, m["2"], temaFonte(m.da));
     if (cons.length || m) h += legenda();
     var ac = p.Accordo;
     if (ac) {
@@ -10934,7 +10947,7 @@
     if (!M || !M.p) return "";
     var m = mercatoScheda(p);
     var h = '<div class="scheda"><h3>Il nostro modello</h3>' + tripla("modello", num(M.p[0]), num(M.p[1]), num(M.p[2]));
-    if (m) h += tripla(m.da === "Pinnacle" ? "Pinnacle" : m.da === "book 105" ? "book 105" : "mercato", m["1"], m.X, m["2"], temaFonte(m.da));
+    if (m) h += tripla(m.da === "Pinnacle" ? "Pinnacle" : m.da === "book 105" ? "AsianOdds" : "mercato", m["1"], m.X, m["2"], temaFonte(m.da));
     var ou = M.ou || {};
     var gl = [["Over 1.5", ou["1.5"]], ["Over 2.5", ou["2.5"]], ["Over 3.5", ou["3.5"]], ["Gol", M.gg]]
       .filter(function (x) { return num(x[1]) != null; })
@@ -11044,7 +11057,7 @@
   }
   function aoDettaglio(r) {
     var a = r._ao, q = r._aoP;
-    var h = "<p><b>Book 105</b> (AsianOdds): <span class=nw><b class=seg>1</b> " + pv1(q[0]) + "</span> \u00b7 <span class=nw><b class=seg>X</b> " + pv1(q[1]) +
+    var h = "<p><b>Pinnacle</b> letto da AsianOdds: <span class=nw><b class=seg>1</b> " + pv1(q[0]) + "</span> \u00b7 <span class=nw><b class=seg>X</b> " + pv1(q[1]) +
       "</span> \u00b7 <span class=nw><b class=seg>2</b> " + pv1(q[2]) + "</span>";
     if (num(a.Q1) != null) h += "; quote " + [a.Q1, a.QX, a.Q2].map(function (x) { return qv(x); }).join(" \u00b7 ") +
       (num(a.Margine) != null ? ", margine " + mv(a.Margine) : "");
@@ -11053,7 +11066,7 @@
       ? "<b>Non d'accordo con Pinnacle</b>: " + f1(Math.abs(r._aoGap)) + " punti " + (r._aoGap > 0 ? "in pi\u00f9" : "in meno") + " sul " + esc(r._aoSeg) +
         ". Uno dei due \u00e8 indietro, o ha gi\u00e0 una notizia che l'altro non ha."
       : "D'accordo con Pinnacle: scarto massimo " + f1(Math.abs(r._aoGap)) + " punti.");
-    return h + '<br><span class="piccolo">Letto dal server' + esc(aoOra(r._aoAgg)) + ". Il nome del bookmaker AsianOdds non lo d\u00e0: \u00e8 il pi\u00f9 sharp dei dieci che porta.</span></p>";
+    return h + '<br><span class="piccolo">Letto dal server' + esc(aoOra(r._aoAgg)) + ". AsianOdds si legge tre volte al giorno, il Pinnacle del fornitore ogni ora.</span></p>";
   }
   function bloccoBesoccer(p) {
     var B = p.Bs || {}, A = aoProb(p.Ao);
@@ -11063,12 +11076,12 @@
     // (214) piu' il book 105 di AsianOdds, sui cinque campionati principali
     var mk = mercatoScheda(p);
     if (mk && (mk.da === "altro book" || mk.da === "book 105") && A) mk = null;      // e' gia' il 105, non due volte
-    var titolo = [p.Elo && p.Elo.p ? "Elo" : "", mk ? (mk.da === "Pinnacle" ? "Pinnacle" : "mercato") : "", B.p ? "BeSoccer" : "", A ? "book 105" : ""].filter(Boolean);
+    var titolo = [p.Elo && p.Elo.p ? "Elo" : "", mk ? (mk.da === "Pinnacle" ? "Pinnacle" : "mercato") : "", B.p ? "BeSoccer" : "", A ? "AsianOdds" : ""].filter(Boolean);
     var h = '<div class="scheda"><h3>' + esc(titolo.length > 1 ? titolo.slice(0, -1).join(", ") + " e " + titolo[titolo.length - 1] : (titolo[0] || "BeSoccer")) + "</h3>", leg = [];
     if (p.Elo && p.Elo.p) { h += tripla("Elo", p.Elo.p[0], p.Elo.p[1], p.Elo.p[2], "t-elo"); leg.push(["#1f7a4d", "il nostro Elo"]); }
     if (mk) { var tmk = temaFonte(mk.da); h += tripla(mk.da === "Pinnacle" ? "Pinnacle" : "Mercato", mk["1"], mk.X, mk["2"], tmk);
       leg.push([{ "t-pin": "#1f4f9a", "t-ao": "#9a5b00", "t-fm": "#4338ca" }[tmk] || "#1f4f9a", mk.da === "Pinnacle" ? "Pinnacle" : "mercato"]); }
-    if (A) { h += tripla("book 105", A[0], A[1], A[2], "t-ao"); leg.push(["#9a5b00", "book 105 (AsianOdds)"]); }
+    if (A) { h += tripla("AsianOdds", A[0], A[1], A[2], "t-ao"); leg.push(["#9a5b00", "Pinnacle letto da AsianOdds"]); }
     if (B.p) { h += tripla("BeSoccer", num(B.p[0]), num(B.p[1]), num(B.p[2]), "t-bs"); leg.push(["#6a3fa0", "ELO di BeSoccer"]); }
     if (leg.length > 1) h += '<div class="fonti-col">' + leg.map(function (x) { return '<span><i style="background:' + x[0] + '"></i>' + esc(x[1]) + "</span>"; }).join("") +
       "<span>(in ogni barra 1 \u00b7 X \u00b7 2)</span></div>";
@@ -11078,12 +11091,12 @@
         var d = A[i] - num(v);
         if (!isNaN(d) && (gap == null || Math.abs(d) > Math.abs(gap))) { gap = d; seg = "1X2"[i]; }
       });
-      h += "<p>" + (gap == null ? "Book 105 di AsianOdds: il prezzo pi\u00f9 sharp fra i dieci che il sito porta (margine " + mv(p.Ao.Margine) + ")."
+      h += "<p>" + (gap == null ? "Pinnacle letto tramite AsianOdds (margine " + mv(p.Ao.Margine) + ")."
         : Math.abs(gap) >= AO_SCARTO
-        ? "<b>Pinnacle e il book 105 non sono d'accordo</b>: " + f1(Math.abs(gap)) + " punti sul " + seg + ". Due prezzi sharp che si separano: " +
-          "uno dei due \u00e8 indietro, oppure \u00e8 arrivata una notizia che uno ha gi\u00e0 e l'altro no."
-        : "Pinnacle e il book 105 sono d'accordo: scarto massimo " + f1(Math.abs(gap)) + " punti.") +
-        '<br><span class="piccolo">Book 105 letto dal server' + esc(aoOra(p.AoAgg)) + "; Pinnacle si legge ogni ora, AsianOdds tre volte al giorno.</span></p>";
+        ? "<b>Le due letture di Pinnacle non sono d'accordo</b>: " + f1(Math.abs(gap)) + " punti sul " + seg + ". \u00c8 lo stesso bookmaker letto in due momenti: " +
+          "il prezzo si \u00e8 mosso fra una lettura e l'altra (di solito per una notizia o per soldi informati)."
+        : "Le due letture di Pinnacle sono d'accordo: scarto massimo " + f1(Math.abs(gap)) + " punti.") +
+        '<br><span class="piccolo">AsianOdds letto dal server' + esc(aoOra(p.AoAgg)) + "; il Pinnacle del fornitore dei dati si legge ogni ora, AsianOdds tre volte al giorno.</span></p>";
     }
     var r = [];
     if (B.elo) r.push("Rating ELO BeSoccer " + esc(p.Casa) + " " + f0(num(B.elo[0])) + " \u00b7 " + esc(p.Ospite) + " " + f0(num(B.elo[1])));
