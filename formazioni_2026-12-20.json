@@ -687,9 +687,8 @@
   "assenti": [
    "A. Batalla (Rayo Vallecano)",
    "P. Diaz (Rayo Vallecano)",
+   "F. Lejeune (Rayo Vallecano)",
    "Luiz Felipe (Rayo Vallecano)",
-   "Alemao (Rayo Vallecano)",
-   "J. Vertrouwd (Rayo Vallecano)",
    "H. Abaida (Malaga)",
    "C. Dotor (Malaga)",
    "R. Garrido (Malaga)",
@@ -700,6 +699,21 @@
    "J. Salinas (Malaga)"
   ],
   "assenti_peso": [
+   {
+    "nome": "F. Lejeune",
+    "squadra": "Rayo Vallecano",
+    "tipo": "Missing Fixture",
+    "motivo": "Muscle Injury",
+    "pres": 17,
+    "tit": 16,
+    "min": 1438,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.56,
+    "gol_squadra": 25,
+    "partite_squadra": 17,
+    "quota_gol": 0
+   },
    {
     "nome": "R. Garrido",
     "squadra": "Malaga",
@@ -788,36 +802,6 @@
     "voto": 6.5,
     "gol_squadra": 12,
     "partite_squadra": 19,
-    "quota_gol": 0
-   },
-   {
-    "nome": "Alemao",
-    "squadra": "Rayo Vallecano",
-    "tipo": "Questionable",
-    "motivo": "Injury",
-    "pres": 14,
-    "tit": 2,
-    "min": 431,
-    "gol": 3,
-    "ass": 0,
-    "voto": 6.3,
-    "gol_squadra": 25,
-    "partite_squadra": 17,
-    "quota_gol": 12
-   },
-   {
-    "nome": "J. Vertrouwd",
-    "squadra": "Rayo Vallecano",
-    "tipo": "Questionable",
-    "motivo": "Injury",
-    "pres": 8,
-    "tit": 5,
-    "min": 362,
-    "gol": 0,
-    "ass": 0,
-    "voto": 5.55,
-    "gol_squadra": 25,
-    "partite_squadra": 17,
     "quota_gol": 0
    },
    {
@@ -926,12 +910,28 @@
  "1584509": {
   "assenti": [
    "Y. E. Cift (Samsunspor)",
+   "J. Mendes (Samsunspor)",
    "C. Yuksel (Samsunspor)",
    "F. Bavuk (Gaziantep FK)",
    "T. Stewart (Gaziantep FK)",
    "K. Tobiasz (Gaziantep FK)"
   ],
   "assenti_peso": [
+   {
+    "nome": "J. Mendes",
+    "squadra": "Samsunspor",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 14,
+    "tit": 14,
+    "min": 1197,
+    "gol": 1,
+    "ass": 2,
+    "voto": 6.63,
+    "gol_squadra": 19,
+    "partite_squadra": 15,
+    "quota_gol": 5
+   },
    {
     "nome": "K. Tobiasz",
     "squadra": "Gaziantep FK",
@@ -1048,14 +1048,13 @@
   "assenti": [
    "J. Amofa (Cambuur)",
    "I. Baouf (Cambuur)",
+   "J. Berkhout (Cambuur)",
    "S. Vink (Cambuur)",
-   "I. Hamache (Cambuur)",
    "T. Hernes (Groningen)",
    "R. Janse (Groningen)",
    "M. Jeng (Groningen)",
-   "D. van der Werff (Groningen)",
-   "N. Brandis (Groningen)",
-   "J. Mosselaar (Groningen)"
+   "J. Mosselaar (Groningen)",
+   "D. van der Werff (Groningen)"
   ],
   "assenti_peso": [
    {
@@ -1072,21 +1071,6 @@
     "gol_squadra": 35,
     "partite_squadra": 18,
     "quota_gol": 3
-   },
-   {
-    "nome": "I. Hamache",
-    "squadra": "Cambuur",
-    "tipo": "Questionable",
-    "motivo": "Injury",
-    "pres": 16,
-    "tit": 15,
-    "min": 1229,
-    "gol": 7,
-    "ass": 4,
-    "voto": 7.5,
-    "gol_squadra": 35,
-    "partite_squadra": 18,
-    "quota_gol": 20
    },
    {
     "nome": "D. van der Werff",
@@ -1134,6 +1118,21 @@
     "quota_gol": 0
    },
    {
+    "nome": "J. Berkhout",
+    "squadra": "Cambuur",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 4,
+    "tit": 2,
+    "min": 206,
+    "gol": 0,
+    "ass": 0,
+    "voto": 5.64,
+    "gol_squadra": 35,
+    "partite_squadra": 18,
+    "quota_gol": 0
+   },
+   {
     "nome": "T. Hernes",
     "squadra": "Groningen",
     "tipo": "Missing Fixture",
@@ -1149,24 +1148,9 @@
     "quota_gol": 0
    },
    {
-    "nome": "N. Brandis",
-    "squadra": "Groningen",
-    "tipo": "Questionable",
-    "motivo": "Inactive",
-    "pres": 3,
-    "tit": 0,
-    "min": 48,
-    "gol": 0,
-    "ass": 0,
-    "voto": 4.37,
-    "gol_squadra": 36,
-    "partite_squadra": 17,
-    "quota_gol": 0
-   },
-   {
     "nome": "J. Mosselaar",
     "squadra": "Groningen",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Ankle Injury",
     "pres": 1,
     "tit": 0,
@@ -1271,7 +1255,7 @@
     "nome": "W. Weghorst",
     "squadra": "Twente",
     "tipo": "Missing Fixture",
-    "motivo": "Inactive",
+    "motivo": "Injury",
     "pres": 25,
     "tit": 24,
     "min": 1990,
@@ -1447,10 +1431,10 @@
    "L. Dunk (Brighton)",
    "E. Ferguson (Brighton)",
    "K. Mitoma (Brighton)",
-   "S. Tzimas (Brighton)",
    "M. Yalcouye (Brighton)",
    "Z. Yohanna (Brighton)",
    "P. Struijk (Brighton)",
+   "S. Tzimas (Brighton)",
    "D. Furlong (Ipswich)",
    "E. Palacios (Ipswich)"
   ],
@@ -1560,7 +1544,7 @@
    {
     "nome": "S. Tzimas",
     "squadra": "Brighton",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Knee Injury"
    }
   ],
@@ -1749,10 +1733,10 @@
    "O. Alderete (Sunderland)",
    "D. Ballard (Sunderland)",
    "A. Browne (Sunderland)",
-   "W. Isidor (Sunderland)",
    "R. Mundle (Sunderland)",
    "C. Talbi (Sunderland)",
    "G. Xhaka (Sunderland)",
+   "W. Isidor (Sunderland)",
    "E. Le Fee (Sunderland)",
    "C. Rigg (Sunderland)",
    "N. Sadiki (Sunderland)",
@@ -1857,7 +1841,7 @@
    {
     "nome": "W. Isidor",
     "squadra": "Sunderland",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Muscle Injury",
     "pres": 18,
     "tit": 10,
@@ -2363,8 +2347,8 @@
  },
  "1575260": {
   "assenti": [
-   "I. Matanovic (SC Freiburg)",
    "D. Scherhant (SC Freiburg)",
+   "I. Matanovic (SC Freiburg)",
    "J. Chabot (VfB Stuttgart)",
    "R. Hendriks (VfB Stuttgart)",
    "Y. Spalt (VfB Stuttgart)"
@@ -2373,7 +2357,7 @@
    {
     "nome": "I. Matanovic",
     "squadra": "SC Freiburg",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Foot Injury",
     "pres": 23,
     "tit": 18,
@@ -2418,7 +2402,7 @@
    {
     "nome": "D. Scherhant",
     "squadra": "SC Freiburg",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Toe Injury",
     "pres": 17,
     "tit": 13,
@@ -2685,16 +2669,18 @@
  },
  "1552264": {
   "assenti": [
+   "M. Meulensteen (GO Ahead Eagles)",
    "P. Saathof (GO Ahead Eagles)",
    "D. James (GO Ahead Eagles)",
    "R. Margaret (GO Ahead Eagles)",
-   "M. Meulensteen (GO Ahead Eagles)",
-   "D. Blind (Ajax)",
+   "S. I. Sigurdarson (GO Ahead Eagles)",
    "K. Dolberg (Ajax)",
-   "O. Edvardsen (Ajax)",
    "J. Mokio (Ajax)",
    "O. Wijndal (Ajax)",
-   "M. Verkuijl (Ajax)"
+   "S. Berghuis (Ajax)",
+   "D. Blind (Ajax)",
+   "R. Bounida (Ajax)",
+   "O. Edvardsen (Ajax)"
   ],
   "assenti_peso": [
    {
@@ -2715,7 +2701,7 @@
    {
     "nome": "M. Meulensteen",
     "squadra": "GO Ahead Eagles",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Knee Injury",
     "pres": 16,
     "tit": 16,
@@ -2741,6 +2727,36 @@
     "gol_squadra": 82,
     "partite_squadra": 27,
     "quota_gol": 2
+   },
+   {
+    "nome": "S. Berghuis",
+    "squadra": "Ajax",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 17,
+    "tit": 14,
+    "min": 1012,
+    "gol": 4,
+    "ass": 7,
+    "voto": 7.42,
+    "gol_squadra": 82,
+    "partite_squadra": 27,
+    "quota_gol": 5
+   },
+   {
+    "nome": "S. I. Sigurdarson",
+    "squadra": "GO Ahead Eagles",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 16,
+    "tit": 8,
+    "min": 821,
+    "gol": 4,
+    "ass": 1,
+    "voto": 6.87,
+    "gol_squadra": 33,
+    "partite_squadra": 18,
+    "quota_gol": 12
    },
    {
     "nome": "D. James",
@@ -2775,7 +2791,7 @@
    {
     "nome": "D. Blind",
     "squadra": "Ajax",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Leg Injury",
     "pres": 9,
     "tit": 5,
@@ -2790,7 +2806,7 @@
    {
     "nome": "O. Edvardsen",
     "squadra": "Ajax",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Injury",
     "pres": 13,
     "tit": 3,
@@ -2801,6 +2817,21 @@
     "gol_squadra": 82,
     "partite_squadra": 27,
     "quota_gol": 2
+   },
+   {
+    "nome": "R. Bounida",
+    "squadra": "Ajax",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 10,
+    "tit": 4,
+    "min": 438,
+    "gol": 4,
+    "ass": 1,
+    "voto": 6.63,
+    "gol_squadra": 82,
+    "partite_squadra": 27,
+    "quota_gol": 5
    },
    {
     "nome": "R. Margaret",
@@ -2822,12 +2853,6 @@
     "squadra": "GO Ahead Eagles",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
-   },
-   {
-    "nome": "M. Verkuijl",
-    "squadra": "Ajax",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury"
    }
   ],
   "titolari": {
@@ -2869,15 +2894,34 @@
  "1584504": {
   "assenti": [
    "E. Agbadou (Beşiktaş)",
+   "T. Bulut (Beşiktaş)",
    "W. Ndidi (Beşiktaş)",
+   "L. Trossard (Beşiktaş)",
    "C. Bozdogan (Rizespor)",
    "Z. Gorgen (Rizespor)",
+   "Q. Laci (Rizespor)",
    "V. Mihaila (Rizespor)",
    "A. Mocsi (Rizespor)",
+   "I. Olawoyin (Rizespor)",
    "M. Sagnan (Rizespor)",
    "T. Sahin (Rizespor)"
   ],
   "assenti_peso": [
+   {
+    "nome": "L. Trossard",
+    "squadra": "Beşiktaş",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 20,
+    "tit": 18,
+    "min": 1425,
+    "gol": 3,
+    "ass": 5,
+    "voto": 7.33,
+    "gol_squadra": 49,
+    "partite_squadra": 27,
+    "quota_gol": 6
+   },
    {
     "nome": "E. Agbadou",
     "squadra": "Beşiktaş",
@@ -2892,6 +2936,36 @@
     "gol_squadra": 49,
     "partite_squadra": 27,
     "quota_gol": 0
+   },
+   {
+    "nome": "I. Olawoyin",
+    "squadra": "Rizespor",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 15,
+    "tit": 14,
+    "min": 1174,
+    "gol": 1,
+    "ass": 3,
+    "voto": 7.06,
+    "gol_squadra": 22,
+    "partite_squadra": 15,
+    "quota_gol": 5
+   },
+   {
+    "nome": "Q. Laci",
+    "squadra": "Rizespor",
+    "tipo": "Questionable",
+    "motivo": "Inactive",
+    "pres": 14,
+    "tit": 14,
+    "min": 1142,
+    "gol": 4,
+    "ass": 2,
+    "voto": 7.41,
+    "gol_squadra": 22,
+    "partite_squadra": 15,
+    "quota_gol": 18
    },
    {
     "nome": "M. Sagnan",
@@ -2937,6 +3011,21 @@
     "gol_squadra": 49,
     "partite_squadra": 27,
     "quota_gol": 2
+   },
+   {
+    "nome": "T. Bulut",
+    "squadra": "Beşiktaş",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 9,
+    "tit": 5,
+    "min": 433,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.49,
+    "gol_squadra": 49,
+    "partite_squadra": 27,
+    "quota_gol": 0
    },
    {
     "nome": "Z. Gorgen",
@@ -3038,14 +3127,13 @@
  "1557517": {
   "assenti": [
    "B. Saka (Arsenal)",
-   "M. Zubimendi (Arsenal)",
    "C. Baleba (Manchester United)",
-   "L. Martinez (Manchester United)",
    "B. Sesko (Manchester United)",
    "M. Ugarte (Manchester United)",
    "L. Yoro (Manchester United)",
    "M. Cunha (Manchester United)",
-   "M. de Ligt (Manchester United)"
+   "M. de Ligt (Manchester United)",
+   "L. Martinez (Manchester United)"
   ],
   "assenti_peso": [
    {
@@ -3066,7 +3154,7 @@
    {
     "nome": "L. Martinez",
     "squadra": "Manchester United",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Injury",
     "pres": 15,
     "tit": 13,
@@ -3136,21 +3224,6 @@
     "voto": 6.61,
     "gol_squadra": 31,
     "partite_squadra": 22,
-    "quota_gol": 0
-   },
-   {
-    "nome": "M. Zubimendi",
-    "squadra": "Arsenal",
-    "tipo": "Missing Fixture",
-    "motivo": "Muscle Injury",
-    "pres": 12,
-    "tit": 3,
-    "min": 394,
-    "gol": 0,
-    "ass": 1,
-    "voto": 6.74,
-    "gol_squadra": 44,
-    "partite_squadra": 24,
     "quota_gol": 0
    },
    {
@@ -3545,7 +3618,6 @@
    "H. Novoa (Alaves)",
    "M. Rodriguez (Alaves)",
    "A. Sivera (Alaves)",
-   "L. Boye (Alaves)",
    "F. Buonanotte (Elche)",
    "T. Lemar (Elche)",
    "F. Redondo Solari (Elche)",
@@ -3566,21 +3638,6 @@
     "gol_squadra": 34,
     "partite_squadra": 18,
     "quota_gol": 0
-   },
-   {
-    "nome": "L. Boye",
-    "squadra": "Alaves",
-    "tipo": "Questionable",
-    "motivo": "Muscle Injury",
-    "pres": 14,
-    "tit": 13,
-    "min": 997,
-    "gol": 7,
-    "ass": 1,
-    "voto": 6.54,
-    "gol_squadra": 34,
-    "partite_squadra": 18,
-    "quota_gol": 21
    },
    {
     "nome": "F. Redondo Solari",
@@ -4059,13 +4116,14 @@
  },
  "1552266": {
   "assenti": [
+   "Y. Gasiorowski (PSV Eindhoven)",
    "Mauro Junior (PSV Eindhoven)",
    "S. Mijnans (PSV Eindhoven)",
    "A. Nagalo (PSV Eindhoven)",
    "S. Ouaissa (PSV Eindhoven)",
+   "I. Perisic (PSV Eindhoven)",
    "A. Plea (PSV Eindhoven)",
    "J. Schouten (PSV Eindhoven)",
-   "I. Perisic (PSV Eindhoven)",
    "N. Fichtinger (PEC Zwolle)",
    "F. Krastev (PEC Zwolle)",
    "G. Rahajaan (PEC Zwolle)",
@@ -4090,7 +4148,7 @@
    {
     "nome": "I. Perisic",
     "squadra": "PSV Eindhoven",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Injury",
     "pres": 18,
     "tit": 16,
@@ -4120,7 +4178,7 @@
    {
     "nome": "R. Thomas",
     "squadra": "PEC Zwolle",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Knee Injury",
     "pres": 13,
     "tit": 13,
@@ -4130,6 +4188,21 @@
     "voto": 7.35,
     "gol_squadra": 17,
     "partite_squadra": 17,
+    "quota_gol": 0
+   },
+   {
+    "nome": "Y. Gasiorowski",
+    "squadra": "PSV Eindhoven",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 11,
+    "tit": 6,
+    "min": 507,
+    "gol": 0,
+    "ass": 0,
+    "voto": 5.82,
+    "gol_squadra": 58,
+    "partite_squadra": 23,
     "quota_gol": 0
    },
    {
@@ -4400,7 +4473,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Atalanta": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "M. Sportiello",
+     "R. Bellanova",
+     "T. Kristensen",
+     "G. Scalvini",
+     "D. Zappacosta",
+     "F. Kessié",
+     "Mario Pasalic",
+     "E. Elmas",
+     "C. De Ketelaere",
+     "N. Zalewski",
+     "N. Krstović"
+    ]
+   },
+   "Napoli": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "V. Milinković-Savić",
+     "Rafa Marín",
+     "B. Badiashile",
+     "M. Olivera",
+     "G. Di Lorenzo",
+     "B. Gilmour",
+     "S. McTominay",
+     "C. Favasuli",
+     "M. Politano",
+     "N. Lang",
+     "R. Højlund"
+    ]
+   }
+  },
+  "partita": "Atalanta - Napoli"
  },
  "1570497": {
   "assenti": [
@@ -4408,6 +4516,7 @@
    "B. Ede (Deportivo La Coruna)",
    "J. Gimenez (Deportivo La Coruna)",
    "P. Aubameyang (Deportivo La Coruna)",
+   "Z. Eddahchouri (Deportivo La Coruna)",
    "R. Asencio (Real Madrid)",
    "D. Huijsen (Real Madrid)",
    "Rodrygo (Real Madrid)"
@@ -4474,6 +4583,21 @@
     "quota_gol": 0
    },
    {
+    "nome": "Z. Eddahchouri",
+    "squadra": "Deportivo La Coruna",
+    "tipo": "Questionable",
+    "motivo": "Muscle Injury",
+    "pres": 7,
+    "tit": 2,
+    "min": 208,
+    "gol": 2,
+    "ass": 1,
+    "voto": 6.81,
+    "gol_squadra": 22,
+    "partite_squadra": 19,
+    "quota_gol": 9
+   },
+   {
     "nome": "N. Carrillo",
     "squadra": "Deportivo La Coruna",
     "tipo": "Missing Fixture",
@@ -4509,7 +4633,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
    }
-  ]
+  ],
+  "titolari": {
+   "Deportivo La Coruna": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Leo Román",
+     "Adrià Alti",
+     "L. Noubi",
+     "Miguel Loureiro",
+     "G. Quagliata",
+     "David Mella",
+     "L. Amatucci",
+     "Mario Soriano",
+     "Diego Villares",
+     "P. Aubameyang",
+     "B. Nsongo"
+    ]
+   },
+   "Real Madrid": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "T. Courtois",
+     "F. Valverde",
+     "I. Konaté",
+     "A. Rüdiger",
+     "Marc Cucurella",
+     "E. Camavinga",
+     "A. Tchouaméni",
+     "A. Güler",
+     "J. Bellingham",
+     "Y. Diomande",
+     "Kylian Mbappé"
+    ]
+   }
+  },
+  "partita": "Deportivo La Coruna - Real Madrid"
  },
  "1607366": {
   "titolari": {
@@ -7803,5 +7962,79 @@
    }
   },
   "partita": "USM Alger - CS Sfaxien"
+ },
+ "1570073": {
+  "titolari": {
+   "Castellón": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "R. Matthys",
+     "J. Mellot",
+     "Alberto Jiménez",
+     "Lucas Alcázar",
+     "Pablo Santiago",
+     "M. Orozco",
+     "Barri",
+     "Raúl Sánchez",
+     "Israel Suero",
+     "A. Jakobsen",
+     "Ousmane Camara"
+    ]
+   },
+   "Granada CF": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Alberto Flores",
+     "Sergio López",
+     "Juan José Flores Castro",
+     "Manu Lama",
+     "B. Diallo",
+     "Pedro Alemañ",
+     "Rubén Alcaraz",
+     "D. Rodriguez",
+     "M. Gambin",
+     "Jorge Pascual",
+     "José Arnáiz"
+    ]
+   }
+  },
+  "partita": "Castellón - Granada CF"
+ },
+ "1575579": {
+  "titolari": {
+   "Santa Clara": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Lucas França",
+     "Tiago Duarte",
+     "Henrique Silva",
+     "Emanuel Fernandes",
+     "Guilherme Romão",
+     "José Luís Rocha Tavares",
+     "Pedro Ferreira",
+     "Brenner Lucas Gonçalves Santos",
+     "JoÃ£o Vasconcelos",
+     "Sorriso",
+     "Gonçalo Paciência"
+    ]
+   },
+   "Vitória SC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "O. Zych",
+     "T. Strata",
+     "T. Borevković",
+     "A. Sidibé",
+     "T. Rodrigues",
+     "L. Doucet",
+     "Gonçalo Nogueira",
+     "Gustavo",
+     "Samu",
+     "O. Camara",
+     "A. Ndoye"
+    ]
+   }
+  },
+  "partita": "Santa Clara - Vitória SC"
  }
 }
