@@ -118,8 +118,8 @@
  },
  "1657302": {
   "assenti": [
-   "M. Johnsgard (Ham-Kam)",
-   "D. Al Saed (Ham-Kam)"
+   "D. Al Saed (Ham-Kam)",
+   "M. Johnsgard (Ham-Kam)"
   ],
   "assenti_peso": [
    {
@@ -140,7 +140,7 @@
    {
     "nome": "D. Al Saed",
     "squadra": "Ham-Kam",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Muscle Injury",
     "pres": 11,
     "tit": 1,
@@ -192,11 +192,12 @@
  "1584510": {
   "assenti": [
    "A. Batagov (Trabzonspor)",
+   "C. Canak (Trabzonspor)",
    "Fabinho (Trabzonspor)",
-   "M. Salah (Trabzonspor)",
+   "M. Mimaroglu (Trabzonspor)",
    "O. Yokuslu (Trabzonspor)",
+   "M. Salah (Trabzonspor)",
    "M. Haidara (Kocaelispor)",
-   "A. Jovanovic (Kocaelispor)",
    "Show (Kocaelispor)",
    "D. Agyei (Kocaelispor)"
   ],
@@ -204,7 +205,7 @@
    {
     "nome": "M. Salah",
     "squadra": "Trabzonspor",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Hamstring Injury",
     "pres": 22,
     "tit": 21,
@@ -277,22 +278,46 @@
     "quota_gol": 5
    },
    {
+    "nome": "M. Mimaroglu",
+    "squadra": "Trabzonspor",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 5,
+    "tit": 1,
+    "min": 122,
+    "gol": 0,
+    "ass": 1,
+    "voto": 5.71,
+    "gol_squadra": 43,
+    "partite_squadra": 23,
+    "quota_gol": 0
+   },
+   {
     "nome": "A. Batagov",
     "squadra": "Trabzonspor",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
    },
    {
+    "nome": "C. Canak",
+    "squadra": "Trabzonspor",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 0,
+    "tit": 0,
+    "min": 0,
+    "gol": 0,
+    "ass": 0,
+    "voto": null,
+    "gol_squadra": 43,
+    "partite_squadra": 23,
+    "quota_gol": 0
+   },
+   {
     "nome": "O. Yokuslu",
     "squadra": "Trabzonspor",
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
-   },
-   {
-    "nome": "A. Jovanovic",
-    "squadra": "Kocaelispor",
-    "tipo": "Missing Fixture",
-    "motivo": "Coach's Decision"
    }
   ],
   "titolari": {
@@ -337,6 +362,7 @@
    "E. Emegha (Chelsea)",
    "J. Hato (Chelsea)",
    "R. James (Chelsea)",
+   "J. Gittens (Chelsea)",
    "A. Garnacho (Aston Villa)",
    "L. Goretzka (Aston Villa)",
    "V. Lindelof (Aston Villa)",
@@ -431,6 +457,21 @@
     "voto": 6.53,
     "gol_squadra": 43,
     "partite_squadra": 24,
+    "quota_gol": 0
+   },
+   {
+    "nome": "J. Gittens",
+    "squadra": "Chelsea",
+    "tipo": "Questionable",
+    "motivo": "Ankle Injury",
+    "pres": 2,
+    "tit": 1,
+    "min": 55,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.52,
+    "gol_squadra": 38,
+    "partite_squadra": 18,
     "quota_gol": 0
    },
    {
@@ -885,5 +926,79 @@
    }
   },
   "partita": "VfL Wolfsburg W - Union Berlin W"
+ },
+ "1565341": {
+  "titolari": {
+   "Universitatea Craiova": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "Laurenţiu Popescu",
+     "Alexandru Crețu",
+     "Nikola Stevanović",
+     "Vladimir Screciu",
+     "Carlos Mora",
+     "Tudor Băluță",
+     "Alexandru Cicâldău",
+     "Nicușor Bancu",
+     "David Matei",
+     "Simon Elisor",
+     "Ștefan Baiaram"
+    ]
+   },
+   "Oţelul": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Cosmin Dur-Bozoancă",
+     "Dominick Zator",
+     "Giannis Christopoulos",
+     "Miguel Silva",
+     "Kazu",
+     "Matei Frunză",
+     "Andrei Ciobanu",
+     "Pedro Nuno",
+     "João Paulino",
+     "Patrick Fernandes",
+     "Andrézinho"
+    ]
+   }
+  },
+  "partita": "Universitatea Craiova - Oţelul"
+ },
+ "1555581": {
+  "titolari": {
+   "Maccabi Haifa": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "O. Niron",
+     "J. Bataille",
+     "N. Lonwijk",
+     "Tsunami",
+     "K. Saief",
+     "E. Azoulay",
+     "A. Muhammad",
+     "Y. Levi",
+     "Bruninho",
+     "Iyad Khalaili",
+     "A. Novaković"
+    ]
+   },
+   "Maccabi Tel Aviv": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "R. Mishpati",
+     "J. Tavernier",
+     "I. Ben Hamo",
+     "R. Shlomo",
+     "N. Ben Harush",
+     "I. Sissokho",
+     "O. Davida",
+     "Dor Peretz",
+     "G. Kanichowsky",
+     "H. Layous",
+     "E. Sokler"
+    ]
+   }
+  },
+  "partita": "Maccabi Haifa - Maccabi Tel Aviv"
  }
 }
