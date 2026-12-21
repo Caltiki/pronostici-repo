@@ -168,7 +168,8 @@
   "Sel": "Over",
   "Prob": 79.9,
   "Equa": 1.25,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2027-01-02",
@@ -294,8 +295,7 @@
   "Sel": "Over",
   "Prob": 74.0,
   "Equa": 1.35,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2027-01-02",
@@ -569,8 +569,7 @@
   "Sel": "X2 + Under 4.5",
   "Prob": 65.1,
   "Equa": 1.54,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2027-01-02",
@@ -3097,27 +3096,6 @@
  },
  {
   "Data": "2027-01-02",
-  "Ora": "16:15",
-  "Campionato": "Spain: Laliga",
-  "Partita": "Levante - Valencia",
-  "Casa": "Levante",
-  "Ospite": "Valencia",
-  "Linea_OU": 2.5,
-  "Gol_attesi": 2.64,
-  "Margine": 4.7,
-  "Movimento": null,
-  "Principale": "si",
-  "Schedina": "si",
-  "Fonte": "OddsAPI",
-  "Gruppo": "Under Over",
-  "Mercato": "OU 1.5",
-  "Sel": "Under",
-  "Prob": 26.0,
-  "Equa": 3.84,
-  "Rif_Book": "Pinnacle"
- },
- {
-  "Data": "2027-01-02",
   "Ora": "17:00",
   "Campionato": "France: Ligue 1",
   "Partita": "Brest - Marseille",
@@ -3168,6 +3146,27 @@
   "Linea_OU": 2.75,
   "Gol_attesi": 2.99,
   "Margine": 4.9,
+  "Movimento": null,
+  "Principale": "si",
+  "Schedina": "si",
+  "Fonte": "OddsAPI",
+  "Gruppo": "Under Over",
+  "Mercato": "OU 1.5",
+  "Sel": "Under",
+  "Prob": 20.1,
+  "Equa": 4.99,
+  "Rif_Book": "Pinnacle"
+ },
+ {
+  "Data": "2027-01-02",
+  "Ora": "20:45",
+  "Campionato": "Italy: Serie A",
+  "Partita": "Monza - AC Milan",
+  "Casa": "Monza",
+  "Ospite": "AC Milan",
+  "Linea_OU": 2.75,
+  "Gol_attesi": 2.99,
+  "Margine": 5.0,
   "Movimento": null,
   "Principale": "si",
   "Schedina": "si",

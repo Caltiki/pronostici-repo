@@ -504,8 +504,7 @@
   "Sel": "1X + Over 2.5",
   "Prob": 72.0,
   "Equa": 1.39,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2027-01-03",
@@ -906,7 +905,8 @@
   "Sel": "NoGol",
   "Prob": 64.0,
   "Equa": 1.56,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2027-01-03",
@@ -2985,6 +2985,27 @@
   "Sel": "X2 + NoGol",
   "Prob": 36.1,
   "Equa": 2.77,
+  "Rif_Book": "Pinnacle"
+ },
+ {
+  "Data": "2027-01-03",
+  "Ora": "16:15",
+  "Campionato": "Spain: Laliga",
+  "Partita": "Real Madrid - Getafe",
+  "Casa": "Real Madrid",
+  "Ospite": "Getafe",
+  "Linea_OU": 3.5,
+  "Gol_attesi": 3.81,
+  "Margine": 5.0,
+  "Movimento": null,
+  "Principale": "si",
+  "Schedina": "si",
+  "Fonte": "OddsAPI",
+  "Gruppo": "Gol NoGol",
+  "Mercato": "BTTS",
+  "Sel": "Gol",
+  "Prob": 36.0,
+  "Equa": 2.78,
   "Rif_Book": "Pinnacle"
  },
  {

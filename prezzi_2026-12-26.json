@@ -564,7 +564,8 @@
   "Mercato": "OU 1.5",
   "Sel": "Over",
   "Prob": 79.9,
-  "Equa": 1.25
+  "Equa": 1.25,
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-26",
@@ -607,8 +608,7 @@
   "Sel": "Over",
   "Prob": 79.9,
   "Equa": 1.25,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2026-12-26",
@@ -4461,7 +4461,8 @@
   "Mercato": "BTTS",
   "Sel": "Gol",
   "Prob": 60.2,
-  "Equa": 1.66
+  "Equa": 1.66,
+  "InSchedina": "si"
  },
  {
   "Data": "2026-12-26",
@@ -4521,8 +4522,7 @@
   "Mercato": "BTTS",
   "Sel": "Gol",
   "Prob": 60.0,
-  "Equa": 1.67,
-  "InSchedina": "si"
+  "Equa": 1.67
  },
  {
   "Data": "2026-12-26",
@@ -12508,26 +12508,6 @@
  {
   "Data": "2026-12-26",
   "Ora": "16:00",
-  "Campionato": "Scotland: Premiership",
-  "Partita": "Dundee FC - St. Mirren",
-  "Casa": "Dundee FC",
-  "Ospite": "St. Mirren",
-  "Linea_OU": 2.75,
-  "Gol_attesi": 2.99,
-  "Margine": 4.7,
-  "Movimento": 0.0,
-  "Principale": "si",
-  "Schedina": "si",
-  "Fonte": "AsianOdds",
-  "Gruppo": "Gol NoGol",
-  "Mercato": "BTTS",
-  "Sel": "NoGol",
-  "Prob": 40.0,
-  "Equa": 2.5
- },
- {
-  "Data": "2026-12-26",
-  "Ora": "16:00",
   "Campionato": "England: National League",
   "Partita": "Barrow - AFC Fylde",
   "Casa": "Barrow",
@@ -12586,6 +12566,26 @@
   "Prob": 39.8,
   "Equa": 2.52,
   "Rif_Book": "Pinnacle"
+ },
+ {
+  "Data": "2026-12-26",
+  "Ora": "16:00",
+  "Campionato": "Scotland: Premiership",
+  "Partita": "St Johnstone - Aberdeen",
+  "Casa": "St Johnstone",
+  "Ospite": "Aberdeen",
+  "Linea_OU": 2.75,
+  "Gol_attesi": 2.99,
+  "Margine": 4.8,
+  "Movimento": 0.0,
+  "Principale": "si",
+  "Schedina": "si",
+  "Fonte": "AsianOdds",
+  "Gruppo": "Gol NoGol",
+  "Mercato": "BTTS",
+  "Sel": "NoGol",
+  "Prob": 39.8,
+  "Equa": 2.51
  },
  {
   "Data": "2026-12-26",
@@ -14919,32 +14919,31 @@
  },
  {
   "Data": "2026-12-26",
+  "Ora": "16:00",
+  "Campionato": "Scotland: Premiership",
+  "Partita": "Dundee FC - St. Mirren",
+  "Casa": "Dundee FC",
+  "Ospite": "St. Mirren",
+  "Linea_OU": 2.75,
+  "Gol_attesi": 2.99,
+  "Margine": 4.7,
+  "Movimento": 0.0,
+  "Principale": "si",
+  "Schedina": "si",
+  "Fonte": "AsianOdds",
+  "Gruppo": "Under Over",
+  "Mercato": "OU 1.5",
+  "Sel": "Under",
+  "Prob": 20.1,
+  "Equa": 4.99
+ },
+ {
+  "Data": "2026-12-26",
   "Ora": "13:30",
   "Campionato": "England: Championship",
   "Partita": "Bolton Wanderers - Burnley",
   "Casa": "Bolton Wanderers",
   "Ospite": "Burnley",
-  "Linea_OU": 2.75,
-  "Gol_attesi": 2.99,
-  "Margine": 4.8,
-  "Movimento": null,
-  "Principale": "si",
-  "Schedina": "si",
-  "Fonte": "OddsAPI",
-  "Gruppo": "Under Over",
-  "Mercato": "OU 1.5",
-  "Sel": "Under",
-  "Prob": 20.1,
-  "Equa": 4.99,
-  "Rif_Book": "Pinnacle"
- },
- {
-  "Data": "2026-12-26",
-  "Ora": "16:00",
-  "Campionato": "England: Championship",
-  "Partita": "Blackburn Rovers - Birmingham City",
-  "Casa": "Blackburn Rovers",
-  "Ospite": "Birmingham City",
   "Linea_OU": 2.75,
   "Gol_attesi": 2.99,
   "Margine": 4.8,
