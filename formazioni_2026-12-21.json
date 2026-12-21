@@ -152,7 +152,42 @@
     "partite_squadra": 31,
     "quota_gol": 2
    }
-  ]
+  ],
+  "titolari": {
+   "Ham-Kam": {
+    "modulo": "5-3-2",
+    "titolari": [
+     "M. Sandberg",
+     "V. Jónsson",
+     "M. Gjone",
+     "F. Sjølstad",
+     "E. Amundsen-Day",
+     "A. Andresen",
+     "P. Metcalfe",
+     "L. Mares",
+     "A. Potur",
+     "Duarte Moreira",
+     "H. Udahl"
+    ]
+   },
+   "Kongsvinger": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "A. Gorodovoy",
+     "A. Hansen",
+     "V. Fors",
+     "M. Mbow",
+     "M. Flores",
+     "M. Sande",
+     "A. Dybevik",
+     "F. Christensen",
+     "M. Gjerstrøm",
+     "R. Christiansen",
+     "L. Langrekken"
+    ]
+   }
+  },
+  "partita": "Ham-Kam - Kongsvinger"
  },
  "1584510": {
   "assenti": [
@@ -259,7 +294,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Coach's Decision"
    }
-  ]
+  ],
+  "titolari": {
+   "Trabzonspor": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Onana",
+     "Wagner Pina",
+     "C. Nwaiwu",
+     "S. Savić",
+     "S. Lopes Cabral",
+     "T. Jabol-Folcarelli",
+     "M. Kabasakal",
+     "Mohamed Salah",
+     "O. Tufan",
+     "A. Şimşir",
+     "A. Habeşoğlu"
+    ]
+   },
+   "Kocaelispor": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "S. Öztaşdelen",
+     "U. Yıldız",
+     "A. Dijksteel",
+     "M. Maglica",
+     "R. Rivas",
+     "Mahamadou Susoho Sissoho",
+     "B. Kutlu",
+     "T. Bingöl",
+     "Gonçalo Santos Sousa",
+     "F. Ayé",
+     "M. Baku"
+    ]
+   }
+  },
+  "partita": "Trabzonspor - Kocaelispor"
  },
  "1557521": {
   "assenti": [
@@ -630,5 +700,190 @@
    }
   },
   "partita": "Al Riyadh - Al-Hilal Saudi FC"
+ },
+ "1603048": {
+  "titolari": {
+   "Al-Ittihad FC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "P. Rajković",
+     "Muhannad Al Shanqiti",
+     "Danilo Pereira",
+     "Ahmed Sharahili",
+     "F. Abdi",
+     "R. Rios",
+     "Mukhtar Ali",
+     "Marwan Al Sahafi",
+     "H. Aouar",
+     "S. Bergwijn",
+     "Y. En-Nesyri"
+    ]
+   },
+   "Al Shabab": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "M. Diaw",
+     "Abdullah Al Hawsawi",
+     "Mohammed Al Shwirekh",
+     "Ali Al Bulayhi",
+     "Dhari Al Anazi",
+     "Daniel Podence",
+     "J. Brownhill",
+     "T. Partey",
+     "Y. Carrasco",
+     "Roger Martínez",
+     "Y. Adli"
+    ]
+   }
+  },
+  "partita": "Al-Ittihad FC - Al Shabab"
+ },
+ "1603645": {
+  "titolari": {
+   "Krasava Ypsonas": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "Yuriy Avramenko",
+     "Fanos Katelaris",
+     "Luiyi de Lucas",
+     "Kristopher Da Graca",
+     "Andreas Georgiou",
+     "Dmytro Melnichenko",
+     "Giannis Kiakos",
+     "Diby Keita",
+     "Rubén Pardo",
+     "Yassine Bahassa",
+     "Kevin Luckassen Brobbey"
+    ]
+   },
+   "Omonia Aradippou": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Gabriel Pereira",
+     "Minas Antoniou",
+     "Jeremy Van Mullem",
+     "Vernon De Marco",
+     "Andreas Nikolaou",
+     "Niko Havelka",
+     "Achraf El Bouchataoui",
+     "Mathías González",
+     "Konstantinos Evripidou",
+     "Curtis Makosso",
+     "Sebastián Lomónaco"
+    ]
+   }
+  },
+  "partita": "Krasava Ypsonas - Omonia Aradippou"
+ },
+ "1585876": {
+  "titolari": {
+   "Manisa F.K.": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "V. Karakuş",
+     "K. Yurdakul",
+     "C. Hérelle",
+     "Y. Güreler",
+     "Y. Talum",
+     "B. Touré",
+     "A. Çankaya",
+     "J. Anziani",
+     "Y. Benrahou",
+     "C. Sylla",
+     "A. Vargas"
+    ]
+   },
+   "Sarıyer": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "I. Šehić",
+     "C. Karayel",
+     "J. Attamah",
+     "C. Osmanpaşa",
+     "E. Dikmen",
+     "H. Yeşilyurt",
+     "E. Karaca",
+     "A. Biyogo Poko",
+     "D. Davas",
+     "Y. Sen",
+     "M. Thiam"
+    ]
+   }
+  },
+  "partita": "Manisa F.K. - Sarıyer"
+ },
+ "1603646": {
+  "titolari": {
+   "Olympiakos": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "Christos Talichmanidis",
+     "Christoforos Frantzis",
+     "Eduardo Kunde",
+     "Henrique Gomes",
+     "Jean Felipe",
+     "Dominik Prokop",
+     "Constantinos Christou",
+     "Marios Pechlivanis",
+     "Zanos Savva",
+     "Panagiotis Kynigopoulos",
+     "Alexandros Lolis"
+    ]
+   },
+   "Pafos": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "Radosław Majecki",
+     "Yoram Zague",
+     "Jonatás Noro",
+     "David Goldar",
+     "Ken Sema",
+     "Murad Mammadov",
+     "Guga",
+     "Alexandre Brito",
+     "Biel",
+     "Lelê",
+     "Anderson Silva"
+    ]
+   }
+  },
+  "partita": "Olympiakos - Pafos"
+ },
+ "1593197": {
+  "titolari": {
+   "VfL Wolfsburg W": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "S. Johannes",
+     "T. Bjelde",
+     "L. Carleer",
+     "C. Küver",
+     "L. Bogaert",
+     "J. Minge",
+     "K. Bussy",
+     "S. Vallotto",
+     "E. Peddemors",
+     "C. Zicai",
+     "Cecilie Fløe Nielsen"
+    ]
+   },
+   "Union Berlin W": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "C. Bösl",
+     "T. Schneider",
+     "A. Tysiak",
+     "J. Veit",
+     "Judit Pujols",
+     "N. Reissner",
+     "L. Kamber",
+     "L. Hausicke",
+     "E. Campbell",
+     "L. Egli",
+     "S. Weidauer"
+    ]
+   }
+  },
+  "partita": "VfL Wolfsburg W - Union Berlin W"
  }
 }
