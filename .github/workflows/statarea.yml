@@ -2158,6 +2158,26 @@ jobs:
           python esiti_poisson.py --dati ghdata || \
             echo "::warning::esiti_poisson.py non e' andato a buon fine: Poisson senza giornate passate in questo giro."
 
+      # LA TABELLA DELLE SQUADRE (22/12): codice del fornitore e tutti i nomi
+      # con cui le fonti chiamano ogni squadra, imparati dagli archivi di
+      # gh-data. Nessuna richiesta a nessuno, meno di un minuto e mezzo. Sta
+      # prima del consensus medio, che la usa per unire la stessa partita
+      # scritta in modi diversi. Se manca o si ferma resta la tabella di
+      # ieri, e senza tabella il consensus lavora come prima.
+      - name: Tabella delle squadre
+        id: tabsquadre
+        if: always() && steps.clone.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 8
+        run: |
+          if [ ! -f tabella_squadre.py ]; then
+            echo "::warning::tabella_squadre.py non e' nel repository: passo saltato."
+            exit 0
+          fi
+          python tabella_squadre.py --dati ghdata --out ghdata || \
+            echo "::warning::tabella_squadre.py non e' andato a buon fine: resta la tabella di ieri."
+          ls -l ghdata/squadre_nomi.json 2>/dev/null || true
+
       # IL CONSENSUS MEDIO PER L'ADDON.
       # STA DOPO archivio_fonti.py di proposito: legge gli archivi che
       # quello step ha appena scritto, quindi invertirli vorrebbe dire
