@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21 07:38",
+ "aggiornato": "2026-12-22 07:38",
  "parametri": {
   "K_MERCATO": 0.5,
   "K_GOL": 0.02,
@@ -9,104 +9,104 @@
   "THETA": 0.08
  },
  "date": [
-  "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
- "partite_storico": 1153311,
- "partite_con_quote": 3903,
+ "partite_storico": 1153323,
+ "partite_con_quote": 3917,
  "misura": {
   "tutte": {
-   "partite": 3902,
-   "brier_modello": 0.6004,
-   "brier_pinnacle": 0.588,
-   "logloss_modello": 1.0042,
-   "logloss_pinnacle": 0.9864,
+   "partite": 3916,
+   "brier_modello": 0.6002,
+   "brier_pinnacle": 0.5878,
+   "logloss_modello": 1.0039,
+   "logloss_pinnacle": 0.986,
    "diff": 0.0124,
-   "t": 6.92,
+   "t": 6.96,
    "con_elo": {
-    "partite": 3899,
-    "brier_modello": 0.6003,
-    "brier_elo": 0.6053,
-    "brier_pinnacle": 0.5878,
-    "diff_modello_elo": -0.005,
-    "t": -3.07
+    "partite": 3913,
+    "brier_modello": 0.6001,
+    "brier_elo": 0.6052,
+    "brier_pinnacle": 0.5875,
+    "diff_modello_elo": -0.0051,
+    "t": -3.12
    },
    "over_under": {
-    "partite": 1146,
+    "partite": 1148,
     "brier_modello": 0.498,
     "brier_pinnacle": 0.4981,
     "diff": -0.0,
-    "t": -0.02
+    "t": -0.01
    }
   },
   "ultimi_14_giorni": {
-   "partite": 1181,
-   "brier_modello": 0.6026,
-   "brier_pinnacle": 0.5966,
-   "logloss_modello": 1.0054,
-   "logloss_pinnacle": 0.9976,
-   "diff": 0.006,
-   "t": 2.16,
+   "partite": 1145,
+   "brier_modello": 0.6067,
+   "brier_pinnacle": 0.6008,
+   "logloss_modello": 1.0113,
+   "logloss_pinnacle": 1.0036,
+   "diff": 0.0058,
+   "t": 2.11,
    "con_elo": {
-    "partite": 1181,
-    "brier_modello": 0.6026,
-    "brier_elo": 0.6152,
-    "brier_pinnacle": 0.5966,
-    "diff_modello_elo": -0.0126,
-    "t": -3.9
+    "partite": 1145,
+    "brier_modello": 0.6067,
+    "brier_elo": 0.6195,
+    "brier_pinnacle": 0.6008,
+    "diff_modello_elo": -0.0129,
+    "t": -3.94
    },
    "over_under": {
-    "partite": 358,
-    "brier_modello": 0.4956,
+    "partite": 344,
+    "brier_modello": 0.496,
     "brier_pinnacle": 0.4976,
-    "diff": -0.002,
-    "t": -0.44
+    "diff": -0.0017,
+    "t": -0.37
    }
   },
   "fiducia_alta": {
-   "partite": 228,
-   "brier_modello": 0.605,
-   "brier_pinnacle": 0.6056,
-   "logloss_modello": 1.0095,
-   "logloss_pinnacle": 1.0092,
-   "diff": -0.0006,
-   "t": -0.14,
+   "partite": 232,
+   "brier_modello": 0.607,
+   "brier_pinnacle": 0.608,
+   "logloss_modello": 1.012,
+   "logloss_pinnacle": 1.0123,
+   "diff": -0.001,
+   "t": -0.24,
    "con_elo": {
-    "partite": 228,
-    "brier_modello": 0.605,
-    "brier_elo": 0.6162,
-    "brier_pinnacle": 0.6056,
-    "diff_modello_elo": -0.0112,
-    "t": -1.57
+    "partite": 232,
+    "brier_modello": 0.607,
+    "brier_elo": 0.617,
+    "brier_pinnacle": 0.608,
+    "diff_modello_elo": -0.01,
+    "t": -1.43
    },
    "over_under": {
-    "partite": 74,
-    "brier_modello": 0.4793,
-    "brier_pinnacle": 0.4966,
-    "diff": -0.0173,
-    "t": -2.06
+    "partite": 75,
+    "brier_modello": 0.4798,
+    "brier_pinnacle": 0.4964,
+    "diff": -0.0166,
+    "t": -2.0
    }
   },
   "stesso_campionato": {
-   "partite": 3874,
-   "brier_modello": 0.6012,
-   "brier_pinnacle": 0.5897,
-   "logloss_modello": 1.0053,
-   "logloss_pinnacle": 0.9888,
+   "partite": 3888,
+   "brier_modello": 0.601,
+   "brier_pinnacle": 0.5894,
+   "logloss_modello": 1.005,
+   "logloss_pinnacle": 0.9884,
    "diff": 0.0115,
-   "t": 6.46,
+   "t": 6.5,
    "con_elo": {
-    "partite": 3871,
-    "brier_modello": 0.6011,
-    "brier_elo": 0.6065,
-    "brier_pinnacle": 0.5895,
-    "diff_modello_elo": -0.0054,
-    "t": -3.31
+    "partite": 3885,
+    "brier_modello": 0.6008,
+    "brier_elo": 0.6063,
+    "brier_pinnacle": 0.5892,
+    "diff_modello_elo": -0.0055,
+    "t": -3.36
    },
    "over_under": {
-    "partite": 1136,
+    "partite": 1138,
     "brier_modello": 0.4977,
     "brier_pinnacle": 0.498,
     "diff": -0.0003,
