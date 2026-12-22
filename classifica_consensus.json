@@ -1,19 +1,19 @@
 {
  "medio": {
   "copertura": {
-   "1": 35501,
-   "2": 6412,
-   "3": 4115,
-   "4": 2119,
+   "1": 35572,
+   "2": 6428,
+   "3": 4136,
+   "4": 2124,
    "5": 868
   },
-  "totale": 49015,
+  "totale": 49128,
   "brier": 0.5764,
-  "brier_clima": 0.6406,
+  "brier_clima": 0.6407,
   "fonti": [
    {
     "nome": "betimate",
-    "partite": 47501,
+    "partite": 47614,
     "brier": 0.5773,
     "brier_media": 0.5759
    },
@@ -25,31 +25,31 @@
    },
    {
     "nome": "ratingbet",
-    "partite": 3728,
-    "brier": 0.5717,
-    "brier_media": 0.5755
+    "partite": 3757,
+    "brier": 0.5722,
+    "brier_media": 0.5762
    },
    {
     "nome": "soccersite",
-    "partite": 10770,
-    "brier": 0.5899,
-    "brier_media": 0.5816
+    "partite": 10807,
+    "brier": 0.59,
+    "brier_media": 0.5817
    },
    {
     "nome": "statarea",
-    "partite": 6860,
+    "partite": 6867,
     "brier": 0.6006,
-    "brier_media": 0.5946
+    "brier_media": 0.5947
    }
   ],
   "mercato": {
-   "partite": 14210,
+   "partite": 14275,
    "poche": false,
-   "brier": 0.5862,
-   "brier_mercato": 0.5737,
+   "brier": 0.5864,
+   "brier_mercato": 0.5739,
    "diff": 0.0125,
    "es": 0.0011,
-   "t": 11.59,
+   "t": 11.64,
    "ic": [
     0.0104,
     0.0146
@@ -57,10 +57,10 @@
    "per_fonte": [
     {
      "fonte": "Pinnacle",
-     "partite": 8715,
-     "diff": 0.0123,
+     "partite": 8763,
+     "diff": 0.0124,
      "es": 0.0013,
-     "t": 9.73
+     "t": 9.8
     },
     {
      "fonte": "AsianOdds",
@@ -71,22 +71,22 @@
     },
     {
      "fonte": "altri book",
-     "partite": 721,
-     "diff": 0.0049,
-     "es": 0.0052,
-     "t": 0.94
+     "partite": 740,
+     "diff": 0.0045,
+     "es": 0.0051,
+     "t": 0.88
     },
     {
      "fonte": "FootyMetrics",
-     "partite": 90,
-     "diff": -0.0018,
-     "es": 0.0177,
-     "t": -0.1
+     "partite": 88,
+     "diff": 0.0008,
+     "es": 0.018,
+     "t": 0.04
     }
    ]
   }
  },
- "aggiornato": "2026-12-21 23:54",
+ "aggiornato": "2026-12-22 04:04",
  "accordo": {
   "totale": 4794,
   "prende": {
