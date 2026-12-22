@@ -99,7 +99,42 @@
     "partite_squadra": 24,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Mansfield Town": {
+    "modulo": "3-1-4-2",
+    "titolari": [
+     "L. Roberts",
+     "Baily Cargill",
+     "A. Oshilaja",
+     "R. Sweeney",
+     "L. Reed",
+     "N. Moriah-Welsh",
+     "J. Russell",
+     "G. Abbott",
+     "S. McLaughlin",
+     "L. Akins",
+     "M. Smith"
+    ]
+   },
+   "Leyton Orient": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "N. Baxter",
+     "F. Stevens",
+     "A. Gilchrist",
+     "W. Forrester",
+     "S. Boniface",
+     "A. Gilbert",
+     "I. El Mizouni",
+     "A. Connolly",
+     "A. Dobra",
+     "Y. Akhamrich",
+     "J. Kabia"
+    ]
+   }
+  },
+  "partita": "Mansfield Town - Leyton Orient"
  },
  "1598116": {
   "titolari": {
@@ -692,5 +727,42 @@
    }
   },
   "partita": "Caernarfon Town - Haverfordwest County AFC"
+ },
+ "1643514": {
+  "titolari": {
+   "Inter": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "Ivan Provedel",
+     "Benjamin Pavard",
+     "Manuel Akanji",
+     "Alessandro Bastoni",
+     "Djed Spence",
+     "Nicolò Barella",
+     "Petar Sučić",
+     "Piotr Zieliński",
+     "Federico Dimarco",
+     "Marcus Thuram",
+     "Lautaro Martínez"
+    ]
+   },
+   "Lazio": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Christos Mandas",
+     "Romano Floriani Mussolini",
+     "Diogo Leite",
+     "Oliver Provstgaard",
+     "Nuno Tavares",
+     "Davide Frattesi",
+     "Reda Belahyane",
+     "Kenneth Taylor",
+     "Gustav Isaksen",
+     "Tijjani Noslin",
+     "Mattia Zaccagni"
+    ]
+   }
+  },
+  "partita": "Inter - Lazio"
  }
 }
