@@ -138,8 +138,7 @@
   "Mercato": "Esito + Gol",
   "Sel": "1X + Under 4.5",
   "Prob": 71.5,
-  "Equa": 1.4,
-  "InSchedina": "si"
+  "Equa": 1.4
  },
  {
   "Data": "2027-02-28",
@@ -280,7 +279,8 @@
   "Mercato": "1X2",
   "Sel": "1",
   "Prob": 60.2,
-  "Equa": 1.66
+  "Equa": 1.66,
+  "InSchedina": "si"
  },
  {
   "Data": "2027-02-28",
@@ -761,5 +761,25 @@
   "Sel": "1 + NoGol",
   "Prob": 35.0,
   "Equa": 2.86
+ },
+ {
+  "Data": "2027-02-28",
+  "Ora": "13:00",
+  "Campionato": "Russia: Premier League",
+  "Partita": "Baltika - Rodina Moscow",
+  "Casa": "Baltika",
+  "Ospite": "Rodina Moscow",
+  "Linea_OU": 2.5,
+  "Gol_attesi": 2.67,
+  "Margine": 1.6,
+  "Movimento": 1.9,
+  "Principale": "",
+  "Schedina": "si",
+  "Fonte": "AsianOdds",
+  "Gruppo": "1X2",
+  "Mercato": "1X2",
+  "Sel": "X",
+  "Prob": 24.1,
+  "Equa": 4.16
  }
 ]
