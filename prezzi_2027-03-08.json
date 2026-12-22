@@ -57,7 +57,8 @@
   "Mercato": "OU 1.5",
   "Sel": "Over",
   "Prob": 79.9,
-  "Equa": 1.25
+  "Equa": 1.25,
+  "InSchedina": "si"
  },
  {
   "Data": "2027-03-08",
@@ -239,8 +240,7 @@
   "Mercato": "1X2",
   "Sel": "2",
   "Prob": 62.6,
-  "Equa": 1.6,
-  "InSchedina": "si"
+  "Equa": 1.6
  },
  {
   "Data": "2027-03-08",
@@ -696,10 +696,10 @@
   "Principale": "",
   "Schedina": "si",
   "Fonte": "AsianOdds",
-  "Gruppo": "1X2",
-  "Mercato": "1X2",
-  "Sel": "X",
-  "Prob": 21.3,
-  "Equa": 4.7
+  "Gruppo": "Under Over",
+  "Mercato": "OU 1.5",
+  "Sel": "Under",
+  "Prob": 20.1,
+  "Equa": 4.99
  }
 ]
