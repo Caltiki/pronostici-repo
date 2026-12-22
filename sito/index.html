@@ -4068,6 +4068,10 @@
           (gol ? risHtml(gol, ep, ep ? titoloEp : "risultato finale") : "") +
           (r0.Campionato ? '<span class="chip chip-lega" data-lega="' + esc(r0.Campionato) + '" title="Tocca: solo le partite di questo campionato">' + esc(r0.Campionato) + "</span>" : "") +
           chipFonte(r0) +
+          // (273) il margine anche qui, come in Mercato e nelle righe degli
+          // esiti (e' lo stesso per tutta la partita): mancava solo qui
+          (function () { var fp = fiducia(num(r0.Margine), r0.Fonte);
+            return fp ? '<span class="pill pill-marg ' + fp[0] + '" data-marg="' + fp[0] + '" title="' + esc(fp[1]) + ' \u00b7 tocca: solo queste">margine ' + f1(num(r0.Margine)) + "%</span>" : ""; })() +
           pillConsenso(g.filter(function (x) { return x._cons; })[0]) +
           (eAltroBook(r0.Fonte) ? '<span class="chip" title="Pinnacle non quota questa partita: prezzo da ' + esc(r0.Fonte) + '">quota ' + esc(r0.Fonte) + "</span>" : "") + "</div>" +
           '<div class="partita">' + partitaHtml(r0.Casa, r0.Ospite, r0.Partita, campiRiga(r0)) + "</div>" + PROB_CARTA + sqHtml(r0) +
