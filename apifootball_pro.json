@@ -260,12 +260,141 @@
     25.1,
     26.0,
     "07:08"
+   ],
+   "1601157": [
+    82.4,
+    11.7,
+    5.9,
+    "15:07"
+   ],
+   "1642038": [
+    9.6,
+    16.8,
+    73.7,
+    "15:07"
+   ],
+   "1654180": [
+    84.5,
+    12.0,
+    3.4,
+    "15:07"
+   ],
+   "1635381": [
+    35.0,
+    30.5,
+    34.5,
+    "15:07"
+   ],
+   "1635382": [
+    52.8,
+    26.1,
+    21.1,
+    "15:07"
+   ],
+   "1630698": [
+    48.2,
+    32.3,
+    19.5,
+    "15:07"
+   ],
+   "1635383": [
+    23.2,
+    27.9,
+    48.9,
+    "15:07"
+   ],
+   "1630599": [
+    52.5,
+    30.0,
+    17.6,
+    "15:07"
+   ],
+   "1601169": [
+    33.0,
+    24.7,
+    42.3,
+    "15:07"
+   ],
+   "1648562": [
+    45.0,
+    28.7,
+    26.3,
+    "15:07"
+   ],
+   "1648563": [
+    28.4,
+    33.7,
+    38.0,
+    "15:07"
+   ],
+   "1648564": [
+    39.7,
+    32.1,
+    28.2,
+    "15:07"
+   ],
+   "1648566": [
+    27.1,
+    33.6,
+    39.3,
+    "15:07"
+   ],
+   "1654396": [
+    76.1,
+    15.2,
+    8.8,
+    "15:07"
+   ],
+   "1654402": [
+    89.9,
+    6.4,
+    3.8,
+    "15:07"
+   ],
+   "1659601": [
+    61.0,
+    22.2,
+    16.8,
+    "15:07"
+   ],
+   "1578850": [
+    9.7,
+    15.1,
+    75.2,
+    "15:07"
+   ],
+   "1547077": [
+    23.8,
+    24.2,
+    52.0,
+    "15:07"
+   ],
+   "1659617": [
+    55.7,
+    25.2,
+    19.1,
+    "15:07"
+   ],
+   "1547080": [
+    35.7,
+    22.8,
+    41.5,
+    "15:07"
+   ],
+   "1659618": [
+    78.6,
+    12.9,
+    8.5,
+    "15:07"
    ]
   }
  },
  "avvisati": {
   "data": "2026-12-23",
-  "id": []
+  "id": [
+   "1654181",
+   "1643088"
+  ]
  },
  "infortuni": "2026-12-23 14:07",
  "mercati_visti": [
@@ -290,11 +419,9 @@
   "Total Corners (1st Half)"
  ],
  "stat_tentativi": {
-  "1655916": 2,
-  "1655917": 2,
-  "1654397": 1,
-  "1655918": 1,
-  "1655919": 1
+  "1654397": 2,
+  "1655918": 2,
+  "1655919": 2
  },
  "statistiche_viste": [
   "Ball Possession",
@@ -320,53 +447,53 @@
  "bookmakers": "2026-12-23 07:08",
  "confronto_book": {
   "William Hill": [
-   6230,
-   5906.460338724864,
-   65182.31273102251
+   6239,
+   5916.662155355604,
+   65276.150920659624
   ],
   "Bet365": [
-   6167,
-   7467.723632881916,
-   51419.360937530444
+   6176,
+   7478.345544167268,
+   51515.941560070896
   ],
   "Marathonbet": [
-   6472,
-   5590.0274258981735,
-   57525.994540551656
+   6484,
+   5600.043773249135,
+   57658.412908763
   ],
   "Betfair": [
-   4860,
-   3364.6417605776205,
-   42992.259209236596
+   4870,
+   3370.352395820432,
+   43081.16425128248
   ],
   "BetVictor": [
-   5732,
-   4965.269718244306,
-   55367.97392424718
+   5741,
+   4973.528553220996,
+   55453.4881787116
   ],
   "SBO": [
-   4103,
-   6022.101217817681,
-   56095.45187942903
+   4107,
+   6027.975169857096,
+   56164.97243381589
   ],
   "1xBet": [
-   6428,
-   5601.6921477651085,
-   48868.47892450161
+   6440,
+   5611.208537302204,
+   48985.66678974573
   ],
   "Betano": [
-   5196,
-   5330.13295957369,
-   35574.39255378215
+   5208,
+   5340.216824161764,
+   35678.66419174869
   ],
   "Dafabet": [
-   3831,
-   3740.4996840432345,
-   24275.86253413716
+   3840,
+   3748.0446827954406,
+   24335.960814163285
   ],
   "media dei book": [
-   6441,
-   4809.208686138784,
+   6453,
+   4817.038711315113,
    0.0
   ]
  },
@@ -387,22 +514,22 @@
  "esempio_giocatore": "{\"player\": {\"id\": 178, \"name\": \"Lucas Moura\", \"firstname\": \"Lucas\", \"lastname\": \"Rodrigues Moura da Silva\", \"age\": 33, \"birth\": {\"date\": \"1992-08-13\", \"place\": \"São Paulo\", \"country\": \"Brazil\"}, \"nationality\": \"Brazil\", \"height\": \"172\", \"weight\": \"72\", \"injured\": false, \"photo\": \"https://media.api-sports.io/football/players/178.png\"}, \"statistics\": [{\"team\": {\"id\": 126, \"name\": \"Sao Paulo\", \"logo\": \"https://media.api-sports.io/football/teams/126.png\"}, \"league\": {\"id\": 475, \"name\": \"Paulista - A1\", \"country\": \"Brazil\", \"logo\": \"https://media.api-sports.io/football/leagues/475.png\", \"flag\": \"https://media.api-sports.io/flags/br.svg\", \"season\": 2026}, \"games\": {\"appearences\": 9, \"lineups\": 7, \"minutes\": 604, \"number\": 7, \"position\": \"Attacker\", \"rating\": \"6.78\", \"captain\": false}, \"substitutes\": {\"in\": 2, \"out\": 7, \"bench\": 2}, \"shots\": {\"total\": 6, \"on\": 5}, \"goals\": {\"total\": 2, \"conceded\": 0, \"assists\": 0, \"saves\": null}, \"passes\": {\"total\": 159, \"key\": 9, \"accuracy\": null}, \"tackles\": {\"total\": 7, \"blocks\": null, \"interceptions\": 2}, \"duels\": {\"total\": 80, \"won\": 34}, \"dribbles\": {\"attempts\": 16, \"success\": 8, \"past\": null}, \"fouls\": {\"drawn\": 11, \"committed\": 4}, \"cards\": {\"yellow\": 1, \"yellowred\": 0, \"red\": 0}, \"penalty\": {\"won\": null, \"commited\": null, \"scored\": 0, \"missed\": 0, \"saved\": null}}, {\"team\": {\"id\": 126, \"name\": \"Sao Paulo\", \"logo\": \"https://media.api-sports.io/football/teams/126.png\"}, \"league\": {\"id\": 71, \"name\": \"Serie A\", \"country\": \"Brazil\", \"logo\": \"https://media.api-sports.io/football/leagues/71.png\", \"flag\": \"https://media.api-sports.io/flags/br.svg\", \"season\": 2026}, \"games\": {\"appearences\": 13, \"lineups\": 6, \"minutes\": 623, \"number\": 7, \"position\": \"Attacker\", \"rating\": \"6.76\", \"captain\": false}, \"substitutes\": {\"in\": 7, \"out\": 5, \"bench\": 7}, \"shots\": {\"total\": 12, \"on\": 7}, \"goals\": {\"total\": 2, \"conceded\": 0, \"assists\": 1, \"saves\": 0}, \"passes\": {\"total\": 220, \"key\": 9, \"accuracy\": 75}, \"tackles\": {\"total\": 9, \"blocks\": 0, \"interceptions\": 1}, \"duels\": {\"total\": 86, \"won\": 39}, \"dribbles\": {\"attempts\": 11, \"success\": 6, \"past\": null}, \"fouls\": {\"drawn\": 14, \"committed\": 9}, \"cards\": {\"yellow\": 1, \"yellowred\": 0, \"red\": 0}, \"penalty\": {\"won\": 0, \"commited\": 0, \"scored\": 1, \"missed\": 0, \"saved\": null}}]}",
  "costo_giro": {
   "data": "2026-12-23",
-  "oggi": 6,
+  "oggi": 9,
   "pieno": 16
  },
  "consumo_altri": {
   "data": "2026-12-23",
   "per_ora": 177,
-  "fine_restanti": 6133,
-  "fine_ora": "2026-12-23 14:08"
+  "fine_restanti": 5987,
+  "fine_ora": "2026-12-23 15:08"
  },
  "scorta": {
-  "ora": "2026-12-23 14:07",
-  "scorta": 3028,
-  "restanti": 6126,
-  "giri_rimasti": 9,
+  "ora": "2026-12-23 15:07",
+  "scorta": 2843,
+  "restanti": 5977,
+  "giri_rimasti": 8,
   "pieni_rimasti": 1,
-  "restanti_fine": 6035,
-  "margine": 3105
+  "restanti_fine": 5892,
+  "margine": 3144
  }
 }
