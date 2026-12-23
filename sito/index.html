@@ -2241,17 +2241,40 @@
 </head>
 <body>
 <script>
-  // (274) APP TV: A OGNI CLIC SI TORNAVA IN CIMA (22/12). A ogni OK l'app
-  // rimette il fuoco sulla pagina, che lo dava al primo pulsante, in alto,
-  // e scorreva fin li': la partita si apriva fuori vista. Qui il primo
-  // elemento che prende il fuoco e' invisibile e fermo sullo schermo,
-  // quindi la pagina non si muove. Solo dentro l'app ("; wv)"): su
-  // telefono e PC non cambia niente.
+  // (275) APP TV: A OGNI CLIC SI TORNAVA IN CIMA (22-23/12). A ogni OK l'app
+  // sposta il fuoco della pagina: secondo la versione di Android lo da' al
+  // primo elemento della pagina, oppure a quello che segue l'ultimo toccato
+  // (dopo "Domani", il menu dei giorni). Erano in alto, e la pagina ci
+  // scorreva: la partita si apriva fuori vista. Qui i primi due elementi
+  // sono invisibili e fermi sullo schermo, e dopo ogni clic il fuoco torna
+  // sul primo: qualunque dei due casi sia, la pagina non si muove. Solo
+  // dentro l'app ("; wv)"): su telefono e PC non cambia niente.
   if (/; wv\)/.test(navigator.userAgent)) (function () {
-    var a = document.createElement("span");
-    a.id = "primo-fuoco"; a.tabIndex = 0;
-    a.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;outline:none";
-    document.body.insertBefore(a, document.body.firstChild);
+    function fermo() {
+      var a = document.createElement("span");
+      a.tabIndex = 0;
+      a.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;outline:none";
+      document.body.insertBefore(a, document.body.firstChild);
+      return a;
+    }
+    fermo();
+    var primo = fermo();
+    function torna() { primo.focus({ preventScroll: true }); }
+    function scrive(e) { return !!e && /^(INPUT|TEXTAREA|SELECT)$/.test(e.tagName); }
+    document.addEventListener("click", function () {
+      setTimeout(function () { if (!scrive(document.activeElement)) torna(); }, 0);
+    }, true);
+    document.addEventListener("change", function (ev) {
+      if (ev.target.tagName === "SELECT") setTimeout(torna, 0);
+    }, true);
+    // la casella di ricerca tiene il fuoco finche' si vede
+    window.addEventListener("scroll", function () {
+      var e = document.activeElement;
+      if (!e || e === primo || e === document.body) return;
+      var r = e.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > window.innerHeight) torna();
+    }, { passive: true });
+    torna();
   })();
 </script>
 <main>
