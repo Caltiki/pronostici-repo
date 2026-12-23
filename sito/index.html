@@ -9926,6 +9926,188 @@
     if (v == null && p.Ids) v = p.Ids[i];
     return v == null ? "" : String(v);
   }
+  // (276) DAL NOME AL NUMERO DELLA SQUADRA, su campionati_index.json. Torna
+  // una funzione (nome, lega) -> { id, L (campionato) } oppure null.
+  function cercaSquadra(leghe) {
+    // (194) SENZA NUMERO DI SQUADRA, PER NOME. Le partite oltre i tre
+    // giorni (o non agganciate al fornitore dei dati) non hanno il numero:
+    // si cerca la squadra per nome, prima nel campionato della partita
+    // (stesso nome di lega: "Germany 2. Bundesliga"), con la somiglianza
+    // dei nomi e un vincitore netto; fuori dal campionato (coppe) solo col
+    // nome identico e una squadra sola. Nel dubbio, niente link.
+    // femminile, giovanili e squadre B sono un'altra squadra: "Melbourne
+    // Victory W" non e' "Melbourne Victory"
+    var tipo = tipoSquadra;
+    return function (nome, lega) {
+      var q = normNome(nome), lg = normNome(lega), tq = tipo(nome) + "|" + tipo(lega).replace("B", "");
+      if (!q) return null;
+      // (242) le stesse parole in un altro ordine sono lo stesso campionato:
+      // la scheda dice "Prva Liga Serbia", Campionati "Serbia Prva Liga"
+      // (15/12, FK Backa Topola senza link perche' la lega non si trovava
+      // e fuori dalla lega vale solo il nome identico, "TSC Backa Topola")
+      var parole = function (t) { return normNome(t).split(" ").filter(Boolean); };
+      var pl = parole(lega);
+      // (267) IL GIRONE NON CONTA (17/12, Desenzano senza link): AsianOdds
+      // scrive "Italy: Serie C - Group C" anche per le squadre del girone
+      // A, i Campionati "Italy Serie C - Girone A". Senza girone e gruppo
+      // finale i tre gironi sono lo stesso campionato, e la squadra si
+      // cerca in tutti e tre (il vincitore deve restare netto).
+      var senzaGirone = function (t) {
+        return normNome(t).replace(/\b(group|girone|grupo|gruppe|groupe|grupa|zone|conference|division|div)\s+[a-z0-9]{1,2}$/, "").trim();
+      };
+      var lgS = senzaGirone(lega), plS = lgS.split(" ").filter(Boolean);
+      var stessa = leghe.filter(function (l) {
+        var n = normNome(l.nome);
+        if (!(lg && n)) return false;
+        if (n === lg || lg.indexOf(n) >= 0 || n.indexOf(lg) >= 0) return true;
+        var pn = parole(l.nome), corte = pn.length <= pl.length ? pn : pl, lunghe = corte === pn ? pl : pn;
+        if (corte.length >= 2 && corte.every(function (w) { return lunghe.indexOf(w) >= 0; })) return true;
+        var nS = senzaGirone(l.nome);
+        if (!(nS && lgS) || (nS === n && lgS === lg)) return false;
+        var a = nS.split(" "), c2 = a.length <= plS.length ? a : plS, l2 = c2 === a ? plS : a;
+        return c2.length >= 2 && c2.every(function (w) { return l2.indexOf(w) >= 0; });
+      });
+      var best = null, secondo = 0;
+      stessa.forEach(function (l) {
+        for (var id in (l.sq || {})) {
+          if (tipo(l.sq[id]) + "|" + tipo(l.nome).replace("B", "") !== tq) continue;
+          var v = simile(nome, l.sq[id]);
+          if (!best || v > best.v) { if (best) secondo = Math.max(secondo, best.v); best = { v: v, id: id, L: String(l.id) }; }
+          else secondo = Math.max(secondo, v);
+        }
+      });
+      if (best && best.v >= 0.7 && best.v - secondo >= 0.1) return best;
+      var esatti = [];
+      leghe.forEach(function (l) { for (var id in (l.sq || {})) if (normNome(l.sq[id]) === q) esatti.push({ id: id, L: String(l.id) }); });
+      if (esatti.length === 1) return esatti[0];
+      // (267) IL NOME CORTO DENTRO QUELLO LUNGO, a parole intere
+      // ("Dortmund" in "Borussia Dortmund", "Desenzano" in "Desenzano
+      // Calvina"): solo nel campionato della partita o, se non c'e' (coppe
+      // nazionali), nello stesso paese; una squadra sola. Provato il 17/12
+      // su 2.168 squadre di Pinnacle e AsianOdds: +108 link, nessuno
+      // sbagliato. Fuori dal campionato no: "Hearts" in Scozia e' Heart Of
+      // Midlothian, non Kelty Hearts della League Two.
+      var bx = function (t) { return nomeBex(t).split(" ").filter(Boolean); };
+      var pq = bx(nome), uno = function (o) { var k = Object.keys(o); return k.length === 1 ? o[k[0]] : null; };
+      if (!pq.length || pq.join(" ").length < 4) return null;
+      var paese = normNome(lega).split(" ")[0];
+      var dove2 = stessa.length ? stessa : leghe.filter(function (l) { return normNome(l.nome).split(" ")[0] === paese; });
+      var tn = tipo(nome), cont = {}, inv = {}, ug = {};
+      dove2.forEach(function (l) {
+        for (var id in (l.sq || {})) {
+          if (tipo(l.sq[id]) !== tn) continue;
+          var ps = bx(l.sq[id]);
+          if (pq.every(function (w) { return ps.indexOf(w) >= 0; })) cont[id] = { id: id, L: String(l.id) };
+          // al contrario ("York City" e' "York") solo nello stesso campionato
+          if (stessa.length && ps.length && ps.join(" ").length >= 4 && ps.every(function (w) { return pq.indexOf(w) >= 0; })) inv[id] = { id: id, L: String(l.id) };
+        }
+      });
+      var t1 = uno(cont) || uno(inv);
+      if (t1) return t1;
+      // coppe internazionali (nessun campionato del paese): lo stesso nome
+      // senza FC/SC/FK, una sola squadra in tutti i campionati
+      if (!dove2.length) {
+        var q2 = nomeBex(nome);
+        leghe.forEach(function (l) { for (var id in (l.sq || {})) if (tipo(l.sq[id]) === tn && nomeBex(l.sq[id]) === q2) ug[id] = { id: id, L: String(l.id) }; });
+        return uno(ug);
+      }
+      return null;
+    };
+  }
+  // "F" femminile, "G" giovanili, "B" squadra B: tre squadre diverse
+  function tipoSquadra(t) {
+    var x = " " + normNome(t) + " ";
+    return (/ (w|women|woman|femenino|feminino|feminine|ladies|frauen|donne|femminile) /.test(x) ? "F" : "") +
+      ((/ u ?(1[5-9]|2[0-3]) /.test(x)) ? "G" : "") + (/ (ii|b|res|reserves|reserve|2) $/.test(x) ? "B" : "");
+  }
+  // (276) IL PAESE SCRITTO NEL NOME DEL CAMPIONATO, come lo scrive il file
+  // dell'Elo ("Saudi-Arabia"). Le fonti italiane lo scrivono in italiano.
+  var PAESI_IT = { "egitto": "Egypt", "egiziana": "Egypt", "inghilterra": "England", "galles": "Wales", "scozia": "Scotland", "scozzese": "Scotland",
+    "irlanda del nord": "Northern-Ireland", "irlanda": "Ireland", "italia": "Italy", "malesia": "Malaysia", "marocco": "Morocco", "marocchina": "Morocco",
+    "siria": "Syria", "thailandia": "Thailand", "thailandese": "Thailand", "libia": "Libya", "arabia saudita": "Saudi-Arabia", "giordania": "Jordan",
+    "irachena": "Iraq", "iraniana": "Iran", "libano": "Lebanon", "libanese": "Lebanon", "emirati arabi uniti": "United-Arab-Emirates", "giappone": "Japan",
+    "israele": "Israel", "portogallo": "Portugal", "turchia": "Turkey", "grecia": "Greece", "belgio": "Belgium", "giamaica": "Jamaica", "ruanda": "Rwanda" };
+  // (276) LA SQUADRA FRA QUELLE CHE HANNO L'ELO: nome identico (poi senza
+  // FC, SC...), stesso paese del campionato, stesso tipo, e una sola. Con
+  // "registro" (squadre_nomi.json) valgono anche i nomi usati dalle fonti:
+  // "Inter Milan", "Atl. Madrid". Coppe internazionali: il nome deve essere
+  // unico al mondo. Provato il 23/12 su 372 partite di cui si sa il numero:
+  // 710 squadre giuste, 34 non trovate, nessuna sbagliata.
+  function cercaElo(per, registro) {
+    var A = {}, B = {}, nomi = {}, paesi = {};
+    var metti = function (m, k, id) { if (k) { if (!m[k]) m[k] = {}; m[k][id] = true; } };
+    var uno = function (n, id) { metti(A, normNome(n), id); metti(B, nomeBex(n), id); };
+    for (var id in per) {
+      uno(per[id].nome, id);
+      if (per[id].paese) paesi[normNome(per[id].paese)] = per[id].paese;
+    }
+    var R = (registro && registro.squadre) || {};
+    for (var i in R) {
+      if (!per[i]) continue;
+      uno(R[i].nome, i);
+      nomi = R[i].nomi || {};
+      for (var f in nomi) (nomi[f] || []).forEach(function (n) { uno(n, i); });
+    }
+    for (var t in PAESI_IT) paesi[t] = PAESI_IT[t];
+    var lista = Object.keys(paesi).sort(function (a, b) { return b.length - a.length; });
+    return function (nome, lega) {
+      var x = " " + normNome(lega) + " ", tn = tipoSquadra(nome), donne = tipoSquadra(lega).indexOf("F") >= 0;
+      var k = lista.filter(function (p) { return x.indexOf(" " + p + " ") >= 0; })[0], paese = k ? paesi[k] : "";
+      var buone = function (o) {
+        return Object.keys(o || {}).filter(function (id) {
+          var s = per[id];
+          if (tipoSquadra(s.nome) !== tn || (paese && s.paese !== paese)) return false;
+          return !donne || (tn + tipoSquadra(s.camp)).indexOf("F") >= 0;
+        });
+      };
+      var c = buone(A[normNome(nome)]);
+      if (!c.length) c = buone(B[nomeBex(nome)]);
+      return c.length === 1 ? { id: c[0] } : null;
+    };
+  }
+  // I numeri delle due squadre di una partita, o null se una non e' sicura.
+  // "cerche": i modi di riconoscerle, in ordine. Lo stesso numero due volte
+  // e' un errore di nomi (Yokohama FC e Yokohama F. Marinos, 23/12): niente.
+  function idsPerNome(cerche, casa, osp, lega) {
+    var trova = function (n) {
+      for (var j = 0; j < cerche.length; j++) { var z = cerche[j](n, lega || ""); if (z) return String(z.id); }
+      return null;
+    };
+    var c = trova(casa), o = c ? trova(osp) : null;
+    return c && o && c !== o ? [c, o] : null;
+  }
+  // (276) I NUMERI PER L'ELO DI UNA PARTITA SENZA NUMERO. Prima i nomi del
+  // file dell'Elo, gia' caricato; solo se non basta si scarica il registro
+  // dei nomi. Il terzo numero e' il campionato (soglie sue), solo se le due
+  // squadre sono dello stesso e la partita e' di quello: in coppa no.
+  function idsElo(casa, osp, lega) {
+    if (!ELO.dati) return Promise.resolve(null);
+    var per = ELO.dati.per;
+    var stretto = function (t) { return normNome(t).replace(/ /g, ""); };
+    var chiudi = function (z) {
+      if (!z || !per[z[0]] || !per[z[1]]) return null;
+      var a = per[z[0]], b = per[z[1]];
+      return [z[0], z[1], a.campId != null && a.campId === b.campId && a.camp && stretto(lega).indexOf(stretto(a.camp)) >= 0 ? a.campId : null];
+    };
+    var primo = chiudi(idsPerNome([cercaElo(per, null)], casa, osp, lega));
+    if (primo) return Promise.resolve(primo);
+    return riconosci().then(function (cerche) { return chiudi(idsPerNome(cerche, casa, osp, lega)); });
+  }
+  // Tutti i modi di riconoscere una squadra: nomi dell'Elo, registro dei
+  // nomi, campionati. Si preparano una volta sola.
+  var RICONOSCI = null;
+  function riconosci() {
+    if (RICONOSCI) return Promise.resolve(RICONOSCI);
+    return Promise.all([caricaElo().catch(function () { return null; }),
+      leggiUrl(BASE + "squadre_nomi.json?t=" + Math.floor(Date.now() / 3600000), "squadre_nomi").catch(function () { return null; }),
+      campIndice().catch(function () { return null; })]).then(function (a) {
+      var cerche = [];
+      if (ELO.dati) { cerche.push(cercaElo(ELO.dati.per, null)); if (a[1]) cerche.push(cercaElo(ELO.dati.per, a[1])); }
+      if (a[2] && Array.isArray(a[2].campionati)) cerche.push(cercaSquadra(a[2].campionati));
+      if (cerche.length === 3) RICONOSCI = cerche;     // se un file non si e' letto si riprova
+      return cerche;
+    });
+  }
   function collegaSquadreHero() {
     var el = $cont.querySelectorAll(".hero .hero-nome[data-sqid]");
     if (!el.length) return;
@@ -9934,94 +10116,9 @@
       leghe.forEach(function (l) {
         if (l.sq && typeof l.sq === "object") for (var id in l.sq) if (!dove[id]) dove[id] = String(l.id);
       });
-      // (194) SENZA NUMERO DI SQUADRA, PER NOME. Le partite oltre i tre
-      // giorni (o non agganciate al fornitore dei dati) non hanno il numero:
-      // si cerca la squadra per nome, prima nel campionato della partita
-      // (stesso nome di lega: "Germany 2. Bundesliga"), con la somiglianza
-      // dei nomi e un vincitore netto; fuori dal campionato (coppe) solo col
-      // nome identico e una squadra sola. Nel dubbio, niente link.
-      // femminile, giovanili e squadre B sono un'altra squadra: "Melbourne
-      // Victory W" non e' "Melbourne Victory"
-      var tipo = function (t) {
-        var x = " " + normNome(t) + " ";
-        return (/ (w|women|woman|femenino|feminino|feminine|ladies|frauen|donne|femminile) /.test(x) ? "F" : "") +
-          ((/ u ?(1[5-9]|2[0-3]) /.test(x)) ? "G" : "") + (/ (ii|b|res|reserves|reserve|2) $/.test(x) ? "B" : "");
-      };
-      var perNome = function (nome, lega) {
-        var q = normNome(nome), lg = normNome(lega), tq = tipo(nome) + "|" + tipo(lega).replace("B", "");
-        if (!q) return null;
-        // (242) le stesse parole in un altro ordine sono lo stesso campionato:
-        // la scheda dice "Prva Liga Serbia", Campionati "Serbia Prva Liga"
-        // (15/12, FK Backa Topola senza link perche' la lega non si trovava
-        // e fuori dalla lega vale solo il nome identico, "TSC Backa Topola")
-        var parole = function (t) { return normNome(t).split(" ").filter(Boolean); };
-        var pl = parole(lega);
-        // (267) IL GIRONE NON CONTA (17/12, Desenzano senza link): AsianOdds
-        // scrive "Italy: Serie C - Group C" anche per le squadre del girone
-        // A, i Campionati "Italy Serie C - Girone A". Senza girone e gruppo
-        // finale i tre gironi sono lo stesso campionato, e la squadra si
-        // cerca in tutti e tre (il vincitore deve restare netto).
-        var senzaGirone = function (t) {
-          return normNome(t).replace(/\b(group|girone|grupo|gruppe|groupe|grupa|zone|conference|division|div)\s+[a-z0-9]{1,2}$/, "").trim();
-        };
-        var lgS = senzaGirone(lega), plS = lgS.split(" ").filter(Boolean);
-        var stessa = leghe.filter(function (l) {
-          var n = normNome(l.nome);
-          if (!(lg && n)) return false;
-          if (n === lg || lg.indexOf(n) >= 0 || n.indexOf(lg) >= 0) return true;
-          var pn = parole(l.nome), corte = pn.length <= pl.length ? pn : pl, lunghe = corte === pn ? pl : pn;
-          if (corte.length >= 2 && corte.every(function (w) { return lunghe.indexOf(w) >= 0; })) return true;
-          var nS = senzaGirone(l.nome);
-          if (!(nS && lgS) || (nS === n && lgS === lg)) return false;
-          var a = nS.split(" "), c2 = a.length <= plS.length ? a : plS, l2 = c2 === a ? plS : a;
-          return c2.length >= 2 && c2.every(function (w) { return l2.indexOf(w) >= 0; });
-        });
-        var best = null, secondo = 0;
-        stessa.forEach(function (l) {
-          for (var id in (l.sq || {})) {
-            if (tipo(l.sq[id]) + "|" + tipo(l.nome).replace("B", "") !== tq) continue;
-            var v = simile(nome, l.sq[id]);
-            if (!best || v > best.v) { if (best) secondo = Math.max(secondo, best.v); best = { v: v, id: id, L: String(l.id) }; }
-            else secondo = Math.max(secondo, v);
-          }
-        });
-        if (best && best.v >= 0.7 && best.v - secondo >= 0.1) return best;
-        var esatti = [];
-        leghe.forEach(function (l) { for (var id in (l.sq || {})) if (normNome(l.sq[id]) === q) esatti.push({ id: id, L: String(l.id) }); });
-        if (esatti.length === 1) return esatti[0];
-        // (267) IL NOME CORTO DENTRO QUELLO LUNGO, a parole intere
-        // ("Dortmund" in "Borussia Dortmund", "Desenzano" in "Desenzano
-        // Calvina"): solo nel campionato della partita o, se non c'e' (coppe
-        // nazionali), nello stesso paese; una squadra sola. Provato il 17/12
-        // su 2.168 squadre di Pinnacle e AsianOdds: +108 link, nessuno
-        // sbagliato. Fuori dal campionato no: "Hearts" in Scozia e' Heart Of
-        // Midlothian, non Kelty Hearts della League Two.
-        var bx = function (t) { return nomeBex(t).split(" ").filter(Boolean); };
-        var pq = bx(nome), uno = function (o) { var k = Object.keys(o); return k.length === 1 ? o[k[0]] : null; };
-        if (!pq.length || pq.join(" ").length < 4) return null;
-        var paese = normNome(lega).split(" ")[0];
-        var dove2 = stessa.length ? stessa : leghe.filter(function (l) { return normNome(l.nome).split(" ")[0] === paese; });
-        var tn = tipo(nome), cont = {}, inv = {}, ug = {};
-        dove2.forEach(function (l) {
-          for (var id in (l.sq || {})) {
-            if (tipo(l.sq[id]) !== tn) continue;
-            var ps = bx(l.sq[id]);
-            if (pq.every(function (w) { return ps.indexOf(w) >= 0; })) cont[id] = { id: id, L: String(l.id) };
-            // al contrario ("York City" e' "York") solo nello stesso campionato
-            if (stessa.length && ps.length && ps.join(" ").length >= 4 && ps.every(function (w) { return pq.indexOf(w) >= 0; })) inv[id] = { id: id, L: String(l.id) };
-          }
-        });
-        var t1 = uno(cont) || uno(inv);
-        if (t1) return t1;
-        // coppe internazionali (nessun campionato del paese): lo stesso nome
-        // senza FC/SC/FK, una sola squadra in tutti i campionati
-        if (!dove2.length) {
-          var q2 = nomeBex(nome);
-          leghe.forEach(function (l) { for (var id in (l.sq || {})) if (tipo(l.sq[id]) === tn && nomeBex(l.sq[id]) === q2) ug[id] = { id: id, L: String(l.id) }; });
-          return uno(ug);
-        }
-        return null;
-      };
+      // (276) il riconoscimento per nome sta in cercaSquadra: lo usano anche
+      // l'Elo della scheda e i link delle prossime partite
+      var perNome = cercaSquadra(leghe);
       el.forEach(function (n) {
         if (!n.getAttribute("data-sqid") || !dove[n.getAttribute("data-sqid")]) {
           var t = perNome(n.getAttribute("data-nome"), n.getAttribute("data-lega"));
@@ -10449,7 +10546,12 @@
         return Promise.all([calendarioPer(d), p.PinId != null ? formaFile(d) : null,
           p.PinId != null ? leggiUrl(BASE + "pinmercati_" + d + ".json?t=" + tt, "pinmercati_" + d).catch(function () { return null; }) : null,
           p.PinId != null && d <= oggi() ? leggiUrl(BASE + "statistiche_" + d + ".json?t=" + tt, "statistiche_" + d).catch(function () { return null; }) : null,
-          p.PinId != null ? Promise.all([caricaElo().catch(function () { return null; }), calendarioIds(d)]) : null,
+          // (276) l'Elo sempre: serve anche alle partite senza numero e a quelle
+          // oltre il calendario (idsElo le riconosce dai nomi)
+          Promise.all([caricaElo().catch(function () { return null; }), p.PinId != null ? calendarioIds(d) : null]).then(function (z) {
+            if (z[1] && z[1][String(p.PinId)]) return z;
+            return idsElo(p.Casa, p.Ospite, p.Lega).catch(function () { return null; }).then(function (n) { return [z[0], z[1], n]; });
+          }),
           p.PinId != null ? classificheApi() : null,
           // (165) il confronto squadre: per numero di squadra, dal calendario
           // (196) senza numero di partita il blocco Sofascore si trova comunque per nome
@@ -10479,9 +10581,13 @@
           p.Ids = ids || null;                      // (186) per il link alla pagina squadra
           // (143) le posizioni in classifica, per numero di squadra
           if (ids && a2[5]) p.Classe = { c: posizioneApi(a2[5], ids[0], ids[2]), o: posizioneApi(a2[5], ids[1], ids[2]) };
-          if (ids && ELO.dati && ELO.info) {
-            var ec = ELO.dati.per[String(ids[0])], eo = ELO.dati.per[String(ids[1])];
-            if (ec && eo) p.Elo = { c: ec, o: eo, p: eloConfrontabile(ec, eo) ? eloProb(ec.elo, eo.elo, ELO.info.logit, ids[2]) : null };
+          // (276) OLTRE IL CALENDARIO (circa tre giorni) i numeri non ci sono e
+          // l'Elo mancava in tutte le schede: si riconoscono le squadre dal
+          // nome. Nel dubbio niente Elo.
+          var idsE = ids || (a2[4] && a2[4][2]) || null;
+          if (idsE && ELO.dati && ELO.info) {
+            var ec = ELO.dati.per[String(idsE[0])], eo = ELO.dati.per[String(idsE[1])];
+            if (ec && eo) p.Elo = { c: ec, o: eo, p: eloConfrontabile(ec, eo) ? eloProb(ec.elo, eo.elo, ELO.info.logit, idsE[2]) : null };
           }
           var cal = a2[0];
           var pm = a2[2] && a2[2].partite ? a2[2].partite[String(p.PinId)] : null;
@@ -11654,6 +11760,9 @@
   // fuori: la partita si cerca per nomi nel giorno, prima col numero della
   // partita (partite_api + alias della scheda, come linkSchede), poi coi
   // nomi della scheda. Se non c'e' resta il nome senza link.
+  // (276) Se i nomi sono scritti in due modi ("FC Nordsjaelland - AC
+  // Horsens" qui, "Nordsjaelland - Horsens" nella scheda) si riconoscono le
+  // squadre della scheda e si confrontano i numeri: devono tornare entrambi.
   function linkProssime() {
     var els = [].slice.call(document.querySelectorAll(".prox-sq[data-d]"));
     if (!els.length) return;
@@ -11668,19 +11777,44 @@
         linkSchede(sito, mappa, sch, d);
         var al = sch.alias || {}, nomi = {}, PRE = ["prezzi", "consensusmedio", "asianodds", "poisson", "consensus", "fpnet"];
         (sch.partite || []).forEach(function (p) { if (p && p.Casa && p.Ospite) nomi[p.Casa + "|" + p.Ospite] = true; });
-        els.forEach(function (e) {
-          if (e.getAttribute("data-d") !== d || !e.isConnected) return;
-          var kk = e.getAttribute("data-k"), f = mappa[kk], lk = f != null && typeof sito[String(f)] === "string" ? sito[String(f)] : null;
-          for (var j = 0; !lk && j < PRE.length; j++) if (al[PRE[j] + "|" + kk] != null) lk = "#scheda/" + d + "/" + encodeURIComponent(PRE[j] + "|" + kk);
-          if (!lk && nomi[kk]) lk = "#scheda/" + d + "/" + encodeURIComponent("nomi|" + kk);
-          if (!lk) return;
+        var metti = function (e, lk) {
           var aEl = document.createElement("a");
           aEl.className = "hero-link";
           aEl.href = lk;
           aEl.title = "Apri la partita sul sito";
           aEl.innerHTML = e.innerHTML + " \u2192";
           e.replaceWith(aEl);
+        };
+        var senza = [];
+        els.forEach(function (e) {
+          if (e.getAttribute("data-d") !== d || !e.isConnected) return;
+          var kk = e.getAttribute("data-k"), f = mappa[kk], lk = f != null && typeof sito[String(f)] === "string" ? sito[String(f)] : null;
+          for (var j = 0; !lk && j < PRE.length; j++) if (al[PRE[j] + "|" + kk] != null) lk = "#scheda/" + d + "/" + encodeURIComponent(PRE[j] + "|" + kk);
+          if (!lk && nomi[kk]) lk = "#scheda/" + d + "/" + encodeURIComponent("nomi|" + kk);
+          if (lk) metti(e, lk); else senza.push(e);
         });
+        if (!senza.length) return;
+        riconosci().then(function (cerche) {
+          // i nomi del file dei prezzi, quando ci sono, come fa la scheda (222)
+          var altri = {};
+          ["consensus", "poisson", "prezzi"].forEach(function (pre) {
+            for (var k in al) if (k.indexOf(pre + "|") === 0) altri[al[k]] = k.split("|").slice(1);
+          });
+          senza.forEach(function (e) {
+            if (!e.isConnected) return;
+            var nk = String(e.getAttribute("data-k")).split("|"), ik = e.getAttribute("data-ids");
+            // prima una scrematura veloce sui nomi (basta una delle due
+            // squadre), poi il riconoscimento vero: tutte e due
+            var q = (sch.partite || []).filter(function (p) {
+              if (!p || !p.Casa || !p.Ospite) return false;
+              var n = altri[p.id] || [p.Casa, p.Ospite];
+              if (simile(n[0], nk[0]) < 0.5 && simile(n[1], nk[1]) < 0.5) return false;
+              var z = idsPerNome(cerche, n[0], n[1], p.Lega || "");
+              return !!z && z[0] + "|" + z[1] === ik;
+            });
+            if (q.length) metti(e, "#scheda/" + d + "/" + encodeURIComponent("nomi|" + q[0].Casa + "|" + q[0].Ospite));
+          });
+        }).catch(function () {});
       });
     });
   }
@@ -12104,7 +12238,7 @@
       } else if (e) elo = "avv. " + Math.round(e);
       var kP = x[2] === "c" ? nomeSq(D, id) + "|" + nomeSq(D, x[1]) : nomeSq(D, x[1]) + "|" + nomeSq(D, id);
       return [esc(String(x[0]).slice(8, 10) + "/" + String(x[0]).slice(5, 7)), x[2] === "c" ? "casa" : "fuori",
-        '<span class="prox-sq" data-d="' + esc(String(x[0]).slice(0, 10)) + '" data-k="' + esc(kP) + '">' + esc(nomeSq(D, x[1])) + "</span>", elo];
+        '<span class="prox-sq" data-d="' + esc(String(x[0]).slice(0, 10)) + '" data-ids="' + esc(x[2] === "c" ? id + "|" + x[1] : x[1] + "|" + id) + '" data-k="' + esc(kP) + '">' + esc(nomeSq(D, x[1])) + "</span>", elo];
     }), [1, 2]) + (P.elo_medio ? notaPiccola("Elo medio delle prossime avversarie: " + P.elo_medio + (sq.elo ? " (la squadra: " + Math.round(sq.elo) + ")" : "") + ".") : ""));
 
     h += '<div id="sq-assenti"></div>';
@@ -13076,6 +13210,8 @@
         per[String(s[0])] = { id: s[0], nome: s[1], elo: s[2], partite: s[3], ultima: s[4], camp: (r.campionati || [])[s[5]] || "", pos: i + 1,
           campId: r.campionati_id ? r.campionati_id[s[5]] : null };
       });
+      // (276) il paese di ogni squadra, per riconoscerla dal nome (idsElo)
+      (r.squadre || []).forEach(function (s) { per[String(s[0])].paese = r.campionati_paese ? String(r.campionati_paese[s[5]] || '') : ''; });
       ELO.dati = { per: per, lista: r.squadre || [], campionati: r.campionati || [], calcolato: r.aggiornato || utcARoma(r.calcolato), ultima: r.ultima_partita,
         paesi: paesiElo(r, a[3]) };
       ELO.info = a[1] || {};
