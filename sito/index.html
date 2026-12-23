@@ -2237,10 +2237,20 @@
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%2306182e'/%3E%3C/svg%3E") !important;
   }
   .chips select:is(.giorni-altri, .chips-menu) option, .chips select:is(.giorni-altri, .chips-menu) optgroup { color: #151a22; background: #fff; font-weight: 600; }
+  /* (277) APP TV: SCHEDE UN PO' PIU' STRETTE (23/12). Sulla TV le schede
+     prendevano tutta la larghezza e i dati a destra finivano lontani dai
+     nomi. Il contenuto della pagina si stringe del 12% e resta in mezzo;
+     la barra delle sezioni non cambia. La classe app-tv la mette lo script
+     qui sotto, solo dentro l'app: su PC e telefono non cambia niente. */
+  @media (min-width: 700px) {
+    html.app-tv #contenuto { width: 88%; margin-left: auto; margin-right: auto; }
+  }
 </style>
 </head>
 <body>
 <script>
+  // (277) segna la pagina aperta dentro l'app TV, per lo stile delle schede
+  if (/; wv\)/.test(navigator.userAgent)) document.documentElement.classList.add("app-tv");
   // (275) APP TV: A OGNI CLIC SI TORNAVA IN CIMA (22-23/12). A ogni OK l'app
   // sposta il fuoco della pagina: secondo la versione di Android lo da' al
   // primo elemento della pagina, oppure a quello che segue l'ultimo toccato
