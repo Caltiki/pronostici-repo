@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24 07:24",
+ "aggiornato": "2026-12-24 13:24",
  "date": [
   "2026-12-10",
   "2026-12-11",
@@ -117,25 +117,25 @@
    "righe": 654
   },
   "2026-12-24": {
-   "presa": 4,
-   "sbagliata": 5,
+   "presa": 23,
+   "sbagliata": 6,
    "rimborso": 0,
-   "attesa": 222,
-   "righe": 231
+   "attesa": 393,
+   "righe": 422
   }
  },
  "taratura": {
   "totale": {
-   "righe": 70227,
-   "partite": 7479,
-   "prevista": 54.3,
+   "righe": 70247,
+   "partite": 7481,
+   "prevista": 54.4,
    "uscita": 54.7,
    "scarto": 0.3,
    "errore_std": 0.2
   },
   "fasce": [
    {
-    "righe": 11278,
+    "righe": 11279,
     "partite": 6329,
     "prevista": 37.4,
     "uscita": 36.7,
@@ -153,8 +153,8 @@
     "fascia": "40-45%"
    },
    {
-    "righe": 7193,
-    "partite": 4981,
+    "righe": 7196,
+    "partite": 4983,
     "prevista": 47.3,
     "uscita": 47.5,
     "scarto": 0.2,
@@ -162,7 +162,7 @@
     "fascia": "45-50%"
    },
    {
-    "righe": 10934,
+    "righe": 10931,
     "partite": 5907,
     "prevista": 52.5,
     "uscita": 53.2,
@@ -171,8 +171,8 @@
     "fascia": "50-55%"
    },
    {
-    "righe": 9179,
-    "partite": 5652,
+    "righe": 9185,
+    "partite": 5655,
     "prevista": 57.4,
     "uscita": 57.6,
     "scarto": 0.2,
@@ -180,7 +180,7 @@
     "fascia": "55-60%"
    },
    {
-    "righe": 6817,
+    "righe": 6819,
     "partite": 4498,
     "prevista": 62.2,
     "uscita": 62.3,
@@ -189,8 +189,8 @@
     "fascia": "60-65%"
    },
    {
-    "righe": 4831,
-    "partite": 3500,
+    "righe": 4834,
+    "partite": 3502,
     "prevista": 67.3,
     "uscita": 68.9,
     "scarto": 1.6,
@@ -198,17 +198,17 @@
     "fascia": "65-70%"
    },
    {
-    "righe": 3448,
-    "partite": 2757,
+    "righe": 3450,
+    "partite": 2758,
     "prevista": 72.3,
-    "uscita": 73.5,
-    "scarto": 1.2,
+    "uscita": 73.6,
+    "scarto": 1.3,
     "errore_std": 0.8,
     "fascia": "70-75%"
    },
    {
-    "righe": 3494,
-    "partite": 3107,
+    "righe": 3497,
+    "partite": 3108,
     "prevista": 77.8,
     "uscita": 76.6,
     "scarto": -1.2,
@@ -216,8 +216,8 @@
     "fascia": "75-80%"
    },
    {
-    "righe": 2098,
-    "partite": 2015,
+    "righe": 2099,
+    "partite": 2016,
     "prevista": 82.7,
     "uscita": 82.5,
     "scarto": -0.2,
@@ -234,8 +234,8 @@
     "fascia": "85-90%"
    },
    {
-    "righe": 455,
-    "partite": 406,
+    "righe": 456,
+    "partite": 407,
     "prevista": 91.8,
     "uscita": 89.5,
     "scarto": -2.3,
@@ -243,19 +243,19 @@
     "fascia": "90-95%"
    },
    {
-    "righe": 49,
-    "partite": 36,
+    "righe": 50,
+    "partite": 37,
     "prevista": 96.3,
-    "uscita": 93.9,
-    "scarto": -2.4,
+    "uscita": 94.0,
+    "scarto": -2.3,
     "errore_std": 2.7,
     "fascia": "95-100%"
    }
   ],
   "gruppi": [
    {
-    "righe": 39754,
-    "partite": 7332,
+    "righe": 39766,
+    "partite": 7334,
     "prevista": 49.0,
     "uscita": 49.7,
     "scarto": 0.7,
@@ -263,8 +263,8 @@
     "nome": "Combo"
    },
    {
-    "righe": 15191,
-    "partite": 7474,
+    "righe": 15195,
+    "partite": 7476,
     "prevista": 67.9,
     "uscita": 68.1,
     "scarto": 0.1,
@@ -272,17 +272,17 @@
     "nome": "Under Over"
    },
    {
-    "righe": 7641,
-    "partite": 7472,
-    "prevista": 52.3,
+    "righe": 7643,
+    "partite": 7474,
+    "prevista": 52.4,
     "uscita": 52.5,
     "scarto": 0.2,
     "errore_std": 0.6,
     "nome": "1X2"
    },
    {
-    "righe": 7641,
-    "partite": 7473,
+    "righe": 7643,
+    "partite": 7475,
     "prevista": 57.2,
     "uscita": 56.1,
     "scarto": -1.2,
@@ -292,8 +292,8 @@
   ],
   "fonti": [
    {
-    "righe": 64709,
-    "partite": 6757,
+    "righe": 64720,
+    "partite": 6758,
     "prevista": 54.3,
     "uscita": 54.6,
     "scarto": 0.4,
@@ -319,12 +319,12 @@
     "nome": "AsianOdds"
    },
    {
-    "righe": 88,
-    "partite": 12,
-    "prevista": 72.9,
-    "uscita": 69.3,
-    "scarto": -3.6,
-    "errore_std": 4.7,
+    "righe": 97,
+    "partite": 13,
+    "prevista": 73.3,
+    "uscita": 71.1,
+    "scarto": -2.1,
+    "errore_std": 4.5,
     "nome": "Betfair"
    },
    {
