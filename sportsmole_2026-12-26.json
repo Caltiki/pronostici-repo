@@ -1,5 +1,152 @@
 [
  {
+  "Casa": "Aston Villa",
+  "Ospite": "Leeds United",
+  "Ora": "13:30",
+  "Data": "2026-12-26",
+  "Lega": "Premier League",
+  "Giornata": "Gameweek 17",
+  "P1": 51.31,
+  "PX": 25.33,
+  "P2": 23.36,
+  "P_GG": 53.82,
+  "P_NG": 46.18,
+  "P_O15": 74.95,
+  "P_U15": 25.05,
+  "P_O25": 51.78,
+  "P_U25": 48.22,
+  "P_O35": 31.02,
+  "P_U35": 68.98,
+  "P_O45": 18.24,
+  "P_U45": 81.76,
+  "PT1": 39.27,
+  "PTX": 38.72,
+  "PT2": 22.01,
+  "P_Primo_Casa": 55.66,
+  "P_Nessun_Gol": 7.31,
+  "P_Primo_Ospite": 37.03,
+  "Esatto": "1-1",
+  "P_Esatto": 11.27,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     11.25
+    ],
+    [
+     "2-1",
+     9.33
+    ],
+    [
+     "2-0",
+     8.63
+    ],
+    [
+     "3-1",
+     5.28
+    ],
+    [
+     "3-0",
+     4.65
+    ],
+    [
+     "3-2",
+     3.02
+    ],
+    [
+     "Other",
+     9.15
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.27
+    ],
+    [
+     "0-0",
+     7.31
+    ],
+    [
+     "2-2",
+     5.26
+    ],
+    [
+     "3-3",
+     1.24
+    ],
+    [
+     "Other",
+     0.24
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     6.49
+    ],
+    [
+     "1-2",
+     5.65
+    ],
+    [
+     "0-2",
+     3.27
+    ],
+    [
+     "1-3",
+     2.24
+    ],
+    [
+     "2-3",
+     2.04
+    ],
+    [
+     "0-3",
+     1.13
+    ],
+    [
+     "Other",
+     2.55
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 69.41,
+   "equal_8": 10.07,
+   "under_8": 20.52,
+   "over_9": 58.09,
+   "equal_9": 11.32,
+   "under_9": 30.59,
+   "over_10.5": 46.49,
+   "under_10.5": 53.51
+  },
+  "Linee_Casa": {
+   "over_1.5": 48.84,
+   "under_1.5": 51.16,
+   "over_2.5": 23.58,
+   "under_2.5": 76.42,
+   "over_3.5": 9.39,
+   "under_3.5": 90.61
+  },
+  "Linee_Ospite": {
+   "over_0.5": 59.01,
+   "under_0.5": 40.99,
+   "over_1.5": 26.64,
+   "under_1.5": 73.36,
+   "over_2.5": 9.44,
+   "under_2.5": 90.56,
+   "over_3.5": 2.79,
+   "under_3.5": 97.21
+  },
+  "WeSay": "2-0",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 26, 2026 12.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/premier-league/aston-villa-vs-leeds-united_game_264766.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-leeds-prediction-team-news-lineups_611728.html",
+  "Id": "264766"
+ },
+ {
   "Casa": "Bolton Wanderers",
   "Ospite": "Burnley",
   "Ora": "13:30",
@@ -8,34 +155,34 @@
   "Giornata": "Gameweek 23",
   "P1": 44.29,
   "PX": 24.91,
-  "P2": 30.77,
-  "P_GG": 59.93,
-  "P_NG": 40.07,
-  "P_O15": 79.65,
-  "P_U15": 20.35,
-  "P_O25": 57.27,
-  "P_U25": 42.73,
-  "P_O35": 34.16,
-  "P_U35": 65.84,
-  "P_O45": 19.79,
-  "P_U45": 80.21,
+  "P2": 30.8,
+  "P_GG": 60.0,
+  "P_NG": 40.0,
+  "P_O15": 79.73,
+  "P_U15": 20.27,
+  "P_O25": 57.37,
+  "P_U25": 42.63,
+  "P_O35": 34.23,
+  "P_U35": 65.77,
+  "P_O45": 19.82,
+  "P_U45": 80.18,
   "PT1": 36.2,
   "PTX": 38.53,
   "PT2": 25.28,
-  "P_Primo_Casa": 54.98,
-  "P_Nessun_Gol": 5.41,
-  "P_Primo_Ospite": 39.61,
+  "P_Primo_Casa": 54.99,
+  "P_Nessun_Gol": 5.39,
+  "P_Primo_Ospite": 39.62,
   "Esatto": "1-1",
   "P_Esatto": 11.41,
   "Esatti": {
    "casa": [
     [
      "2-1",
-     9.49
+     9.5
     ],
     [
      "1-0",
-     8.27
+     8.24
     ],
     [
      "2-0",
@@ -55,7 +202,7 @@
     ],
     [
      "Other",
-     8.05
+     8.06
     ]
    ],
    "pareggio": [
@@ -65,11 +212,11 @@
     ],
     [
      "2-2",
-     6.29
+     6.3
     ],
     [
      "0-0",
-     5.41
+     5.39
     ],
     [
      "3-3",
@@ -83,11 +230,11 @@
    "ospite": [
     [
      "1-2",
-     7.82
+     7.84
     ],
     [
      "0-1",
-     6.65
+     6.63
     ],
     [
      "0-2",
@@ -103,11 +250,11 @@
     ],
     [
      "0-3",
-     2.03
+     2.04
     ],
     [
      "Other",
-     4.1
+     4.12
     ]
    ]
   },
@@ -122,22 +269,22 @@
    "under_10.5": 59.69
   },
   "Linee_Casa": {
-   "over_1.5": 46.67,
-   "under_1.5": 53.33,
-   "over_2.5": 21.72,
-   "under_2.5": 78.28,
-   "over_3.5": 8.34,
-   "under_3.5": 91.66
+   "over_1.5": 46.7,
+   "under_1.5": 53.3,
+   "over_2.5": 21.73,
+   "under_2.5": 78.27,
+   "over_3.5": 8.35,
+   "under_3.5": 91.65
   },
   "Linee_Ospite": {
-   "over_0.5": 67.88,
-   "under_0.5": 32.12,
-   "over_1.5": 35.5,
-   "under_1.5": 64.5,
-   "over_2.5": 13.76,
-   "under_2.5": 86.24,
-   "over_3.5": 4.39,
-   "under_3.5": 95.61
+   "over_0.5": 67.93,
+   "under_0.5": 32.07,
+   "over_1.5": 35.56,
+   "under_1.5": 64.44,
+   "over_2.5": 13.79,
+   "under_2.5": 86.21,
+   "over_3.5": 4.41,
+   "under_3.5": 95.59
   },
   "WeSay": "2-1",
   "WeSay_Segno": "1",
@@ -154,26 +301,26 @@
   "Lega": "Championship",
   "Giornata": "Gameweek 23",
   "P1": 33.84,
-  "PX": 24.94,
-  "P2": 41.23,
-  "P_GG": 59.86,
-  "P_NG": 40.14,
-  "P_O15": 79.68,
-  "P_U15": 20.32,
-  "P_O25": 57.51,
-  "P_U25": 42.49,
-  "P_O35": 35.08,
-  "P_U35": 64.92,
-  "P_O45": 20.56,
-  "P_U45": 79.44,
+  "PX": 24.97,
+  "P2": 41.2,
+  "P_GG": 59.79,
+  "P_NG": 40.21,
+  "P_O15": 79.6,
+  "P_U15": 20.4,
+  "P_O25": 57.41,
+  "P_U25": 42.59,
+  "P_O35": 34.98,
+  "P_U35": 65.02,
+  "P_O45": 20.48,
+  "P_U45": 79.52,
   "PT1": 26.53,
   "PTX": 40.2,
   "PT2": 33.27,
-  "P_Primo_Casa": 40.87,
-  "P_Nessun_Gol": 5.41,
-  "P_Primo_Ospite": 53.72,
+  "P_Primo_Casa": 40.86,
+  "P_Nessun_Gol": 5.44,
+  "P_Primo_Ospite": 53.7,
   "Esatto": "1-1",
-  "P_Esatto": 11.12,
+  "P_Esatto": 11.13,
   "Esatti": {
    "casa": [
     [
@@ -182,19 +329,19 @@
     ],
     [
      "1-0",
-     7.04
+     7.06
     ],
     [
      "2-0",
-     4.91
+     4.92
     ],
     [
      "3-1",
-     3.56
+     3.55
     ],
     [
      "3-2",
-     2.74
+     2.73
     ],
     [
      "3-0",
@@ -202,13 +349,13 @@
     ],
     [
      "Other",
-     5.25
+     5.23
     ]
    ],
    "pareggio": [
     [
      "1-1",
-     11.12
+     11.13
     ],
     [
      "2-2",
@@ -216,11 +363,11 @@
     ],
     [
      "0-0",
-     5.41
+     5.44
     ],
     [
      "3-3",
-     1.71
+     1.7
     ],
     [
      "Other",
@@ -234,7 +381,7 @@
     ],
     [
      "0-1",
-     7.87
+     7.89
     ],
     [
      "0-2",
@@ -242,11 +389,11 @@
     ],
     [
      "1-3",
-     4.59
+     4.58
     ],
     [
      "2-3",
-     3.46
+     3.45
     ],
     [
      "0-3",
@@ -254,7 +401,7 @@
     ],
     [
      "Other",
-     7.06
+     7.03
     ]
    ]
   },
@@ -269,22 +416,22 @@
    "under_10.5": 58.05
   },
   "Linee_Casa": {
-   "over_1.5": 38.66,
-   "under_1.5": 61.34,
-   "over_2.5": 15.98,
-   "under_2.5": 84.02,
-   "over_3.5": 5.59,
-   "under_3.5": 94.41
+   "over_1.5": 38.61,
+   "under_1.5": 61.39,
+   "over_2.5": 15.93,
+   "under_2.5": 84.07,
+   "over_3.5": 5.57,
+   "under_3.5": 94.43
   },
   "Linee_Ospite": {
-   "over_0.5": 75.01,
-   "under_0.5": 24.99,
-   "over_1.5": 44.51,
-   "under_1.5": 55.49,
-   "over_2.5": 20.42,
-   "under_2.5": 79.58,
-   "over_3.5": 7.4,
-   "under_3.5": 92.6
+   "over_0.5": 74.96,
+   "under_0.5": 25.04,
+   "over_1.5": 44.44,
+   "under_1.5": 55.56,
+   "over_2.5": 20.36,
+   "under_2.5": 79.64,
+   "over_3.5": 7.37,
+   "under_3.5": 92.63
   },
   "WeSay": "1-2",
   "WeSay_Segno": "2",
@@ -300,40 +447,40 @@
   "Data": "2026-12-26",
   "Lega": "Championship",
   "Giornata": "Gameweek 23",
-  "P1": 27.07,
-  "PX": 26.2,
-  "P2": 46.69,
-  "P_GG": 51.66,
-  "P_NG": 48.34,
-  "P_O15": 73.13,
-  "P_U15": 26.87,
-  "P_O25": 47.99,
-  "P_U25": 52.02,
-  "P_O35": 25.92,
-  "P_U35": 74.08,
-  "P_O45": 13.94,
-  "P_U45": 86.06,
-  "PT1": 21.84,
-  "PTX": 44.5,
-  "PT2": 33.66,
+  "P1": 27.14,
+  "PX": 26.21,
+  "P2": 46.65,
+  "P_GG": 51.73,
+  "P_NG": 48.27,
+  "P_O15": 73.18,
+  "P_U15": 26.82,
+  "P_O25": 48.05,
+  "P_U25": 51.95,
+  "P_O35": 25.95,
+  "P_U35": 74.05,
+  "P_O45": 13.97,
+  "P_U45": 86.03,
+  "PT1": 21.85,
+  "PTX": 44.52,
+  "PT2": 33.63,
   "P_Primo_Casa": 39.19,
   "P_Nessun_Gol": 7.85,
   "P_Primo_Ospite": 52.96,
   "Esatto": "1-1",
-  "P_Esatto": 12.2,
+  "P_Esatto": 12.18,
   "Esatti": {
    "casa": [
     [
      "1-0",
-     7.86
+     7.87
     ],
     [
      "2-1",
-     6.66
+     6.68
     ],
     [
      "2-0",
-     4.26
+     4.28
     ],
     [
      "3-1",
@@ -341,21 +488,21 @@
     ],
     [
      "3-2",
-     1.81
+     1.82
     ],
     [
      "3-0",
-     1.72
+     1.73
     ],
     [
      "Other",
-     2.32
+     2.33
     ]
    ],
    "pareggio": [
     [
      "1-1",
-     12.2
+     12.18
     ],
     [
      "0-0",
@@ -363,17 +510,17 @@
     ],
     [
      "2-2",
-     5.07
+     5.08
     ],
     [
      "Other",
-     0.13
+     0.14
     ]
    ],
    "ospite": [
     [
      "0-1",
-     11.13
+     11.12
     ],
     [
      "1-2",
@@ -381,7 +528,7 @@
     ],
     [
      "0-2",
-     8.68
+     8.66
     ],
     [
      "1-3",
@@ -397,35 +544,35 @@
     ],
     [
      "Other",
-     6.33
+     6.32
     ]
    ]
   },
   "Corner": {
-   "over_8": 69.2,
-   "equal_8": 10.21,
-   "under_8": 20.59,
-   "over_9": 57.74,
-   "equal_9": 11.46,
-   "under_9": 30.8,
-   "over_10.5": 46.03,
-   "under_10.5": 53.97
+   "over_8": 69.57,
+   "equal_8": 10.14,
+   "under_8": 20.29,
+   "over_9": 58.14,
+   "equal_9": 11.43,
+   "under_9": 30.43,
+   "over_10.5": 46.43,
+   "under_10.5": 53.57
   },
   "Linee_Casa": {
-   "over_1.5": 27.76,
-   "under_1.5": 72.24,
-   "over_2.5": 9.37,
-   "under_2.5": 90.63,
-   "over_3.5": 2.45,
-   "under_3.5": 97.55
+   "over_1.5": 27.86,
+   "under_1.5": 72.14,
+   "over_2.5": 9.42,
+   "under_2.5": 90.58,
+   "over_3.5": 2.47,
+   "under_3.5": 97.53
   },
   "Linee_Ospite": {
    "over_0.5": 75.96,
    "under_0.5": 24.04,
-   "over_1.5": 43.53,
-   "under_1.5": 56.47,
-   "over_2.5": 18.31,
-   "under_2.5": 81.69,
+   "over_1.5": 43.54,
+   "under_1.5": 56.46,
+   "over_2.5": 18.32,
+   "under_2.5": 81.68,
    "over_3.5": 6.46,
    "under_3.5": 93.54
   },
@@ -435,5 +582,4657 @@
   "Url": "https://www.sportsmole.co.uk/football/championship/blackburn-rovers-vs-birmingham-city_game_264812.html",
   "Url_Preview": "https://www.sportsmole.co.uk/football/birmingham-city/preview/blackburn-vs-birmingham-prediction-team-news-lineups_611649.html",
   "Id": "264812"
+ },
+ {
+  "Casa": "Bradford City",
+  "Ospite": "Stockport County",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "League One",
+  "Giornata": "Gameweek 21",
+  "P1": 41.72,
+  "PX": 26.34,
+  "P2": 31.9,
+  "P_GG": 57.39,
+  "P_NG": 42.61,
+  "P_O15": 77.29,
+  "P_U15": 22.71,
+  "P_O25": 53.36,
+  "P_U25": 46.64,
+  "P_O35": 31.05,
+  "P_U35": 68.95,
+  "P_O45": 17.51,
+  "P_U45": 82.49,
+  "PT1": 30.88,
+  "PTX": 43.14,
+  "PT2": 25.98,
+  "P_Primo_Casa": 48.32,
+  "P_Nessun_Gol": 6.38,
+  "P_Primo_Ospite": 45.3,
+  "Esatto": "1-1",
+  "P_Esatto": 12.21,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     8.96
+    ],
+    [
+     "1-0",
+     8.93
+    ],
+    [
+     "2-0",
+     6.81
+    ],
+    [
+     "3-1",
+     4.37
+    ],
+    [
+     "3-0",
+     3.4
+    ],
+    [
+     "3-2",
+     2.97
+    ],
+    [
+     "Other",
+     6.28
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.21
+    ],
+    [
+     "0-0",
+     6.38
+    ],
+    [
+     "2-2",
+     5.98
+    ],
+    [
+     "3-3",
+     1.4
+    ],
+    [
+     "Other",
+     0.36
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.8
+    ],
+    [
+     "0-1",
+     7.37
+    ],
+    [
+     "0-2",
+     4.9
+    ],
+    [
+     "1-3",
+     3.19
+    ],
+    [
+     "2-3",
+     2.45
+    ],
+    [
+     "0-3",
+     2.16
+    ],
+    [
+     "Other",
+     4.05
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 63.18,
+   "equal_8": 10.68,
+   "under_8": 26.14,
+   "over_9": 51.82,
+   "equal_9": 11.36,
+   "under_9": 36.82,
+   "over_10.5": 40.73,
+   "under_10.5": 59.27
+  },
+  "Linee_Casa": {
+   "over_1.5": 42.98,
+   "under_1.5": 57.02,
+   "over_2.5": 18.78,
+   "under_2.5": 81.22,
+   "over_3.5": 6.64,
+   "under_3.5": 93.36
+  },
+  "Linee_Ospite": {
+   "over_0.5": 68.17,
+   "under_0.5": 31.83,
+   "over_1.5": 35.26,
+   "under_1.5": 64.74,
+   "over_2.5": 13.61,
+   "under_2.5": 86.39,
+   "over_3.5": 4.41,
+   "under_3.5": 95.59
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/league-one/bradford-city-vs-stockport-county_game_264802.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/bradford-city/preview/bradford-vs-stockport-prediction-team-news-lineups_611760.html",
+  "Id": "264802"
+ },
+ {
+  "Casa": "Burton Albion",
+  "Ospite": "Sheffield Wednesday",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "League One",
+  "Giornata": "Gameweek 21",
+  "P1": 38.92,
+  "PX": 26.01,
+  "P2": 35.11,
+  "P_GG": 55.55,
+  "P_NG": 44.45,
+  "P_O15": 75.58,
+  "P_U15": 24.42,
+  "P_O25": 51.16,
+  "P_U25": 48.84,
+  "P_O35": 29.62,
+  "P_U35": 70.38,
+  "P_O45": 16.33,
+  "P_U45": 83.67,
+  "PT1": 29.06,
+  "PTX": 43.44,
+  "PT2": 27.5,
+  "P_Primo_Casa": 47.58,
+  "P_Nessun_Gol": 6.83,
+  "P_Primo_Ospite": 45.59,
+  "Esatto": "1-1",
+  "P_Esatto": 12.07,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     9.22
+    ],
+    [
+     "2-1",
+     8.35
+    ],
+    [
+     "2-0",
+     6.68
+    ],
+    [
+     "3-1",
+     3.95
+    ],
+    [
+     "3-0",
+     2.81
+    ],
+    [
+     "3-2",
+     2.71
+    ],
+    [
+     "Other",
+     5.19
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.07
+    ],
+    [
+     "0-0",
+     6.83
+    ],
+    [
+     "2-2",
+     5.75
+    ],
+    [
+     "3-3",
+     1.19
+    ],
+    [
+     "Other",
+     0.16
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     8.39
+    ],
+    [
+     "1-2",
+     8.01
+    ],
+    [
+     "0-2",
+     5.68
+    ],
+    [
+     "1-3",
+     3.57
+    ],
+    [
+     "2-3",
+     2.54
+    ],
+    [
+     "0-3",
+     2.38
+    ],
+    [
+     "Other",
+     4.54
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 64.9,
+   "equal_8": 10.65,
+   "under_8": 24.45,
+   "over_9": 53.41,
+   "equal_9": 11.49,
+   "under_9": 35.1,
+   "over_10.5": 42.05,
+   "under_10.5": 57.95
+  },
+  "Linee_Casa": {
+   "over_1.5": 39.33,
+   "under_1.5": 60.67,
+   "over_2.5": 16.01,
+   "under_2.5": 83.99,
+   "over_3.5": 5.35,
+   "under_3.5": 94.65
+  },
+  "Linee_Ospite": {
+   "over_0.5": 69.29,
+   "under_0.5": 30.71,
+   "over_1.5": 36.53,
+   "under_1.5": 63.47,
+   "over_2.5": 14.38,
+   "under_2.5": 85.62,
+   "over_3.5": 4.7,
+   "under_3.5": 95.3
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/league-one/burton-albion-vs-sheffield-wednesday_game_264801.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/burton-albion/preview/burton-albion-vs-sheff-weds-prediction-team-news-lineups_611780.html",
+  "Id": "264801"
+ },
+ {
+  "Casa": "Cardiff City",
+  "Ospite": "Millwall",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "Championship",
+  "Giornata": "Gameweek 23",
+  "P1": 52.94,
+  "PX": 23.74,
+  "P2": 23.32,
+  "P_GG": 59.87,
+  "P_NG": 40.13,
+  "P_O15": 81.01,
+  "P_U15": 18.99,
+  "P_O25": 60.4,
+  "P_U25": 39.6,
+  "P_O35": 38.71,
+  "P_U35": 61.29,
+  "P_O45": 24.42,
+  "P_U45": 75.58,
+  "PT1": 39.66,
+  "PTX": 39.49,
+  "PT2": 20.85,
+  "P_Primo_Casa": 58.3,
+  "P_Nessun_Gol": 5.1,
+  "P_Primo_Ospite": 36.6,
+  "Esatto": "1-1",
+  "P_Esatto": 10.36,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     9.38
+    ],
+    [
+     "1-0",
+     8.6
+    ],
+    [
+     "2-0",
+     7.31
+    ],
+    [
+     "3-1",
+     5.68
+    ],
+    [
+     "3-0",
+     5.09
+    ],
+    [
+     "3-2",
+     3.61
+    ],
+    [
+     "Other",
+     13.27
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.36
+    ],
+    [
+     "2-2",
+     6.26
+    ],
+    [
+     "0-0",
+     5.1
+    ],
+    [
+     "3-3",
+     1.69
+    ],
+    [
+     "Other",
+     0.33
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     5.99
+    ],
+    [
+     "0-1",
+     5.3
+    ],
+    [
+     "0-2",
+     2.93
+    ],
+    [
+     "1-3",
+     2.36
+    ],
+    [
+     "2-3",
+     2.35
+    ],
+    [
+     "0-3",
+     1.23
+    ],
+    [
+     "Other",
+     3.17
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 73.88,
+   "equal_8": 8.6,
+   "under_8": 17.52,
+   "over_9": 63.9,
+   "equal_9": 9.98,
+   "under_9": 26.12,
+   "over_10.5": 53.25,
+   "under_10.5": 46.75
+  },
+  "Linee_Casa": {
+   "over_1.5": 54.97,
+   "under_1.5": 45.03,
+   "over_2.5": 29.67,
+   "under_2.5": 70.33,
+   "over_3.5": 13.6,
+   "under_3.5": 86.4
+  },
+  "Linee_Ospite": {
+   "over_0.5": 60.64,
+   "under_0.5": 39.36,
+   "over_1.5": 29.92,
+   "under_1.5": 70.08,
+   "over_2.5": 11.13,
+   "under_2.5": 88.87,
+   "over_3.5": 3.5,
+   "under_3.5": 96.5
+  },
+  "WeSay": "2-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/championship/cardiff-city-vs-millwall_game_264811.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/cardiff-city/preview/cardiff-vs-millwall-prediction-team-news-lineups_611682.html",
+  "Id": "264811"
+ },
+ {
+  "Casa": "Celtic",
+  "Ospite": "Motherwell",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "Scottish Premiership",
+  "Giornata": "Gameweek 20",
+  "P1": 68.96,
+  "PX": 18.1,
+  "P2": 12.93,
+  "P_GG": 56.66,
+  "P_NG": 43.34,
+  "P_O15": 83.52,
+  "P_U15": 16.48,
+  "P_O25": 64.66,
+  "P_U25": 35.3,
+  "P_O35": 43.69,
+  "P_U35": 56.31,
+  "P_O45": 30.87,
+  "P_U45": 69.13,
+  "PT1": 57.39,
+  "PTX": 29.16,
+  "PT2": 13.45,
+  "P_Primo_Casa": 71.19,
+  "P_Nessun_Gol": 4.16,
+  "P_Primo_Ospite": 24.65,
+  "Esatto": "2-0",
+  "P_Esatto": 9.59,
+  "Esatti": {
+   "casa": [
+    [
+     "2-0",
+     9.59
+    ],
+    [
+     "2-1",
+     9.48
+    ],
+    [
+     "1-0",
+     8.77
+    ],
+    [
+     "3-0",
+     7.44
+    ],
+    [
+     "3-1",
+     6.9
+    ],
+    [
+     "3-2",
+     3.97
+    ],
+    [
+     "Other",
+     22.82
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     7.84
+    ],
+    [
+     "2-2",
+     4.76
+    ],
+    [
+     "0-0",
+     4.16
+    ],
+    [
+     "3-3",
+     1.12
+    ],
+    [
+     "Other",
+     0.22
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     3.67
+    ],
+    [
+     "0-1",
+     3.55
+    ],
+    [
+     "0-2",
+     1.42
+    ],
+    [
+     "2-3",
+     1.4
+    ],
+    [
+     "1-3",
+     1.16
+    ],
+    [
+     "Other",
+     1.34
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 76.1,
+   "equal_8": 8.69,
+   "under_8": 15.2,
+   "over_9": 65.7,
+   "equal_9": 10.4,
+   "under_9": 23.9,
+   "over_10.5": 54.4,
+   "under_10.5": 45.6
+  },
+  "Linee_Casa": {
+   "over_1.5": 67.7,
+   "under_1.5": 32.3,
+   "over_2.5": 42.47,
+   "under_2.5": 57.53,
+   "over_3.5": 23.04,
+   "under_3.5": 76.96
+  },
+  "Linee_Ospite": {
+   "over_0.5": 47.22,
+   "under_0.5": 52.78,
+   "over_1.5": 19.45,
+   "under_1.5": 80.55,
+   "over_2.5": 5.63,
+   "under_2.5": 94.37,
+   "over_3.5": 1.56,
+   "under_3.5": 98.44
+  },
+  "WeSay": "3-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/scottish-premiership/celtic-vs-motherwell_game_264777.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/celtic/preview/celtic-vs-motherwell-prediction-team-news-lineups_611759.html",
+  "Id": "264777"
+ },
+ {
+  "Casa": "Charlton Athletic",
+  "Ospite": "Southampton",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "Championship",
+  "Giornata": "Gameweek 23",
+  "P1": 37.46,
+  "PX": 24.97,
+  "P2": 37.57,
+  "P_GG": 57.41,
+  "P_NG": 42.59,
+  "P_O15": 77.14,
+  "P_U15": 22.86,
+  "P_O25": 53.7,
+  "P_U25": 46.3,
+  "P_O35": 30.86,
+  "P_U35": 69.14,
+  "P_O45": 17.29,
+  "P_U45": 82.71,
+  "PT1": 29.24,
+  "PTX": 40.57,
+  "PT2": 30.19,
+  "P_Primo_Casa": 46.85,
+  "P_Nessun_Gol": 5.9,
+  "P_Primo_Ospite": 47.25,
+  "Esatto": "1-1",
+  "P_Esatto": 11.93,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     8.55
+    ],
+    [
+     "1-0",
+     8.42
+    ],
+    [
+     "2-0",
+     5.7
+    ],
+    [
+     "3-1",
+     3.95
+    ],
+    [
+     "3-0",
+     2.83
+    ],
+    [
+     "3-2",
+     2.83
+    ],
+    [
+     "Other",
+     5.18
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.93
+    ],
+    [
+     "0-0",
+     5.9
+    ],
+    [
+     "2-2",
+     5.8
+    ],
+    [
+     "3-3",
+     1.24
+    ],
+    [
+     "Other",
+     0.1
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     8.76
+    ],
+    [
+     "0-1",
+     8.55
+    ],
+    [
+     "0-2",
+     5.81
+    ],
+    [
+     "1-3",
+     3.82
+    ],
+    [
+     "2-3",
+     2.8
+    ],
+    [
+     "0-3",
+     2.7
+    ],
+    [
+     "Other",
+     5.14
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 69.23,
+   "equal_8": 10.06,
+   "under_8": 20.71,
+   "over_9": 57.98,
+   "equal_9": 11.25,
+   "under_9": 30.77,
+   "over_10.5": 46.5,
+   "under_10.5": 53.5
+  },
+  "Linee_Casa": {
+   "over_1.5": 38.98,
+   "under_1.5": 61.02,
+   "over_2.5": 16.13,
+   "under_2.5": 83.87,
+   "over_3.5": 5.28,
+   "under_3.5": 94.72
+  },
+  "Linee_Ospite": {
+   "over_0.5": 71.98,
+   "under_0.5": 28.02,
+   "over_1.5": 39.0,
+   "under_1.5": 61.0,
+   "over_2.5": 15.8,
+   "under_2.5": 84.2,
+   "over_3.5": 5.24,
+   "under_3.5": 94.76
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/championship/charlton-athletic-vs-southampton_game_264810.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/southampton/preview/charlton-vs-southampton-prediction-team-news-lineups_611683.html",
+  "Id": "264810"
+ },
+ {
+  "Casa": "Doncaster Rovers",
+  "Ospite": "Wigan Athletic",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "League One",
+  "Giornata": "Gameweek 21",
+  "P1": 39.24,
+  "PX": 27.23,
+  "P2": 33.53,
+  "P_GG": 53.52,
+  "P_NG": 46.48,
+  "P_O15": 73.36,
+  "P_U15": 26.64,
+  "P_O25": 48.32,
+  "P_U25": 51.68,
+  "P_O35": 26.55,
+  "P_U35": 73.45,
+  "P_O45": 14.09,
+  "P_U45": 85.91,
+  "PT1": 29.91,
+  "PTX": 44.07,
+  "PT2": 26.02,
+  "P_Primo_Casa": 50.55,
+  "P_Nessun_Gol": 7.63,
+  "P_Primo_Ospite": 41.82,
+  "Esatto": "1-1",
+  "P_Esatto": 12.8,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     10.14
+    ],
+    [
+     "2-1",
+     8.59
+    ],
+    [
+     "2-0",
+     6.64
+    ],
+    [
+     "3-1",
+     3.71
+    ],
+    [
+     "3-0",
+     3.03
+    ],
+    [
+     "3-2",
+     2.5
+    ],
+    [
+     "Other",
+     4.64
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.8
+    ],
+    [
+     "0-0",
+     7.63
+    ],
+    [
+     "2-2",
+     5.58
+    ],
+    [
+     "3-3",
+     1.11
+    ],
+    [
+     "Other",
+     0.12
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     8.88
+    ],
+    [
+     "1-2",
+     7.85
+    ],
+    [
+     "0-2",
+     5.58
+    ],
+    [
+     "1-3",
+     3.18
+    ],
+    [
+     "0-3",
+     2.31
+    ],
+    [
+     "2-3",
+     2.09
+    ],
+    [
+     "Other",
+     3.63
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 69.19,
+   "equal_8": 10.36,
+   "under_8": 20.45,
+   "over_9": 57.52,
+   "equal_9": 11.67,
+   "under_9": 30.81,
+   "over_10.5": 45.59,
+   "under_10.5": 54.41
+  },
+  "Linee_Casa": {
+   "over_1.5": 38.01,
+   "under_1.5": 61.99,
+   "over_2.5": 15.11,
+   "under_2.5": 84.89,
+   "over_3.5": 4.76,
+   "under_3.5": 95.24
+  },
+  "Linee_Ospite": {
+   "over_0.5": 67.93,
+   "under_0.5": 32.07,
+   "over_1.5": 33.95,
+   "under_1.5": 66.05,
+   "over_2.5": 12.44,
+   "under_2.5": 87.56,
+   "over_3.5": 3.75,
+   "under_3.5": 96.25
+  },
+  "WeSay": "2-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/league-one/doncaster-rovers-vs-wigan-athletic_game_264800.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/doncaster-rovers/preview/doncaster-vs-wigan-prediction-team-news-lineups_611735.html",
+  "Id": "264800"
+ },
+ {
+  "Casa": "Dundee",
+  "Ospite": "St Mirren",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "Scottish Premiership",
+  "Giornata": "Gameweek 20",
+  "P1": 37.46,
+  "PX": 24.76,
+  "P2": 37.75,
+  "P_GG": 61.51,
+  "P_NG": 38.49,
+  "P_O15": 81.73,
+  "P_U15": 18.27,
+  "P_O25": 60.43,
+  "P_U25": 39.53,
+  "P_O35": 37.8,
+  "P_U35": 62.2,
+  "P_O45": 22.81,
+  "P_U45": 77.19,
+  "PT1": 26.73,
+  "PTX": 40.55,
+  "PT2": 32.72,
+  "P_Primo_Casa": 46.05,
+  "P_Nessun_Gol": 4.7,
+  "P_Primo_Ospite": 49.25,
+  "Esatto": "1-1",
+  "P_Esatto": 10.88,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     8.41
+    ],
+    [
+     "1-0",
+     7.12
+    ],
+    [
+     "2-0",
+     5.16
+    ],
+    [
+     "3-1",
+     4.02
+    ],
+    [
+     "3-2",
+     3.09
+    ],
+    [
+     "3-0",
+     2.84
+    ],
+    [
+     "Other",
+     6.82
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.88
+    ],
+    [
+     "2-2",
+     6.76
+    ],
+    [
+     "0-0",
+     4.7
+    ],
+    [
+     "3-3",
+     1.91
+    ],
+    [
+     "Other",
+     0.52
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     8.59
+    ],
+    [
+     "0-1",
+     6.43
+    ],
+    [
+     "0-2",
+     5.24
+    ],
+    [
+     "1-3",
+     4.23
+    ],
+    [
+     "2-3",
+     3.19
+    ],
+    [
+     "0-3",
+     2.79
+    ],
+    [
+     "Other",
+     7.28
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 73.2,
+   "equal_8": 9.33,
+   "under_8": 17.46,
+   "over_9": 62.34,
+   "equal_9": 10.86,
+   "under_9": 26.8,
+   "over_10.5": 50.84,
+   "under_10.5": 49.16
+  },
+  "Linee_Casa": {
+   "over_1.5": 42.72,
+   "under_1.5": 57.28,
+   "over_2.5": 19.2,
+   "under_2.5": 80.8,
+   "over_3.5": 7.34,
+   "under_3.5": 92.66
+  },
+  "Linee_Ospite": {
+   "over_0.5": 73.34,
+   "under_0.5": 26.66,
+   "over_1.5": 43.6,
+   "under_1.5": 56.4,
+   "over_2.5": 19.92,
+   "under_2.5": 80.08,
+   "over_3.5": 7.8,
+   "under_3.5": 92.2
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/scottish-premiership/dundee-vs-st-mirren_game_264776.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/dundee-united/preview/dundee-vs-st-mirren-prediction-team-news-lineups_611763.html",
+  "Id": "264776"
+ },
+ {
+  "Casa": "Everton",
+  "Ospite": "Sunderland",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "Premier League",
+  "Giornata": "Gameweek 17",
+  "P1": 46.72,
+  "PX": 25.29,
+  "P2": 28.02,
+  "P_GG": 55.43,
+  "P_NG": 44.57,
+  "P_O15": 75.58,
+  "P_U15": 24.42,
+  "P_O25": 51.33,
+  "P_U25": 48.67,
+  "P_O35": 29.06,
+  "P_U35": 70.91,
+  "P_O45": 16.13,
+  "P_U45": 83.87,
+  "PT1": 34.6,
+  "PTX": 42.44,
+  "PT2": 22.96,
+  "P_Primo_Casa": 55.37,
+  "P_Nessun_Gol": 6.61,
+  "P_Primo_Ospite": 38.02,
+  "Esatto": "1-1",
+  "P_Esatto": 12.09,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     10.45
+    ],
+    [
+     "2-1",
+     9.65
+    ],
+    [
+     "2-0",
+     7.67
+    ],
+    [
+     "3-1",
+     4.85
+    ],
+    [
+     "3-0",
+     4.04
+    ],
+    [
+     "3-2",
+     3.12
+    ],
+    [
+     "Other",
+     6.95
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.09
+    ],
+    [
+     "0-0",
+     6.61
+    ],
+    [
+     "2-2",
+     5.48
+    ],
+    [
+     "3-3",
+     1.06
+    ],
+    [
+     "Other",
+     0.06
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     7.4
+    ],
+    [
+     "1-2",
+     6.99
+    ],
+    [
+     "0-2",
+     4.49
+    ],
+    [
+     "1-3",
+     2.6
+    ],
+    [
+     "2-3",
+     2.07
+    ],
+    [
+     "0-3",
+     1.59
+    ],
+    [
+     "Other",
+     2.87
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 63.49,
+   "equal_8": 11.34,
+   "under_8": 25.17,
+   "over_9": 51.35,
+   "equal_9": 12.15,
+   "under_9": 36.51,
+   "over_10.5": 39.52,
+   "under_10.5": 60.48
+  },
+  "Linee_Casa": {
+   "over_1.5": 44.95,
+   "under_1.5": 55.05,
+   "over_2.5": 20.08,
+   "under_2.5": 79.92,
+   "over_3.5": 7.01,
+   "under_3.5": 92.99
+  },
+  "Linee_Ospite": {
+   "over_0.5": 64.32,
+   "under_0.5": 35.68,
+   "over_1.5": 30.33,
+   "under_1.5": 69.67,
+   "over_2.5": 10.25,
+   "under_2.5": 89.75,
+   "over_3.5": 2.93,
+   "under_3.5": 97.07
+  },
+  "WeSay": "2-0",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/premier-league/everton-vs-sunderland_game_264773.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/everton/relegation-battle/preview/everton-vs-sunderland-prediction-team-news-lineups_611715.html",
+  "Id": "264773"
+ },
+ {
+  "Casa": "Falkirk",
+  "Ospite": "Dundee United",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "Scottish Premiership",
+  "Giornata": "Gameweek 20",
+  "P1": 36.67,
+  "PX": 25.58,
+  "P2": 37.75,
+  "P_GG": 57.41,
+  "P_NG": 42.59,
+  "P_O15": 77.63,
+  "P_U15": 22.37,
+  "P_O25": 54.84,
+  "P_U25": 45.16,
+  "P_O35": 32.25,
+  "P_U35": 67.75,
+  "P_O45": 18.6,
+  "P_U45": 81.4,
+  "PT1": 32.98,
+  "PTX": 39.13,
+  "PT2": 27.89,
+  "P_Primo_Casa": 49.88,
+  "P_Nessun_Gol": 6.2,
+  "P_Primo_Ospite": 43.92,
+  "Esatto": "1-1",
+  "P_Esatto": 11.64,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     8.37
+    ],
+    [
+     "1-0",
+     7.78
+    ],
+    [
+     "2-0",
+     5.21
+    ],
+    [
+     "3-1",
+     3.91
+    ],
+    [
+     "3-2",
+     2.9
+    ],
+    [
+     "3-0",
+     2.79
+    ],
+    [
+     "Other",
+     5.7
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.64
+    ],
+    [
+     "0-0",
+     6.2
+    ],
+    [
+     "2-2",
+     5.9
+    ],
+    [
+     "3-3",
+     1.51
+    ],
+    [
+     "Other",
+     0.34
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     8.44
+    ],
+    [
+     "0-1",
+     8.4
+    ],
+    [
+     "0-2",
+     5.93
+    ],
+    [
+     "1-3",
+     3.85
+    ],
+    [
+     "0-3",
+     2.99
+    ],
+    [
+     "2-3",
+     2.67
+    ],
+    [
+     "Other",
+     5.48
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 73.9,
+   "equal_8": 9.36,
+   "under_8": 16.74,
+   "over_9": 62.88,
+   "equal_9": 11.02,
+   "under_9": 26.1,
+   "over_10.5": 51.12,
+   "under_10.5": 48.88
+  },
+  "Linee_Casa": {
+   "over_1.5": 39.3,
+   "under_1.5": 60.7,
+   "over_2.5": 17.15,
+   "under_2.5": 82.85,
+   "over_3.5": 6.04,
+   "under_3.5": 93.96
+  },
+  "Linee_Ospite": {
+   "over_0.5": 72.33,
+   "under_0.5": 27.67,
+   "over_1.5": 40.01,
+   "under_1.5": 59.99,
+   "over_2.5": 16.84,
+   "under_2.5": 83.16,
+   "over_3.5": 5.82,
+   "under_3.5": 94.18
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/scottish-premiership/falkirk-vs-dundee-united_game_264775.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/falkirk/preview/falkirk-vs-dundee-utd-prediction-team-news-lineups_611764.html",
+  "Id": "264775"
+ },
+ {
+  "Casa": "Fulham",
+  "Ospite": "Brighton & Hove Albion",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "Premier League",
+  "Giornata": "Gameweek 17",
+  "P1": 31.92,
+  "PX": 24.36,
+  "P2": 43.73,
+  "P_GG": 58.83,
+  "P_NG": 41.17,
+  "P_O15": 79.92,
+  "P_U15": 20.08,
+  "P_O25": 57.61,
+  "P_U25": 42.35,
+  "P_O35": 34.78,
+  "P_U35": 65.22,
+  "P_O45": 20.49,
+  "P_U45": 79.51,
+  "PT1": 27.7,
+  "PTX": 39.84,
+  "PT2": 32.47,
+  "P_Primo_Casa": 44.98,
+  "P_Nessun_Gol": 5.45,
+  "P_Primo_Ospite": 49.57,
+  "Esatto": "1-1",
+  "P_Esatto": 11.02,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     7.72
+    ],
+    [
+     "1-0",
+     6.54
+    ],
+    [
+     "2-0",
+     4.49
+    ],
+    [
+     "3-1",
+     3.43
+    ],
+    [
+     "3-2",
+     2.81
+    ],
+    [
+     "3-0",
+     2.22
+    ],
+    [
+     "Other",
+     4.7
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.02
+    ],
+    [
+     "2-2",
+     6.09
+    ],
+    [
+     "0-0",
+     5.45
+    ],
+    [
+     "3-3",
+     1.55
+    ],
+    [
+     "Other",
+     0.25
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     9.29
+    ],
+    [
+     "0-1",
+     8.09
+    ],
+    [
+     "0-2",
+     6.79
+    ],
+    [
+     "1-3",
+     4.77
+    ],
+    [
+     "0-3",
+     3.61
+    ],
+    [
+     "2-3",
+     3.41
+    ],
+    [
+     "Other",
+     7.77
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 60.58,
+   "equal_8": 11.13,
+   "under_8": 28.29,
+   "over_9": 49.04,
+   "equal_9": 11.54,
+   "under_9": 39.42,
+   "over_10.5": 38.05,
+   "under_10.5": 61.95
+  },
+  "Linee_Casa": {
+   "over_1.5": 36.67,
+   "under_1.5": 63.33,
+   "over_2.5": 14.96,
+   "under_2.5": 85.04,
+   "over_3.5": 4.95,
+   "under_3.5": 95.05
+  },
+  "Linee_Ospite": {
+   "over_0.5": 76.6,
+   "under_0.5": 23.4,
+   "over_1.5": 46.34,
+   "under_1.5": 53.66,
+   "over_2.5": 21.36,
+   "under_2.5": 78.64,
+   "over_3.5": 8.02,
+   "under_3.5": 91.98
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/premier-league/fulham-vs-brighton-and-hove-albion_game_264772.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/fulham/relegation-battle/preview/fulham-vs-brighton-prediction-team-news-lineups_611716.html",
+  "Id": "264772"
+ },
+ {
+  "Casa": "Huddersfield Town",
+  "Ospite": "Blackpool",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "League One",
+  "Giornata": "Gameweek 21",
+  "P1": 61.8,
+  "PX": 21.29,
+  "P2": 16.88,
+  "P_GG": 52.28,
+  "P_NG": 47.72,
+  "P_O15": 77.91,
+  "P_U15": 22.09,
+  "P_O25": 54.47,
+  "P_U25": 45.53,
+  "P_O35": 32.26,
+  "P_U35": 67.74,
+  "P_O45": 19.79,
+  "P_U45": 80.21,
+  "PT1": 47.33,
+  "PTX": 37.46,
+  "PT2": 15.21,
+  "P_Primo_Casa": 67.73,
+  "P_Nessun_Gol": 5.62,
+  "P_Primo_Ospite": 26.65,
+  "Esatto": "1-0",
+  "P_Esatto": 11.31,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     11.31
+    ],
+    [
+     "2-0",
+     10.74
+    ],
+    [
+     "2-1",
+     10.54
+    ],
+    [
+     "3-0",
+     6.53
+    ],
+    [
+     "3-1",
+     6.42
+    ],
+    [
+     "3-2",
+     3.39
+    ],
+    [
+     "Other",
+     12.88
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.19
+    ],
+    [
+     "0-0",
+     5.62
+    ],
+    [
+     "2-2",
+     4.65
+    ],
+    [
+     "Other",
+     0.01
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     5.15
+    ],
+    [
+     "1-2",
+     4.53
+    ],
+    [
+     "0-2",
+     2.49
+    ],
+    [
+     "1-3",
+     1.42
+    ],
+    [
+     "2-3",
+     1.32
+    ],
+    [
+     "Other",
+     1.36
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 64.12,
+   "equal_8": 10.35,
+   "under_8": 25.54,
+   "over_9": 53.04,
+   "equal_9": 11.08,
+   "under_9": 35.88,
+   "over_10.5": 42.13,
+   "under_10.5": 57.87
+  },
+  "Linee_Casa": {
+   "over_1.5": 57.31,
+   "under_1.5": 42.69,
+   "over_2.5": 30.06,
+   "under_2.5": 69.94,
+   "over_3.5": 12.89,
+   "under_3.5": 87.11
+  },
+  "Linee_Ospite": {
+   "over_0.5": 52.91,
+   "under_0.5": 47.09,
+   "over_1.5": 20.61,
+   "under_1.5": 79.39,
+   "over_2.5": 5.55,
+   "under_2.5": 94.45,
+   "over_3.5": 1.37,
+   "under_3.5": 98.63
+  },
+  "WeSay": "3-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/league-one/huddersfield-town-vs-blackpool_game_264799.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/huddersfield-town/preview/huddersfield-vs-blackpool-prediction-team-news-lineups_611744.html",
+  "Id": "264799"
+ },
+ {
+  "Casa": "Ipswich Town",
+  "Ospite": "Brentford",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "Premier League",
+  "Giornata": "Gameweek 17",
+  "P1": 26.63,
+  "PX": 26.3,
+  "P2": 47.04,
+  "P_GG": 52.2,
+  "P_NG": 47.8,
+  "P_O15": 73.52,
+  "P_U15": 26.48,
+  "P_O25": 50.16,
+  "P_U25": 49.84,
+  "P_O35": 29.19,
+  "P_U35": 70.81,
+  "P_O45": 16.47,
+  "P_U45": 83.53,
+  "PT1": 23.28,
+  "PTX": 38.87,
+  "PT2": 37.85,
+  "P_Primo_Casa": 38.27,
+  "P_Nessun_Gol": 8.04,
+  "P_Primo_Ospite": 53.69,
+  "Esatto": "1-1",
+  "P_Esatto": 11.2,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     7.72
+    ],
+    [
+     "2-1",
+     6.18
+    ],
+    [
+     "2-0",
+     4.07
+    ],
+    [
+     "3-1",
+     2.39
+    ],
+    [
+     "3-2",
+     1.94
+    ],
+    [
+     "3-0",
+     1.6
+    ],
+    [
+     "Other",
+     2.72
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.2
+    ],
+    [
+     "0-0",
+     8.04
+    ],
+    [
+     "2-2",
+     5.6
+    ],
+    [
+     "3-3",
+     1.2
+    ],
+    [
+     "Other",
+     0.26
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     10.68
+    ],
+    [
+     "1-2",
+     9.11
+    ],
+    [
+     "0-2",
+     8.09
+    ],
+    [
+     "1-3",
+     4.73
+    ],
+    [
+     "0-3",
+     4.08
+    ],
+    [
+     "2-3",
+     2.81
+    ],
+    [
+     "Other",
+     7.54
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 62.1,
+   "equal_8": 11.1,
+   "under_8": 26.8,
+   "over_9": 50.42,
+   "equal_9": 11.68,
+   "under_9": 37.9,
+   "over_10.5": 39.16,
+   "under_10.5": 60.84
+  },
+  "Linee_Casa": {
+   "over_1.5": 28.77,
+   "under_1.5": 71.23,
+   "over_2.5": 10.11,
+   "under_2.5": 89.89,
+   "over_3.5": 2.98,
+   "under_3.5": 97.02
+  },
+  "Linee_Ospite": {
+   "over_0.5": 75.81,
+   "under_0.5": 24.19,
+   "over_1.5": 45.36,
+   "under_1.5": 54.64,
+   "over_2.5": 20.62,
+   "under_2.5": 79.38,
+   "over_3.5": 7.8,
+   "under_3.5": 92.2
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/premier-league/ipswich-town-vs-brentford_game_264771.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/ipswich-town/preview/ipswich-vs-brentford-prediction-team-news-lineups_611724.html",
+  "Id": "264771"
+ },
+ {
+  "Casa": "Leicester City",
+  "Ospite": "AFC Wimbledon",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "League One",
+  "Giornata": "Gameweek 21",
+  "P1": 67.38,
+  "PX": 18.83,
+  "P2": 13.75,
+  "P_GG": 53.12,
+  "P_NG": 46.88,
+  "P_O15": 81.5,
+  "P_U15": 18.5,
+  "P_O25": 59.88,
+  "P_U25": 40.12,
+  "P_O35": 37.09,
+  "P_U35": 62.91,
+  "P_O45": 24.72,
+  "P_U45": 75.28,
+  "PT1": 56.82,
+  "PTX": 31.27,
+  "PT2": 11.9,
+  "P_Primo_Casa": 74.38,
+  "P_Nessun_Gol": 4.63,
+  "P_Primo_Ospite": 20.99,
+  "Esatto": "2-0",
+  "P_Esatto": 10.74,
+  "Esatti": {
+   "casa": [
+    [
+     "2-0",
+     10.74
+    ],
+    [
+     "2-1",
+     10.2
+    ],
+    [
+     "1-0",
+     9.81
+    ],
+    [
+     "3-0",
+     8.04
+    ],
+    [
+     "3-1",
+     6.9
+    ],
+    [
+     "3-2",
+     3.16
+    ],
+    [
+     "Other",
+     18.53
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     8.94
+    ],
+    [
+     "0-0",
+     4.63
+    ],
+    [
+     "2-2",
+     4.36
+    ],
+    [
+     "Other",
+     0.03
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     4.02
+    ],
+    [
+     "1-2",
+     3.94
+    ],
+    [
+     "0-2",
+     1.94
+    ],
+    [
+     "1-3",
+     1.11
+    ],
+    [
+     "2-3",
+     1.08
+    ],
+    [
+     "Other",
+     1.05
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 67.22,
+   "equal_8": 9.75,
+   "under_8": 23.03,
+   "over_9": 56.53,
+   "equal_9": 10.69,
+   "under_9": 32.78,
+   "over_10.5": 45.73,
+   "under_10.5": 54.27
+  },
+  "Linee_Casa": {
+   "over_1.5": 63.91,
+   "under_1.5": 36.09,
+   "over_2.5": 37.53,
+   "under_2.5": 62.47,
+   "over_3.5": 18.56,
+   "under_3.5": 81.44
+  },
+  "Linee_Ospite": {
+   "over_0.5": 48.21,
+   "under_0.5": 51.79,
+   "over_1.5": 18.15,
+   "under_1.5": 81.85,
+   "over_2.5": 4.75,
+   "under_2.5": 95.25,
+   "over_3.5": 1.08,
+   "under_3.5": 98.92
+  },
+  "WeSay": "2-0",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/league-one/leicester-city-vs-afc-wimbledon_game_264798.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/leicester-city/preview/leicester-vs-afc-wimbledon-prediction-team-news-lineups_611747.html",
+  "Id": "264798"
+ },
+ {
+  "Casa": "Lincoln City",
+  "Ospite": "West Bromwich Albion",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "Championship",
+  "Giornata": "Gameweek 23",
+  "P1": 27.47,
+  "PX": 24.46,
+  "P2": 48.07,
+  "P_GG": 56.47,
+  "P_NG": 43.53,
+  "P_O15": 78.11,
+  "P_U15": 21.89,
+  "P_O25": 55.05,
+  "P_U25": 44.95,
+  "P_O35": 32.36,
+  "P_U35": 67.64,
+  "P_O45": 18.76,
+  "P_U45": 81.24,
+  "PT1": 20.31,
+  "PTX": 41.66,
+  "PT2": 38.03,
+  "P_Primo_Casa": 33.99,
+  "P_Nessun_Gol": 5.96,
+  "P_Primo_Ospite": 60.05,
+  "Esatto": "1-1",
+  "P_Esatto": 11.15,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     6.71
+    ],
+    [
+     "1-0",
+     6.45
+    ],
+    [
+     "2-0",
+     4.02
+    ],
+    [
+     "3-1",
+     2.73
+    ],
+    [
+     "3-2",
+     2.12
+    ],
+    [
+     "3-0",
+     1.83
+    ],
+    [
+     "Other",
+     3.59
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.15
+    ],
+    [
+     "0-0",
+     5.96
+    ],
+    [
+     "2-2",
+     5.84
+    ],
+    [
+     "3-3",
+     1.34
+    ],
+    [
+     "Other",
+     0.18
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     9.75
+    ],
+    [
+     "0-1",
+     9.46
+    ],
+    [
+     "0-2",
+     7.9
+    ],
+    [
+     "1-3",
+     5.02
+    ],
+    [
+     "0-3",
+     4.4
+    ],
+    [
+     "2-3",
+     3.14
+    ],
+    [
+     "Other",
+     8.39
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 64.84,
+   "equal_8": 10.89,
+   "under_8": 24.28,
+   "over_9": 53.09,
+   "equal_9": 11.75,
+   "under_9": 35.16,
+   "over_10.5": 41.52,
+   "under_10.5": 58.48
+  },
+  "Linee_Casa": {
+   "over_1.5": 31.5,
+   "under_1.5": 68.5,
+   "over_2.5": 11.79,
+   "under_2.5": 88.21,
+   "over_3.5": 3.77,
+   "under_3.5": 96.23
+  },
+  "Linee_Ospite": {
+   "over_0.5": 78.13,
+   "under_0.5": 21.87,
+   "over_1.5": 48.08,
+   "under_1.5": 51.92,
+   "over_2.5": 22.47,
+   "under_2.5": 77.53,
+   "over_3.5": 8.57,
+   "under_3.5": 91.43
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/championship/lincoln-city-vs-west-brom-albion_game_264809.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/lincoln-city/preview/lincoln-vs-west-brom-prediction-team-news-lineups_611789.html",
+  "Id": "264809"
+ },
+ {
+  "Casa": "Luton Town",
+  "Ospite": "Bromley",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "League One",
+  "Giornata": "Gameweek 21",
+  "P1": 67.28,
+  "PX": 19.28,
+  "P2": 13.49,
+  "P_GG": 48.78,
+  "P_NG": 51.22,
+  "P_O15": 78.33,
+  "P_U15": 21.67,
+  "P_O25": 56.55,
+  "P_U25": 43.45,
+  "P_O35": 34.61,
+  "P_U35": 65.39,
+  "P_O45": 24.02,
+  "P_U45": 75.98,
+  "PT1": 54.8,
+  "PTX": 32.53,
+  "PT2": 12.67,
+  "P_Primo_Casa": 72.24,
+  "P_Nessun_Gol": 5.99,
+  "P_Primo_Ospite": 21.77,
+  "Esatto": "1-0",
+  "P_Esatto": 10.98,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     10.98
+    ],
+    [
+     "2-0",
+     10.74
+    ],
+    [
+     "2-1",
+     9.48
+    ],
+    [
+     "3-0",
+     8.24
+    ],
+    [
+     "3-1",
+     6.13
+    ],
+    [
+     "3-2",
+     2.79
+    ],
+    [
+     "Other",
+     18.93
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     9.06
+    ],
+    [
+     "0-0",
+     5.99
+    ],
+    [
+     "2-2",
+     3.57
+    ],
+    [
+     "Other",
+     0.02
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     4.77
+    ],
+    [
+     "1-2",
+     3.65
+    ],
+    [
+     "0-2",
+     1.96
+    ],
+    [
+     "Other",
+     0.74
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 70.33,
+   "equal_8": 9.14,
+   "under_8": 20.54,
+   "over_9": 60.06,
+   "equal_9": 10.27,
+   "under_9": 29.67,
+   "over_10.5": 49.41,
+   "under_10.5": 50.59
+  },
+  "Linee_Casa": {
+   "over_1.5": 61.44,
+   "under_1.5": 38.56,
+   "over_2.5": 36.75,
+   "under_2.5": 63.25,
+   "over_3.5": 18.95,
+   "under_3.5": 81.05
+  },
+  "Linee_Ospite": {
+   "over_0.5": 45.19,
+   "under_0.5": 54.81,
+   "over_1.5": 15.75,
+   "under_1.5": 84.25,
+   "over_2.5": 3.78,
+   "under_2.5": 96.22,
+   "over_3.5": 0.76,
+   "under_3.5": 99.24
+  },
+  "WeSay": "2-0",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/league-one/luton-town-vs-bromley_game_264797.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/luton-town/preview/luton-vs-bromley-prediction-team-news-lineups_611752.html",
+  "Id": "264797"
+ },
+ {
+  "Casa": "MK Dons",
+  "Ospite": "Leyton Orient",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "League One",
+  "Giornata": "Gameweek 21",
+  "P1": 55.89,
+  "PX": 23.2,
+  "P2": 20.91,
+  "P_GG": 57.62,
+  "P_NG": 42.38,
+  "P_O15": 79.66,
+  "P_U15": 20.34,
+  "P_O25": 57.75,
+  "P_U25": 42.25,
+  "P_O35": 35.69,
+  "P_U35": 64.31,
+  "P_O45": 21.85,
+  "P_U45": 78.15,
+  "PT1": 44.59,
+  "PTX": 36.53,
+  "PT2": 18.88,
+  "P_Primo_Casa": 63.01,
+  "P_Nessun_Gol": 5.45,
+  "P_Primo_Ospite": 31.54,
+  "Esatto": "1-1",
+  "P_Esatto": 10.57,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     9.94
+    ],
+    [
+     "1-0",
+     9.52
+    ],
+    [
+     "2-0",
+     8.46
+    ],
+    [
+     "3-1",
+     6.18
+    ],
+    [
+     "3-0",
+     5.55
+    ],
+    [
+     "3-2",
+     3.61
+    ],
+    [
+     "Other",
+     12.61
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.57
+    ],
+    [
+     "2-2",
+     5.69
+    ],
+    [
+     "0-0",
+     5.45
+    ],
+    [
+     "3-3",
+     1.3
+    ],
+    [
+     "Other",
+     0.19
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     5.56
+    ],
+    [
+     "0-1",
+     5.36
+    ],
+    [
+     "0-2",
+     2.89
+    ],
+    [
+     "1-3",
+     1.98
+    ],
+    [
+     "2-3",
+     1.84
+    ],
+    [
+     "Other",
+     2.3
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 68.97,
+   "equal_8": 9.57,
+   "under_8": 21.46,
+   "over_9": 58.31,
+   "equal_9": 10.65,
+   "under_9": 31.03,
+   "over_10.5": 47.4,
+   "under_10.5": 52.6
+  },
+  "Linee_Casa": {
+   "over_1.5": 55.37,
+   "under_1.5": 44.63,
+   "over_2.5": 29.44,
+   "under_2.5": 70.56,
+   "over_3.5": 12.8,
+   "under_3.5": 87.2
+  },
+  "Linee_Ospite": {
+   "over_0.5": 58.4,
+   "under_0.5": 41.6,
+   "over_1.5": 26.35,
+   "under_1.5": 73.65,
+   "over_2.5": 8.6,
+   "under_2.5": 91.4,
+   "over_3.5": 2.49,
+   "under_3.5": 97.51
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/league-one/mk-dons-vs-leyton-orient_game_264795.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/mk-dons/preview/mk-dons-vs-leyton-orient-prediction-team-news-lineups_611791.html",
+  "Id": "264795"
+ },
+ {
+  "Casa": "Mansfield Town",
+  "Ospite": "Barnsley",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "League One",
+  "Giornata": "Gameweek 21",
+  "P1": 49.23,
+  "PX": 24.23,
+  "P2": 26.55,
+  "P_GG": 55.2,
+  "P_NG": 44.8,
+  "P_O15": 77.75,
+  "P_U15": 22.25,
+  "P_O25": 54.95,
+  "P_U25": 45.05,
+  "P_O35": 32.46,
+  "P_U35": 67.53,
+  "P_O45": 19.37,
+  "P_U45": 80.63,
+  "PT1": 36.24,
+  "PTX": 36.81,
+  "PT2": 26.94,
+  "P_Primo_Casa": 51.0,
+  "P_Nessun_Gol": 6.2,
+  "P_Primo_Ospite": 42.8,
+  "Esatto": "1-1",
+  "P_Esatto": 10.77,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     10.01
+    ],
+    [
+     "2-1",
+     9.5
+    ],
+    [
+     "2-0",
+     8.26
+    ],
+    [
+     "3-1",
+     4.98
+    ],
+    [
+     "3-0",
+     4.79
+    ],
+    [
+     "3-2",
+     3.15
+    ],
+    [
+     "Other",
+     8.53
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.77
+    ],
+    [
+     "0-0",
+     6.2
+    ],
+    [
+     "2-2",
+     5.43
+    ],
+    [
+     "3-3",
+     1.51
+    ],
+    [
+     "Other",
+     0.31
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     6.53
+    ],
+    [
+     "0-1",
+     6.03
+    ],
+    [
+     "0-2",
+     3.79
+    ],
+    [
+     "1-3",
+     2.68
+    ],
+    [
+     "2-3",
+     2.19
+    ],
+    [
+     "0-3",
+     1.65
+    ],
+    [
+     "Other",
+     3.68
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 76.4,
+   "equal_8": 8.54,
+   "under_8": 15.06,
+   "over_9": 66.16,
+   "equal_9": 10.24,
+   "under_9": 23.6,
+   "over_10.5": 54.98,
+   "under_10.5": 45.02
+  },
+  "Linee_Casa": {
+   "over_1.5": 48.65,
+   "under_1.5": 51.35,
+   "over_2.5": 23.27,
+   "under_2.5": 76.73,
+   "over_3.5": 8.84,
+   "under_3.5": 91.16
+  },
+  "Linee_Ospite": {
+   "over_0.5": 62.2,
+   "under_0.5": 37.8,
+   "over_1.5": 30.92,
+   "under_1.5": 69.08,
+   "over_2.5": 12.02,
+   "under_2.5": 87.98,
+   "over_3.5": 3.99,
+   "under_3.5": 96.01
+  },
+  "WeSay": "2-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/league-one/mansfield-town-vs-barnsley_game_264796.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/mansfield-town/preview/mansfield-vs-barnsley-prediction-team-news-lineups_611790.html",
+  "Id": "264796"
+ },
+ {
+  "Casa": "Notts County",
+  "Ospite": "Cambridge United",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "League One",
+  "Giornata": "Gameweek 21",
+  "P1": 39.51,
+  "PX": 26.62,
+  "P2": 33.87,
+  "P_GG": 54.38,
+  "P_NG": 45.62,
+  "P_O15": 74.62,
+  "P_U15": 25.38,
+  "P_O25": 50.05,
+  "P_U25": 49.95,
+  "P_O35": 27.85,
+  "P_U35": 72.15,
+  "P_O45": 15.15,
+  "P_U45": 84.85,
+  "PT1": 32.48,
+  "PTX": 43.31,
+  "PT2": 24.2,
+  "P_Primo_Casa": 49.19,
+  "P_Nessun_Gol": 7.09,
+  "P_Primo_Ospite": 43.72,
+  "Esatto": "1-1",
+  "P_Esatto": 12.68,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     9.48
+    ],
+    [
+     "2-1",
+     8.75
+    ],
+    [
+     "2-0",
+     6.48
+    ],
+    [
+     "3-1",
+     3.97
+    ],
+    [
+     "3-0",
+     3.18
+    ],
+    [
+     "3-2",
+     2.49
+    ],
+    [
+     "Other",
+     5.16
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.68
+    ],
+    [
+     "0-0",
+     7.09
+    ],
+    [
+     "2-2",
+     5.49
+    ],
+    [
+     "3-3",
+     1.21
+    ],
+    [
+     "Other",
+     0.15
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     8.81
+    ],
+    [
+     "1-2",
+     7.89
+    ],
+    [
+     "0-2",
+     5.41
+    ],
+    [
+     "1-3",
+     3.24
+    ],
+    [
+     "0-3",
+     2.38
+    ],
+    [
+     "2-3",
+     2.32
+    ],
+    [
+     "Other",
+     3.82
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 56.65,
+   "equal_8": 9.6,
+   "under_8": 33.76,
+   "over_9": 46.87,
+   "equal_9": 9.78,
+   "under_9": 43.35,
+   "over_10.5": 37.58,
+   "under_10.5": 62.42
+  },
+  "Linee_Casa": {
+   "over_1.5": 39.2,
+   "under_1.5": 60.8,
+   "over_2.5": 16.16,
+   "under_2.5": 83.84,
+   "over_3.5": 5.31,
+   "under_3.5": 94.69
+  },
+  "Linee_Ospite": {
+   "over_0.5": 68.61,
+   "under_0.5": 31.39,
+   "over_1.5": 34.4,
+   "under_1.5": 65.6,
+   "over_2.5": 13.12,
+   "under_2.5": 86.88,
+   "over_3.5": 3.97,
+   "under_3.5": 96.03
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/league-one/notts-county-vs-cambridge-united_game_264794.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/notts-county/league-one-promotion-race/preview/notts-county-vs-cambridge-prediction-team-news-lineups_611695.html",
+  "Id": "264794"
+ },
+ {
+  "Casa": "Oxford United",
+  "Ospite": "Plymouth Argyle",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "League One",
+  "Giornata": "Gameweek 21",
+  "P1": 48.4,
+  "PX": 24.11,
+  "P2": 27.49,
+  "P_GG": 61.68,
+  "P_NG": 38.32,
+  "P_O15": 82.16,
+  "P_U15": 17.84,
+  "P_O25": 61.3,
+  "P_U25": 38.7,
+  "P_O35": 38.34,
+  "P_U35": 61.66,
+  "P_O45": 23.22,
+  "P_U45": 76.78,
+  "PT1": 35.78,
+  "PTX": 37.87,
+  "PT2": 26.35,
+  "P_Primo_Casa": 54.22,
+  "P_Nessun_Gol": 4.63,
+  "P_Primo_Ospite": 41.15,
+  "Esatto": "1-1",
+  "P_Esatto": 10.65,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     9.91
+    ],
+    [
+     "1-0",
+     7.69
+    ],
+    [
+     "2-0",
+     6.63
+    ],
+    [
+     "3-1",
+     5.72
+    ],
+    [
+     "3-0",
+     4.39
+    ],
+    [
+     "3-2",
+     3.85
+    ],
+    [
+     "Other",
+     10.21
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.65
+    ],
+    [
+     "2-2",
+     6.47
+    ],
+    [
+     "0-0",
+     4.63
+    ],
+    [
+     "3-3",
+     1.92
+    ],
+    [
+     "Other",
+     0.44
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.02
+    ],
+    [
+     "0-1",
+     5.52
+    ],
+    [
+     "0-2",
+     3.58
+    ],
+    [
+     "1-3",
+     2.92
+    ],
+    [
+     "2-3",
+     2.69
+    ],
+    [
+     "0-3",
+     1.65
+    ],
+    [
+     "Other",
+     4.11
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 72.21,
+   "equal_8": 8.77,
+   "under_8": 19.02,
+   "over_9": 62.19,
+   "equal_9": 10.02,
+   "under_9": 27.79,
+   "over_10.5": 51.64,
+   "under_10.5": 48.36
+  },
+  "Linee_Casa": {
+   "over_1.5": 52.23,
+   "under_1.5": 47.77,
+   "over_2.5": 26.53,
+   "under_2.5": 73.47,
+   "over_3.5": 10.65,
+   "under_3.5": 89.35
+  },
+  "Linee_Ospite": {
+   "over_0.5": 66.45,
+   "under_0.5": 33.55,
+   "over_1.5": 34.65,
+   "under_1.5": 65.35,
+   "over_2.5": 13.73,
+   "under_2.5": 86.27,
+   "over_3.5": 4.55,
+   "under_3.5": 95.45
+  },
+  "WeSay": "3-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/league-one/oxford-united-vs-plymouth-argyle_game_264793.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/oxford-united/preview/oxford-utd-vs-plymouth-prediction-team-news-lineups_611787.html",
+  "Id": "264793"
+ },
+ {
+  "Casa": "Peterborough United",
+  "Ospite": "Wycombe Wanderers",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "League One",
+  "Giornata": "Gameweek 21",
+  "P1": 28.13,
+  "PX": 26.71,
+  "P2": 45.12,
+  "P_GG": 50.53,
+  "P_NG": 49.47,
+  "P_O15": 71.89,
+  "P_U15": 28.11,
+  "P_O25": 47.56,
+  "P_U25": 52.44,
+  "P_O35": 26.81,
+  "P_U35": 73.19,
+  "P_O45": 15.0,
+  "P_U45": 85.0,
+  "PT1": 27.22,
+  "PTX": 39.86,
+  "PT2": 32.92,
+  "P_Primo_Casa": 42.84,
+  "P_Nessun_Gol": 8.61,
+  "P_Primo_Ospite": 48.55,
+  "Esatto": "1-1",
+  "P_Esatto": 11.6,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     7.89
+    ],
+    [
+     "2-1",
+     6.35
+    ],
+    [
+     "2-0",
+     4.29
+    ],
+    [
+     "3-1",
+     2.58
+    ],
+    [
+     "3-2",
+     2.02
+    ],
+    [
+     "3-0",
+     1.83
+    ],
+    [
+     "Other",
+     3.18
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.6
+    ],
+    [
+     "0-0",
+     8.61
+    ],
+    [
+     "2-2",
+     5.09
+    ],
+    [
+     "3-3",
+     1.22
+    ],
+    [
+     "Other",
+     0.19
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     11.57
+    ],
+    [
+     "1-2",
+     8.5
+    ],
+    [
+     "0-2",
+     8.44
+    ],
+    [
+     "1-3",
+     4.13
+    ],
+    [
+     "0-3",
+     4.08
+    ],
+    [
+     "2-3",
+     2.33
+    ],
+    [
+     "Other",
+     6.06
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 69.05,
+   "equal_8": 9.71,
+   "under_8": 21.24,
+   "over_9": 58.22,
+   "equal_9": 10.83,
+   "under_9": 30.95,
+   "over_10.5": 47.14,
+   "under_10.5": 52.86
+  },
+  "Linee_Casa": {
+   "over_1.5": 29.08,
+   "under_1.5": 70.92,
+   "over_2.5": 11.02,
+   "under_2.5": 88.98,
+   "over_3.5": 3.37,
+   "under_3.5": 96.63
+  },
+  "Linee_Ospite": {
+   "over_0.5": 74.16,
+   "under_0.5": 25.84,
+   "over_1.5": 42.06,
+   "under_1.5": 57.94,
+   "over_2.5": 18.01,
+   "under_2.5": 81.99,
+   "over_3.5": 6.25,
+   "under_3.5": 93.75
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/league-one/peterborough-united-vs-wycombe-wanderers_game_264792.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/peterborough-united/preview/peterborough-vs-wycombe-prediction-team-news-lineups_611762.html",
+  "Id": "264792"
+ },
+ {
+  "Casa": "Portsmouth",
+  "Ospite": "Watford",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "Championship",
+  "Giornata": "Gameweek 23",
+  "P1": 48.34,
+  "PX": 25.28,
+  "P2": 26.38,
+  "P_GG": 54.34,
+  "P_NG": 45.66,
+  "P_O15": 75.8,
+  "P_U15": 24.2,
+  "P_O25": 51.96,
+  "P_U25": 48.04,
+  "P_O35": 29.39,
+  "P_U35": 70.61,
+  "P_O45": 16.44,
+  "P_U45": 83.56,
+  "PT1": 34.02,
+  "PTX": 44.7,
+  "PT2": 21.28,
+  "P_Primo_Casa": 56.74,
+  "P_Nessun_Gol": 6.8,
+  "P_Primo_Ospite": 36.46,
+  "Esatto": "1-1",
+  "P_Esatto": 11.63,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     10.28
+    ],
+    [
+     "2-1",
+     9.86
+    ],
+    [
+     "2-0",
+     8.16
+    ],
+    [
+     "3-1",
+     4.97
+    ],
+    [
+     "3-0",
+     4.43
+    ],
+    [
+     "3-2",
+     2.97
+    ],
+    [
+     "Other",
+     7.68
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.63
+    ],
+    [
+     "0-0",
+     6.8
+    ],
+    [
+     "2-2",
+     5.53
+    ],
+    [
+     "3-3",
+     1.12
+    ],
+    [
+     "Other",
+     0.19
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     7.11
+    ],
+    [
+     "1-2",
+     6.73
+    ],
+    [
+     "0-2",
+     4.05
+    ],
+    [
+     "1-3",
+     2.45
+    ],
+    [
+     "2-3",
+     1.82
+    ],
+    [
+     "0-3",
+     1.55
+    ],
+    [
+     "Other",
+     2.66
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 62.66,
+   "equal_8": 10.86,
+   "under_8": 26.49,
+   "over_9": 51.18,
+   "equal_9": 11.47,
+   "under_9": 37.34,
+   "over_10.5": 40.07,
+   "under_10.5": 59.93
+  },
+  "Linee_Casa": {
+   "over_1.5": 46.73,
+   "under_1.5": 53.27,
+   "over_2.5": 21.36,
+   "under_2.5": 78.64,
+   "over_3.5": 7.87,
+   "under_3.5": 92.13
+  },
+  "Linee_Ospite": {
+   "over_0.5": 62.64,
+   "under_0.5": 37.36,
+   "over_1.5": 29.07,
+   "under_1.5": 70.93,
+   "over_2.5": 9.79,
+   "under_2.5": 90.21,
+   "over_3.5": 2.85,
+   "under_3.5": 97.15
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/championship/portsmouth-vs-watford_game_264808.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/portsmouth/preview/portsmouth-vs-watford-prediction-team-news-lineups_611768.html",
+  "Id": "264808"
+ },
+ {
+  "Casa": "Preston North End",
+  "Ospite": "Derby County",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "Championship",
+  "Giornata": "Gameweek 23",
+  "P1": 34.31,
+  "PX": 26.51,
+  "P2": 39.19,
+  "P_GG": 53.67,
+  "P_NG": 46.33,
+  "P_O15": 74.05,
+  "P_U15": 25.95,
+  "P_O25": 49.83,
+  "P_U25": 50.17,
+  "P_O35": 28.23,
+  "P_U35": 71.77,
+  "P_O45": 15.69,
+  "P_U45": 84.31,
+  "PT1": 28.51,
+  "PTX": 46.33,
+  "PT2": 25.16,
+  "P_Primo_Casa": 46.8,
+  "P_Nessun_Gol": 7.46,
+  "P_Primo_Ospite": 45.74,
+  "Esatto": "1-1",
+  "P_Esatto": 12.22,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     9.17
+    ],
+    [
+     "2-1",
+     7.71
+    ],
+    [
+     "2-0",
+     5.51
+    ],
+    [
+     "3-1",
+     3.25
+    ],
+    [
+     "3-0",
+     2.48
+    ],
+    [
+     "3-2",
+     2.32
+    ],
+    [
+     "Other",
+     3.87
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.22
+    ],
+    [
+     "0-0",
+     7.46
+    ],
+    [
+     "2-2",
+     5.48
+    ],
+    [
+     "3-3",
+     1.16
+    ],
+    [
+     "Other",
+     0.18
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     9.32
+    ],
+    [
+     "1-2",
+     8.36
+    ],
+    [
+     "0-2",
+     6.49
+    ],
+    [
+     "1-3",
+     3.81
+    ],
+    [
+     "0-3",
+     3.05
+    ],
+    [
+     "2-3",
+     2.63
+    ],
+    [
+     "Other",
+     5.53
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 66.09,
+   "equal_8": 10.1,
+   "under_8": 23.81,
+   "over_9": 55.1,
+   "equal_9": 10.98,
+   "under_9": 33.91,
+   "over_10.5": 44.12,
+   "under_10.5": 55.88
+  },
+  "Linee_Casa": {
+   "over_1.5": 34.59,
+   "under_1.5": 65.41,
+   "over_2.5": 13.26,
+   "under_2.5": 86.74,
+   "over_3.5": 4.05,
+   "under_3.5": 95.95
+  },
+  "Linee_Ospite": {
+   "over_0.5": 71.51,
+   "under_0.5": 28.49,
+   "over_1.5": 39.01,
+   "under_1.5": 60.99,
+   "over_2.5": 16.36,
+   "under_2.5": 83.64,
+   "over_3.5": 5.71,
+   "under_3.5": 94.29
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/championship/preston-north-end-vs-derby-county_game_264807.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/derby-county/preview/preston-vs-derby-prediction-team-news-lineups_611684.html",
+  "Id": "264807"
+ },
+ {
+  "Casa": "Queens Park Rangers",
+  "Ospite": "Bristol City",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "Championship",
+  "Giornata": "Gameweek 23",
+  "P1": 53.87,
+  "PX": 24.01,
+  "P2": 22.16,
+  "P_GG": 52.6,
+  "P_NG": 47.4,
+  "P_O15": 75.99,
+  "P_U15": 24.01,
+  "P_O25": 52.15,
+  "P_U25": 47.85,
+  "P_O35": 29.38,
+  "P_U35": 70.62,
+  "P_O45": 17.11,
+  "P_U45": 82.89,
+  "PT1": 39.11,
+  "PTX": 41.51,
+  "PT2": 19.38,
+  "P_Primo_Casa": 60.32,
+  "P_Nessun_Gol": 6.55,
+  "P_Primo_Ospite": 33.13,
+  "Esatto": "1-1",
+  "P_Esatto": 11.39,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     11.18
+    ],
+    [
+     "2-1",
+     10.29
+    ],
+    [
+     "2-0",
+     9.14
+    ],
+    [
+     "3-0",
+     5.41
+    ],
+    [
+     "3-1",
+     5.4
+    ],
+    [
+     "3-2",
+     3.04
+    ],
+    [
+     "Other",
+     9.4
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.39
+    ],
+    [
+     "0-0",
+     6.55
+    ],
+    [
+     "2-2",
+     4.93
+    ],
+    [
+     "3-3",
+     1.02
+    ],
+    [
+     "Other",
+     0.11
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     6.29
+    ],
+    [
+     "1-2",
+     5.85
+    ],
+    [
+     "0-2",
+     3.33
+    ],
+    [
+     "1-3",
+     1.93
+    ],
+    [
+     "2-3",
+     1.66
+    ],
+    [
+     "0-3",
+     1.21
+    ],
+    [
+     "Other",
+     1.88
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 68.49,
+   "equal_8": 10.32,
+   "under_8": 21.18,
+   "over_9": 56.97,
+   "equal_9": 11.53,
+   "under_9": 31.51,
+   "over_10.5": 45.25,
+   "under_10.5": 54.75
+  },
+  "Linee_Casa": {
+   "over_1.5": 50.4,
+   "under_1.5": 49.6,
+   "over_2.5": 24.38,
+   "under_2.5": 75.62,
+   "over_3.5": 9.51,
+   "under_3.5": 90.49
+  },
+  "Linee_Ospite": {
+   "over_0.5": 58.33,
+   "under_0.5": 41.67,
+   "over_1.5": 24.96,
+   "under_1.5": 75.04,
+   "over_2.5": 7.81,
+   "under_2.5": 92.19,
+   "over_3.5": 1.99,
+   "under_3.5": 98.01
+  },
+  "WeSay": "2-0",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/championship/qpr-vs-bristol-city_game_264806.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/qpr/preview/qpr-vs-bristol-city-prediction-team-news-lineups_611754.html",
+  "Id": "264806"
+ },
+ {
+  "Casa": "St Johnstone",
+  "Ospite": "Aberdeen",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "Scottish Premiership",
+  "Giornata": "Gameweek 20",
+  "P1": 51.42,
+  "PX": 24.89,
+  "P2": 23.69,
+  "P_GG": 52.96,
+  "P_NG": 47.04,
+  "P_O15": 75.15,
+  "P_U15": 24.85,
+  "P_O25": 51.89,
+  "P_U25": 48.11,
+  "P_O35": 30.36,
+  "P_U35": 69.64,
+  "P_O45": 17.88,
+  "P_U45": 82.12,
+  "PT1": 41.19,
+  "PTX": 38.6,
+  "PT2": 20.21,
+  "P_Primo_Casa": 56.96,
+  "P_Nessun_Gol": 7.18,
+  "P_Primo_Ospite": 35.86,
+  "Esatto": "1-1",
+  "P_Esatto": 11.27,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     10.89
+    ],
+    [
+     "2-1",
+     9.6
+    ],
+    [
+     "2-0",
+     8.57
+    ],
+    [
+     "3-1",
+     5.22
+    ],
+    [
+     "3-0",
+     4.78
+    ],
+    [
+     "3-2",
+     2.98
+    ],
+    [
+     "Other",
+     9.38
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.27
+    ],
+    [
+     "0-0",
+     7.18
+    ],
+    [
+     "2-2",
+     5.13
+    ],
+    [
+     "3-3",
+     1.13
+    ],
+    [
+     "Other",
+     0.17
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     6.77
+    ],
+    [
+     "1-2",
+     5.83
+    ],
+    [
+     "0-2",
+     3.43
+    ],
+    [
+     "1-3",
+     2.12
+    ],
+    [
+     "2-3",
+     1.85
+    ],
+    [
+     "0-3",
+     1.32
+    ],
+    [
+     "Other",
+     2.37
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 69.77,
+   "equal_8": 9.42,
+   "under_8": 20.82,
+   "over_9": 59.22,
+   "equal_9": 10.55,
+   "under_9": 30.23,
+   "over_10.5": 48.35,
+   "under_10.5": 51.65
+  },
+  "Linee_Casa": {
+   "over_1.5": 48.81,
+   "under_1.5": 51.19,
+   "over_2.5": 23.66,
+   "under_2.5": 76.34,
+   "over_3.5": 9.55,
+   "under_3.5": 90.45
+  },
+  "Linee_Ospite": {
+   "over_0.5": 59.19,
+   "under_0.5": 40.81,
+   "over_1.5": 26.33,
+   "under_1.5": 73.67,
+   "over_2.5": 8.96,
+   "under_2.5": 91.04,
+   "over_3.5": 2.54,
+   "under_3.5": 97.46
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/scottish-premiership/st-johnstone-vs-aberdeen_game_264774.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/st-johnstone/preview/st-johnstone-vs-aberdeen-prediction-team-news-lineups_611766.html",
+  "Id": "264774"
+ },
+ {
+  "Casa": "Stevenage",
+  "Ospite": "Reading",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "League One",
+  "Giornata": "Gameweek 21",
+  "P1": 32.12,
+  "PX": 28.32,
+  "P2": 39.56,
+  "P_GG": 51.52,
+  "P_NG": 48.48,
+  "P_O15": 71.86,
+  "P_U15": 28.14,
+  "P_O25": 47.42,
+  "P_U25": 52.58,
+  "P_O35": 25.34,
+  "P_U35": 74.66,
+  "P_O45": 13.64,
+  "P_U45": 86.36,
+  "PT1": 27.32,
+  "PTX": 40.66,
+  "PT2": 32.03,
+  "P_Primo_Casa": 41.68,
+  "P_Nessun_Gol": 8.64,
+  "P_Primo_Ospite": 49.68,
+  "Esatto": "1-1",
+  "P_Esatto": 12.88,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     9.21
+    ],
+    [
+     "2-1",
+     7.63
+    ],
+    [
+     "2-0",
+     5.1
+    ],
+    [
+     "3-1",
+     2.72
+    ],
+    [
+     "3-0",
+     2.42
+    ],
+    [
+     "3-2",
+     1.92
+    ],
+    [
+     "Other",
+     3.12
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.88
+    ],
+    [
+     "0-0",
+     8.64
+    ],
+    [
+     "2-2",
+     5.37
+    ],
+    [
+     "3-3",
+     1.17
+    ],
+    [
+     "Other",
+     0.26
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     10.29
+    ],
+    [
+     "1-2",
+     8.73
+    ],
+    [
+     "0-2",
+     6.47
+    ],
+    [
+     "1-3",
+     3.61
+    ],
+    [
+     "0-3",
+     3.29
+    ],
+    [
+     "2-3",
+     2.33
+    ],
+    [
+     "Other",
+     4.84
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 68.08,
+   "equal_8": 10.11,
+   "under_8": 21.81,
+   "over_9": 56.91,
+   "equal_9": 11.17,
+   "under_9": 31.92,
+   "over_10.5": 45.6,
+   "under_10.5": 54.4
+  },
+  "Linee_Casa": {
+   "over_1.5": 32.04,
+   "under_1.5": 67.96,
+   "over_2.5": 11.61,
+   "under_2.5": 88.39,
+   "over_3.5": 3.38,
+   "under_3.5": 96.62
+  },
+  "Linee_Ospite": {
+   "over_0.5": 71.51,
+   "under_0.5": 28.49,
+   "over_1.5": 37.99,
+   "under_1.5": 62.01,
+   "over_2.5": 15.5,
+   "under_2.5": 84.5,
+   "over_3.5": 5.1,
+   "under_3.5": 94.9
+  },
+  "WeSay": "0-1",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/league-one/stevenage-vs-reading_game_264791.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/stevenage/league-one-promotion-race/preview/stevenage-vs-reading-prediction-team-news-lineups_611776.html",
+  "Id": "264791"
+ },
+ {
+  "Casa": "Stoke City",
+  "Ospite": "Wrexham",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "Championship",
+  "Giornata": "Gameweek 23",
+  "P1": 47.64,
+  "PX": 28.15,
+  "P2": 24.21,
+  "P_GG": 46.51,
+  "P_NG": 53.49,
+  "P_O15": 68.24,
+  "P_U15": 31.76,
+  "P_O25": 42.2,
+  "P_U25": 57.8,
+  "P_O35": 21.42,
+  "P_U35": 78.58,
+  "P_O45": 11.16,
+  "P_U45": 88.84,
+  "PT1": 33.37,
+  "PTX": 46.58,
+  "PT2": 20.05,
+  "P_Primo_Casa": 54.59,
+  "P_Nessun_Gol": 9.83,
+  "P_Primo_Ospite": 35.58,
+  "Esatto": "1-0",
+  "P_Esatto": 13.54,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     13.54
+    ],
+    [
+     "2-0",
+     9.22
+    ],
+    [
+     "2-1",
+     9.16
+    ],
+    [
+     "3-0",
+     4.35
+    ],
+    [
+     "3-1",
+     4.01
+    ],
+    [
+     "3-2",
+     1.92
+    ],
+    [
+     "Other",
+     5.43
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.87
+    ],
+    [
+     "0-0",
+     9.83
+    ],
+    [
+     "2-2",
+     4.46
+    ],
+    [
+     "Other",
+     0.2
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     8.36
+    ],
+    [
+     "1-2",
+     5.9
+    ],
+    [
+     "0-2",
+     3.96
+    ],
+    [
+     "1-3",
+     1.78
+    ],
+    [
+     "0-3",
+     1.37
+    ],
+    [
+     "2-3",
+     1.31
+    ],
+    [
+     "Other",
+     1.52
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 59.46,
+   "equal_8": 11.76,
+   "under_8": 28.78,
+   "over_9": 47.29,
+   "equal_9": 12.17,
+   "under_9": 40.54,
+   "over_10.5": 35.81,
+   "under_10.5": 64.19
+  },
+  "Linee_Casa": {
+   "over_1.5": 40.84,
+   "under_1.5": 59.16,
+   "over_2.5": 16.69,
+   "under_2.5": 83.31,
+   "over_3.5": 5.63,
+   "under_3.5": 94.37
+  },
+  "Linee_Ospite": {
+   "over_0.5": 57.6,
+   "under_0.5": 42.4,
+   "over_1.5": 23.2,
+   "under_1.5": 76.8,
+   "over_2.5": 6.96,
+   "under_2.5": 93.04,
+   "over_3.5": 1.72,
+   "under_3.5": 98.28
+  },
+  "WeSay": "1-0",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/championship/stoke-city-vs-wrexham_game_264805.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/stoke-city/preview/stoke-vs-wrexham-prediction-team-news-lineups_611767.html",
+  "Id": "264805"
+ },
+ {
+  "Casa": "Tottenham Hotspur",
+  "Ospite": "Bournemouth",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "Premier League",
+  "Giornata": "Gameweek 17",
+  "P1": 44.54,
+  "PX": 24.81,
+  "P2": 30.62,
+  "P_GG": 57.94,
+  "P_NG": 42.06,
+  "P_O15": 79.08,
+  "P_U15": 20.92,
+  "P_O25": 57.17,
+  "P_U25": 42.83,
+  "P_O35": 33.86,
+  "P_U35": 66.14,
+  "P_O45": 20.26,
+  "P_U45": 79.74,
+  "PT1": 43.37,
+  "PTX": 35.91,
+  "PT2": 20.72,
+  "P_Primo_Casa": 58.76,
+  "P_Nessun_Gol": 5.76,
+  "P_Primo_Ospite": 35.48,
+  "Esatto": "1-1",
+  "P_Esatto": 11.1,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     9.23
+    ],
+    [
+     "1-0",
+     8.01
+    ],
+    [
+     "2-0",
+     6.3
+    ],
+    [
+     "3-1",
+     4.8
+    ],
+    [
+     "3-0",
+     4.11
+    ],
+    [
+     "3-2",
+     3.12
+    ],
+    [
+     "Other",
+     8.96
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.1
+    ],
+    [
+     "2-2",
+     5.9
+    ],
+    [
+     "0-0",
+     5.76
+    ],
+    [
+     "3-3",
+     1.61
+    ],
+    [
+     "Other",
+     0.44
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.6
+    ],
+    [
+     "0-1",
+     7.12
+    ],
+    [
+     "0-2",
+     4.51
+    ],
+    [
+     "1-3",
+     2.91
+    ],
+    [
+     "0-3",
+     2.36
+    ],
+    [
+     "2-3",
+     2.29
+    ],
+    [
+     "Other",
+     3.84
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 65.98,
+   "equal_8": 9.92,
+   "under_8": 24.1,
+   "over_9": 55.21,
+   "equal_9": 10.77,
+   "under_9": 34.02,
+   "over_10.5": 44.43,
+   "under_10.5": 55.57
+  },
+  "Linee_Casa": {
+   "over_1.5": 46.76,
+   "under_1.5": 53.24,
+   "over_2.5": 23.04,
+   "under_2.5": 76.96,
+   "over_3.5": 9.4,
+   "under_3.5": 90.6
+  },
+  "Linee_Ospite": {
+   "over_0.5": 66.83,
+   "under_0.5": 33.17,
+   "over_1.5": 34.58,
+   "under_1.5": 65.42,
+   "over_2.5": 13.45,
+   "under_2.5": 86.55,
+   "over_3.5": 4.28,
+   "under_3.5": 95.72
+  },
+  "WeSay": "2-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/premier-league/spurs-vs-bournemouth_game_264770.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-bournemouth-prediction-team-news-lineups_611718.html",
+  "Id": "264770"
+ },
+ {
+  "Casa": "West Ham United",
+  "Ospite": "Norwich City",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "Championship",
+  "Giornata": "Gameweek 23",
+  "P1": 40.6,
+  "PX": 25.37,
+  "P2": 34.06,
+  "P_GG": 59.94,
+  "P_NG": 40.06,
+  "P_O15": 79.92,
+  "P_U15": 20.08,
+  "P_O25": 58.52,
+  "P_U25": 41.48,
+  "P_O35": 36.35,
+  "P_U35": 63.65,
+  "P_O45": 21.72,
+  "P_U45": 78.28,
+  "PT1": 31.54,
+  "PTX": 40.88,
+  "PT2": 27.58,
+  "P_Primo_Casa": 50.27,
+  "P_Nessun_Gol": 5.48,
+  "P_Primo_Ospite": 44.25,
+  "Esatto": "1-1",
+  "P_Esatto": 10.94,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     8.8
+    ],
+    [
+     "1-0",
+     7.84
+    ],
+    [
+     "2-0",
+     5.79
+    ],
+    [
+     "3-1",
+     4.33
+    ],
+    [
+     "3-0",
+     3.31
+    ],
+    [
+     "3-2",
+     3.23
+    ],
+    [
+     "Other",
+     7.3
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.94
+    ],
+    [
+     "2-2",
+     6.57
+    ],
+    [
+     "0-0",
+     5.48
+    ],
+    [
+     "3-3",
+     1.91
+    ],
+    [
+     "Other",
+     0.46
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.75
+    ],
+    [
+     "0-1",
+     6.77
+    ],
+    [
+     "0-2",
+     4.69
+    ],
+    [
+     "1-3",
+     3.72
+    ],
+    [
+     "2-3",
+     3.09
+    ],
+    [
+     "0-3",
+     2.3
+    ],
+    [
+     "Other",
+     5.73
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 66.03,
+   "equal_8": 10.72,
+   "under_8": 23.25,
+   "over_9": 54.32,
+   "equal_9": 11.71,
+   "under_9": 33.97,
+   "over_10.5": 42.66,
+   "under_10.5": 57.34
+  },
+  "Linee_Casa": {
+   "over_1.5": 44.79,
+   "under_1.5": 55.21,
+   "over_2.5": 20.54,
+   "under_2.5": 79.46,
+   "over_3.5": 7.76,
+   "under_3.5": 92.24
+  },
+  "Linee_Ospite": {
+   "over_0.5": 70.29,
+   "under_0.5": 29.71,
+   "over_1.5": 39.45,
+   "under_1.5": 60.55,
+   "over_2.5": 17.21,
+   "under_2.5": 82.79,
+   "over_3.5": 6.19,
+   "under_3.5": 93.81
+  },
+  "WeSay": "3-2",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/championship/west-ham-united-vs-norwich-city_game_264804.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/west-ham-united/preview/west-ham-vs-norwich-prediction-team-news-lineups_611726.html",
+  "Id": "264804"
+ },
+ {
+  "Casa": "Wolverhampton Wanderers",
+  "Ospite": "Swansea City",
+  "Ora": "16:00",
+  "Data": "2026-12-26",
+  "Lega": "Championship",
+  "Giornata": "Gameweek 23",
+  "P1": 58.64,
+  "PX": 21.26,
+  "P2": 20.06,
+  "P_GG": 58.94,
+  "P_NG": 41.06,
+  "P_O15": 82.41,
+  "P_U15": 17.59,
+  "P_O25": 61.23,
+  "P_U25": 38.77,
+  "P_O35": 37.65,
+  "P_U35": 62.35,
+  "P_O45": 23.57,
+  "P_U45": 76.43,
+  "PT1": 45.25,
+  "PTX": 38.13,
+  "PT2": 16.61,
+  "P_Primo_Casa": 66.48,
+  "P_Nessun_Gol": 4.29,
+  "P_Primo_Ospite": 29.23,
+  "Esatto": "2-1",
+  "P_Esatto": 10.69,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     10.69
+    ],
+    [
+     "2-0",
+     8.8
+    ],
+    [
+     "1-0",
+     8.79
+    ],
+    [
+     "3-1",
+     6.58
+    ],
+    [
+     "3-0",
+     6.19
+    ],
+    [
+     "3-2",
+     3.83
+    ],
+    [
+     "Other",
+     13.76
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     9.87
+    ],
+    [
+     "2-2",
+     5.55
+    ],
+    [
+     "0-0",
+     4.29
+    ],
+    [
+     "3-3",
+     1.37
+    ],
+    [
+     "Other",
+     0.17
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     5.56
+    ],
+    [
+     "0-1",
+     4.46
+    ],
+    [
+     "0-2",
+     2.51
+    ],
+    [
+     "2-3",
+     2.03
+    ],
+    [
+     "1-3",
+     1.95
+    ],
+    [
+     "0-3",
+     1.14
+    ],
+    [
+     "Other",
+     2.41
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 64.02,
+   "equal_8": 10.4,
+   "under_8": 25.57,
+   "over_9": 52.9,
+   "equal_9": 11.13,
+   "under_9": 35.98,
+   "over_10.5": 41.95,
+   "under_10.5": 58.05
+  },
+  "Linee_Casa": {
+   "over_1.5": 58.97,
+   "under_1.5": 41.03,
+   "over_2.5": 31.9,
+   "under_2.5": 68.1,
+   "over_3.5": 13.93,
+   "under_3.5": 86.07
+  },
+  "Linee_Ospite": {
+   "over_0.5": 58.12,
+   "under_0.5": 41.88,
+   "over_1.5": 26.52,
+   "under_1.5": 73.48,
+   "over_2.5": 9.07,
+   "under_2.5": 90.93,
+   "over_3.5": 2.58,
+   "under_3.5": 97.42
+  },
+  "WeSay": "2-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Dec 26, 2026 3.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/championship/wolves-vs-swansea-city_game_264803.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/wolves/preview/wolves-vs-swansea-prediction-team-news-lineups_611685.html",
+  "Id": "264803"
+ },
+ {
+  "Casa": "Hull City",
+  "Ospite": "Liverpool",
+  "Ora": "18:30",
+  "Data": "2026-12-26",
+  "Lega": "Premier League",
+  "Giornata": "Gameweek 17",
+  "P1": 20.71,
+  "PX": 23.55,
+  "P2": 55.74,
+  "P_GG": 51.42,
+  "P_NG": 48.58,
+  "P_O15": 75.01,
+  "P_U15": 24.99,
+  "P_O25": 50.93,
+  "P_U25": 49.07,
+  "P_O35": 29.5,
+  "P_U35": 70.5,
+  "P_O45": 17.2,
+  "P_U45": 82.8,
+  "PT1": 17.37,
+  "PTX": 40.21,
+  "PT2": 42.42,
+  "P_Primo_Casa": 30.68,
+  "P_Nessun_Gol": 6.97,
+  "P_Primo_Ospite": 62.35,
+  "Esatto": "0-1",
+  "P_Esatto": 11.56,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     6.47
+    ],
+    [
+     "2-1",
+     5.25
+    ],
+    [
+     "2-0",
+     3.25
+    ],
+    [
+     "3-1",
+     1.77
+    ],
+    [
+     "3-2",
+     1.45
+    ],
+    [
+     "Other",
+     1.62
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.82
+    ],
+    [
+     "0-0",
+     6.97
+    ],
+    [
+     "2-2",
+     4.84
+    ],
+    [
+     "Other",
+     0.07
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     11.56
+    ],
+    [
+     "0-2",
+     10.01
+    ],
+    [
+     "1-2",
+     9.98
+    ],
+    [
+     "1-3",
+     5.69
+    ],
+    [
+     "0-3",
+     5.29
+    ],
+    [
+     "2-3",
+     3.11
+    ],
+    [
+     "Other",
+     10.1
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 68.41,
+   "equal_8": 10.34,
+   "under_8": 21.25,
+   "over_9": 56.89,
+   "equal_9": 11.52,
+   "under_9": 31.59,
+   "over_10.5": 45.2,
+   "under_10.5": 54.8
+  },
+  "Linee_Casa": {
+   "over_1.5": 23.12,
+   "under_1.5": 76.88,
+   "over_2.5": 6.67,
+   "under_2.5": 93.33,
+   "over_3.5": 1.69,
+   "under_3.5": 98.31
+  },
+  "Linee_Ospite": {
+   "over_0.5": 80.79,
+   "under_0.5": 19.21,
+   "over_1.5": 51.39,
+   "under_1.5": 48.61,
+   "over_2.5": 25.11,
+   "under_2.5": 74.89,
+   "over_3.5": 10.17,
+   "under_3.5": 89.83
+  },
+  "WeSay": "2-2",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Dec 26, 2026 5.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/premier-league/hull-city-vs-liverpool_game_264815.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-liverpool-prediction-team-news-lineups_611771.html",
+  "Id": "264815"
+ },
+ {
+  "Casa": "Kilmarnock",
+  "Ospite": "Rangers",
+  "Ora": "18:45",
+  "Data": "2026-12-26",
+  "Lega": "Scottish Premiership",
+  "Giornata": "Gameweek 20",
+  "P1": 20.58,
+  "PX": 23.83,
+  "P2": 55.6,
+  "P_GG": 56.17,
+  "P_NG": 43.83,
+  "P_O15": 79.26,
+  "P_U15": 20.74,
+  "P_O25": 56.96,
+  "P_U25": 43.04,
+  "P_O35": 34.62,
+  "P_U35": 65.38,
+  "P_O45": 20.97,
+  "P_U45": 79.03,
+  "PT1": 18.85,
+  "PTX": 39.59,
+  "PT2": 41.56,
+  "P_Primo_Casa": 34.2,
+  "P_Nessun_Gol": 5.68,
+  "P_Primo_Ospite": 60.12,
+  "Esatto": "1-1",
+  "P_Esatto": 10.33,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     5.47
+    ],
+    [
+     "1-0",
+     5.39
+    ],
+    [
+     "2-0",
+     2.78
+    ],
+    [
+     "3-1",
+     1.89
+    ],
+    [
+     "3-2",
+     1.84
+    ],
+    [
+     "3-0",
+     1.21
+    ],
+    [
+     "Other",
+     2.0
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.33
+    ],
+    [
+     "2-2",
+     5.79
+    ],
+    [
+     "0-0",
+     5.68
+    ],
+    [
+     "3-3",
+     1.6
+    ],
+    [
+     "Other",
+     0.43
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     10.01
+    ],
+    [
+     "0-1",
+     9.67
+    ],
+    [
+     "0-2",
+     9.19
+    ],
+    [
+     "1-3",
+     5.97
+    ],
+    [
+     "0-3",
+     5.65
+    ],
+    [
+     "2-3",
+     3.29
+    ],
+    [
+     "Other",
+     11.81
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 72.24,
+   "equal_8": 9.41,
+   "under_8": 18.35,
+   "over_9": 61.42,
+   "equal_9": 10.82,
+   "under_9": 27.75,
+   "over_10.5": 50.06,
+   "under_10.5": 49.94
+  },
+  "Linee_Casa": {
+   "over_1.5": 26.3,
+   "under_1.5": 73.7,
+   "over_2.5": 8.97,
+   "under_2.5": 91.03,
+   "over_3.5": 2.43,
+   "under_3.5": 97.57
+  },
+  "Linee_Ospite": {
+   "over_0.5": 82.94,
+   "under_0.5": 17.06,
+   "over_1.5": 55.58,
+   "under_1.5": 44.42,
+   "over_2.5": 28.75,
+   "under_2.5": 71.25,
+   "over_3.5": 12.24,
+   "under_3.5": 87.76
+  },
+  "WeSay": "1-3",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 26, 2026 5.45pm",
+  "Url": "https://www.sportsmole.co.uk/football/scottish-premiership/kilmarnock-vs-rangers_game_264816.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/kilmarnock/preview/kilmarnock-vs-rangers-prediction-team-news-lineups_611779.html",
+  "Id": "264816"
+ },
+ {
+  "Casa": "Newcastle United",
+  "Ospite": "Manchester City",
+  "Ora": "21:00",
+  "Data": "2026-12-26",
+  "Lega": "Premier League",
+  "Giornata": "Gameweek 17",
+  "P1": 27.55,
+  "PX": 24.28,
+  "P2": 48.17,
+  "P_GG": 56.75,
+  "P_NG": 43.25,
+  "P_O15": 78.45,
+  "P_U15": 21.55,
+  "P_O25": 56.41,
+  "P_U25": 43.59,
+  "P_O35": 34.3,
+  "P_U35": 65.7,
+  "P_O45": 20.34,
+  "P_U45": 79.66,
+  "PT1": 26.07,
+  "PTX": 38.3,
+  "PT2": 35.63,
+  "P_Primo_Casa": 41.39,
+  "P_Nessun_Gol": 5.91,
+  "P_Primo_Ospite": 52.7,
+  "Esatto": "1-1",
+  "P_Esatto": 10.59,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     6.62
+    ],
+    [
+     "1-0",
+     6.28
+    ],
+    [
+     "2-0",
+     3.81
+    ],
+    [
+     "3-1",
+     2.95
+    ],
+    [
+     "3-2",
+     2.5
+    ],
+    [
+     "3-0",
+     1.72
+    ],
+    [
+     "Other",
+     3.68
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.59
+    ],
+    [
+     "0-0",
+     5.91
+    ],
+    [
+     "2-2",
+     5.83
+    ],
+    [
+     "3-3",
+     1.6
+    ],
+    [
+     "Other",
+     0.34
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     9.54
+    ],
+    [
+     "0-1",
+     9.37
+    ],
+    [
+     "0-2",
+     7.63
+    ],
+    [
+     "1-3",
+     5.18
+    ],
+    [
+     "0-3",
+     4.24
+    ],
+    [
+     "2-3",
+     3.33
+    ],
+    [
+     "Other",
+     8.89
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 61.36,
+   "equal_8": 10.6,
+   "under_8": 28.04,
+   "over_9": 50.27,
+   "equal_9": 11.1,
+   "under_9": 38.63,
+   "over_10.5": 39.56,
+   "under_10.5": 60.44
+  },
+  "Linee_Casa": {
+   "over_1.5": 32.38,
+   "under_1.5": 67.62,
+   "over_2.5": 12.79,
+   "under_2.5": 87.21,
+   "over_3.5": 4.02,
+   "under_3.5": 95.98
+  },
+  "Linee_Ospite": {
+   "over_0.5": 78.61,
+   "under_0.5": 21.39,
+   "over_1.5": 49.08,
+   "under_1.5": 50.92,
+   "over_2.5": 23.58,
+   "under_2.5": 76.42,
+   "over_3.5": 9.23,
+   "under_3.5": 90.77
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Dec 26, 2026 8.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/premier-league/newcastle-united-vs-man-city_game_264819.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html",
+  "Id": "264819"
  }
 ]
