@@ -631,7 +631,8 @@
   "Mercato": "BTTS",
   "Sel": "Gol",
   "Prob": 66.2,
-  "Equa": 1.51
+  "Equa": 1.51,
+  "InSchedina": "si"
  },
  {
   "Data": "2027-01-16",
@@ -1043,8 +1044,7 @@
   "Mercato": "1X2",
   "Sel": "1",
   "Prob": 60.8,
-  "Equa": 1.65,
-  "InSchedina": "si"
+  "Equa": 1.65
  },
  {
   "Data": "2027-01-16",
@@ -3159,6 +3159,26 @@
  },
  {
   "Data": "2027-01-16",
+  "Ora": "20:30",
+  "Campionato": "Germany: 2. Bundesliga",
+  "Partita": "Hertha Berlin - Nurnberg",
+  "Casa": "Hertha Berlin",
+  "Ospite": "Nurnberg",
+  "Linea_OU": 3.5,
+  "Gol_attesi": 3.67,
+  "Margine": 4.9,
+  "Movimento": 3.2,
+  "Principale": "",
+  "Schedina": "si",
+  "Fonte": "AsianOdds",
+  "Gruppo": "Gol NoGol",
+  "Mercato": "BTTS",
+  "Sel": "NoGol",
+  "Prob": 33.8,
+  "Equa": 2.95
+ },
+ {
+  "Data": "2027-01-16",
   "Ora": "14:00",
   "Campionato": "Turkey: Super Lig",
   "Partita": "Corum - Konyaspor",
@@ -3237,25 +3257,5 @@
   "Sel": "Under",
   "Prob": 20.1,
   "Equa": 4.99
- },
- {
-  "Data": "2027-01-16",
-  "Ora": "20:30",
-  "Campionato": "Germany: 2. Bundesliga",
-  "Partita": "Hertha Berlin - Nurnberg",
-  "Casa": "Hertha Berlin",
-  "Ospite": "Nurnberg",
-  "Linea_OU": 3.5,
-  "Gol_attesi": 3.67,
-  "Margine": 4.9,
-  "Movimento": 3.2,
-  "Principale": "",
-  "Schedina": "si",
-  "Fonte": "AsianOdds",
-  "Gruppo": "1X2",
-  "Mercato": "1X2",
-  "Sel": "2",
-  "Prob": 19.8,
-  "Equa": 5.04
  }
 ]
