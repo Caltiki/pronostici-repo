@@ -5165,7 +5165,42 @@
     "partite_squadra": 19,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Newcastle": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "L. Horníček",
+     "L. Miley",
+     "M. Thiaw",
+     "D. Burn",
+     "L. Hall",
+     "Nico González",
+     "J. Ramsey",
+     "J. Murphy",
+     "Joelinton",
+     "H. Barnes",
+     "M. Fernandez-Pardo"
+    ]
+   },
+   "Manchester City": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "G. Donnarumma",
+     "A. Khusanov",
+     "Rúben Dias",
+     "M. Guéhi",
+     "J. Gvardiol",
+     "E. Anderson",
+     "A. Bouaddi",
+     "A. Semenyo",
+     "E. Fernández",
+     "J. Doku",
+     "E. Haaland"
+    ]
+   }
+  },
+  "partita": "Newcastle - Manchester City"
  },
  "1598126": {
   "titolari": {
@@ -6535,5 +6570,116 @@
    }
   },
   "partita": "Moghreb Tetouan - FAR Rabat"
+ },
+ "1558723": {
+  "titolari": {
+   "RAAL La Louvière": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "M. Peano",
+     "M. Boukamir",
+     "Y. Okou",
+     "D. Lamego",
+     "S. Delos",
+     "M. Courcoul",
+     "I. Coulibaly",
+     "N. Gillot",
+     "Z. Gruber",
+     "L. Rousseau",
+     "M. Ubandoma"
+    ]
+   },
+   "SK Beveren": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "J. Schenk",
+     "L. Jans",
+     "V. Boone",
+     "S. Keller",
+     "C. Janssens",
+     "C. Brüls",
+     "S. Dewaele",
+     "A. Verschueren",
+     "C. Lokesa",
+     "M. Kaboré",
+     "J. Margaritha"
+    ]
+   }
+  },
+  "partita": "RAAL La Louvière - SK Beveren"
+ },
+ "1558724": {
+  "titolari": {
+   "Standard Liege": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "M. Epolo",
+     "H. Lawrence",
+     "I. Hautekiet",
+     "D. Lavalée",
+     "G. Mortensen",
+     "R. Fosso",
+     "R. Touzghar",
+     "S. Drammeh",
+     "C. Nielsen",
+     "A. Abid",
+     "Bernard Nguene"
+    ]
+   },
+   "Union St. Gilloise": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "H. Koffi",
+     "R. Sykes",
+     "M. Sylla",
+     "O. Kričfaluši",
+     "L. Patris",
+     "A. Zorgane",
+     "K. Van de Perre",
+     "Guilherme Henriques da Silva Carvalho",
+     "R. Mofokeng",
+     "B. Zeneli",
+     "K. Rodríguez"
+    ]
+   }
+  },
+  "partita": "Standard Liege - Union St. Gilloise"
+ },
+ "1657505": {
+  "titolari": {
+   "CODM Meknès": {
+    "modulo": "",
+    "titolari": [
+     "A. Zniti",
+     "L. Naji",
+     "A. Lourhraz",
+     "A. Lakhlifi",
+     "B. Gaddarine",
+     "S. El Morsli",
+     "H. El Janati",
+     "D. El Jabli",
+     "zakaria bahrou",
+     "M. Zinaf",
+     "M. Aanane"
+    ]
+   },
+   "Maghreb Fès": {
+    "modulo": "",
+    "titolari": [
+     "D. Titus",
+     "A. Chbani",
+     "Diogo Calila",
+     "M. El Gouj",
+     "A. El Mahraoui",
+     "A. Harmach",
+     "A. Khafifi",
+     "Oussama nourdine",
+     "M. Ouhrou",
+     "A. Tahiri",
+     "S. Chihab"
+    ]
+   }
+  },
+  "partita": "CODM Meknès - Maghreb Fès"
  }
 }
