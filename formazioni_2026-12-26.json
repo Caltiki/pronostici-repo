@@ -144,9 +144,25 @@
  "1563348": {
   "assenti": [
    "B. Amos (Burnley)",
-   "M. Obafemi (Burnley)"
+   "M. Obafemi (Burnley)",
+   "Gaizka Larrazabal (Bolton)"
   ],
   "assenti_peso": [
+   {
+    "nome": "Gaizka Larrazabal",
+    "squadra": "Bolton",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 22,
+    "tit": 20,
+    "min": 1706,
+    "gol": 2,
+    "ass": 7,
+    "voto": 6.74,
+    "gol_squadra": 33,
+    "partite_squadra": 22,
+    "quota_gol": 6
+   },
    {
     "nome": "B. Amos",
     "squadra": "Burnley",
@@ -168,7 +184,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Inactive"
    }
-  ]
+  ],
+  "titolari": {
+   "Bolton": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "G. Bazunu",
+     "C. Forino-Joseph",
+     "E. Toal",
+     "L. Brunt",
+     "M. Conway",
+     "X. Simons",
+     "J. Sheehan",
+     "Luca Stephenson",
+     "Ruben Rodrigues",
+     "S. Iling-Junior",
+     "R. Hardie"
+    ]
+   },
+   "Burnley": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "M. Weiß",
+     "O. Sonne",
+     "A. Ahmedhodžić",
+     "Igor",
+     "C. Roberts",
+     "U. Raghouber",
+     "Max Alleyne",
+     "L. Ramazani",
+     "J. Cullen",
+     "J. Banel",
+     "J. Vardy"
+    ]
+   }
+  },
+  "partita": "Bolton - Burnley"
  },
  "1563355": {
   "assenti": [
@@ -180,7 +231,7 @@
     "nome": "W. Lankshear",
     "squadra": "Middlesbrough",
     "tipo": "Missing Fixture",
-    "motivo": "Wound",
+    "motivo": "Thigh Problems",
     "pres": 21,
     "tit": 17,
     "min": 1486,
@@ -206,7 +257,42 @@
     "partite_squadra": 24,
     "quota_gol": 3
    }
-  ]
+  ],
+  "titolari": {
+   "Sheffield Utd": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "A. Davies",
+     "H. Choudhury",
+     "J. Tanganga",
+     "L. Kitching",
+     "R. Norrington-Davies",
+     "B. Brereton",
+     "Sydie Peck",
+     "O. Arblaster",
+     "H. Burrows",
+     "P. Bamford",
+     "J. Ayew"
+    ]
+   },
+   "Middlesbrough": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "R. Vítek",
+     "C. Brittain",
+     "A. Phillips",
+     "A. Malanda",
+     "Neto Borges",
+     "S. Berhalter",
+     "A. Morris",
+     "A. Cozier-Duberry",
+     "J. Sarmiento",
+     "T. Conway",
+     "Leo Castledine"
+    ]
+   }
+  },
+  "partita": "Sheffield Utd - Middlesbrough"
  },
  "1557527": {
   "assenti": [
@@ -354,18 +440,72 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
    }
-  ]
+  ],
+  "titolari": {
+   "Aston Villa": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Z. Suzuki",
+     "M. Cash",
+     "T. Harwood-Bellis",
+     "T. Mings",
+     "I. Maatsen",
+     "B. Kamara",
+     "R. Barkley",
+     "J.  McGinn",
+     "E. Buendía",
+     "J. Manzambi",
+     "N. Jackson"
+    ]
+   },
+   "Leeds": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "J. Trafford",
+     "J. Justin",
+     "N. Elvedi",
+     "T. Muharemović",
+     "J. Bogle",
+     "I. Gruev",
+     "A. Tanaka",
+     "M. Bard",
+     "S. Longstaff",
+     "H. Wilson",
+     "D. Calvert-Lewin"
+    ]
+   }
+  },
+  "partita": "Aston Villa - Leeds"
  },
  "1564486": {
   "assenti": [
    "J. Pattenden (Stevenage)",
    "Benn David Ward (Reading)",
+   "H. Roberts (Reading)",
+   "R. Williams (Reading)",
+   "J. Marriott (Reading)",
+   "D. Kyerewaa (Reading)",
    "J. Roberts (Stevenage)",
    "C. Campbell (Stevenage)",
    "L. James-Wildin (Stevenage)",
    "D. Kemp (Stevenage)"
   ],
   "assenti_peso": [
+   {
+    "nome": "H. Roberts",
+    "squadra": "Reading",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 19,
+    "tit": 18,
+    "min": 1446,
+    "gol": 0,
+    "ass": 2,
+    "voto": 6.58,
+    "gol_squadra": 45,
+    "partite_squadra": 24,
+    "quota_gol": 0
+   },
    {
     "nome": "L. James-Wildin",
     "squadra": "Stevenage",
@@ -397,6 +537,21 @@
     "quota_gol": 11
    },
    {
+    "nome": "J. Marriott",
+    "squadra": "Reading",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 16,
+    "tit": 14,
+    "min": 1114,
+    "gol": 11,
+    "ass": 1,
+    "voto": 7.19,
+    "gol_squadra": 45,
+    "partite_squadra": 24,
+    "quota_gol": 24
+   },
+   {
     "nome": "Benn David Ward",
     "squadra": "Reading",
     "tipo": "Missing Fixture",
@@ -407,6 +562,36 @@
     "gol": 1,
     "ass": 0,
     "voto": 7.0,
+    "gol_squadra": 45,
+    "partite_squadra": 24,
+    "quota_gol": 2
+   },
+   {
+    "nome": "D. Kyerewaa",
+    "squadra": "Reading",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 22,
+    "tit": 11,
+    "min": 1012,
+    "gol": 1,
+    "ass": 3,
+    "voto": 6.54,
+    "gol_squadra": 45,
+    "partite_squadra": 24,
+    "quota_gol": 2
+   },
+   {
+    "nome": "R. Williams",
+    "squadra": "Reading",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 22,
+    "tit": 6,
+    "min": 803,
+    "gol": 1,
+    "ass": 2,
+    "voto": 6.61,
     "gol_squadra": 45,
     "partite_squadra": 24,
     "quota_gol": 2
@@ -462,17 +647,18 @@
   "assenti": [
    "T. Onyango (Sheffield Wednesday)",
    "Ali Al Hamadi (Sheffield Wednesday)",
-   "Y. Valery (Sheffield Wednesday)",
-   "W. Grainger (Sheffield Wednesday)",
    "L. Cooper (Sheffield Wednesday)",
-   "A. Maynard-Brewer (Sheffield Wednesday)",
    "L. Barry (Sheffield Wednesday)",
    "L. Palmer (Sheffield Wednesday)",
+   "C. Tilt (Burton Albion)",
+   "Y. Valery (Sheffield Wednesday)",
+   "W. Grainger (Sheffield Wednesday)",
+   "A. Maynard-Brewer (Sheffield Wednesday)",
+   "Jaden Heskey (Sheffield Wednesday)",
    "J. Sraha (Burton Albion)",
-   "J. Armer (Burton Albion)",
    "C. Webster (Burton Albion)",
-   "W. Collar (Burton Albion)",
-   "C. Tilt (Burton Albion)"
+   "J. Armer (Burton Albion)",
+   "W. Collar (Burton Albion)"
   ],
   "assenti_peso": [
    {
@@ -521,6 +707,21 @@
     "quota_gol": 7
    },
    {
+    "nome": "Jaden Heskey",
+    "squadra": "Sheffield Wednesday",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 17,
+    "tit": 13,
+    "min": 1182,
+    "gol": 1,
+    "ass": 0,
+    "voto": 6.78,
+    "gol_squadra": 33,
+    "partite_squadra": 23,
+    "quota_gol": 3
+   },
+   {
     "nome": "L. Cooper",
     "squadra": "Sheffield Wednesday",
     "tipo": "Missing Fixture",
@@ -554,7 +755,7 @@
     "nome": "J. Armer",
     "squadra": "Burton Albion",
     "tipo": "Missing Fixture",
-    "motivo": "Inactive",
+    "motivo": "Wound",
     "pres": 12,
     "tit": 12,
     "min": 979,
@@ -676,21 +877,69 @@
   "assenti": [
    "R. Barnett (Milton Keynes Dons)",
    "D. Mitchell (Leyton Orient)",
-   "R. Hepburn-Murphy (Milton Keynes Dons)",
-   "S. Nombe (Milton Keynes Dons)",
-   "C. MacGillivray (Milton Keynes Dons)",
    "J. Sanders (Milton Keynes Dons)",
+   "C. MacGillivray (Milton Keynes Dons)",
+   "C. Goode (Milton Keynes Dons)",
+   "A. Gilbey (Milton Keynes Dons)",
+   "M. Ekpiteta (Milton Keynes Dons)",
+   "R. Hepburn-Murphy (Milton Keynes Dons)",
    "K. Wilson (Milton Keynes Dons)",
+   "S. Nombe (Milton Keynes Dons)",
    "O. O&apos;Neill (Leyton Orient)",
    "N. Oyekunle (Leyton Orient)",
    "O. Dovin (Leyton Orient)"
   ],
   "assenti_peso": [
    {
-    "nome": "S. Nombe",
+    "nome": "C. Goode",
+    "squadra": "Milton Keynes Dons",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 21,
+    "tit": 21,
+    "min": 1822,
+    "gol": 4,
+    "ass": 1,
+    "voto": 6.89,
+    "gol_squadra": 50,
+    "partite_squadra": 24,
+    "quota_gol": 8
+   },
+   {
+    "nome": "M. Ekpiteta",
     "squadra": "Milton Keynes Dons",
     "tipo": "Missing Fixture",
     "motivo": "Inactive",
+    "pres": 22,
+    "tit": 18,
+    "min": 1716,
+    "gol": 1,
+    "ass": 2,
+    "voto": 6.39,
+    "gol_squadra": 50,
+    "partite_squadra": 24,
+    "quota_gol": 2
+   },
+   {
+    "nome": "A. Gilbey",
+    "squadra": "Milton Keynes Dons",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 18,
+    "tit": 15,
+    "min": 1347,
+    "gol": 2,
+    "ass": 3,
+    "voto": 6.74,
+    "gol_squadra": 50,
+    "partite_squadra": 24,
+    "quota_gol": 4
+   },
+   {
+    "nome": "S. Nombe",
+    "squadra": "Milton Keynes Dons",
+    "tipo": "Missing Fixture",
+    "motivo": "Ankle Injury",
     "pres": 16,
     "tit": 15,
     "min": 1302,
@@ -720,7 +969,7 @@
     "nome": "C. MacGillivray",
     "squadra": "Milton Keynes Dons",
     "tipo": "Missing Fixture",
-    "motivo": "Wound",
+    "motivo": "Cheekbone Fracture",
     "pres": 7,
     "tit": 7,
     "min": 593,
@@ -780,7 +1029,7 @@
     "nome": "R. Hepburn-Murphy",
     "squadra": "Milton Keynes Dons",
     "tipo": "Missing Fixture",
-    "motivo": "Wound",
+    "motivo": "Inactive",
     "pres": 3,
     "tit": 1,
     "min": 111,
@@ -825,7 +1074,7 @@
     "nome": "K. Wilson",
     "squadra": "Milton Keynes Dons",
     "tipo": "Missing Fixture",
-    "motivo": "Jumpers Knee"
+    "motivo": "Knee Injury"
    }
   ]
  },
@@ -833,12 +1082,13 @@
   "assenti": [
    "L. Macari (Notts County)",
    "O. Cooper (Notts County)",
-   "K. Watts (Cambridge United)",
    "R. Finneran (Notts County)",
+   "K. Watts (Cambridge United)",
    "C. Roberts (Notts County)",
-   "Maziar Kouhyar (Notts County)",
-   "E. Acquah (Notts County)",
    "R. Longelo-Mbule (Notts County)",
+   "Maziar Kouhyar (Notts County)",
+   "S. Robertson (Notts County)",
+   "E. Acquah (Notts County)",
    "B. Enoru (Notts County)",
    "M. Platt (Notts County)"
   ],
@@ -847,7 +1097,7 @@
     "nome": "K. Watts",
     "squadra": "Cambridge United",
     "tipo": "Missing Fixture",
-    "motivo": "Inactive",
+    "motivo": "Hamstring Injury",
     "pres": 19,
     "tit": 19,
     "min": 1704,
@@ -887,6 +1137,21 @@
     "gol_squadra": 33,
     "partite_squadra": 22,
     "quota_gol": 18
+   },
+   {
+    "nome": "S. Robertson",
+    "squadra": "Notts County",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 12,
+    "tit": 10,
+    "min": 877,
+    "gol": 1,
+    "ass": 0,
+    "voto": 6.94,
+    "gol_squadra": 33,
+    "partite_squadra": 22,
+    "quota_gol": 3
    },
    {
     "nome": "O. Cooper",
@@ -967,28 +1232,33 @@
     "nome": "B. Enoru",
     "squadra": "Notts County",
     "tipo": "Missing Fixture",
-    "motivo": "Muscle Bruise"
+    "motivo": "Muscle Injury"
    },
    {
     "nome": "M. Platt",
     "squadra": "Notts County",
     "tipo": "Missing Fixture",
-    "motivo": "Muscle Bruise"
+    "motivo": "Muscle Injury"
    }
   ]
  },
  "1564480": {
   "assenti": [
    "S. Morris (Luton)",
-   "S. Baptiste (Luton)",
-   "B. Benagr (Luton)",
    "K. Palmer (Luton)",
-   "Joshua Keeley (Luton)",
-   "G. Kodua (Luton)",
-   "K. Naismith (Luton)",
-   "S. Sandal (Luton)",
    "G. Saville (Bromley)",
+   "S. Baptiste (Luton)",
+   "Joshua Keeley (Luton)",
+   "B. Benagr (Luton)",
+   "G. Kodua (Luton)",
+   "T. Mengi (Luton)",
+   "K. Naismith (Luton)",
+   "J. Luker (Luton)",
+   "J. Shea (Luton)",
+   "S. Sandal (Luton)",
    "A. Jackson (Bromley)",
+   "N. Patten (Bromley)",
+   "T. Watson (Bromley)",
    "A. Charles (Bromley)"
   ],
   "assenti_peso": [
@@ -1021,6 +1291,21 @@
     "gol_squadra": 52,
     "partite_squadra": 25,
     "quota_gol": 6
+   },
+   {
+    "nome": "J. Shea",
+    "squadra": "Luton",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 14,
+    "tit": 14,
+    "min": 1260,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.37,
+    "gol_squadra": 52,
+    "partite_squadra": 25,
+    "quota_gol": 0
    },
    {
     "nome": "K. Naismith",
@@ -1083,10 +1368,25 @@
     "quota_gol": 4
    },
    {
+    "nome": "T. Mengi",
+    "squadra": "Luton",
+    "tipo": "Missing Fixture",
+    "motivo": "Wound",
+    "pres": 5,
+    "tit": 4,
+    "min": 350,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.86,
+    "gol_squadra": 52,
+    "partite_squadra": 25,
+    "quota_gol": 0
+   },
+   {
     "nome": "B. Benagr",
     "squadra": "Luton",
     "tipo": "Missing Fixture",
-    "motivo": "Inactive",
+    "motivo": "Hamstring Injury",
     "pres": 6,
     "tit": 3,
     "min": 277,
@@ -1096,6 +1396,36 @@
     "gol_squadra": 52,
     "partite_squadra": 25,
     "quota_gol": 2
+   },
+   {
+    "nome": "T. Watson",
+    "squadra": "Bromley",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 3,
+    "tit": 2,
+    "min": 181,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.68,
+    "gol_squadra": 21,
+    "partite_squadra": 21,
+    "quota_gol": 0
+   },
+   {
+    "nome": "N. Patten",
+    "squadra": "Bromley",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 2,
+    "tit": 2,
+    "min": 180,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.6,
+    "gol_squadra": 21,
+    "partite_squadra": 21,
+    "quota_gol": 0
    },
    {
     "nome": "S. Morris",
@@ -1113,10 +1443,25 @@
     "quota_gol": 0
    },
    {
+    "nome": "J. Luker",
+    "squadra": "Luton",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 2,
+    "tit": 2,
+    "min": 93,
+    "gol": 0,
+    "ass": 1,
+    "voto": 6.58,
+    "gol_squadra": 52,
+    "partite_squadra": 25,
+    "quota_gol": 0
+   },
+   {
     "nome": "A. Charles",
     "squadra": "Bromley",
     "tipo": "Missing Fixture",
-    "motivo": "Jumpers Knee",
+    "motivo": "Knee Injury",
     "pres": 1,
     "tit": 1,
     "min": 66,
@@ -1131,7 +1476,7 @@
     "nome": "S. Sandal",
     "squadra": "Luton",
     "tipo": "Missing Fixture",
-    "motivo": "Jumpers Knee",
+    "motivo": "Knee Injury",
     "pres": 1,
     "tit": 0,
     "min": 21,
@@ -1153,11 +1498,28 @@
  "1563347": {
   "assenti": [
    "L. Miller (Blackburn)",
+   "Sam Morsy (Blackburn)",
    "E. Laird (Birmingham)",
    "M. Leonard (Birmingham)",
-   "Sam Morsy (Blackburn)"
+   "Gady Beyuku (Blackburn)",
+   "R. Alebiosu (Blackburn)"
   ],
   "assenti_peso": [
+   {
+    "nome": "R. Alebiosu",
+    "squadra": "Blackburn",
+    "tipo": "Missing Fixture",
+    "motivo": "Jumpers Knee",
+    "pres": 15,
+    "tit": 15,
+    "min": 1255,
+    "gol": 0,
+    "ass": 1,
+    "voto": 6.66,
+    "gol_squadra": 33,
+    "partite_squadra": 24,
+    "quota_gol": 0
+   },
    {
     "nome": "Sam Morsy",
     "squadra": "Blackburn",
@@ -1172,6 +1534,21 @@
     "gol_squadra": 33,
     "partite_squadra": 24,
     "quota_gol": 0
+   },
+   {
+    "nome": "Gady Beyuku",
+    "squadra": "Blackburn",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 12,
+    "tit": 8,
+    "min": 883,
+    "gol": 1,
+    "ass": 0,
+    "voto": 6.95,
+    "gol_squadra": 33,
+    "partite_squadra": 24,
+    "quota_gol": 3
    },
    {
     "nome": "E. Laird",
@@ -1210,12 +1587,15 @@
    "D. Kasumu (Huddersfield)",
    "A. Collins (Huddersfield)",
    "M. McGuane (Huddersfield)",
-   "C. Ashia (Huddersfield)",
    "I. Bronkhorst (Huddersfield)",
+   "C. Ashia (Huddersfield)",
+   "R. Balker (Huddersfield)",
    "H. Kane (Huddersfield)",
    "H. Coulson (Blackpool)",
-   "D. Taylor (Blackpool)",
    "J. Earl (Blackpool)",
+   "D. Taylor (Blackpool)",
+   "L. Clarkson (Blackpool)",
+   "D. Charles (Blackpool)",
    "F. Horsfall (Blackpool)",
    "M. Ihiekwe (Blackpool)"
   ],
@@ -1236,6 +1616,36 @@
     "quota_gol": 6
    },
    {
+    "nome": "R. Balker",
+    "squadra": "Huddersfield",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 16,
+    "tit": 16,
+    "min": 1434,
+    "gol": 1,
+    "ass": 1,
+    "voto": 7.17,
+    "gol_squadra": 52,
+    "partite_squadra": 23,
+    "quota_gol": 2
+   },
+   {
+    "nome": "D. Charles",
+    "squadra": "Blackpool",
+    "tipo": "Missing Fixture",
+    "motivo": "Suspended",
+    "pres": 21,
+    "tit": 14,
+    "min": 1250,
+    "gol": 2,
+    "ass": 3,
+    "voto": 6.63,
+    "gol_squadra": 32,
+    "partite_squadra": 24,
+    "quota_gol": 6
+   },
+   {
     "nome": "A. Collins",
     "squadra": "Huddersfield",
     "tipo": "Missing Fixture",
@@ -1249,6 +1659,21 @@
     "gol_squadra": 52,
     "partite_squadra": 23,
     "quota_gol": 0
+   },
+   {
+    "nome": "L. Clarkson",
+    "squadra": "Blackpool",
+    "tipo": "Missing Fixture",
+    "motivo": "Wound",
+    "pres": 21,
+    "tit": 10,
+    "min": 1136,
+    "gol": 2,
+    "ass": 2,
+    "voto": 6.89,
+    "gol_squadra": 32,
+    "partite_squadra": 24,
+    "quota_gol": 6
    },
    {
     "nome": "M. Wallace",
@@ -1344,7 +1769,7 @@
     "nome": "C. Ashia",
     "squadra": "Huddersfield",
     "tipo": "Missing Fixture",
-    "motivo": "Inactive",
+    "motivo": "Groin Injury",
     "pres": 3,
     "tit": 2,
     "min": 182,
@@ -1374,7 +1799,7 @@
     "nome": "F. Horsfall",
     "squadra": "Blackpool",
     "tipo": "Missing Fixture",
-    "motivo": "Sprained Ankle",
+    "motivo": "Ankle Injury",
     "pres": 1,
     "tit": 0,
     "min": 19,
@@ -1404,13 +1829,13 @@
     "nome": "H. Kane",
     "squadra": "Huddersfield",
     "tipo": "Missing Fixture",
-    "motivo": "Muscle Bruise"
+    "motivo": "Muscle Injury"
    },
    {
     "nome": "M. Ihiekwe",
     "squadra": "Blackpool",
     "tipo": "Missing Fixture",
-    "motivo": "Muscle Bruise"
+    "motivo": "Muscle Injury"
    }
   ]
  },
@@ -1462,10 +1887,27 @@
  "1563350": {
   "assenti": [
    "C. Jander (Southampton)",
+   "R. Akachukwu (Southampton)",
    "H. Knibbs (Charlton)",
+   "Tyler Bindon (Charlton)",
    "C. Sichenje (Charlton)"
   ],
   "assenti_peso": [
+   {
+    "nome": "Tyler Bindon",
+    "squadra": "Charlton",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 13,
+    "tit": 13,
+    "min": 1094,
+    "gol": 1,
+    "ass": 1,
+    "voto": 6.48,
+    "gol_squadra": 26,
+    "partite_squadra": 23,
+    "quota_gol": 4
+   },
    {
     "nome": "H. Knibbs",
     "squadra": "Charlton",
@@ -1497,6 +1939,21 @@
     "quota_gol": 0
    },
    {
+    "nome": "R. Akachukwu",
+    "squadra": "Southampton",
+    "tipo": "Missing Fixture",
+    "motivo": "Wound",
+    "pres": 3,
+    "tit": 1,
+    "min": 77,
+    "gol": 1,
+    "ass": 0,
+    "voto": 7.3,
+    "gol_squadra": 43,
+    "partite_squadra": 24,
+    "quota_gol": 2
+   },
+   {
     "nome": "C. Sichenje",
     "squadra": "Charlton",
     "tipo": "Missing Fixture",
@@ -1515,10 +1972,42 @@
  },
  "1563349": {
   "assenti": [
+   "C. Robinson (Cardiff)",
    "C. Chambers (Cardiff)",
+   "Zak Norton Sturge (Millwall)",
    "M. Luongo (Millwall)"
   ],
   "assenti_peso": [
+   {
+    "nome": "Zak Norton Sturge",
+    "squadra": "Millwall",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 22,
+    "tit": 21,
+    "min": 1750,
+    "gol": 0,
+    "ass": 1,
+    "voto": 6.51,
+    "gol_squadra": 32,
+    "partite_squadra": 25,
+    "quota_gol": 0
+   },
+   {
+    "nome": "C. Robinson",
+    "squadra": "Cardiff",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 7,
+    "tit": 2,
+    "min": 182,
+    "gol": 2,
+    "ass": 0,
+    "voto": 6.83,
+    "gol_squadra": 43,
+    "partite_squadra": 24,
+    "quota_gol": 5
+   },
    {
     "nome": "C. Chambers",
     "squadra": "Cardiff",
@@ -1535,9 +2024,41 @@
  },
  "1563357": {
   "assenti": [
-   "K. Lamadrid (West Ham)"
+   "K. Lamadrid (West Ham)",
+   "M. Kvistgaarden (Norwich)",
+   "K. McLean (Norwich)"
   ],
   "assenti_peso": [
+   {
+    "nome": "K. McLean",
+    "squadra": "Norwich",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 18,
+    "tit": 15,
+    "min": 1323,
+    "gol": 1,
+    "ass": 2,
+    "voto": 7.08,
+    "gol_squadra": 49,
+    "partite_squadra": 24,
+    "quota_gol": 2
+   },
+   {
+    "nome": "M. Kvistgaarden",
+    "squadra": "Norwich",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 22,
+    "tit": 16,
+    "min": 1304,
+    "gol": 8,
+    "ass": 6,
+    "voto": 6.87,
+    "gol_squadra": 49,
+    "partite_squadra": 24,
+    "quota_gol": 16
+   },
    {
     "nome": "K. Lamadrid",
     "squadra": "West Ham",
@@ -1597,8 +2118,8 @@
   "assenti": [
    "A. McCann (Preston)",
    "Pol Valentín (Preston)",
-   "R. Nyambe (Derby)",
-   "D. Murkin (Derby)"
+   "D. Murkin (Derby)",
+   "R. Nyambe (Derby)"
   ],
   "assenti_peso": [
    {
@@ -1720,16 +2241,19 @@
  },
  "1564479": {
   "assenti": [
+   "W. Burns (Leicester)",
+   "S. Sessegnon (AFC Wimbledon)",
    "J. Stolarczyk (Leicester)",
    "B. Nelson (Leicester)",
-   "W. Smallbone (Leicester)",
-   "B. De Cordova-Reid (Leicester)",
-   "W. Burns (Leicester)",
    "L. Thomas (Leicester)",
+   "B. De Cordova-Reid (Leicester)",
+   "J. Lundstram (Leicester)",
+   "H. Howell (Leicester)",
+   "E. Riis (Leicester)",
    "C. McFarlane (Leicester)",
+   "W. Smallbone (Leicester)",
    "Donnell McNeilly (AFC Wimbledon)",
    "M. Browne (AFC Wimbledon)",
-   "S. Sessegnon (AFC Wimbledon)",
    "M. Stevens (AFC Wimbledon)",
    "D. Richards (AFC Wimbledon)",
    "A. Smith (AFC Wimbledon)"
@@ -1739,7 +2263,7 @@
     "nome": "L. Thomas",
     "squadra": "Leicester",
     "tipo": "Missing Fixture",
-    "motivo": "Wound",
+    "motivo": "Leg Injury",
     "pres": 22,
     "tit": 21,
     "min": 1886,
@@ -1766,6 +2290,36 @@
     "quota_gol": 11
    },
    {
+    "nome": "E. Riis",
+    "squadra": "Leicester",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 16,
+    "tit": 15,
+    "min": 1295,
+    "gol": 8,
+    "ass": 2,
+    "voto": 6.67,
+    "gol_squadra": 46,
+    "partite_squadra": 25,
+    "quota_gol": 17
+   },
+   {
+    "nome": "J. Lundstram",
+    "squadra": "Leicester",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 13,
+    "tit": 13,
+    "min": 1135,
+    "gol": 4,
+    "ass": 0,
+    "voto": 7.33,
+    "gol_squadra": 46,
+    "partite_squadra": 25,
+    "quota_gol": 9
+   },
+   {
     "nome": "S. Sessegnon",
     "squadra": "AFC Wimbledon",
     "tipo": "Missing Fixture",
@@ -1781,10 +2335,25 @@
     "quota_gol": 0
    },
    {
-    "nome": "B. De Cordova-Reid",
+    "nome": "H. Howell",
     "squadra": "Leicester",
     "tipo": "Missing Fixture",
     "motivo": "Inactive",
+    "pres": 17,
+    "tit": 6,
+    "min": 692,
+    "gol": 1,
+    "ass": 0,
+    "voto": 6.84,
+    "gol_squadra": 46,
+    "partite_squadra": 25,
+    "quota_gol": 2
+   },
+   {
+    "nome": "B. De Cordova-Reid",
+    "squadra": "Leicester",
+    "tipo": "Missing Fixture",
+    "motivo": "Illness",
     "pres": 16,
     "tit": 7,
     "min": 672,
@@ -1814,7 +2383,7 @@
     "nome": "C. McFarlane",
     "squadra": "Leicester",
     "tipo": "Missing Fixture",
-    "motivo": "Sprained Ankle",
+    "motivo": "Ankle Injury",
     "pres": 5,
     "tit": 5,
     "min": 419,
@@ -1859,7 +2428,7 @@
     "nome": "W. Smallbone",
     "squadra": "Leicester",
     "tipo": "Missing Fixture",
-    "motivo": "Inactive",
+    "motivo": "Muscle Injury",
     "pres": 6,
     "tit": 3,
     "min": 237,
@@ -1916,15 +2485,18 @@
  },
  "1564477": {
   "assenti": [
-   "C. Barrett (Wigan)",
    "J. Weir (Wigan)",
    "R. Trevitt (Wigan)",
    "M. Fox (Wigan)",
-   "D. Costelloe (Wigan)",
    "L. Harris (Wigan)",
+   "D. Costelloe (Wigan)",
+   "R. Walsh (Wigan)",
+   "C. Barrett (Wigan)",
    "Archie Harris (Wigan)",
    "H. Clifton (Doncaster)",
-   "W. Keane (Doncaster)"
+   "J. Husband (Doncaster)",
+   "W. Keane (Doncaster)",
+   "D. Robinson (Doncaster)"
   ],
   "assenti_peso": [
    {
@@ -1946,7 +2518,7 @@
     "nome": "C. Barrett",
     "squadra": "Wigan",
     "tipo": "Missing Fixture",
-    "motivo": "Inactive",
+    "motivo": "Knee Injury",
     "pres": 18,
     "tit": 14,
     "min": 1129,
@@ -1973,6 +2545,21 @@
     "quota_gol": 0
    },
    {
+    "nome": "R. Walsh",
+    "squadra": "Wigan",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 16,
+    "tit": 12,
+    "min": 1107,
+    "gol": 0,
+    "ass": 1,
+    "voto": 6.65,
+    "gol_squadra": 29,
+    "partite_squadra": 24,
+    "quota_gol": 0
+   },
+   {
     "nome": "D. Costelloe",
     "squadra": "Wigan",
     "tipo": "Missing Fixture",
@@ -1991,7 +2578,7 @@
     "nome": "Archie Harris",
     "squadra": "Wigan",
     "tipo": "Missing Fixture",
-    "motivo": "Wound",
+    "motivo": "Knock",
     "pres": 14,
     "tit": 6,
     "min": 734,
@@ -2000,6 +2587,36 @@
     "voto": 6.51,
     "gol_squadra": 29,
     "partite_squadra": 24,
+    "quota_gol": 0
+   },
+   {
+    "nome": "J. Husband",
+    "squadra": "Doncaster",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 10,
+    "tit": 8,
+    "min": 672,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.95,
+    "gol_squadra": 31,
+    "partite_squadra": 25,
+    "quota_gol": 0
+   },
+   {
+    "nome": "D. Robinson",
+    "squadra": "Doncaster",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 8,
+    "tit": 7,
+    "min": 596,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.47,
+    "gol_squadra": 31,
+    "partite_squadra": 25,
     "quota_gol": 0
    },
    {
@@ -2051,7 +2668,7 @@
     "nome": "L. Harris",
     "squadra": "Wigan",
     "tipo": "Missing Fixture",
-    "motivo": "Wound",
+    "motivo": "Hamstring Injury",
     "pres": 3,
     "tit": 1,
     "min": 63,
@@ -2070,10 +2687,11 @@
    "K. Łopata (Barnsley)",
    "Amani Richards (Barnsley)",
    "J. Shepherd (Barnsley)",
+   "Fábio Jaló (Barnsley)",
    "D. Johnson (Barnsley)",
    "T. Noslin (Barnsley)",
-   "Fábio Jaló (Barnsley)",
    "L. Bolton (Mansfield Town)",
+   "G. Abbott (Mansfield Town)",
    "L. Thompson (Mansfield Town)"
   ],
   "assenti_peso": [
@@ -2111,7 +2729,7 @@
     "nome": "L. Thompson",
     "squadra": "Mansfield Town",
     "tipo": "Missing Fixture",
-    "motivo": "Muscle Bruise",
+    "motivo": "Muscle Injury",
     "pres": 12,
     "tit": 11,
     "min": 847,
@@ -2138,10 +2756,25 @@
     "quota_gol": 5
    },
    {
-    "nome": "L. Bolton",
+    "nome": "G. Abbott",
     "squadra": "Mansfield Town",
     "tipo": "Missing Fixture",
     "motivo": "Inactive",
+    "pres": 10,
+    "tit": 7,
+    "min": 470,
+    "gol": 1,
+    "ass": 1,
+    "voto": 6.8,
+    "gol_squadra": 28,
+    "partite_squadra": 22,
+    "quota_gol": 4
+   },
+   {
+    "nome": "L. Bolton",
+    "squadra": "Mansfield Town",
+    "tipo": "Missing Fixture",
+    "motivo": "Calf Injury",
     "pres": 13,
     "tit": 3,
     "min": 422,
@@ -2189,16 +2822,19 @@
  },
  "1564484": {
   "assenti": [
-   "S. Dembélé (Oxford United)",
-   "M. Helik (Oxford United)",
-   "Jamie Carson McDonnell (Oxford United)",
-   "C. Brannagan (Oxford United)",
-   "W. Harding (Plymouth)",
-   "Owen Oseni (Plymouth)",
-   "B. Ibrahim (Plymouth)",
    "M. Ross (Plymouth)",
    "O. Irow (Plymouth)",
+   "S. Dembélé (Oxford United)",
+   "Jamie Carson McDonnell (Oxford United)",
+   "C. Brannagan (Oxford United)",
+   "M. Helik (Oxford United)",
    "Julio Pleguezuelo (Plymouth)",
+   "W. Harding (Plymouth)",
+   "J. Edwards (Plymouth)",
+   "B. Ibrahim (Plymouth)",
+   "X. Amaechi (Plymouth)",
+   "A. Mitchell (Plymouth)",
+   "Owen Oseni (Plymouth)",
    "M. Baidoo (Plymouth)",
    "M. Sorinola (Plymouth)"
   ],
@@ -2222,7 +2858,7 @@
     "nome": "W. Harding",
     "squadra": "Plymouth",
     "tipo": "Missing Fixture",
-    "motivo": "Inactive",
+    "motivo": "Hamstring Injury",
     "pres": 21,
     "tit": 18,
     "min": 1691,
@@ -2232,6 +2868,36 @@
     "gol_squadra": 40,
     "partite_squadra": 24,
     "quota_gol": 0
+   },
+   {
+    "nome": "A. Mitchell",
+    "squadra": "Plymouth",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 18,
+    "tit": 15,
+    "min": 1388,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.86,
+    "gol_squadra": 40,
+    "partite_squadra": 24,
+    "quota_gol": 0
+   },
+   {
+    "nome": "X. Amaechi",
+    "squadra": "Plymouth",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 23,
+    "tit": 14,
+    "min": 1276,
+    "gol": 5,
+    "ass": 5,
+    "voto": 7.1,
+    "gol_squadra": 40,
+    "partite_squadra": 24,
+    "quota_gol": 12
    },
    {
     "nome": "M. Ross",
@@ -2282,7 +2948,7 @@
     "nome": "M. Helik",
     "squadra": "Oxford United",
     "tipo": "Missing Fixture",
-    "motivo": "Inactive",
+    "motivo": "Knee Injury",
     "pres": 11,
     "tit": 11,
     "min": 967,
@@ -2327,13 +2993,28 @@
     "nome": "M. Sorinola",
     "squadra": "Plymouth",
     "tipo": "Missing Fixture",
-    "motivo": "Jumpers Knee",
+    "motivo": "Knee Injury",
     "pres": 15,
     "tit": 8,
     "min": 861,
     "gol": 0,
     "ass": 0,
     "voto": 6.66,
+    "gol_squadra": 40,
+    "partite_squadra": 24,
+    "quota_gol": 0
+   },
+   {
+    "nome": "J. Edwards",
+    "squadra": "Plymouth",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 11,
+    "tit": 6,
+    "min": 514,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.52,
     "gol_squadra": 40,
     "partite_squadra": 24,
     "quota_gol": 0
@@ -2372,16 +3053,16 @@
     "nome": "M. Baidoo",
     "squadra": "Plymouth",
     "tipo": "Missing Fixture",
-    "motivo": "Muscle Bruise"
+    "motivo": "Muscle Injury"
    }
   ]
  },
  "1564475": {
   "assenti": [
-   "A. Sarcevic (Bradford)",
-   "Kieran Morgan (Bradford)",
    "M. Pennington (Bradford)",
+   "Kieran Morgan (Bradford)",
    "R. Welch (Bradford)",
+   "A. Sarcevic (Bradford)",
    "T. Wright (Bradford)",
    "B. Pointon (Bradford)",
    "B. Hills (Stockport County)",
@@ -2407,7 +3088,7 @@
     "nome": "A. Sarcevic",
     "squadra": "Bradford",
     "tipo": "Missing Fixture",
-    "motivo": "Yellow Card",
+    "motivo": "Inactive",
     "pres": 20,
     "tit": 18,
     "min": 1547,
@@ -2422,7 +3103,7 @@
     "nome": "B. Pointon",
     "squadra": "Bradford",
     "tipo": "Missing Fixture",
-    "motivo": "Jumpers Knee",
+    "motivo": "Knee Injury",
     "pres": 16,
     "tit": 10,
     "min": 917,
@@ -2467,7 +3148,7 @@
     "nome": "T. Wright",
     "squadra": "Bradford",
     "tipo": "Missing Fixture",
-    "motivo": "Muscle Bruise",
+    "motivo": "Muscle Injury",
     "pres": 1,
     "tit": 1,
     "min": 80,
@@ -2506,11 +3187,13 @@
    "M. Garbett (Peterborough)",
    "T. O&apos;Connor (Peterborough)",
    "S. Hughes (Peterborough)",
-   "C. Johnston (Peterborough)",
    "D. Ormerod (Peterborough)",
+   "C. Johnston (Peterborough)",
    "R. Adebisi (Peterborough)",
-   "Armando Quitirna (Wycombe)",
-   "J. Grimmer (Wycombe)"
+   "J. Grimmer (Wycombe)",
+   "C. Taylor (Wycombe)",
+   "J. Scowen (Wycombe)",
+   "Armando Quitirna (Wycombe)"
   ],
   "assenti_peso": [
    {
@@ -2529,10 +3212,25 @@
     "quota_gol": 0
    },
    {
+    "nome": "J. Scowen",
+    "squadra": "Wycombe",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 20,
+    "tit": 16,
+    "min": 1408,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.93,
+    "gol_squadra": 41,
+    "partite_squadra": 22,
+    "quota_gol": 0
+   },
+   {
     "nome": "J. Grimmer",
     "squadra": "Wycombe",
     "tipo": "Missing Fixture",
-    "motivo": "Wound",
+    "motivo": "Calf Injury",
     "pres": 17,
     "tit": 12,
     "min": 1050,
@@ -2592,7 +3290,7 @@
     "nome": "Armando Quitirna",
     "squadra": "Wycombe",
     "tipo": "Missing Fixture",
-    "motivo": "Inactive",
+    "motivo": "Knee Injury",
     "pres": 9,
     "tit": 4,
     "min": 349,
@@ -2602,6 +3300,21 @@
     "gol_squadra": 41,
     "partite_squadra": 22,
     "quota_gol": 2
+   },
+   {
+    "nome": "C. Taylor",
+    "squadra": "Wycombe",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 1,
+    "tit": 1,
+    "min": 279,
+    "gol": 0,
+    "ass": 1,
+    "voto": 6.64,
+    "gol_squadra": 41,
+    "partite_squadra": 22,
+    "quota_gol": 0
    },
    {
     "nome": "M. Garbett",
@@ -2622,7 +3335,7 @@
     "nome": "R. Adebisi",
     "squadra": "Peterborough",
     "tipo": "Missing Fixture",
-    "motivo": "Jumpers Knee"
+    "motivo": "Knee Injury"
    }
   ]
  },
@@ -3282,7 +3995,7 @@
     "nome": "O. McBurnie",
     "squadra": "Hull City",
     "tipo": "Missing Fixture",
-    "motivo": "Leg Injury",
+    "motivo": "Thigh Injury",
     "pres": 14,
     "tit": 14,
     "min": 1208,
@@ -3540,5 +4253,227 @@
     "quota_gol": 0
    }
   ]
+ },
+ "1598126": {
+  "titolari": {
+   "Buriram United": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "N. Etheridge",
+     "J. Praisuwan",
+     "K. Dougall",
+     "P. Hemviboon",
+     "S. Haiprakhon",
+     "G. Čaušić",
+     "T. Bunmathan",
+     "T. Chotmuangpak",
+     "S. Schimmer",
+     "A. Yodsangwal",
+     "K. Schindler"
+    ]
+   },
+   "Bangkok United": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "P. Khammai",
+     "J. Beresford",
+     "K. Nontharat",
+     "Everton",
+     "Lee Ki-Je",
+     "A. Cáceres",
+     "P. A-nan",
+     "W. Pomphan",
+     "Y. Cohen",
+     "T. Dangda",
+     "Felipe Santos"
+    ]
+   }
+  },
+  "partita": "Buriram United - Bangkok United"
+ },
+ "1598125": {
+  "titolari": {
+   "Prachuap": {
+    "modulo": "5-4-1",
+    "titolari": [
+     "W. Srathongjan",
+     "J. Phasukihan",
+     "W. Choosong",
+     "J. Nyholm",
+     "Bernardo Vilar",
+     "Lucas",
+     "S. Kanyarot",
+     "K. Thawornsak",
+     "Tailson",
+     "Tauã",
+     "Édgar Méndez"
+    ]
+   },
+   "Ayutthaya FC": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "W. Makemusik",
+     "Diogo Brito",
+     "Hwang Hyun-Soo",
+     "D. Kerkez",
+     "C. Laptrakul",
+     "Ewerton",
+     "H. Mita",
+     "C. Karin",
+     "W. Jamnongwat",
+     "Lucas Dias",
+     "Willen Mota"
+    ]
+   }
+  },
+  "partita": "Prachuap - Ayutthaya FC"
+ },
+ "1576044": {
+  "titolari": {
+   "Barry Town": {
+    "modulo": "",
+    "titolari": [
+     "D. Barton",
+     "G. Ratcliffe",
+     "E. Williams",
+     "J. Shaw",
+     "R. Schwank",
+     "C. Sainty",
+     "M. George",
+     "E. Dugan",
+     "O. Cuddihy",
+     "O. Brain",
+     "D. Smith"
+    ]
+   },
+   "Penybont": {
+    "modulo": "",
+    "titolari": [
+     "A. Pennock",
+     "M. Davies",
+     "R. Hill",
+     "M. Manga",
+     "T. Mehew",
+     "M. Melbourne",
+     "Eduino Vaz",
+     "M. Weaver",
+     "N. Wood",
+     "C. Venables",
+     "T. Walker"
+    ]
+   }
+  },
+  "partita": "Barry Town - Penybont"
+ },
+ "1598124": {
+  "titolari": {
+   "Port FC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "M. Falkesgaard",
+     "S. Bureerat",
+     "E. Sviatchenko",
+     "M. Bihr",
+     "C. Otton",
+     "S. Boonlha",
+     "P. Chamrasamee",
+     "Lucas Tocantins",
+     "W. Kanitsribumphen",
+     "Bruno",
+     "Jude Jacob Soonsup-Bell"
+    ]
+   },
+   "Uthai Thani": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Caíque",
+     "S. Peenagatapho",
+     "Jeong Tae-Wook",
+     "J. Giraldo",
+     "C. Charalampous",
+     "R. Maikami",
+     "W. Weidersjoe",
+     "Pablo Dias De Souza Almeida",
+     "B. Davis",
+     "I. Enomoto",
+     "Willian Lira"
+    ]
+   }
+  },
+  "partita": "Port FC - Uthai Thani"
+ },
+ "1598127": {
+  "titolari": {
+   "Chiangrai United": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "A. Worawong",
+     "Zé Ricardo",
+     "Victor Cardozo",
+     "M. Ballini",
+     "T. Inprakhon",
+     "Hélio Baptista",
+     "Wanderson Papaterra",
+     "S. Thinjom",
+     "Robinho",
+     "H. Stewart",
+     "Dudu"
+    ]
+   },
+   "Rayong FC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "W. Ganthong",
+     "S. Romphopak",
+     "Lara",
+     "Mayron Marques",
+     "T. Pimoytha",
+     "João Afonso",
+     "Natcha Promsomboon",
+     "Yeo Hong-Gyu",
+     "Bruno Leite",
+     "M. Sarakum",
+     "C. Pombubpha"
+    ]
+   }
+  },
+  "partita": "Chiangrai United - Rayong FC"
+ },
+ "1558717": {
+  "titolari": {
+   "Club Brugge KV": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Y. Sommer",
+     "K. Sabbe",
+     "Lee Han-Beom",
+     "B. Mechele",
+     "J. Seys",
+     "F. Potts",
+     "H. Vanaken",
+     "Carlos Forbs",
+     "C. Tsawa",
+     "Jan Virgili",
+     "N. Tresoldi"
+    ]
+   },
+   "Charleroi": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "M. Koné",
+     "K. Van Den Kerkhof",
+     "A. Ousou",
+     "C. Keita",
+     "Triston Rowe",
+     "A. Boukamir",
+     "Y. Khalifi",
+     "P. Pflücke",
+     "J. Romsaas",
+     "F. Situmona Mbemba",
+     "A. Scheidler"
+    ]
+   }
+  },
+  "partita": "Club Brugge KV - Charleroi"
  }
 }
