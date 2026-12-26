@@ -10811,6 +10811,18 @@
       return leggiUrl(BASE + "sofascore_squadre_" + d + ".json?t=" + t, "sofascore_squadre_" + d);
     });
   }
+  // (279) QUANTO SONO FRESCHI I DATI SOFASCORE (26/12): la data dell'ultima
+  // raccolta, scritta nel file, sotto il titolo "Da Sofascore". I giorni si
+  // contano sul calendario italiano.
+  function rigaSofaAgg(t) {
+    var m = /^(\d{4}-\d{2}-\d{2})(?:[ T](\d{2}:\d{2}))?/.exec(String(t || "")), q = "data non disponibile";
+    if (m) {
+      var n = Math.round((new Date(oggi() + "T12:00:00Z") - new Date(m[1] + "T12:00:00Z")) / 86400000);
+      q = m[1].slice(8, 10) + "/" + m[1].slice(5, 7) + "/" + m[1].slice(0, 4) + (m[2] ? " alle " + m[2] : "") +
+        (n === 0 ? " (oggi)" : n === 1 ? " (ieri)" : n > 1 ? " (" + n + " giorni fa)" : "");
+    }
+    return '<p class="piccolo sofa-agg">Ultimo aggiornamento: <b>' + esc(q) + "</b></p>";
+  }
   function sofaTipo(t) {
     var x = " " + nomeBex(t) + " ";
     return (/ (w|women|woman|womens|femenino|feminino|feminine|ladies|frauen|donne|femminile|dames|kobiet) /.test(x) ? "F" : "") +
@@ -11010,7 +11022,7 @@
     if (C.pc && C.po) h += sezioneCampionato(p, C, !!(C.c && C.o));
     if (C.sc && C.so) {
       var ix = function (k) { return C.scampi.indexOf(k); };
-      h += "<h4>Da Sofascore</h4>" + '<p class="piccolo">Tutta la stagione, casa e fuori insieme, a partita (' + C.sc.pg + " e " + C.so.pg + " partite).</p>";
+      h += "<h4>Da Sofascore</h4>" + '<p class="piccolo">Tutta la stagione, casa e fuori insieme, a partita (' + C.sc.pg + " e " + C.so.pg + " partite).</p>" + rigaSofaAgg(C.sagg);
       if (!(C.c && C.o)) h += '<div class="stat-testa"><span>' + esc(p.Casa) + "</span><span>" + esc(p.Ospite) + "</span></div>";
       // (199) Dove la tabella del sito non c'e' (Ligue 3, Serie C, National
       // League...) Sofascore e' l'unica fonte: si mostra la base completa.
