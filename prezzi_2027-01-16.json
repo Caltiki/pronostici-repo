@@ -388,8 +388,7 @@
   "Mercato": "Esito + Gol",
   "Sel": "1X + Over 1.5",
   "Prob": 73.8,
-  "Equa": 1.36,
-  "InSchedina": "si"
+  "Equa": 1.36
  },
  {
   "Data": "2027-01-16",
@@ -815,7 +814,8 @@
   "Mercato": "1X2",
   "Sel": "1",
   "Prob": 64.4,
-  "Equa": 1.55
+  "Equa": 1.55,
+  "InSchedina": "si"
  },
  {
   "Data": "2027-01-16",
@@ -3237,5 +3237,25 @@
   "Sel": "Under",
   "Prob": 20.1,
   "Equa": 4.99
+ },
+ {
+  "Data": "2027-01-16",
+  "Ora": "20:30",
+  "Campionato": "Germany: 2. Bundesliga",
+  "Partita": "Hertha Berlin - Nurnberg",
+  "Casa": "Hertha Berlin",
+  "Ospite": "Nurnberg",
+  "Linea_OU": 3.5,
+  "Gol_attesi": 3.67,
+  "Margine": 4.8,
+  "Movimento": 0.0,
+  "Principale": "",
+  "Schedina": "si",
+  "Fonte": "AsianOdds",
+  "Gruppo": "1X2",
+  "Mercato": "1X2",
+  "Sel": "X",
+  "Prob": 18.3,
+  "Equa": 5.46
  }
 ]
