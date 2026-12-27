@@ -447,19 +447,19 @@
   "assenti": [
    "C. Baleba (Manchester United)",
    "M. de Ligt (Manchester United)",
+   "L. Martinez (Manchester United)",
    "B. Sesko (Manchester United)",
    "M. Ugarte (Manchester United)",
    "L. Yoro (Manchester United)",
-   "L. Martinez (Manchester United)",
-   "J. McAtee (Nottingham Forest)",
    "N. Savona (Nottingham Forest)",
-   "C. Wood (Nottingham Forest)"
+   "C. Wood (Nottingham Forest)",
+   "J. McAtee (Nottingham Forest)"
   ],
   "assenti_peso": [
    {
     "nome": "L. Martinez",
     "squadra": "Manchester United",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Injury",
     "pres": 15,
     "tit": 13,
@@ -489,7 +489,7 @@
    {
     "nome": "J. McAtee",
     "squadra": "Nottingham Forest",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Muscle Injury",
     "pres": 12,
     "tit": 12,
@@ -615,14 +615,13 @@
    "H. Ahanor (Crystal Palace)",
    "B. Chilwell (Crystal Palace)",
    "C. Doucoure (Crystal Palace)",
-   "J. Larsen (Crystal Palace)",
    "J. Mateta (Crystal Palace)",
    "C. Riad (Crystal Palace)",
    "I. Sarr (Crystal Palace)",
    "Q. Timber (Crystal Palace)",
+   "J. Larsen (Crystal Palace)",
    "T. Mitchell (Crystal Palace)",
-   "B. Saka (Arsenal)",
-   "J. Porter (Arsenal)"
+   "B. Saka (Arsenal)"
   ],
   "assenti_peso": [
    {
@@ -658,7 +657,7 @@
    {
     "nome": "J. Larsen",
     "squadra": "Crystal Palace",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Ankle Injury",
     "pres": 19,
     "tit": 13,
@@ -772,21 +771,6 @@
     "ass": 0,
     "voto": 6.6,
     "gol_squadra": 39,
-    "partite_squadra": 25,
-    "quota_gol": 0
-   },
-   {
-    "nome": "J. Porter",
-    "squadra": "Arsenal",
-    "tipo": "Questionable",
-    "motivo": "Injury",
-    "pres": 0,
-    "tit": 0,
-    "min": 0,
-    "gol": 0,
-    "ass": 0,
-    "voto": null,
-    "gol_squadra": 47,
     "partite_squadra": 25,
     "quota_gol": 0
    }
@@ -1716,5 +1700,227 @@
    }
   },
   "partita": "Gent - Antwerp"
+ },
+ "1576579": {
+  "titolari": {
+   "Felgueiras 1932": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "Felipe Scheibig",
+     "B. Ouacharaf",
+     "Rui Rampa",
+     "Afonso de Freitas",
+     "Tiago Ventura",
+     "Beni Jetour",
+     "Henrique Martins",
+     "Francisco França",
+     "S. Vivas",
+     "Mario Rivas",
+     "Lucas da Costa Duarte"
+    ]
+   },
+   "Academica": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Victor Braga",
+     "Xavi",
+     "Ricardo Teixeira",
+     "Ni",
+     "Hélder Lopes",
+     "J. Sinisterra",
+     "Marcos Paulo",
+     "Hugo Nunes",
+     "Rui Gomes",
+     "A. Coundoul",
+     "A. Mané"
+    ]
+   }
+  },
+  "partita": "Felgueiras 1932 - Academica"
+ },
+ "1612324": {
+  "titolari": {
+   "Pyramids FC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Ahmed El Shenawy",
+     "M. Chibi",
+     "Mahmoud Marei",
+     "Ahmed Samy",
+     "H. Karim",
+     "Mahmoud Saber",
+     "Hamed Mohamed Mahmoud Hamdan",
+     "Mostafa Fathi",
+     "Nasser Maher",
+     "Mahmoud Zalaka",
+     "Mostafa Zico"
+    ]
+   },
+   "Zamalek SC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Al Mahdi Soliman",
+     "Omar Gaber",
+     "Mohamed Ismail",
+     "Ahmed Hossam",
+     "M. Bentayg",
+     "Mohamed Shehata",
+     "Ahmed Rabie",
+     "Oday Dabbagh",
+     "Abdalla El Said",
+     "Ahmed Esho",
+     "Hossam Ashraf"
+    ]
+   }
+  },
+  "partita": "Pyramids FC - Zamalek SC"
+ },
+ "1657507": {
+  "titolari": {
+   "Widad Témara": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Rabie Ajlid",
+     "Imad Babassa",
+     "Nizar Cherki",
+     "Z. Labib",
+     "M. Gari",
+     "F. El Kaaba",
+     "Othman Sabri",
+     "Akram Khouidsi",
+     "Zakaria Oulbenna",
+     "Rabie Bounnit",
+     "Mohamed Assraoui"
+    ]
+   },
+   "Ittihad Tanger": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "B. Abyir",
+     "Z. Kiani",
+     "Akram El Wahabi",
+     "S. Khorsa",
+     "A. Laaziri",
+     "H. El Moudene",
+     "M. Saoud",
+     "B. Sarr",
+     "Y. Najjari",
+     "Ibrahim Dieng",
+     "Soufyan Ahannach"
+    ]
+   }
+  },
+  "partita": "Widad Témara - Ittihad Tanger"
+ },
+ "1657508": {
+  "titolari": {
+   "Wydad AC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "R. Ghanimi",
+     "M. Moufid",
+     "S. Cofi",
+     "I. Dayo",
+     "Y. Attiat-Allah",
+     "A. Khalloufi",
+     "J. Bakasu",
+     "Oussama Zemraoui",
+     "Mouad Aounzou",
+     "Haitam Hamani",
+     "S. Ganvoula"
+    ]
+   },
+   "Hassania Agadir": {
+    "modulo": "4-1-2-3",
+    "titolari": [
+     "G. Merbah",
+     "Euclides da Silva Cabral",
+     "A. Qasmi",
+     "I. Hrila",
+     "A. Boucheta",
+     "M. Doumbia",
+     "J. Tachtach",
+     "E. Akoumi",
+     "I. Riahi",
+     "M. Sahd",
+     "A. Ait Brayim"
+    ]
+   }
+  },
+  "partita": "Wydad AC - Hassania Agadir"
+ },
+ "1558721": {
+  "titolari": {
+   "KV Mechelen": {
+    "modulo": "3-4-1-2",
+    "titolari": [
+     "O. De Wolf",
+     "L. Marijnissen",
+     "G. Diouf",
+     "José Marsà",
+     "S. Michez",
+     "F. Hammar",
+     "D. Praet",
+     "T. Koudou",
+     "M. van Brederode",
+     "D. Salifou",
+     "M. Lohunanu-Mbasi"
+    ]
+   },
+   "Zulte Waregem": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "B. Gabriël",
+     "E. Mbodji",
+     "L. Lemoine",
+     "J. Kiilerich",
+     "Y. Cappelle",
+     "O. Niang",
+     "E. Lofolomo",
+     "T. Claes",
+     "T. Hedl",
+     "A. Ementa",
+     "M. Aké"
+    ]
+   }
+  },
+  "partita": "KV Mechelen - Zulte Waregem"
+ },
+ "1601681": {
+  "titolari": {
+   "Sampdoria": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Andrey Krastev",
+     "K. Mbabu",
+     "L. Ravanelli",
+     "F. Delli Carri",
+     "B. Meijer",
+     "L. Henderson",
+     "A. Makoumbou",
+     "O. Abildgaard",
+     "L. Mezzotero",
+     "G. Tutino",
+     "T. Begić"
+    ]
+   },
+   "Hellas Verona": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "S. Perilli",
+     "T. Slotsager",
+     "N. Calabrese",
+     "A. Edmundsson",
+     "M. Frese",
+     "E. Iannoni",
+     "S. Serdar",
+     "K. Sezonienko",
+     "A. Harroui",
+     "S. Cerbone",
+     "D. Mosquera"
+    ]
+   }
+  },
+  "partita": "Sampdoria - Hellas Verona"
  }
 }
