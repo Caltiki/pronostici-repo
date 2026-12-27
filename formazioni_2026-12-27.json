@@ -4,7 +4,9 @@
    "R. Kalms (Melbourne City)",
    "Q. MacNicol (Melbourne City)",
    "B. Mazzeo (Melbourne City)",
+   "A. Nabbout (Melbourne City)",
    "A. Calver (Auckland)",
+   "C. Elliot (Auckland)",
    "N. Pijnaker (Auckland)",
    "L. Vicelich (Auckland)"
   ],
@@ -20,6 +22,36 @@
     "gol": 0,
     "ass": 0,
     "voto": 7.06,
+    "gol_squadra": 12,
+    "partite_squadra": 9,
+    "quota_gol": 0
+   },
+   {
+    "nome": "A. Nabbout",
+    "squadra": "Melbourne City",
+    "tipo": "Missing Fixture",
+    "motivo": "Hamstring Injury",
+    "pres": 7,
+    "tit": 6,
+    "min": 454,
+    "gol": 2,
+    "ass": 1,
+    "voto": 6.91,
+    "gol_squadra": 7,
+    "partite_squadra": 7,
+    "quota_gol": 29
+   },
+   {
+    "nome": "C. Elliot",
+    "squadra": "Auckland",
+    "tipo": "Missing Fixture",
+    "motivo": "Rib Injury",
+    "pres": 9,
+    "tit": 2,
+    "min": 306,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.46,
     "gol_squadra": 12,
     "partite_squadra": 9,
     "quota_gol": 0
@@ -120,12 +152,44 @@
  },
  "1593728": {
   "assenti": [
+   "B. Burkitt (Adelaide United)",
    "J. Najdovski (Adelaide United)",
+   "F. Talladira (Adelaide United)",
    "R. White (Adelaide United)",
    "T. Sainsbury (Central Coast Mariners)",
    "D. Scarlett (Central Coast Mariners)"
   ],
   "assenti_peso": [
+   {
+    "nome": "B. Burkitt",
+    "squadra": "Adelaide United",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury",
+    "pres": 12,
+    "tit": 11,
+    "min": 778,
+    "gol": 6,
+    "ass": 1,
+    "voto": 6.81,
+    "gol_squadra": 20,
+    "partite_squadra": 14,
+    "quota_gol": 30
+   },
+   {
+    "nome": "F. Talladira",
+    "squadra": "Adelaide United",
+    "tipo": "Missing Fixture",
+    "motivo": "Injury",
+    "pres": 11,
+    "tit": 7,
+    "min": 681,
+    "gol": 0,
+    "ass": 1,
+    "voto": 6.59,
+    "gol_squadra": 20,
+    "partite_squadra": 14,
+    "quota_gol": 0
+   },
    {
     "nome": "J. Najdovski",
     "squadra": "Adelaide United",
@@ -347,10 +411,10 @@
  "1557534": {
   "assenti": [
    "C. Baleba (Manchester United)",
+   "M. de Ligt (Manchester United)",
    "B. Sesko (Manchester United)",
    "M. Ugarte (Manchester United)",
    "L. Yoro (Manchester United)",
-   "M. de Ligt (Manchester United)",
    "L. Martinez (Manchester United)",
    "J. McAtee (Nottingham Forest)",
    "N. Savona (Nottingham Forest)",
@@ -405,7 +469,7 @@
    {
     "nome": "M. de Ligt",
     "squadra": "Manchester United",
-    "tipo": "Questionable",
+    "tipo": "Missing Fixture",
     "motivo": "Injury",
     "pres": 6,
     "tit": 4,
@@ -768,5 +832,301 @@
    }
   },
   "partita": "Kashima - Yokohama FC"
+ },
+ "1576577": {
+  "titolari": {
+   "Chaves": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "João Valido",
+     "A. Herbert",
+     "Bruno Rodrigues",
+     "Ricardo Alves",
+     "Aarón Romero",
+     "Gilberto García",
+     "Aílson Tavares",
+     "João Teixeira",
+     "André Rodrigues",
+     "W. Tavares",
+     "R. Esajas"
+    ]
+   },
+   "Torreense": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "Lucas Paes",
+     "Volnei Feltes",
+     "M. Diadie",
+     "Hugo Pérez",
+     "David Bruno",
+     "A. Oudrhiri",
+     "Alejandro Alfaro",
+     "Javi Vázquez",
+     "D. Jean",
+     "Jorge Aguirre",
+     "João Marques"
+    ]
+   }
+  },
+  "partita": "Chaves - Torreense"
+ },
+ "1598128": {
+  "titolari": {
+   "Chonburi FC": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "K. Mendoza",
+     "S. Channgom",
+     "K. Linares",
+     "Jorge Fellipe",
+     "P. Notechaiya",
+     "Bruno Ritter",
+     "S. Sontisawat",
+     "Y. Burapha",
+     "Stênio Júnior",
+     "Dennis Murillo",
+     "Ryoma Ito"
+    ]
+   },
+   "Sukhothai FC": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "K. Saensuk",
+     "S. Logarwit",
+     "S. Promsupa",
+     "Cláudio",
+     "Jirawat Thongsaengphrao",
+     "A. Moreira",
+     "Barreto",
+     "R. Arunyapairot",
+     "Rhuan da Silveira Castro",
+     "Jefferson",
+     "Nathan Palafoz"
+    ]
+   }
+  },
+  "partita": "Chonburi FC - Sukhothai FC"
+ },
+ "1598129": {
+  "titolari": {
+   "Ratchaburi": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "K. Phatomakkakul",
+     "J. Curran",
+     "Tarek Aggoun",
+     "D. Ting",
+     "S. van Wermeskerken",
+     "T. Limwanasathian",
+     "T. Suengchitthawon",
+     "Tana",
+     "R. Žulj",
+     "E. Panya",
+     "Martin Njiva Rakotoharimalala"
+    ]
+   },
+   "Rasi Salai United": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "Gabriel Bernard",
+     "P. Petra",
+     "Thitiphong Photumtha",
+     "N. Orji",
+     "Chotika Mueanta",
+     "S. Kunmee",
+     "P. Wongsa",
+     "Nattapon Yongsakool",
+     "Gabriel Davis",
+     "Ricardo Cardoso",
+     "Gilberto Macena"
+    ]
+   }
+  },
+  "partita": "Ratchaburi - Rasi Salai United"
+ },
+ "1601680": {
+  "titolari": {
+   "Modena": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "L. Chichizola",
+     "D. Tonoli",
+     "F. Folino",
+     "S. Nador",
+     "B. Nieling",
+     "G. Olzer",
+     "S. Santoro",
+     "A. Bianco",
+     "K. Bozhanaj",
+     "A. Belotti",
+     "G. Ambrosino"
+    ]
+   },
+   "Palermo": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "M. Perin",
+     "T. Cassandro",
+     "F. Barba",
+     "P. Ceccaroni",
+     "T. Augello",
+     "A. Palumbo",
+     "F. Ranocchia",
+     "J. Segre",
+     "D. Vavassori",
+     "J. Pohjanpalo",
+     "D. Johnsen"
+    ]
+   }
+  },
+  "partita": "Modena - Palermo"
+ },
+ "1598130": {
+  "titolari": {
+   "Sisaket United": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Steven van Dijk",
+     "Borech",
+     "Pakornkiat Kaena",
+     "I. Honny",
+     "Chutikom Klinjumpasri",
+     "N. Kamnet",
+     "S. Sutthisak",
+     "D. Darbellay",
+     "K. Wongma",
+     "A. Mermoz",
+     "Jefinho"
+    ]
+   },
+   "Pattani": {
+    "modulo": "5-3-2",
+    "titolari": [
+     "D. Damyanov",
+     "B. Theppawong",
+     "E. Samre",
+     "Marlon",
+     "Rodolfo Filemon",
+     "I. Khampliw",
+     "J. Phokhi",
+     "T. Prueangna",
+     "Nacho Abeledo",
+     "F. Nunes",
+     "Igor Neves"
+    ]
+   }
+  },
+  "partita": "Sisaket United - Pattani"
+ },
+ "1598131": {
+  "titolari": {
+   "BG Pathum United": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "S. Anuin",
+     "Thunwisit Taman",
+     "E. Dolah",
+     "C. Buaphan",
+     "K. Kaman",
+     "F. Kaufmann",
+     "A. Belmonte",
+     "S. Yooyen",
+     "C. Songkrasin",
+     "P. Gustavsson",
+     "Raniel"
+    ]
+   },
+   "Lamphun Warrior": {
+    "modulo": "5-4-1",
+    "titolari": [
+     "K. Suklom",
+     "N. Noiwilai",
+     "D. Schad",
+     "C. Clough",
+     "S. Singmui",
+     "Luís Felipe",
+     "Ralph",
+     "Rodrigo Maranhão",
+     "C. Tongkiri",
+     "Mohammed Osman",
+     "Anderson Chaves"
+    ]
+   }
+  },
+  "partita": "BG Pathum United - Lamphun Warrior"
+ },
+ "1556745": {
+  "titolari": {
+   "Heart Of Midlothian": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "B. Reus",
+     "J. Altena",
+     "M. Fagan-Walcott",
+     "J. McCart",
+     "C. Borchgrevink",
+     "L. Mendy",
+     "T. Magnússon",
+     "S. Kerjota",
+     "Cláudio Braga",
+     "J. McPake",
+     "P. Kabore"
+    ]
+   },
+   "Hibernian": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "R. Sallinger",
+     "J. Mulligan",
+     "M. Ivezić",
+     "J. Obita",
+     "A. Mayor",
+     "M. Chaiwa",
+     "J. Newell",
+     "C. Wright",
+     "J. McGrath",
+     "M. Boyle",
+     "O. Elding"
+    ]
+   }
+  },
+  "partita": "Heart Of Midlothian - Hibernian"
+ },
+ "1558716": {
+  "titolari": {
+   "Anderlecht": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "C. Coosemans",
+     "A. Maamar",
+     "K. Barry",
+     "L. Pétrot",
+     "L. Augustinsson",
+     "L. Ambros",
+     "M. Stroeykens",
+     "T. Aasgaard",
+     "M. Winkler",
+     "M. CvetkoviÄ",
+     "A. Bertaccini"
+    ]
+   },
+   "St. Truiden": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "L. Kokubo",
+     "T. Hata",
+     "S. Taniguchi",
+     "V. Musliu",
+     "J. Pupe",
+     "A. Sissako",
+     "N. Ishiwatari",
+     "N. Mbuku",
+     "S. Shinkawa",
+     "I. Sebaoui",
+     "K. Matsuzawa"
+    ]
+   }
+  },
+  "partita": "Anderlecht - St. Truiden"
  }
 }
