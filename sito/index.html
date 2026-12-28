@@ -2266,6 +2266,18 @@
   }
   .tv-su svg { width: 20px; height: 20px; }
   :root[data-theme="light"] .tv-su span { background: #fff; border-color: #fff; color: #072f57; }
+  /* (281) LO STESSO SU TELEFONO E TABLET (28/12), nel browser e nell'app.
+     Qui il margine non c'e': il pulsante e' piccolo e si toglie mentre si
+     scende a leggere. Se c'e' la multipla in basso, sta sopra (vedi script). */
+  .dito-su { display: none; }
+  .dito-su.si {
+    display: flex; align-items: center; justify-content: center; position: fixed; z-index: 9;
+    right: 12px; bottom: 16px; width: 46px; height: 46px;
+    margin: 0; padding: 0; border-radius: 50%; border: 1px solid #5ea8ff; background: #5ea8ff; color: #06182e;
+    box-shadow: 0 4px 14px rgba(0,0,0,.4); cursor: pointer; -webkit-tap-highlight-color: transparent;
+  }
+  .dito-su svg { width: 22px; height: 22px; }
+  :root[data-theme="light"] .dito-su.si { background: #0c4580; border-color: #fff; color: #fff; }
 </style>
 </head>
 <body>
@@ -2327,6 +2339,50 @@
     });
     window.addEventListener("scroll", vedi, { passive: true });
     window.addEventListener("resize", vedi);
+    vedi();
+  })();
+  // (281) TELEFONO E TABLET: il pulsante per tornare in cima. Solo dove si
+  // usa il dito ("pointer: coarse"): non su PC, programma Windows e app TV.
+  // Si vede quando la pagina si apre gia' in basso (l'ora attuale) e appena
+  // si scorre verso l'alto; scendendo si toglie, per non coprire le partite.
+  if (window.matchMedia && matchMedia("(pointer: coarse)").matches &&
+      !/\bapp-(tv|pc)\b/.test(document.documentElement.className)) (function () {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "dito-su";
+    b.setAttribute("aria-label", "Torna in cima"); b.title = "Torna in cima";
+    b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg>';
+    document.body.appendChild(b);
+    var toccata = false, sale = true, prima = window.pageYOffset;
+    function vedi() {
+      var y = window.pageYOffset, alto = window.innerHeight, copre = false, m = document.getElementById("multipla");
+      if (!toccata) sale = true;
+      else if (Math.abs(y - prima) > 6) sale = y < prima;
+      if (Math.abs(y - prima) > 6) prima = y;
+      // la multipla: il pulsante le sta sopra, e sparisce se e' aperta a tutta altezza
+      var r = m && !m.hidden ? m.getBoundingClientRect() : null, sotto = "";
+      if (r && r.height && r.right > window.innerWidth - 64) {
+        copre = r.top < alto * 0.4;
+        sotto = Math.round(alto - r.top + 10) + "px";
+      }
+      if (b.style.bottom !== sotto) b.style.bottom = sotto;
+      b.classList.toggle("si", sale && !copre && y > alto);
+    }
+    function su() { window.scrollTo({ top: 0, behavior: "instant" }); prima = 0; vedi(); }
+    // "touchend": con la pagina ancora in corsa il telefono usa il tocco solo
+    // per fermarla, e il clic non arriverebbe
+    b.addEventListener("touchend", function (ev) { ev.preventDefault(); su(); });
+    b.addEventListener("click", su);
+    window.addEventListener("touchmove", function () { toccata = true; }, { passive: true });
+    window.addEventListener("scroll", vedi, { passive: true });
+    window.addEventListener("resize", vedi);
+    document.addEventListener("DOMContentLoaded", function () {
+      var m = document.getElementById("multipla");
+      if (m && window.ResizeObserver) new ResizeObserver(vedi).observe(m);
+      // cambiando pagina si riparte da capo: si apre sull'ora attuale, e il pulsante c'e'
+      document.addEventListener("click", function (ev) {
+        if (ev.target.closest && ev.target.closest("nav.sezioni, .chips")) toccata = false;
+      }, true);
+    });
     vedi();
   })();
 </script>
