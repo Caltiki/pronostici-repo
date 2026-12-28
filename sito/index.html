@@ -2247,6 +2247,25 @@
   @media (min-width: 700px) {
     html.app-tv #contenuto, html.app-pc #contenuto { width: 88%; margin-left: auto; margin-right: auto; }
   }
+  /* (280) APP TV: PULSANTE "SU" (28/12). Il Calendario si apre sull'ora
+     attuale e per tornare ai menu' bisognava scorrere a lungo. Sta nel
+     margine a destra delle schede, quindi non copre le partite. L'area che
+     prende il clic arriva fino all'angolo dello schermo, dove il puntatore
+     si ferma da solo; il riquadro che si vede e' un po' piu' dentro. */
+  .tv-su { display: none; }
+  html.app-tv .tv-su.si {
+    display: block; position: fixed; z-index: 9; right: 0; bottom: 0; width: 6%; min-width: 54px; height: 104px;
+    margin: 0; padding: 0; border: 0; background: none; cursor: pointer; outline: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .tv-su span {
+    position: absolute; right: 10px; bottom: 30px; left: 2px; height: 56px; box-sizing: border-box;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    border-radius: 12px; border: 1px solid #5ea8ff; background: #5ea8ff; color: #06182e;
+    font-family: inherit; font-size: 14px; font-weight: 700; line-height: 1.1; box-shadow: 0 6px 18px rgba(0,0,0,.35);
+  }
+  .tv-su svg { width: 20px; height: 20px; }
+  :root[data-theme="light"] .tv-su span { background: #fff; border-color: #fff; color: #072f57; }
 </style>
 </head>
 <body>
@@ -2290,6 +2309,25 @@
       if (r.bottom < 0 || r.top > window.innerHeight) torna();
     }, { passive: true });
     torna();
+  })();
+  // (280) APP TV: il pulsante "Su", in basso a destra. Compare quando si e'
+  // scesi di piu' di mezzo schermo; un OK riporta in cima, ai menu'. Fuori
+  // dall'app TV non viene nemmeno creato. tabIndex -1: l'app non deve poterci
+  // spostare il fuoco da sola (vedi 275).
+  if (/; wv\)/.test(navigator.userAgent)) (function () {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "tv-su"; b.tabIndex = -1;
+    b.setAttribute("aria-label", "Torna in cima");
+    b.innerHTML = '<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg>Su</span>';
+    document.body.appendChild(b);
+    function vedi() { b.classList.toggle("si", window.pageYOffset > window.innerHeight / 2); }
+    b.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "instant" });
+      vedi();
+    });
+    window.addEventListener("scroll", vedi, { passive: true });
+    window.addEventListener("resize", vedi);
+    vedi();
   })();
 </script>
 <main>
