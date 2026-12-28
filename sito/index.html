@@ -2266,6 +2266,19 @@
   }
   .tv-su svg { width: 20px; height: 20px; }
   :root[data-theme="light"] .tv-su span { background: #fff; border-color: #fff; color: #072f57; }
+  /* (282) L'AVVISO QUANDO I DATI NON ARRIVANO, con "Riprova" (vedi script).
+     In alto, sopra ai menu': in basso ci sono la multipla e il pulsante "Su". */
+  .attesa-lunga { display: none; }
+  .attesa-lunga.si {
+    display: flex; align-items: center; gap: 14px; position: fixed; z-index: 11; top: calc(12px + env(safe-area-inset-top)); left: 50%;
+    transform: translateX(-50%); box-sizing: border-box; width: max-content; max-width: calc(100% - 24px); padding: 10px 12px 10px 16px;
+    border-radius: 14px; border: 1px solid #ffc13c; background: #10213d; color: #fff; font-size: 15px; line-height: 1.3;
+    box-shadow: 0 8px 28px rgba(0,0,0,.5);
+  }
+  .attesa-lunga button {
+    flex: none; min-height: 44px; padding: 0 18px; border: 0; border-radius: 10px; background: #ffc13c; color: #1d1400;
+    font: inherit; font-weight: 700; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  }
   /* (281) LO STESSO SU TELEFONO E TABLET (28/12), nel browser e nell'app.
      Qui il margine non c'e': il pulsante e' piccolo e si toglie mentre si
      scende a leggere. Se c'e' la multipla in basso, sta sopra (vedi script). */
@@ -2500,6 +2513,71 @@
   // Quante righe disegnare per volta: "Tutte" del consensus supera le 2.000.
   var PASSO = 150;
 
+  // (282) I DATI CHE NON ARRIVANO (28/12). Se la rete si ferma a meta' una
+  // richiesta il browser aspetta anche per minuti e la pagina restava su
+  // "Carico" senza dire niente (visto sulla TV). Tutte le letture passano da
+  // chiedi(): dopo 20 secondi esce un avviso con "Riprova". Niente viene
+  // interrotto da solo: con una rete lenta i dati arrivano come prima e
+  // l'avviso si toglie. "Riprova" chiude le richieste ferme e le rifa': chi
+  // aspettava va avanti da dov'era, e la multipla resta.
+  var ATTESA_MAX = 20;                      // secondi, con la pagina in vista
+  var ATTESE = { vive: [], cadute: false, orologio: null, riquadro: null };
+  function chiedi(url, opzioni, traduci) {
+    return new Promise(function (ok, ko) {
+      var v = { sec: 0, giro: 0, stop: null };
+      function fine() {
+        var i = ATTESE.vive.indexOf(v);
+        if (i >= 0) ATTESE.vive.splice(i, 1);
+        vediAttese();
+      }
+      v.parti = function () {
+        var giro = ++v.giro, o = Object.assign({}, opzioni || {});
+        if (v.stop) try { v.stop.abort(); } catch (e) {}
+        v.stop = null; v.sec = 0;
+        if (window.AbortController) { v.stop = new AbortController(); o.signal = v.stop.signal; }
+        fetch(url, o).then(traduci).then(function (x) {
+          if (giro !== v.giro) return;
+          fine(); ok(x);
+        }, function (e) {
+          if (giro !== v.giro) return;      // chiusa da "Riprova": vale quella nuova
+          // rete caduta dopo l'avviso (TypeError; un 404 invece e' una risposta):
+          // l'avviso resta, "Riprova" ridisegna la pagina
+          if (v.sec >= ATTESA_MAX && e && e.name === "TypeError") ATTESE.cadute = true;
+          fine(); ko(e);
+        });
+      };
+      ATTESE.vive.push(v);
+      if (!ATTESE.orologio) ATTESE.orologio = setInterval(function () {
+        if (document.hidden) return;        // in secondo piano non si conta
+        ATTESE.vive.forEach(function (a) { a.sec++; });
+        vediAttese();
+      }, 1000);
+      v.parti();
+    });
+  }
+  function vediAttese() {
+    if (!ATTESE.vive.length && ATTESE.orologio) { clearInterval(ATTESE.orologio); ATTESE.orologio = null; }
+    var si = ATTESE.cadute || ATTESE.vive.some(function (a) { return a.sec >= ATTESA_MAX; });
+    var b = ATTESE.riquadro;
+    if (!b) {
+      if (!si) return;
+      b = ATTESE.riquadro = document.createElement("div");
+      b.className = "attesa-lunga"; b.setAttribute("role", "alert");
+      b.innerHTML = '<span>I dati non arrivano: la connessione \u00e8 lenta o ferma.</span><button type="button">Riprova</button>';
+      if (/; wv\)/.test(navigator.userAgent)) b.lastChild.tabIndex = -1;   // vedi 275
+      b.lastChild.addEventListener("click", riprovaAttese);
+      document.body.appendChild(b);
+    }
+    b.classList.toggle("si", si);
+  }
+  function riprovaAttese() {
+    var cadute = ATTESE.cadute;
+    ATTESE.cadute = false;
+    ATTESE.vive.slice().forEach(function (a) { if (a.sec >= 3) a.parti(); });
+    vediAttese();
+    if (cadute) disegna();
+  }
+
   var cache = {};
   function leggi(file) {
     return leggiUrl(BASE + file, file);
@@ -2545,7 +2623,7 @@
   function leggiUrl(url, nome) {
     var file = url;
     if (!cache[file]) {
-      cache[file] = fetch(url).then(function (r) {
+      cache[file] = chiedi(url, null, function (r) {
         if (!r.ok) throw new Error((nome || file) + ": risposta " + r.status);
         return r.json().then(riparaTesti);
       });
@@ -3495,6 +3573,7 @@
     });
   }
   function disegna() {
+    if (ATTESE.cadute) { ATTESE.cadute = false; vediAttese(); }   // (282) pagina nuova, si riparte
     SALTO_ORA = true;                     // (227) al primo disegno, all'ora di adesso
     // (156) la pagina in cui si e' (per lo stile delle card larghe)
     $cont.setAttribute("data-sez", stato.sez || "");
@@ -4924,7 +5003,7 @@
     if (!URL_FINITE || !data || data > oggi() || data < giornoRoma(-1)) return Promise.resolve({});
     if (FINITE_P && Date.now() - FINITE_T < 60000) return FINITE_P;
     FINITE_T = Date.now();
-    FINITE_P = fetch(URL_FINITE, { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; })
+    FINITE_P = chiedi(URL_FINITE, { cache: "no-store" }, function (r) { return r.ok ? r.json() : null; })
       .then(function (d) { return d && d.finite && typeof d.finite === "object" ? d.finite : {}; })
       .catch(function () { return {}; });
     return FINITE_P;
@@ -7540,7 +7619,7 @@
     var b = Math.floor(Date.now() / 120000);
     if (!FRESCHE.p || FRESCHE.t !== b) {
       FRESCHE.t = b;
-      FRESCHE.p = fetch(URL_LIVE_Q + "/quote?t=" + b).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+      FRESCHE.p = chiedi(URL_LIVE_Q + "/quote?t=" + b, null, function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
     }
     return FRESCHE.p;
   }
@@ -8675,7 +8754,7 @@
   function leggiTesto(file) {
     var k = "testo:" + file;
     if (!cache[k]) {
-      cache[k] = fetch(BASE + file).then(function (r) {
+      cache[k] = chiedi(BASE + file, null, function (r) {
         if (!r.ok) throw new Error(file + ": risposta " + r.status);
         return r.text().then(function (t) {
           return RX_ROVINATO.test(t) ? t.split("\n").map(function (l) { return RX_ROVINATO.test(l) ? riparaStringa(l) : l; }).join("\n") : t;
