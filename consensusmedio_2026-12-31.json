@@ -2,12 +2,25 @@
  {
   "Data": "2026-12-31",
   "Ora": "00:00",
+  "Lega": "America Friendlies",
+  "Casa": "CSE",
+  "Ospite": "Cruzeiro Arapiraca",
+  "Segno": "1",
+  "P1": 50.0,
+  "PX": 22.0,
+  "P2": 28.0,
+  "Fonti": 1,
+  "Elenco": "betimate"
+ },
+ {
+  "Data": "2026-12-31",
+  "Ora": "00:00",
   "Lega": "Premier League Giamaica",
   "Casa": "Waterhouse",
   "Ospite": "Chapelton Maroons FC",
   "Segno": "1",
-  "P1": 75.0,
-  "PX": 17.0,
+  "P1": 74.0,
+  "PX": 18.0,
   "P2": 8.0,
   "Fonti": 1,
   "Elenco": "betimate"
@@ -23,7 +36,12 @@
   "PX": 24.0,
   "P2": 31.0,
   "Fonti": 1,
-  "Elenco": "betimate"
+  "Elenco": "betimate",
+  "MP1": 33.1,
+  "MPX": 30.9,
+  "MP2": 36.0,
+  "Scarto": 11.9,
+  "Segno_Mercato": "2"
  },
  {
   "Data": "2026-12-31",
@@ -139,7 +157,7 @@
   "Fonti": 2,
   "Elenco": "ratingbet, statarea",
   "MP1": 46.7,
-  "MPX": 24.3,
+  "MPX": 24.2,
   "MP2": 29.1,
   "Scarto": 0.8,
   "Segno_Mercato": "1"
@@ -169,10 +187,10 @@
   "P2": 15.5,
   "Fonti": 2,
   "Elenco": "ratingbet, statarea",
-  "MP1": 60.2,
-  "MPX": 21.3,
-  "MP2": 18.5,
-  "Scarto": -0.2,
+  "MP1": 64.2,
+  "MPX": 20.1,
+  "MP2": 15.7,
+  "Scarto": -4.2,
   "Segno_Mercato": "1"
  }
 ]

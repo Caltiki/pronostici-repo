@@ -2,20 +2,20 @@
  "medio": {
   "copertura": {
    "1": 36053,
-   "2": 6643,
-   "3": 4414,
-   "4": 2238,
+   "2": 6644,
+   "3": 4418,
+   "4": 2239,
    "5": 868
   },
-  "totale": 50216,
+  "totale": 50222,
   "brier": 0.5766,
   "brier_clima": 0.6409,
   "fonti": [
    {
     "nome": "betimate",
-    "partite": 48702,
+    "partite": 48708,
     "brier": 0.5775,
-    "brier_media": 0.5761
+    "brier_media": 0.5762
    },
    {
     "nome": "footymetrics",
@@ -25,31 +25,31 @@
    },
    {
     "nome": "ratingbet",
-    "partite": 4067,
+    "partite": 4072,
     "brier": 0.575,
-    "brier_media": 0.5789
+    "brier_media": 0.579
    },
    {
     "nome": "soccersite",
-    "partite": 11372,
+    "partite": 11378,
     "brier": 0.5904,
     "brier_media": 0.5824
    },
    {
     "nome": "statarea",
-    "partite": 7104,
-    "brier": 0.5996,
+    "partite": 7105,
+    "brier": 0.5997,
     "brier_media": 0.5929
    }
   ],
   "mercato": {
-   "partite": 14956,
+   "partite": 14960,
    "poche": false,
    "brier": 0.5867,
    "brier_mercato": 0.5741,
    "diff": 0.0126,
    "es": 0.001,
-   "t": 12.05,
+   "t": 12.04,
    "ic": [
     0.0105,
     0.0146
@@ -57,7 +57,7 @@
    "per_fonte": [
     {
      "fonte": "Pinnacle",
-     "partite": 9323,
+     "partite": 9327,
      "diff": 0.0124,
      "es": 0.0012,
      "t": 10.21
@@ -86,9 +86,9 @@
    ]
   }
  },
- "aggiornato": "2026-12-29 04:56",
+ "aggiornato": "2026-12-29 17:15",
  "accordo": {
-  "totale": 4866,
+  "totale": 4867,
   "prende": {
    "statarea": {
     "prese": 2037,
@@ -97,12 +97,12 @@
    },
    "webpronostici": {
     "prese": 1093,
-    "su": 1980,
+    "su": 1981,
     "pct": 55.2
    },
    "consensus": {
     "prese": 2259,
-    "su": 4215,
+    "su": 4216,
     "pct": 53.6
    }
   },
