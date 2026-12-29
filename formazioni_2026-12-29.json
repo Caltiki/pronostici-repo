@@ -202,7 +202,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Hamstring Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Wrexham": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "A. Patterson",
+     "D. Hyam",
+     "J. Worrall",
+     "C. Doyle",
+     "Daniel Edward Peter Imray",
+     "G. Dobson",
+     "B. Whiteman",
+     "G. Thomason",
+     "J. Ekomié",
+     "N. Broadhead",
+     "K. Moore"
+    ]
+   },
+   "Blackburn": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Pears",
+     "Gady Beyuku",
+     "H. Carter",
+     "S. McLoughlin",
+     "Yuri Ribeiro",
+     "Kristi Montgomery",
+     "Sam Morsy",
+     "J. Fevrier",
+     "M. Baradji",
+     "O. Afolayan",
+     "A. Guðjohnsen"
+    ]
+   }
+  },
+  "partita": "Wrexham - Blackburn"
  },
  "1557542": {
   "assenti": [
@@ -218,8 +253,8 @@
    "M. Targett (Hull City)",
    "N. Mendy (Hull City)",
    "B. Aaronson (Leeds)",
-   "G. Gudmundsson (Leeds)",
    "M. Joseph (Leeds)",
+   "G. Gudmundsson (Leeds)",
    "A. Stach (Leeds)"
   ],
   "assenti_peso": [
@@ -271,7 +306,7 @@
    {
     "nome": "G. Gudmundsson",
     "squadra": "Leeds",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Groin Injury",
     "pres": 14,
     "tit": 13,
@@ -316,7 +351,7 @@
    {
     "nome": "A. Stach",
     "squadra": "Leeds",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Rib Injury",
     "pres": 16,
     "tit": 7,
@@ -3362,5 +3397,190 @@
    }
   },
   "partita": "Ironi Tiberias - Maccabi Petah Tikva"
+ },
+ "1555586": {
+  "titolari": {
+   "Hapoel Petah Tikva": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Mashiah",
+     "S. Israeli",
+     "A. Moucketou-Moussounda",
+     "H. Shalom",
+     "Y. Nassar",
+     "Etai Ehud",
+     "B. Gontran",
+     "Clé",
+     "A. Cohen",
+     "R. Levy",
+     "E. Bille"
+    ]
+   },
+   "Maccabi Haifa": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "O. Niron",
+     "E. Dasa",
+     "N. Lonwijk",
+     "Tsunami",
+     "K. Saief",
+     "A. Muhammad",
+     "Y. Levi",
+     "Liam Lusky",
+     "E. Azoulay",
+     "C. Don",
+     "A. Novaković"
+    ]
+   }
+  },
+  "partita": "Hapoel Petah Tikva - Maccabi Haifa"
+ },
+ "1555584": {
+  "titolari": {
+   "Beitar Jerusalem": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Y. Ozer",
+     "N. Antwi",
+     "G. Cohen",
+     "L. Gadrani",
+     "Y. Cohen",
+     "B. Enow",
+     "D. Worko",
+     "A. Yona",
+     "O. Atzili",
+     "J. Kalu",
+     "O. N. Azo"
+    ]
+   },
+   "Bnei Sakhnin": {
+    "modulo": "5-4-1",
+    "titolari": [
+     "R. Bălbărău",
+     "L. Owusu",
+     "M. Gantus",
+     "I. Abu Abaid",
+     "O. Dahan",
+     "Amit Karadi",
+     "L. Halaf",
+     "M. Vorobjovas",
+     "A. Taha",
+     "A. Ebraheim",
+     "I. Shviro"
+    ]
+   }
+  },
+  "partita": "Beitar Jerusalem - Bnei Sakhnin"
+ },
+ "1612321": {
+  "titolari": {
+   "Future FC": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Mostafa Makhlouf",
+     "Ali Fawzi",
+     "Tarek Mohamed",
+     "M. Halawani",
+     "Mohamed Gharib",
+     "Mohamed Sabry",
+     "Ghanam Mohamed",
+     "A. Redjem",
+     "K. A. Kaboria",
+     "Mahmoud Mamdouh",
+     "M. Ephson"
+    ]
+   },
+   "AL Masry": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Mohamed El Sayed",
+     "Youssef El Gohary",
+     "B. El Mohamady",
+     "Mostafa Al Aash",
+     "Amr El Saadawy",
+     "Hassan Ali",
+     "Mohamed Makhlouf",
+     "Ahmed El Armouty",
+     "A. Deghmoum",
+     "A. Sulieman",
+     "Salah Mohsen"
+    ]
+   }
+  },
+  "partita": "Future FC - AL Masry"
+ },
+ "1612323": {
+  "titolari": {
+   "Masr": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "Aly Lotfy",
+     "Tarek Alaa",
+     "Abdel Rahman Gouda",
+     "Abdallah Bakri",
+     "Sameh Ibrahim",
+     "Ahmed El Sageery",
+     "Mostafa Saad",
+     "M. Magassa",
+     "Mahmoud Sayed okaa",
+     "Abdelrahman El Banouby",
+     "Ahmed Atef"
+    ]
+   },
+   "Smouha SC": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "Hussein Taimour",
+     "Hesham Hafez",
+     "Mohamed Ragab",
+     "Mohamed Desouki",
+     "Abdel Rahman Amer",
+     "S. Attidjikou",
+     "Mohamed Saeed",
+     "K. Mohamed",
+     "Amr El Sisi",
+     "Samir Fekri",
+     "P. Badji"
+    ]
+   }
+  },
+  "partita": "Masr - Smouha SC"
+ },
+ "1576581": {
+  "titolari": {
+   "Penafiel": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "Miguel Oliveira",
+     "Jorge Meré",
+     "João Miguel",
+     "Cláudio Silva",
+     "D. Oliveira",
+     "Jota Silva",
+     "Àlex Carbonell",
+     "Douglas Borel",
+     "João Pinto",
+     "Max Svensson",
+     "Davo"
+    ]
+   },
+   "Amarante": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "Diogo Figueiredo",
+     "Feliciano Mendes",
+     "João Filipe",
+     "Joao Ricardo",
+     "lawrence",
+     "Tokinho",
+     "A. Zangre",
+     "Rodrigo Beirão",
+     "Simão Silva",
+     "A. Idache",
+     "Rúben Alves"
+    ]
+   }
+  },
+  "partita": "Penafiel - Amarante"
  }
 }
