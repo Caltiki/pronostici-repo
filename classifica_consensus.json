@@ -1,19 +1,19 @@
 {
  "medio": {
   "copertura": {
-   "1": 36052,
+   "1": 36053,
    "2": 6643,
    "3": 4414,
    "4": 2238,
    "5": 868
   },
-  "totale": 50215,
+  "totale": 50216,
   "brier": 0.5766,
   "brier_clima": 0.6409,
   "fonti": [
    {
     "nome": "betimate",
-    "partite": 48701,
+    "partite": 48702,
     "brier": 0.5775,
     "brier_media": 0.5761
    },
@@ -43,13 +43,13 @@
    }
   ],
   "mercato": {
-   "partite": 14955,
+   "partite": 14956,
    "poche": false,
    "brier": 0.5867,
    "brier_mercato": 0.5741,
    "diff": 0.0126,
    "es": 0.001,
-   "t": 12.04,
+   "t": 12.05,
    "ic": [
     0.0105,
     0.0146
@@ -57,7 +57,7 @@
    "per_fonte": [
     {
      "fonte": "Pinnacle",
-     "partite": 9322,
+     "partite": 9323,
      "diff": 0.0124,
      "es": 0.0012,
      "t": 10.21
@@ -86,7 +86,7 @@
    ]
   }
  },
- "aggiornato": "2026-12-29 01:23",
+ "aggiornato": "2026-12-29 04:56",
  "accordo": {
   "totale": 4866,
   "prende": {
