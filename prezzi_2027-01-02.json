@@ -1302,7 +1302,8 @@
   "Sel": "Gol",
   "Prob": 70.3,
   "Equa": 1.42,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2027-01-02",
@@ -1749,8 +1750,7 @@
   "Sel": "1",
   "Prob": 66.6,
   "Equa": 1.5,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2027-01-02",
@@ -10336,6 +10336,27 @@
  },
  {
   "Data": "2027-01-02",
+  "Ora": "18:00",
+  "Campionato": "Italy: Serie A",
+  "Partita": "AS Roma - Frosinone",
+  "Casa": "AS Roma",
+  "Ospite": "Frosinone",
+  "Linea_OU": 4.0,
+  "Gol_attesi": 4.16,
+  "Margine": 3.3,
+  "Movimento": null,
+  "Principale": "si",
+  "Schedina": "si",
+  "Fonte": "OddsAPI",
+  "Gruppo": "Gol NoGol",
+  "Mercato": "BTTS",
+  "Sel": "NoGol",
+  "Prob": 29.7,
+  "Equa": 3.37,
+  "Rif_Book": "Pinnacle"
+ },
+ {
+  "Data": "2027-01-02",
   "Ora": "21:00",
   "Campionato": "France: Ligue 1",
   "Partita": "Toulouse - Angers",
@@ -10437,27 +10458,6 @@
   "Sel": "Under",
   "Prob": 20.1,
   "Equa": 4.99,
-  "Rif_Book": "Pinnacle"
- },
- {
-  "Data": "2027-01-02",
-  "Ora": "18:00",
-  "Campionato": "Italy: Serie A",
-  "Partita": "AS Roma - Frosinone",
-  "Casa": "AS Roma",
-  "Ospite": "Frosinone",
-  "Linea_OU": 4.0,
-  "Gol_attesi": 4.16,
-  "Margine": 3.3,
-  "Movimento": null,
-  "Principale": "si",
-  "Schedina": "si",
-  "Fonte": "OddsAPI",
-  "Gruppo": "1X2",
-  "Mercato": "1X2",
-  "Sel": "X",
-  "Prob": 17.0,
-  "Equa": 5.88,
   "Rif_Book": "Pinnacle"
  }
 ]
