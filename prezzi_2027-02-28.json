@@ -37,8 +37,7 @@
   "Mercato": "OU 1.5",
   "Sel": "Over",
   "Prob": 79.9,
-  "Equa": 1.25,
-  "InSchedina": "si"
+  "Equa": 1.25
  },
  {
   "Data": "2027-02-28",
@@ -58,7 +57,8 @@
   "Mercato": "Esito + Gol",
   "Sel": "1X + Over 1.5",
   "Prob": 76.9,
-  "Equa": 1.3
+  "Equa": 1.3,
+  "InSchedina": "si"
  },
  {
   "Data": "2027-02-28",
@@ -761,25 +761,5 @@
   "Sel": "1 + NoGol",
   "Prob": 35.0,
   "Equa": 2.86
- },
- {
-  "Data": "2027-02-28",
-  "Ora": "15:15",
-  "Campionato": "Russia: Premier League",
-  "Partita": "Zenit - Fakel Voronezh",
-  "Casa": "Zenit",
-  "Ospite": "Fakel Voronezh",
-  "Linea_OU": 2.75,
-  "Gol_attesi": 2.99,
-  "Margine": 1.7,
-  "Movimento": 1.4,
-  "Principale": "",
-  "Schedina": "si",
-  "Fonte": "AsianOdds",
-  "Gruppo": "Under Over",
-  "Mercato": "OU 1.5",
-  "Sel": "Under",
-  "Prob": 20.1,
-  "Equa": 4.99
  }
 ]
