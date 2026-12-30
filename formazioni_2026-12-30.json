@@ -126,6 +126,7 @@
    "C. Yirenkyi (Coventry)",
    "J. Rudoni (Coventry)",
    "N. Collins (Brentford)",
+   "K. Furo (Brentford)",
    "R. Henry (Brentford)",
    "A. Hickey (Brentford)",
    "M. Jensen (Brentford)",
@@ -288,18 +289,24 @@
     "squadra": "Coventry",
     "tipo": "Missing Fixture",
     "motivo": "Muscle Injury"
+   },
+   {
+    "nome": "K. Furo",
+    "squadra": "Brentford",
+    "tipo": "Missing Fixture",
+    "motivo": "Lacking Match Fitness"
    }
   ]
  },
  "1557539": {
   "assenti": [
    "H. Ahanor (Crystal Palace)",
-   "B. Chilwell (Crystal Palace)",
-   "C. Doucoure (Crystal Palace)",
    "J. Mateta (Crystal Palace)",
    "C. Riad (Crystal Palace)",
    "I. Sarr (Crystal Palace)",
    "Q. Timber (Crystal Palace)",
+   "B. Chilwell (Crystal Palace)",
+   "C. Doucoure (Crystal Palace)",
    "J. Sanchez (Bournemouth)",
    "A. Toth (Bournemouth)",
    "A. Truffert (Bournemouth)"
@@ -368,7 +375,7 @@
    {
     "nome": "B. Chilwell",
     "squadra": "Crystal Palace",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Calf Injury",
     "pres": 9,
     "tit": 6,
@@ -428,7 +435,7 @@
    {
     "nome": "C. Doucoure",
     "squadra": "Crystal Palace",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Injury",
     "pres": 1,
     "tit": 1,
@@ -464,8 +471,7 @@
    "B. Lecomte (Fulham)",
    "R. Sessegnon (Fulham)",
    "K. Arrizabalaga (Arsenal)",
-   "B. Saka (Arsenal)",
-   "J. Timber (Arsenal)"
+   "B. Saka (Arsenal)"
   ],
   "assenti_peso": [
    {
@@ -482,21 +488,6 @@
     "gol_squadra": 19,
     "partite_squadra": 19,
     "quota_gol": 11
-   },
-   {
-    "nome": "J. Timber",
-    "squadra": "Arsenal",
-    "tipo": "Questionable",
-    "motivo": "Injury",
-    "pres": 18,
-    "tit": 10,
-    "min": 1024,
-    "gol": 2,
-    "ass": 0,
-    "voto": 6.72,
-    "gol_squadra": 48,
-    "partite_squadra": 26,
-    "quota_gol": 4
    },
    {
     "nome": "O. Bobb",
@@ -516,7 +507,7 @@
    {
     "nome": "B. Saka",
     "squadra": "Arsenal",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Thigh Injury",
     "pres": 11,
     "tit": 9,
@@ -561,7 +552,7 @@
    {
     "nome": "K. Arrizabalaga",
     "squadra": "Arsenal",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Personal Reasons",
     "pres": 3,
     "tit": 2,
@@ -590,6 +581,7 @@
    "B. Brobbey (Sunderland)",
    "A. Browne (Sunderland)",
    "T. Meunier (Sunderland)",
+   "R. Mundle (Sunderland)",
    "C. Talbi (Sunderland)",
    "G. Xhaka (Sunderland)",
    "E. Le Fee (Sunderland)",
@@ -837,6 +829,21 @@
     "quota_gol": 0
    },
    {
+    "nome": "R. Mundle",
+    "squadra": "Sunderland",
+    "tipo": "Missing Fixture",
+    "motivo": "Knee Injury",
+    "pres": 1,
+    "tit": 0,
+    "min": 1,
+    "gol": 0,
+    "ass": 0,
+    "voto": null,
+    "gol_squadra": 25,
+    "partite_squadra": 25,
+    "quota_gol": 0
+   },
+   {
     "nome": "M. Ugarte",
     "squadra": "Manchester United",
     "tipo": "Missing Fixture",
@@ -848,11 +855,10 @@
   "assenti": [
    "E. Jaouen (Newcastle)",
    "V. Livramento (Newcastle)",
-   "Joelinton (Newcastle)",
    "M. Thiaw (Newcastle)",
-   "Cunha (Nottingham Forest)",
    "N. Savona (Nottingham Forest)",
    "C. Wood (Nottingham Forest)",
+   "Cunha (Nottingham Forest)",
    "D. Munoz (Nottingham Forest)",
    "X. Schlager (Nottingham Forest)"
   ],
@@ -875,7 +881,7 @@
    {
     "nome": "Cunha",
     "squadra": "Nottingham Forest",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Knock",
     "pres": 16,
     "tit": 16,
@@ -916,21 +922,6 @@
     "gol_squadra": 17,
     "partite_squadra": 18,
     "quota_gol": 0
-   },
-   {
-    "nome": "Joelinton",
-    "squadra": "Newcastle",
-    "tipo": "Questionable",
-    "motivo": "Head Injury",
-    "pres": 9,
-    "tit": 6,
-    "min": 545,
-    "gol": 1,
-    "ass": 0,
-    "voto": 6.53,
-    "gol_squadra": 30,
-    "partite_squadra": 20,
-    "quota_gol": 3
    },
    {
     "nome": "C. Wood",
@@ -987,26 +978,26 @@
  },
  "1557537": {
   "assenti": [
-   "A. da Rocha (Aston Villa)",
    "L. Goretzka (Aston Villa)",
    "Joao Gomes (Aston Villa)",
-   "V. Lindelof (Aston Villa)",
    "A. Onana (Aston Villa)",
-   "B. Barcola (Liverpool)",
+   "A. da Rocha (Aston Villa)",
+   "V. Lindelof (Aston Villa)",
    "C. Bradley (Liverpool)",
    "H. Ekitike (Liverpool)",
    "W. Endo (Liverpool)",
-   "C. Gakpo (Liverpool)",
-   "R. Gravenberch (Liverpool)",
    "M. Kerkez (Liverpool)",
    "A. Nallo (Liverpool)",
+   "B. Barcola (Liverpool)",
+   "C. Gakpo (Liverpool)",
+   "R. Gravenberch (Liverpool)",
    "V. van Dijk (Liverpool)"
   ],
   "assenti_peso": [
    {
     "nome": "V. Lindelof",
     "squadra": "Aston Villa",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Hamstring Injury",
     "pres": 21,
     "tit": 20,
@@ -1036,7 +1027,7 @@
    {
     "nome": "V. van Dijk",
     "squadra": "Liverpool",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Knee Injury",
     "pres": 20,
     "tit": 18,
@@ -1051,7 +1042,7 @@
    {
     "nome": "B. Barcola",
     "squadra": "Liverpool",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Injury",
     "pres": 22,
     "tit": 17,
@@ -1081,7 +1072,7 @@
    {
     "nome": "C. Gakpo",
     "squadra": "Liverpool",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Injury",
     "pres": 16,
     "tit": 12,
@@ -1096,7 +1087,7 @@
    {
     "nome": "A. da Rocha",
     "squadra": "Aston Villa",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Personal Reasons",
     "pres": 24,
     "tit": 10,
@@ -1111,7 +1102,7 @@
    {
     "nome": "R. Gravenberch",
     "squadra": "Liverpool",
-    "tipo": "Missing Fixture",
+    "tipo": "Questionable",
     "motivo": "Heel Injury",
     "pres": 12,
     "tit": 7,
@@ -1717,5 +1708,227 @@
    }
   },
   "partita": "Widad Témara - Raja Casablanca"
+ },
+ "1555585": {
+  "titolari": {
+   "Hapoel Haifa": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Y. Gerafi",
+     "N. Cohen",
+     "G. Diba",
+     "D. Župarić",
+     "A. Mendy",
+     "N. Sabag",
+     "S. Elias",
+     "A. Ayias",
+     "Y. Gonen",
+     "W. Agada",
+     "A. Turgeman"
+    ]
+   },
+   "Maccabi Netanya": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Samu",
+     "B. Konaté",
+     "O. Verdon",
+     "Benny Feldman",
+     "G. Morozov",
+     "A. Ouattara",
+     "G. Simion",
+     "O. Bilu",
+     "B. Zaarura",
+     "Isaac",
+     "Matheus Davó"
+    ]
+   }
+  },
+  "partita": "Hapoel Haifa - Maccabi Netanya"
+ },
+ "1576576": {
+  "titolari": {
+   "Benfica B": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "D. Ferreira",
+     "D. Soares",
+     "João Carvalho Fonseca",
+     "Gabriel Indio",
+     "J. Neto",
+     "F. Coletta",
+     "Rafael Quintas",
+     "Gonçalo Carvalho Moreira",
+     "Tiago Freitas",
+     "P. Edokpolor",
+     "A. Cabral"
+    ]
+   },
+   "Sporting CP B": {
+    "modulo": "3-4-3",
+    "titolari": [
+     "Diego Callai",
+     "Kauã Oliveira",
+     "Lucas Taibo",
+     "Rafael Mota",
+     "Rodrigo Rodrigues",
+     "M. Tanlongo",
+     "Samuel Justo",
+     "M. Zekri",
+     "Mauro Couto",
+     "Rafael Ferreira Nel",
+     "Paulo Cardoso"
+    ]
+   }
+  },
+  "partita": "Benfica B - Sporting CP B"
+ },
+ "1576578": {
+  "titolari": {
+   "Feirense": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "Diego Altube",
+     "João Oliveira",
+     "Antonio Leal",
+     "João Queirós",
+     "Diego Moreno",
+     "M. Diaby",
+     "Diogo Mendes",
+     "D. Nketia",
+     "Guilherme Santos",
+     "Alexandre Guedes",
+     "Henrique Pereira"
+    ]
+   },
+   "Tondela": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Araujo Carlos",
+     "Carraça",
+     "Christian Marques",
+     "B. Medina",
+     "Farru",
+     "Cícero",
+     "João Lima",
+     "Hugo Félix",
+     "Xabi Huarte",
+     "Zé Ricardo",
+     "Tómané"
+    ]
+   }
+  },
+  "partita": "Feirense - Tondela"
+ },
+ "1555587": {
+  "titolari": {
+   "Hapoel Ramat Gan": {
+    "modulo": "5-4-1",
+    "titolari": [
+     "Amit Raif",
+     "Getachew Yabelo",
+     "Jota Gonçalves",
+     "Márcio Silva",
+     "F. Ibrahim",
+     "D. Tischler",
+     "C. Boniface",
+     "S. Mijailović",
+     "M. Plakushchenko",
+     "D. Asanka",
+     "Luan Campos"
+    ]
+   },
+   "Hapoel Tel Aviv": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "A. Tzur",
+     "M. Coco",
+     "T. Archel",
+     "Chico",
+     "D. Leidner",
+     "Falcão",
+     "R. Korine",
+     "S. Torial",
+     "R. Alkokin",
+     "O. Altman",
+     "D. Dappa"
+    ]
+   }
+  },
+  "partita": "Hapoel Ramat Gan - Hapoel Tel Aviv"
+ },
+ "1657491": {
+  "titolari": {
+   "Wydad AC": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "M. Benabid",
+     "S.  Moussaddaq Kerboub",
+     "M. Moufid",
+     "I. Dayo",
+     "Oussama Zemraoui",
+     "A. Khalloufi",
+     "H. Janan Allah",
+     "Haitam Hamani",
+     "Nizar Al Rashdan",
+     "W. Nassi Ouled Bentle",
+     "S. Ganvoula"
+    ]
+   },
+   "FAR Rabat": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "A. Tagnaouti",
+     "Fallou Formose Mendy",
+     "N. Marmouk",
+     "M. Louadni",
+     "J. Ech-Chammakh",
+     "A. Hadraf",
+     "A. Bach",
+     "K. Aït Ouarkhane",
+     "A. Hammoudan",
+     "Y. Elfahli",
+     "M. Ndockyt"
+    ]
+   }
+  },
+  "partita": "Wydad AC - FAR Rabat"
+ },
+ "1555590": {
+  "titolari": {
+   "Maccabi Tel Aviv": {
+    "modulo": "4-1-4-1",
+    "titolari": [
+     "R. Mishpati",
+     "J. Tavernier",
+     "M. Camara",
+     "R. Shlomo",
+     "N. Ben Harush",
+     "I. Sissokho",
+     "O. Davida",
+     "Dor Peretz",
+     "G. Kanichowsky",
+     "S. Yehezkel",
+     "E. Madmon"
+    ]
+   },
+   "Hapoel Beer Sheva": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "O. Marciano",
+     "I. Nachmias",
+     "D. Diop",
+     "M. Vítor",
+     "Pedro Amador",
+     "A. Forson",
+     "N. Yehoshua",
+     "E. Peretz",
+     "M. Abu Rumi",
+     "I. Zlatanović",
+     "Z. Ahmed"
+    ]
+   }
+  },
+  "partita": "Maccabi Tel Aviv - Hapoel Beer Sheva"
  }
 }
