@@ -296,7 +296,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Lacking Match Fitness"
    }
-  ]
+  ],
+  "titolari": {
+   "Coventry": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "C. Rushworth",
+     "M. van Ewijk",
+     "B. Thomas",
+     "E. Pinnock",
+     "S. Mfuni",
+     "J. Rudoni",
+     "M. Grimes",
+     "F. Onyeka",
+     "T. Sakamoto",
+     "B. Thomas-Asante",
+     "Y. Gboho"
+    ]
+   },
+   "Brentford": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "C. Kelleher",
+     "M. Kayode",
+     "K. Ajer",
+     "S. van den Berg",
+     "K. Lewis-Potter",
+     "Y. Yarmolyuk",
+     "V. Janelt",
+     "J. Anthony",
+     "M. Damsgaard",
+     "K. Schade",
+     "Thiago"
+    ]
+   }
+  },
+  "partita": "Coventry - Brentford"
  },
  "1557539": {
   "assenti": [
@@ -462,7 +497,42 @@
     "partite_squadra": 25,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Crystal Palace": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "D. Henderson",
+     "C. Richards",
+     "A. Disasi",
+     "J. Canvot",
+     "A. Khalaili",
+     "A. Wharton",
+     "D. Kamada",
+     "D. McNeil",
+     "D. Osorio",
+     "Yeremy Pino",
+     "J. Strand Larsen"
+    ]
+   },
+   "Bournemouth": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "Đ. Petrović",
+     "L. Cook",
+     "J. Hill",
+     "António Silva",
+     "J. Soler",
+     "T. Adams",
+     "R. Christie",
+     "Rayan",
+     "E. Kroupi",
+     "J. Kluivert",
+     "Evanilson"
+    ]
+   }
+  },
+  "partita": "Crystal Palace - Bournemouth"
  },
  "1557541": {
   "assenti": [
@@ -564,7 +634,42 @@
     "partite_squadra": 26,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Fulham": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "B. Leno",
+     "K. Tete",
+     "D. Affengruber",
+     "C. Bassey",
+     "T. Castagne",
+     "S. Berge",
+     "S. Charles",
+     "A. Robinson",
+     "A. Iwobi",
+     "T. Cairney",
+     "Rodrigo Muniz"
+    ]
+   },
+   "Arsenal": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "David Raya",
+     "J. Timber",
+     "W. Saliba",
+     "Gabriel Magalhães",
+     "P. Hincapié",
+     "D. Rice",
+     "Bruno Guimarães",
+     "N. Madueke",
+     "M. Ødegaard",
+     "C. Tzolis",
+     "K. Havertz"
+    ]
+   }
+  },
+  "partita": "Fulham - Arsenal"
  },
  "1557544": {
   "assenti": [
@@ -849,7 +954,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
    }
-  ]
+  ],
+  "titolari": {
+   "Manchester United": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "S. Lammens",
+     "N. Mazraoui",
+     "H. Maguire",
+     "L. Shaw",
+     "P. Dorgu",
+     "Andrey Santos",
+     "K. Mainoo",
+     "B. Mbeumo",
+     "Y. Tielemans",
+     "Bruno Fernandes",
+     "M. Rashford"
+    ]
+   },
+   "Sunderland": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "R. Roefs",
+     "N. Mukiele",
+     "K. Danso",
+     "L. O&apos;Nien",
+     "T. Hume",
+     "N. Sadiki",
+     "Jules Ahoka",
+     "Reinildo",
+     "J. Bi",
+     "Timur Tuterov",
+     "W. Isidor"
+    ]
+   }
+  },
+  "partita": "Manchester United - Sunderland"
  },
  "1557545": {
   "assenti": [
@@ -974,7 +1114,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury"
    }
-  ]
+  ],
+  "titolari": {
+   "Newcastle": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "L. Horníček",
+     "L. Miley",
+     "M. Thiaw",
+     "D. Burn",
+     "L. Hall",
+     "Nico González",
+     "J. Ramsey",
+     "J. Murphy",
+     "J. Willock",
+     "H. Barnes",
+     "M. Fernandez-Pardo"
+    ]
+   },
+   "Nottingham Forest": {
+    "modulo": "3-4-2-1",
+    "titolari": [
+     "M. Sels",
+     "Jair",
+     "N. Milenković",
+     "Murillo",
+     "N. Williams",
+     "J. McAtee",
+     "I. Sangaré",
+     "L. Netz",
+     "D. Ndoye",
+     "M. Gibbs-White",
+     "L. Delap"
+    ]
+   }
+  },
+  "partita": "Newcastle - Nottingham Forest"
  },
  "1557537": {
   "assenti": [
@@ -1930,5 +2105,42 @@
    }
   },
   "partita": "Maccabi Tel Aviv - Hapoel Beer Sheva"
+ },
+ "1611461": {
+  "titolari": {
+   "CR Belouizdad": {
+    "modulo": "",
+    "titolari": [
+     "F. Chaâl",
+     "C. Keddad",
+     "D. Kaassis",
+     "F. El Melali",
+     "Haithem Elkouacher",
+     "Y. Bouzok",
+     "M. Boudjemaa",
+     "M. Hammouda",
+     "H. Benayada",
+     "A. Kelaleche",
+     "Riyane akecem"
+    ]
+   },
+   "CS Constantine": {
+    "modulo": "",
+    "titolari": [
+     "M. Rebiai",
+     "Y. Agbagno",
+     "J. Radjabu",
+     "M. Berkane",
+     "O. Bouzekri",
+     "chekal belhadj",
+     "A. Chikhi",
+     "N. L&apos;Ghoul",
+     "A. Lahmeri",
+     "O. Meddahi",
+     "Oussama Mellala"
+    ]
+   }
+  },
+  "partita": "CR Belouizdad - CS Constantine"
  }
 }
