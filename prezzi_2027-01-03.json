@@ -1108,7 +1108,8 @@
   "Sel": "X2 + Over 1.5",
   "Prob": 67.3,
   "Equa": 1.49,
-  "Rif_Book": "Pinnacle"
+  "Rif_Book": "Pinnacle",
+  "InSchedina": "si"
  },
  {
   "Data": "2027-01-03",
@@ -1546,8 +1547,7 @@
   "Sel": "Gol",
   "Prob": 62.0,
   "Equa": 1.61,
-  "Rif_Book": "Pinnacle",
-  "InSchedina": "si"
+  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2027-01-03",
@@ -5051,27 +5051,6 @@
   "Sel": "1 + Over 2.5",
   "Prob": 38.4,
   "Equa": 2.6
- },
- {
-  "Data": "2027-01-03",
-  "Ora": "18:30",
-  "Campionato": "Spain: Laliga",
-  "Partita": "Real Racing Club de Santander - Athletic Bilbao",
-  "Casa": "Real Racing Club de Santander",
-  "Ospite": "Athletic Bilbao",
-  "Linea_OU": 3.25,
-  "Gol_attesi": 3.33,
-  "Margine": 3.5,
-  "Movimento": null,
-  "Principale": "si",
-  "Schedina": "si",
-  "Fonte": "OddsAPI",
-  "Gruppo": "Gol NoGol",
-  "Mercato": "BTTS",
-  "Sel": "NoGol",
-  "Prob": 38.0,
-  "Equa": 2.63,
-  "Rif_Book": "Pinnacle"
  },
  {
   "Data": "2027-01-03",
