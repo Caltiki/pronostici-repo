@@ -2982,7 +2982,7 @@
       if (/^\d{4}-\d{2}-\d{2}$/.test(p[2] || "")) FONTI.data = p[2];
     }
     if (stato.sez !== "fonti") {
-      if (/^\d{4}-\d{2}-\d{2}$/.test(p[1] || "")) stato.data[stato.sez] = p[1];
+      if (/^\d{4}-\d{2}-\d{2}$/.test(p[1] || "") || (p[1] === "tutti" && CON_TUTTI[stato.sez])) stato.data[stato.sez] = p[1];
       var viste = SEZ[stato.sez].viste;
       if (p[2] && viste.some(function (v) { return v[0] === p[2]; })) stato.vista[stato.sez] = p[2];
       if (stato.sez === "pin" && (p[2] === "calo" || p[2] === "modello" || p[2] === "sharp")) stato.ordine.pin = "mov";
@@ -3625,6 +3625,7 @@
         .catch(function () { return { date: date }; });
     });
   }
+  var CON_TUTTI = { mercato: 1, pin: 1, modello: 1, consensus: 1, accordo: 1, sm: 1, poisson: 1 };
   function disegnaGiornata(sez) {
     if (sez === "mercato") applicaFonteMercato();
     var conf = SEZ[sez];
@@ -3706,7 +3707,10 @@
       // le partite sono un migliaio su una ventina di giornate. Un tasto in
       // piu' accanto ai giorni le mette tutte in una lista, con gli stessi
       // filtri e gli stessi ordini (orario = giorno e ora).
-      var futuriTutti = sez === "mercato" ? date.filter(function (x) { return x >= oggi(); }) : [];
+      // (284) LO STESSO IN GOL ATTESI, CONSENSO FONTI E MERCATO, con tutte le
+      // loro schede (Max, 31/12): "Tutti insieme" in cima alla tendina dei
+      // giorni prossimi, come nella pagina Elo.
+      var futuriTutti = CON_TUTTI[sez] ? date.filter(function (x) { return x >= oggi(); }) : [];
       var tuttiOk = futuriTutti.length > 1;
       if (date.indexOf(stato.data[sez]) < 0 && !(tuttiOk && stato.data[sez] === "tutti")) stato.data[sez] = dataIniziale(date);
       var d = stato.data[sez];
@@ -3718,9 +3722,7 @@
         ((sez === "prezzi" || sez === "wdw" || sez === "hp" || sez === "fp") && gruppoPronostici(sez).length > 1 ? chipsHtml(gruppoPronostici(sez), sez, "data-gruppo") : "") +
         (sez === "pin" || sez === "mercato" || sez === "modello" ? chipsHtml(GRUPPO_MERCATO, sez, "data-gruppo") : "") +
         (sez === "poisson" ? chipsHtml(GRUPPO_POISSON, sez, "data-gruppo") : "") +
-        (tuttiOk ? chipsDateHtml(date, d, "data-data").replace(/<\/div>$/,
-          '<button type="button" data-data="tutti" aria-pressed="' + (d === "tutti") + '">Tutti</button></div>')
-          : chipsDateHtml(date, d, "data-data")) +
+        chipsDateHtml(date, d, "data-data", tuttiOk) +
         (viste.length > 1 ? chipsVisteHtml(viste, vista[0]) : "") +
         (vista[2] ? '<p class="descr">' + esc(vista[2]) + "</p>" : "") +
         (sez === "poisson" ? notaCampo(ix) : "") +
@@ -3735,14 +3737,17 @@
         ? Promise.all([Promise.all(futuriTutti.map(function (x) {
             return leggi(prefisso + x + ".json").catch(function () { return []; })
               .then(function (r) { return righeDellaGiornata(r); })
+              // (284) ogni giornata si completa coi file del suo giorno, poi si uniscono
+              .then(function (r) { return conf.arricchisci ? conf.arricchisci(r, x) : r; })
+              .then(function (r) { return x === oggi() || sez !== "mercato" ? conRisultati(sez, r, x) : r; })
               .then(function (r) {
-                r = (Array.isArray(r) ? r : []).map(function (y) { var z = {}; for (var k in y) z[k] = y[k]; if (!z.Data) z.Data = x; return z; });
+                r = (Array.isArray(r) ? r : []).map(function (y) { var z = {}; for (var k in y) z[k] = y[k]; z.Data = x; return z; });
                 return conIdSquadre(r, x);
               }).catch(function () { return []; });
           })), caricaLoghi()]).then(function (a) { return [].concat.apply([], a[0]); })
         : Promise.all([leggi((passate[d] || prefisso) + d + ".json"), caricaLoghi()])
           .then(function (a) { return righeDellaGiornata(a[0], passate[d]); });
-      if (conf.arricchisci) carica = carica.then(function (righe) { return conf.arricchisci(righe, d); });
+      if (conf.arricchisci && d !== "tutti") carica = carica.then(function (righe) { return conf.arricchisci(righe, d); });
       if (d !== "tutti") {
         carica = carica.then(function (righe) { return conRisultati(sez, righe, d); });
         // (244) i numeri delle squadre dal file Pinnacle del giorno, per gli stemmi
@@ -3968,12 +3973,12 @@
         ? "In questa giornata, in questa vista, nessuna partita ha un pronostico di " +
           esc(nomeCm(stato.fonteCm)) +
           ". Prova un altro giorno, la vista \u201cTutte\u201d o un'altra fonte."
-        : vuotoPerVista(sez, vista, tutte.length, data));
+        : vuotoPerVista(sez, vista, tutte.length, data).replace(" del tutti", " di tutti i giorni"));
       return;
     }
     if (!visibili.length) {
       $r.innerHTML = messaggio("vuoto", "Nessuna riga corrisponde a “" + esc(stato.cerca) + "”" +
-        (vista !== "tutte" ? " in questa vista" : "") + " in questa giornata.") +
+        (vista !== "tutte" ? " in questa vista" : "") + (data === "tutti" ? " in tutti i giorni." : " in questa giornata.")) +
         '<div id="altrove" class="altrove"><p class="piccolo">Cerco negli altri giorni&hellip;</p></div>';
       cercaAltrove(sez, data, stato.cerca, tutte);
       return;
@@ -4749,7 +4754,10 @@
     if (o === "paese") v.sort(function (a, b) {
       return String(a.Lega || "").localeCompare(String(b.Lega || "")) || String(a.Casa || "").localeCompare(String(b.Casa || ""));
     });
-    if (o === "ora") v.sort(function (a, b) { return (a.Ora || "").localeCompare(b.Ora || ""); });
+    // (284) in "Tutti insieme" l'orario e' giorno e ora
+    if (o === "ora") v.sort(stato.data[sez] === "tutti"
+      ? function (a, b) { return ((a.Data || "") + (a.Ora || "")).localeCompare((b.Data || "") + (b.Ora || "")); }
+      : function (a, b) { return (a.Ora || "").localeCompare(b.Ora || ""); });
     else if (o === "margine") v.sort(function (a, b) {
       var x = num(a.Margine), y = num(b.Margine);
       return (x == null ? 99 : x) - (y == null ? 99 : y);
@@ -7933,7 +7941,7 @@
       ]);
     }
     if (stato.vista.pin === "modello") {
-      var nMod = PIN_MOD_N[stato.data.pin];
+      var nMod = stato.data.pin === "tutti" ? Object.keys(PIN_MOD_N).reduce(function (a, g) { return g >= oggi() ? a + PIN_MOD_N[g] : a; }, 0) : PIN_MOD_N[stato.data.pin];
       return tessere([
         [String(v.length), v.length === 1 ? "partita lontana da Pinnacle" : "partite lontane da Pinnacle"],
         [nMod == null ? "-" : String(nMod), "partite Pinnacle col modello, in tutto", "#modello"],
