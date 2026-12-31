@@ -18,7 +18,7 @@ name: Pinnacle
 # PINNACLE (piano PRO di API-Football) - workflow a se'
 # =========================================================
 # apifootball.py pinnaclepro: le quote Pinnacle di tutte le partite del
-# sito (oggi a ogni giro, i tre giorni dopo nei giri pieni), tutti i loro
+# sito (oggi a ogni giro, i sette giorni dopo nei giri pieni), tutti i loro
 # mercati (pinmercati_<data>.json), la chiusura in pinnacle_archivio.csv,
 # gli infortunati, le formazioni entro 75 minuti dal via, le statistiche
 # delle partite finite con gli xG (statistiche_archivio.csv) e l'avviso su
@@ -117,7 +117,10 @@ jobs:
           # restano 1000 richieste. Prima scendeva fino a 20 e il 14/11 alle
           # 17:15 il ponte dei punteggi live e' rimasto senza richieste fino
           # all'01:00. Le ultime 1000 sono del live (vedi worker.js).
-          python apifootball.py pinnaclepro --dati ghdata --giorni 3 --soglia 4 --riserva 1000
+          # (31/12) GIORNI 7, erano 3: la pagina Pinnacle del sito arriva a
+          # oggi + 7. Le quote dei giorni 4-7 si leggevano gia' per l'apertura
+          # (--lontani): cambia dove finiscono, non quante sono.
+          python apifootball.py pinnaclepro --dati ghdata --giorni 7 --soglia 4 --riserva 1000
 
       # (13/11) IL PRONOSTICO DI API-FOOTBALL (/predictions) delle nostre
       # partite che cominciano entro 12 ore, una lettura per partita, prima
