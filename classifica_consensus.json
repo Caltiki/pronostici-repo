@@ -4,16 +4,16 @@
    "1": 36156,
    "2": 6689,
    "3": 4486,
-   "4": 2273,
+   "4": 2275,
    "5": 868
   },
-  "totale": 50472,
+  "totale": 50474,
   "brier": 0.5767,
   "brier_clima": 0.6411,
   "fonti": [
    {
     "nome": "betimate",
-    "partite": 48957,
+    "partite": 48959,
     "brier": 0.5777,
     "brier_media": 0.5763
    },
@@ -25,31 +25,31 @@
    },
    {
     "nome": "ratingbet",
-    "partite": 4179,
-    "brier": 0.5758,
-    "brier_media": 0.5799
+    "partite": 4181,
+    "brier": 0.576,
+    "brier_media": 0.58
    },
    {
     "nome": "soccersite",
-    "partite": 11519,
+    "partite": 11521,
     "brier": 0.5906,
-    "brier_media": 0.5826
+    "brier_media": 0.5827
    },
    {
     "nome": "statarea",
-    "partite": 7141,
-    "brier": 0.5995,
-    "brier_media": 0.5929
+    "partite": 7143,
+    "brier": 0.5996,
+    "brier_media": 0.593
    }
   ],
   "mercato": {
-   "partite": 15125,
+   "partite": 15127,
    "poche": false,
-   "brier": 0.5869,
+   "brier": 0.587,
    "brier_mercato": 0.5744,
    "diff": 0.0126,
    "es": 0.001,
-   "t": 12.13,
+   "t": 12.12,
    "ic": [
     0.0105,
     0.0146
@@ -57,10 +57,10 @@
    "per_fonte": [
     {
      "fonte": "Pinnacle",
-     "partite": 9473,
-     "diff": 0.0125,
+     "partite": 9475,
+     "diff": 0.0124,
      "es": 0.0012,
-     "t": 10.35
+     "t": 10.34
     },
     {
      "fonte": "AsianOdds",
@@ -86,7 +86,7 @@
    ]
   }
  },
- "aggiornato": "2026-12-31 17:15",
+ "aggiornato": "2026-12-31 22:44",
  "accordo": {
   "totale": 4892,
   "prende": {
