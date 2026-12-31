@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30 07:38",
+ "aggiornato": "2026-12-31 07:38",
  "parametri": {
   "K_MERCATO": 0.5,
   "K_GOL": 0.02,
@@ -9,108 +9,108 @@
   "THETA": 0.08
  },
  "date": [
-  "2026-12-30",
   "2026-12-31",
   "2027-01-01",
-  "2027-01-02"
+  "2027-01-02",
+  "2027-01-03"
  ],
- "partite_storico": 1153618,
- "partite_con_quote": 4198,
+ "partite_storico": 1153641,
+ "partite_con_quote": 4221,
  "misura": {
   "tutte": {
-   "partite": 4197,
-   "brier_modello": 0.6009,
-   "brier_pinnacle": 0.589,
-   "logloss_modello": 1.0047,
-   "logloss_pinnacle": 0.9878,
+   "partite": 4220,
+   "brier_modello": 0.6007,
+   "brier_pinnacle": 0.5888,
+   "logloss_modello": 1.0044,
+   "logloss_pinnacle": 0.9874,
    "diff": 0.0119,
-   "t": 7.04,
+   "t": 7.06,
    "con_elo": {
-    "partite": 4194,
-    "brier_modello": 0.6008,
-    "brier_elo": 0.6069,
-    "brier_pinnacle": 0.5888,
-    "diff_modello_elo": -0.0061,
-    "t": -3.84
+    "partite": 4217,
+    "brier_modello": 0.6006,
+    "brier_elo": 0.6068,
+    "brier_pinnacle": 0.5886,
+    "diff_modello_elo": -0.0062,
+    "t": -3.92
    },
    "over_under": {
-    "partite": 1204,
-    "brier_modello": 0.4977,
-    "brier_pinnacle": 0.4978,
-    "diff": -0.0002,
-    "t": -0.05
+    "partite": 1211,
+    "brier_modello": 0.4979,
+    "brier_pinnacle": 0.4979,
+    "diff": -0.0,
+    "t": -0.0
    }
   },
   "ultimi_14_giorni": {
-   "partite": 757,
-   "brier_modello": 0.6034,
-   "brier_pinnacle": 0.6003,
-   "logloss_modello": 1.007,
-   "logloss_pinnacle": 1.0035,
-   "diff": 0.0031,
-   "t": 1.13,
+   "partite": 774,
+   "brier_modello": 0.6028,
+   "brier_pinnacle": 0.6,
+   "logloss_modello": 1.0058,
+   "logloss_pinnacle": 1.0028,
+   "diff": 0.0028,
+   "t": 1.03,
    "con_elo": {
-    "partite": 757,
-    "brier_modello": 0.6034,
-    "brier_elo": 0.6183,
-    "brier_pinnacle": 0.6003,
-    "diff_modello_elo": -0.0149,
-    "t": -3.57
+    "partite": 774,
+    "brier_modello": 0.6028,
+    "brier_elo": 0.618,
+    "brier_pinnacle": 0.6,
+    "diff_modello_elo": -0.0153,
+    "t": -3.72
    },
    "over_under": {
-    "partite": 197,
-    "brier_modello": 0.488,
-    "brier_pinnacle": 0.4958,
-    "diff": -0.0079,
-    "t": -1.47
+    "partite": 203,
+    "brier_modello": 0.4896,
+    "brier_pinnacle": 0.4967,
+    "diff": -0.0071,
+    "t": -1.35
    }
   },
   "fiducia_alta": {
-   "partite": 435,
-   "brier_modello": 0.6214,
-   "brier_pinnacle": 0.6195,
-   "logloss_modello": 1.0313,
-   "logloss_pinnacle": 1.0287,
+   "partite": 453,
+   "brier_modello": 0.6159,
+   "brier_pinnacle": 0.614,
+   "logloss_modello": 1.0235,
+   "logloss_pinnacle": 1.0208,
    "diff": 0.0019,
-   "t": 0.63,
+   "t": 0.65,
    "con_elo": {
-    "partite": 435,
-    "brier_modello": 0.6214,
-    "brier_elo": 0.6342,
-    "brier_pinnacle": 0.6195,
-    "diff_modello_elo": -0.0128,
-    "t": -2.36
+    "partite": 453,
+    "brier_modello": 0.6159,
+    "brier_elo": 0.6293,
+    "brier_pinnacle": 0.614,
+    "diff_modello_elo": -0.0134,
+    "t": -2.53
    },
    "over_under": {
-    "partite": 116,
-    "brier_modello": 0.4852,
-    "brier_pinnacle": 0.4961,
-    "diff": -0.0109,
-    "t": -1.75
+    "partite": 121,
+    "brier_modello": 0.4884,
+    "brier_pinnacle": 0.4971,
+    "diff": -0.0087,
+    "t": -1.39
    }
   },
   "stesso_campionato": {
-   "partite": 4164,
-   "brier_modello": 0.6018,
-   "brier_pinnacle": 0.5909,
-   "logloss_modello": 1.006,
-   "logloss_pinnacle": 0.9904,
+   "partite": 4187,
+   "brier_modello": 0.6016,
+   "brier_pinnacle": 0.5907,
+   "logloss_modello": 1.0056,
+   "logloss_pinnacle": 0.9901,
    "diff": 0.0109,
-   "t": 6.49,
+   "t": 6.52,
    "con_elo": {
-    "partite": 4161,
-    "brier_modello": 0.6017,
-    "brier_elo": 0.6082,
-    "brier_pinnacle": 0.5907,
-    "diff_modello_elo": -0.0065,
-    "t": -4.1
+    "partite": 4184,
+    "brier_modello": 0.6015,
+    "brier_elo": 0.6081,
+    "brier_pinnacle": 0.5905,
+    "diff_modello_elo": -0.0067,
+    "t": -4.18
    },
    "over_under": {
-    "partite": 1194,
-    "brier_modello": 0.4973,
-    "brier_pinnacle": 0.4977,
-    "diff": -0.0004,
-    "t": -0.13
+    "partite": 1201,
+    "brier_modello": 0.4976,
+    "brier_pinnacle": 0.4978,
+    "diff": -0.0002,
+    "t": -0.08
    }
   }
  },
