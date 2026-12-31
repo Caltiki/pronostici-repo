@@ -2926,7 +2926,7 @@
   try { var oc = localStorage.getItem("caltiki-cal-ordine"); if (oc === "ora" || oc === "prob") CAL.ordine = oc; } catch (e) {}
   // (167) la sezione Campionati: dichiarata qui perche' leggiHash la usa gia' all'avvio
   var CAMP = { squadra: null, cercaSq: "", indiceSq: null, versoXG: false, lega: "", scheda: "classifica", vista: "t", gioc: "marcatori", min: "f", ordine: null, verso: -1, idx: null, dati: {} };
-  var ELO = { vista: "partite", data: null, filtro: "sito", ordine: "ora", cerca: "", camp: "", quante: 100, dati: null, info: null };
+  var ELO = { vista: "partite", data: null, filtro: "sito", ordine: "ora", cerca: "", camp: "", quante: 100, esito: "", esitoData: null, limite: 100, dati: null, info: null };
 
   function leggiHash() {
     var p = location.hash.replace(/^#/, "").split("/");
@@ -2959,7 +2959,7 @@
     if (p[0] === "elo") {
       stato.sez = "elo";
       if (["partite", "classifica", "quanto", "info"].indexOf(p[1]) >= 0) ELO.vista = p[1];
-      if (/^\d{4}-\d{2}-\d{2}$/.test(p[2] || "")) ELO.data = p[2];
+      if (/^(\d{4}-\d{2}-\d{2}|tutti)$/.test(p[2] || "")) ELO.data = p[2];
       return;
     }
     if (p[0] === "xg") {
@@ -3086,6 +3086,7 @@
   var GIORNI = ["dom", "lun", "mar", "mer", "gio", "ven", "sab"];
   var MESI_BREVI = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"];
   function etichettaData(d) {
+    if (d === "tutti") return "Tutti insieme";
     var o = oggi();
     var t = new Date(d + "T12:00:00Z");
     var g = GIORNI[t.getUTCDay()] + " " + t.getUTCDate() + " " + MESI_BREVI[t.getUTCMonth()];
@@ -3192,7 +3193,9 @@
   // nome. Per non toccare le pagine, ogni giorno della tendina ha anche il
   // suo pulsante nascosto con lo stesso attributo: la tendina "clicca"
   // quello, e ogni pagina fa quello che faceva prima.
-  function chipsDateHtml(date, attivo, attr) {
+  // (283) conTutti: in cima alla tendina "Prossimi" la voce "Tutti insieme"
+  // (valore "tutti"), per la pagina Elo.
+  function chipsDateHtml(date, attivo, attr, conTutti) {
     var o = oggi();
     var t = new Date(o + "T12:00:00Z");
     t.setUTCDate(t.getUTCDate() - 1);
@@ -3207,8 +3210,10 @@
       if (!vicini.length) vicini = date.slice().sort().slice(-3);
     }
     var altri = date.filter(function (d) { return vicini.indexOf(d) < 0; });
+    if (conTutti) altri = altri.concat("tutti");
     if (!altri.length) return chipsHtml(vicini.map(function (x) { return [x, etichettaData(x)]; }), attivo, attr);
-    var dopo = altri.filter(function (d) { return d > o; }).sort();
+    var dopo = altri.filter(function (d) { return d > o && d !== "tutti"; }).sort();
+    if (conTutti) dopo.unshift("tutti");
     var prima = altri.filter(function (d) { return d < o; }).sort().reverse();
     // (264) DUE TENDINE, Max: "Altri giorni" non si capiva. "Giorni
     // precedenti" prima di Ieri e "Giorni prossimi" dopo Domani; si accende
@@ -13457,15 +13462,42 @@
       if (pas) Object.keys(pas.giorni).forEach(function (x) { if (x < oggi() && pas.giorni[x].length && date.indexOf(x) < 0) date.push(x); });
       date.sort();
       if (!date.length) throw new Error("nessuna data");
-      if (date.indexOf(ELO.data) < 0) ELO.data = date.indexOf(oggi()) >= 0 ? oggi() : date.filter(function (x) { return x >= oggi(); })[0] || date[date.length - 1];
+      // (283) TUTTI INSIEME (Max, 31/12): oggi e tutti i giorni dopo in un
+      // elenco solo, con gli stessi filtri e ordini (orario = giorno e ora).
+      var futuri = date.filter(function (x) { return x >= oggi(); });
+      var tuttiOk = futuri.length > 1;
+      if (date.indexOf(ELO.data) < 0 && !(tuttiOk && ELO.data === "tutti")) ELO.data = date.indexOf(oggi()) >= 0 ? oggi() : date.filter(function (x) { return x >= oggi(); })[0] || date[date.length - 1];
       var d = ELO.data, t = Math.floor(Date.now() / 600000), passato = d < oggi() && pas && pas.giorni[d];
-      return Promise.all([
-        passato ? null : leggiUrl(BASE + "calendario_" + d + ".json?t=" + t, "calendario_" + d),
+      if (ELO.esitoData !== d) { ELO.esitoData = d; ELO.esito = ""; ELO.limite = 100; }
+      var cp = (pas && pas.campi) || [];
+      var rigaPas = function (v) { var o = {}; cp.forEach(function (k, i) { o[k] = v[i]; }); return o; };
+      var probPas = function (o) { return [o.p1, o.pX, o.p2].some(function (z) { return z == null; }) ? null : [100 * o.p1, 100 * o.pX, 100 * o.p2]; };
+      // (283) le partite di oggi gia' contate nel rating (quelle della notte):
+      // l'Elo e le probabilita' di prima, da elo_passate.json
+      var primaDi = {};
+      if (pas && !passato) (pas.giorni[oggi()] || []).forEach(function (v) { var o = rigaPas(v); primaDi[String(o.id)] = o; });
+      var conPrima = function (l) {
+        l.forEach(function (x) {
+          var o = primaDi[String(x.id)];
+          if (o && o.elo_casa != null && o.elo_ospite != null) { x._pre = probPas(o); x._elo = [o.elo_casa, o.elo_ospite]; }
+        });
+        return l;
+      };
+      var giorno = function (g) {
+        return Promise.all([
+          leggiUrl(BASE + "calendario_" + g + ".json?t=" + t, "calendario_" + g).catch(function (e) { if (d !== "tutti") throw e; return []; }),
+          leggi("partite_api_" + g + ".json").catch(function () { return {}; }),
+          leggi("scheda_" + g + ".json").catch(function () { return null; }),
+          caricaFinite(g)
+        ]);
+      };
+      return (d === "tutti" ? Promise.all(futuri.map(giorno)) : passato ? Promise.all([
+        null,
         leggi("partite_api_" + d + ".json").catch(function () { return {}; }),
         leggi("scheda_" + d + ".json").catch(function () { return null; }),
-        passato ? null : caricaFinite(d),
-        passato ? leggiUrl(BASE + "pinnacle_" + d + ".json?t=" + t, "pinnacle_" + d).catch(function () { return null; }) : null
-      ]).then(function (b) {
+        null,
+        leggiUrl(BASE + "pinnacle_" + d + ".json?t=" + t, "pinnacle_" + d).catch(function () { return null; })
+      ]) : giorno(d)).then(function (b) {
         if (stato.sez !== "elo" || ELO.vista !== "partite" || ELO.data !== d) return;
         var lista, sito = {};
         if (passato) {
@@ -13473,25 +13505,35 @@
           (Array.isArray(b[4]) ? b[4] : []).forEach(function (r) { if (r && r.ID_API != null) pinD[String(r.ID_API)] = r; });
           var nomiL = {};
           (ELO.dati.lista || []).forEach(function (s0) { var q0 = ELO.dati.per[String(s0[0])]; if (q0 && q0.campId != null && q0.camp) nomiL[String(q0.campId)] = q0.camp; });
-          var cp = pas.campi || [];
           lista = pas.giorni[d].map(function (v) {
-            var o = {}; cp.forEach(function (k, i) { o[k] = v[i]; });
+            var o = rigaPas(v);
             return { id: o.id, ora: o.ora || "", lega: o.lega || nomiL[String(o.lega_id)] || "", li: o.lega_id, casa: o.casa, ospite: o.ospite,
               ic: o.casa_id, io: o.ospite_id, stato: "FT", gc: o.gc, go: o.go,
-              _pre: [o.p1, o.pX, o.p2].some(function (z) { return z == null; }) ? null : [100 * o.p1, 100 * o.pX, 100 * o.p2],
+              _pre: probPas(o),
               _elo: [o.elo_casa, o.elo_ospite], _pin: pinD[String(o.id)] || null };
           });
-        } else lista = sistemaStati(Array.isArray(b[0]) ? b[0] : [], d, b[3]);
-        for (var k in (b[1] || {})) sito[String(b[1][k])] = true;
+        } else if (d === "tutti") {
+          lista = [];
+          b.forEach(function (z, i) {
+            var g = futuri[i], sg = {};
+            sistemaStati(Array.isArray(z[0]) ? z[0] : [], g, z[3]).forEach(function (x) { x._data = g; lista.push(x); });
+            for (var k0 in (z[1] || {})) sg[String(z[1][k0])] = true;
+            linkSchede(sg, z[1] || {}, z[2], g);
+            for (var k1 in sg) sito[k1] = sg[k1];
+          });
+          conPrima(lista);
+        } else lista = conPrima(sistemaStati(Array.isArray(b[0]) ? b[0] : [], d, b[3]));
+        if (d !== "tutti") for (var k in (b[1] || {})) sito[String(b[1][k])] = true;
         // nei giorni passati senza partite_api il filtro "Sul sito" non avrebbe niente da mostrare
         ELO.ignoraSito = !!passato && !Object.keys(sito).length;
         // (137) "Tutto su questa partita": stesso aggancio del Calendario
-        linkSchede(sito, b[1] || {}, b[2], d);
+        if (d !== "tutti") linkSchede(sito, b[1] || {}, b[2], d);
+        ELO.passato = !!passato;
         var conId = lista.filter(function (x) { return x.ic != null && x.io != null; }).length;
         // (200) giorno, filtro, ricerca e ordine in una barra sola: su PC
         // stanno in fila, sul telefono restano uno sotto l'altro come prima
         // (246) i giorni prima di ieri sotto "Giorni precedenti", come nelle altre pagine
-        $c.innerHTML = '<div class="elo-barra">' + chipsDateHtml(date, d, "data-edata") +
+        $c.innerHTML = '<div class="elo-barra">' + chipsDateHtml(date, d, "data-edata", tuttiOk) +
           chipsHtml([["sito", "Sul sito"], ["tutte", "Tutte"]], ELO.filtro, "data-efiltro") +
           '<div class="strumenti"><input type="search" id="cerca-elo" placeholder="Squadra o campionato" value="' + esc(ELO.cerca) + '" autocomplete="off">' +
           '<select id="ordine-elo" aria-label="Ordine">' + ELO_ORDINI.map(function (o) {
@@ -13512,13 +13554,13 @@
         }
         $c.querySelectorAll("[data-efiltro]").forEach(function (x) {
           x.addEventListener("click", function () {
-            ELO.filtro = x.dataset.efiltro;
+            ELO.filtro = x.dataset.efiltro; ELO.limite = 100;
             $c.querySelectorAll("[data-efiltro]").forEach(function (y) { y.setAttribute("aria-pressed", String(y === x)); });
             listaEloPartite(lista, sito);
           });
         });
-        document.getElementById("cerca-elo").addEventListener("input", function (e) { ELO.cerca = e.target.value; listaEloPartite(lista, sito); });
-        document.getElementById("ordine-elo").addEventListener("change", function (e) { ELO.ordine = e.target.value; listaEloPartite(lista, sito); });
+        document.getElementById("cerca-elo").addEventListener("input", function (e) { ELO.cerca = e.target.value; ELO.limite = 100; listaEloPartite(lista, sito); });
+        document.getElementById("ordine-elo").addEventListener("change", function (e) { ELO.ordine = e.target.value; ELO.limite = 100; listaEloPartite(lista, sito); });
         listaEloPartite(lista, sito);
         rimettiPosto($cont);
       });
@@ -13555,27 +13597,40 @@
       return true;
     });
     var ord = {
-      ora: function (a, b) { return String(a.x.ora).localeCompare(String(b.x.ora)); },
+      ora: function (a, b) { return ((a.x._data || "") + a.x.ora).localeCompare((b.x._data || "") + b.x.ora); },
       scarto: function (a, b) { return (b.sc ? Math.abs(b.sc.v) : -1) - (a.sc ? Math.abs(a.sc.v) : -1); },
       diff: function (a, b) { return (b.p ? Math.abs(b.c.elo - b.o.elo) : -1) - (a.p ? Math.abs(a.c.elo - a.o.elo) : -1); },
       fav: function (a, b) { return (b.p ? Math.max(b.p[0], b.p[2]) : -1) - (a.p ? Math.max(a.p[0], a.p[2]) : -1); }
     };
     righe.sort(ord[ELO.ordine] || ord.ora);
-    var conElo = righe.filter(function (r) { return r.p; }).length;
-    var diversi = righe.filter(function (r) { return !r.p && r.c && r.o; }).length;
-    var h = '<p class="conta">' + righe.length + (righe.length === 1 ? " partita" : " partite") + " · " + conElo + " con l’Elo di tutte e due" +
-      (diversi ? " · " + diversi + " fra campionati diversi" : "") + "</p>";
-    // (243) giorno passato: quante volte il segno piu' probabile per l'Elo e' uscito
-    var pass = righe.filter(function (r) { return r.x._elo && r.p && r.x.gc != null && r.x.go != null; });
-    if (pass.length) {
-      var prese = pass.filter(function (r) {
-        var sg = [0, 1, 2].reduce(function (a2, b2) { return r.p[b2] > r.p[a2] ? b2 : a2; }, 0);
-        return sg === (r.x.gc > r.x.go ? 0 : r.x.gc === r.x.go ? 1 : 2);
-      }).length;
-      h += '<p class="descr">Elo e probabilità di <b>prima</b> della partita, salvati la mattina dopo prima di contare il risultato. ' +
-        "Segno più probabile per l’Elo uscito in <b>" + prese + " partite su " + pass.length + "</b> (" + Math.round(100 * prese / pass.length) + "%)." +
+    // (283) VINTE E PERSE, le stesse caselle delle altre pagine: il pronostico
+    // e' il segno piu' probabile per l'Elo, sulle partite finite. Toccando una
+    // casella restano solo quelle, ritoccandola si torna a tutte.
+    var esitoElo = function (r) {
+      var st = String(r.x.stato || "").toUpperCase();
+      if (!r.p || (st !== "FT" && st !== "AET" && st !== "PEN") || num(r.x.gc) == null || num(r.x.go) == null) return "";
+      var sg = [0, 1, 2].reduce(function (a2, b2) { return r.p[b2] > r.p[a2] ? b2 : a2; }, 0);
+      var gc = num(r.x.gc), go = num(r.x.go);
+      return sg === (gc > go ? 0 : gc === go ? 1 : 2) ? "presa" : "sbagliata";
+    };
+    var fin = righe.filter(esitoElo), vinte = fin.filter(function (r) { return esitoElo(r) === "presa"; }).length;
+    if (ELO.esito && !fin.some(function (r) { return esitoElo(r) === ELO.esito; })) ELO.esito = "";
+    var h = "";
+    if (fin.length) {
+      h += caselleEsito(vinte, fin.length - vinte, fin.reduce(function (a, r) { return a + Math.max(r.p[0], r.p[1], r.p[2]); }, 0) / fin.length, ["vinte", "perse"], ELO.esito) +
+        '<p class="conta">Su ' + fin.length + (fin.length === 1 ? " partita finita" : " partite finite") +
+        ": vinta se è uscito il segno più probabile per l’Elo. Tocca \u2713 o \u2717 per vedere solo quelle. Un giorno solo è quasi tutto caso.</p>";
+      if (ELO.passato) h += '<p class="descr">Elo e probabilità di <b>prima</b> della partita, salvati la mattina dopo prima di contare il risultato.' +
         (ELO.ignoraSito ? " Per questo giorno si vedono tutte le partite." : "") + "</p>";
     }
+    if (ELO.esito) righe = righe.filter(function (r) { return esitoElo(r) === ELO.esito; });
+    var conElo = righe.filter(function (r) { return r.p; }).length;
+    var diversi = righe.filter(function (r) { return !r.p && r.c && r.o; }).length;
+    h += '<p class="conta">' + righe.length + (righe.length === 1 ? " partita" : " partite") + " · " + conElo + " con l’Elo di tutte e due" +
+      (diversi ? " · " + diversi + " fra campionati diversi" : "") + "</p>";
+    // (283) tutti i giorni insieme sono centinaia di righe: 100 alla volta
+    var quanteR = righe.length, tuttiG = ELO.data === "tutti";
+    if (tuttiG) righe = righe.slice(0, ELO.limite);
     if (!righe.length) h += messaggio("vuoto", "Nessuna partita con questi filtri.");
     h += righe.map(function (r) {
       var x = r.x, p = r.p, segno = p ? "1X2"[[0, 1, 2].reduce(function (a2, b2) { return p[b2] > p[a2] ? b2 : a2; }, 0)] : "–";
@@ -13601,7 +13656,7 @@
       return '<div class="riga' + (finE ? ' finita"><span class="spunta esito proposta" title="' + tE + '" aria-label="' + tE + '">' +
           (okE ? "\u2713" : "\u2717") + "</span>" : '">') + "<details><summary>" +
         '<span class="segno">' + esc(segno) + "</span>" +
-        '<div class="corpo"><div class="alto">' + (x.ora ? "<span><b>" + esc(x.ora) + "</b></span>" : "") +
+        '<div class="corpo"><div class="alto">' + (x._data ? '<span class="pano-quando">' + esc(etichettaData(x._data)) + "</span>" : "") + (x.ora ? "<span><b>" + esc(x.ora) + "</b></span>" : "") +
           (x.lega ? '<span class="chip chip-lega" data-lega="' + esc(x.lega) + '" title="Tocca: solo le partite di questo campionato">' + esc(x.lega) + "</span>" : "") + (r.pin ? timbroPin(r.pin) : "") + (st.html ? " " + st.html : "") + "</div>" +
           '<div class="partita">' + partitaHtmlId(x.casa, x.ospite, x.ic, x.io, x.lega) + "</div>" +
           (r.c && r.o ? '<div class="sel">Elo ' + evCoppia(r.c.elo, r.o.elo, " – ") + " (" + scartoElo(r.c.elo, r.o.elo) + ")" +
@@ -13613,7 +13668,16 @@
         (p ? '<div class="numero">' + pB(Math.max(p[0], p[1], p[2])) + "<span>" + articolo(segno) + "</span></div>" : "") +
         "</summary>" + '<div class="dettaglio">' + det.join("") + "</div></details></div>";
     }).join("");
+    if (tuttiG && quanteR > righe.length) h += '<button type="button" class="altre" id="elo-altre-p">Mostra altre ' + Math.min(100, quanteR - righe.length) + " di " + quanteR + "</button>";
     $l.innerHTML = h;
+    $l.querySelectorAll("[data-esito]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        ELO.esito = ELO.esito === b.dataset.esito ? "" : b.dataset.esito;
+        ELO.limite = 100; listaEloPartite(lista, sito);
+      });
+    });
+    var alt = document.getElementById("elo-altre-p");
+    if (alt) alt.addEventListener("click", function () { ELO.limite += 100; listaEloPartite(lista, sito); });
   }
 
   // ---- la classifica
