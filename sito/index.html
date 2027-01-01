@@ -2384,6 +2384,47 @@
   .pq-quote .bex-scarto { display: inline-block; margin: 0 1px 0 4px; font-size: .78rem; font-weight: 600; white-space: nowrap; color: var(--tenue); }
   .pq-quote .bex-scarto.su { color: var(--buono); }
   .pq-quote .bex-scarto.giu { color: var(--male); }
+  /* (299) SUL PC LE BARRE NON STANNO PIU' STIRATE per tutta la scheda (Max,
+     1/1/2027): barre a sinistra e testo a destra, elenchi su due colonne.
+     I blocchi li prepara schedaLarga(), solo da 900 px in su. */
+  .scheda .tripla .nome, .tr-testa .nome { flex: none; width: 4.6em; font-size: .76rem; }
+  .scheda:has(.tripla.t-ao) :is(.tripla, .tr-testa) .nome { width: 5.5em; }
+  /* 1, X, 2 in giallo sopra le barre, al posto della legenda; piu' aria fra
+     barre e testo; Over e Gol in tabellina; note tecniche chiuse */
+  .tr-testa { display: flex; gap: 7px; margin-top: 2px; }
+  .tr-testa .barre { flex: 1; display: flex; gap: 3px; min-width: 0; }
+  .tr-testa i { flex-basis: 0; min-width: 18px; font-style: normal; text-align: center; }
+  .tr-testa b.seg, .mini-tab b.seg { display: inline-block; min-width: 1.15em; padding: 0 5px; border-radius: 4px; text-align: center; white-space: nowrap;
+    background: rgba(245,185,66,.16); color: #f5b942; font-weight: 800; font-size: .76rem; line-height: 1.45; }
+  :root[data-theme="light"] :is(.tr-testa, .mini-tab) b.seg { background: rgba(161,98,7,.12); color: #a16207; }
+  .tr-testa + .tripla { margin-top: 4px; }
+  .scheda .tripla + :is(p, .mini-tab, table, details) { margin-top: 12px; }
+  .scheda p + .tripla { margin-top: 12px; }
+  .mini-tab { display: inline-grid; grid-auto-flow: column; grid-template-rows: auto auto; gap: 3px 16px; margin: 2px 0 9px; justify-items: center; font-variant-numeric: tabular-nums; max-width: 100%; }
+  .mini-tab span { color: #7db8ff; font-weight: 700; font-size: .95rem; }
+  :root[data-theme="light"] .mini-tab span { color: #1d5fb8; }
+  @media (max-width: 400px) { .mini-tab { column-gap: 8px; } .mini-tab b.seg { font-size: min(.76rem, 3.4vw); } }
+  details.sc-note { margin: 4px 0 2px; }
+  details.sc-note summary { cursor: pointer; color: var(--evidenza); font-weight: 600; font-size: .82rem; padding: 5px 0; width: fit-content; }
+  details.sc-note p { margin: 4px 0 7px; }
+  details.sc-note a { color: var(--evidenza); }
+  @media (max-width: 480px) {
+    .scheda .tab-scorre table.mercati { font-size: .8rem; }
+    .scheda .tab-scorre table.mercati :is(th, td) { padding-left: 2px; padding-right: 2px; letter-spacing: 0; }
+  }
+  @media (min-width: 900px) {
+    .sc-due { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 36px; align-items: start; margin-bottom: 12px; }
+    .sc-due > div > :first-child { margin-top: 0; }
+    .sc-due > div > :last-child { margin-bottom: 0; }
+    .sc-due .pin-tab { width: 100%; max-width: none; }
+    .sc-due .pq-segno { max-width: none; }
+    .sc-col { columns: 2; column-gap: 36px; margin-bottom: 8px; }
+    .sc-col > * { break-inside: avoid; }
+    .sc-griglia { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 36px; align-items: start; }
+    #contenuto .riga.partitona .dentro-partita { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 12px; align-items: start; }
+    #contenuto .riga.partitona .dentro-partita > :not(.riga) { grid-column: 1 / -1; }
+  }
+  @media (max-width: 899px) { .sc-doppia { display: none !important; } }
   /* (298) Partite live: segni, quote e probabilita' di Pinnacle */
   .info.lv-pin-et { margin-top: 7px; }
   .info.lv-pin-et b { font-weight: 600; }
@@ -11168,6 +11209,21 @@
   function pvE(v) { return pv(v); }
   function mv(v) { return '<span class="q">' + f1(num(v)) + "%</span>"; }
   function nv(v) { return '<span class="q">' + f1(num(v)) + "</span>"; }
+  // (299) pezzi della scheda partita: i segni sopra le barre (centrati sui
+  // pezzi della prima), la tabellina delle probabilita', le note da aprire
+  function testaBarre(a, x, b) {
+    a = num(a); x = num(x); b = num(b);
+    if (a == null || x == null || b == null) return "";
+    var tot = a + x + b || 1;
+    return '<div class="tr-testa" aria-hidden="true"><span class="nome"></span><div class="barre">' + [["1", a], ["X", x], ["2", b]].map(function (z) {
+      return '<i style="flex-grow:' + (z[1] / tot * 100).toFixed(2) + '"><b class="seg">' + z[0] + "</b></i>";
+    }).join("") + "</div></div>";
+  }
+  function miniTab(v) {
+    v = v.filter(function (x) { return num(x[1]) != null; });
+    return v.length ? '<div class="mini-tab">' + v.map(function (x) { return '<b class="seg">' + x[0] + "</b><span>" + f0(num(x[1])) + "%</span>"; }).join("") + "</div>" : "";
+  }
+  function noteChiuse(h) { return h ? '<details class="sc-note"><summary>Dettagli</summary>' + h + "</details>" : ""; }
   function mercatoPinnacle(p, a) {
     var r = p.Pin, h = "";
     var pr = [num(r["P1 Shin"]), num(r["PX Shin"]), num(r["P2 Shin"])];
@@ -11186,9 +11242,9 @@
     var qOra = [num(r.Q1), num(r.QX), num(r.Q2)], base = null, etb = "", qBase = null;
     if (ao) {
       base = ao.p; qBase = ao.q; etb = "apertura";
-      h += tripla("apertura", ao.p[0], ao.p[1], ao.p[2], "t-pin") + tripla("ora", pr[0], pr[1], pr[2], "t-pin") + legenda();
+      h += testaBarre(ao.p[0], ao.p[1], ao.p[2]) + tripla("apertura", ao.p[0], ao.p[1], ao.p[2], "t-pin") + tripla("ora", pr[0], pr[1], pr[2], "t-pin");
     } else {
-      h += (mosso ? tripla("mattino", mt[0], mt[1], mt[2], "t-pin") + tripla("ora", pr[0], pr[1], pr[2], "t-pin") : tripla("Pinnacle", pr[0], pr[1], pr[2], "t-pin")) + legenda();
+      h += (mosso ? testaBarre(mt[0], mt[1], mt[2]) : testaBarre(pr[0], pr[1], pr[2])) + (mosso ? tripla("mattino", mt[0], mt[1], mt[2], "t-pin") + tripla("ora", pr[0], pr[1], pr[2], "t-pin") : tripla("Pinnacle", pr[0], pr[1], pr[2], "t-pin"));
       if (mt) { base = [mt[0], mt[1], mt[2]]; etb = "mattino" + (mt[3] ? "<small>" + esc(mt[3]) + "</small>" : ""); }
     }
     var marg = num(r.Margine), fid = fiducia(marg);
@@ -11257,8 +11313,8 @@
     }
     var letto = /^(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2})/.exec(String(r.Letto || ""));
     var lettoTxt = letto ? etichettaData(letto[1]).toLowerCase() + " alle " + letto[2] : "";
-    h += '<p class="piccolo">Pinnacle, senza margine' + (quando ? " · quota mossa l’ultima volta " + esc(quando) : "") +
-      (lettoTxt && lettoTxt !== quando ? " · letta dal sito " + esc(lettoTxt) : "") + ".</p>";
+    h += noteChiuse('<p class="piccolo">Pinnacle, senza margine' + (quando ? " · quota mossa l’ultima volta " + esc(quando) : "") +
+      (lettoTxt && lettoTxt !== quando ? " · letta dal sito " + esc(lettoTxt) : "") + ".</p>");
     return h;
   }
 
@@ -11279,8 +11335,8 @@
       if (num(a.Mov)) h += "<p><b>" + (a.Notevole ? "Movimento notevole" : "Movimento") + " di " + nv(a.Mov) + " punti" +
         (vm ? " " + esc(vm.testo) : "") + "</b></p>";
       var tm = e105 ? "t-ao" : temaFonte(m.da);
-      h += (ap && num(a.Mov) && pp ? tripla("apertura", ap[0], ap[1], ap[2], tm) + tripla("ora", pp[0], pp[1], pp[2], tm)
-        : tripla("ora", m["1"], m.X, m["2"], tm)) + legenda();
+      h += ap && num(a.Mov) && pp ? testaBarre(ap[0], ap[1], ap[2]) + tripla("apertura", ap[0], ap[1], ap[2], tm) + tripla("ora", pp[0], pp[1], pp[2], tm)
+        : testaBarre(m["1"], m.X, m["2"]) + tripla("ora", m["1"], m.X, m["2"], tm);
       ["1", "X", "2"].forEach(function (e) { var t = versoQuota(a, e); if (t) h += "<p>" + t + "</p>"; });
       var vl = versoLinea(a);
       if (vl) h += "<p>" + vl + "</p>";
@@ -11297,7 +11353,7 @@
         : "Un altro book, senza margine.") + " Il Pinnacle del fornitore dei dati non c’è ancora.</p>";
     } else {
       var or = num(f.Overround);
-      h += tripla("migliori", m["1"], m.X, m["2"]) + legenda();
+      h += testaBarre(m["1"], m.X, m["2"]) + tripla("migliori", m["1"], m.X, m["2"]);
       var q = [["1", f.Q1], ["X", f.QX], ["2", f.Q2]].filter(function (x) { return num(x[1]) != null; });
       if (q.length) h += "<p>Quote migliori: " + q.map(function (x) { return x[0] + " " + qv(x[1]); }).join(" · ") + "</p>";
       var due = [["Over 2.5", f.Q_O25, f.Q_U25], ["Over 1.5", f.Q_O15, f.Q_U15], ["Gol", f.Q_GG, f.Q_NG]].map(function (x) {
@@ -11344,11 +11400,9 @@
   function bloccoPoisson(p) {
     var r = p.Poisson;
     if (!r) return "";
-    var gl = [["Over 2.5", r.P_O25], ["Gol", r.P_GG]].filter(function (x) { return num(x[1]) != null; })
-      .map(function (x) { return x[0] + " " + f0(num(x[1])) + "%"; });
     var ds = num(r.Scarto_Segno);
-    var h = '<div class="scheda"><h3>Gol attesi (xG)</h3>' + tripla("xG", num(r.P1), num(r.PX), num(r.P2), "t-xg") +
-      "<p>Gol attesi " + f2(num(r.Gol_Attesi)) + (gl.length ? " · " + gl.join(" · ") : "") + "</p>";
+    var h = '<div class="scheda"><h3>Gol attesi (xG)</h3>' + testaBarre(r.P1, r.PX, r.P2) + tripla("xG", num(r.P1), num(r.PX), num(r.P2), "t-xg") +
+      "<p>Gol attesi <b>" + f2(num(r.Gol_Attesi)) + "</b></p>" + miniTab([["Over 2.5", r.P_O25], ["Gol", r.P_GG]]);
     if (ds != null) h += "<p>Sul " + esc(r.Segno) + " il modello dà " + Math.abs(ds).toFixed(1) + " punti " +
       (ds >= 0 ? "più" : "meno") + " del mercato.</p>";
     if (num(r.MP_Casa) != null) h += '<p class="piccolo">Medie su ' + f0(num(r.MP_Casa)) + " e " + f0(num(r.MP_Osp)) + " partite giocate.</p>";
@@ -11360,7 +11414,7 @@
     var cons = p.Consenso || [];
     cons.forEach(function (c) {
       var n = num(c.Fonti) || 0;
-      h += tripla(n === 1 ? "1 fonte" : n + " fonti", num(c.P1), num(c.PX), num(c.P2)) +
+      h += (c === cons[0] ? testaBarre(c.P1, c.PX, c.P2) : "") + tripla(n === 1 ? "1 fonte" : n + " fonti", num(c.P1), num(c.PX), num(c.P2)) +
         '<p class="piccolo">Consenso medio: ' + esc(String(c.Elenco || "").split(/,\s*/).map(nomeFonte).join(", ")) +
         (num(c.Scarto) != null ? " · " + (num(c.Scarto) > 0 ? "+" : "") + num(c.Scarto).toFixed(0) + " vs mercato sul " + esc(c.Segno) : "") + "</p>";
     });
@@ -11368,8 +11422,7 @@
       h += '<p class="avviso">Il consenso medio ha questa partita su ' + cons.length + " righe separate: " +
         "le fonti la scrivono con nomi diversi e il consenso non le ha unite. Qui sono messe insieme.</p>";
     }
-    if (m) h += tripla(m.da === "Pinnacle" ? "Pinnacle" : m.da === "book 105" ? "AsianOdds" : "mercato", m["1"], m.X, m["2"], temaFonte(m.da));
-    if (cons.length || m) h += legenda();
+    if (m) h += (cons.length ? "" : testaBarre(m["1"], m.X, m["2"])) + tripla(m.da === "Pinnacle" ? "Pinnacle" : m.da === "book 105" ? "AsianOdds" : "mercato", m["1"], m.X, m["2"], temaFonte(m.da));
     var ac = p.Accordo;
     if (ac) {
       var pc = probCombinato(ac);
@@ -11395,9 +11448,9 @@
             (num(x.Quota) != null ? f2(num(x.Quota)) : "–") + "</td><td>" +
             (mp != null ? f0(mp) : "–") + "</td></tr>";
         }).join("") + "</tbody></table>";
-      h += '<p class="piccolo">“% fonte” è la probabilità che dà la fonte, quando la scrive; ' +
+      h += noteChiuse('<p class="piccolo">“% fonte” è la probabilità che dà la fonte, quando la scrive; ' +
         "“% book” quella del mercato senza margine sulla stessa giocata, quando c'è. " +
-        "Quanto vale ogni fonte lo dice “Statistiche”.</p>";
+        "Quanto vale ogni fonte lo dice “Statistiche”.</p>");
     } else if (!cons.length && !ac) {
       h += '<p class="piccolo">Nessuna fonte si è espressa su questa partita.</p>';
     }
@@ -11656,9 +11709,9 @@
     return '<div class="scheda"><h3>Altri mercati Pinnacle</h3>' +
       righe.join("") +
       (tutte.length ? '<details class="tutte-linee"><summary>Tutte le linee</summary>' + tutte.join("") + "</details>" : "") +
-      '<p class="piccolo">Per ogni mercato la linea più equilibrata: quota e, fra parentesi, probabilità senza margine ' +
+      noteChiuse('<p class="piccolo">Per ogni mercato la linea più equilibrata: quota e, fra parentesi, probabilità senza margine ' +
       "(il guadagno del book tolto in proporzione fra gli esiti)." +
-      (p.PinMercatiOra ? " Lettura delle " + esc(String(p.PinMercatiOra).slice(11, 16)) + "." : "") + "</p></div>";
+      (p.PinMercatiOra ? " Lettura delle " + esc(String(p.PinMercatiOra).slice(11, 16)) + "." : "") + "</p>") + "</div>";
   }
 
   // ------------------------------------------------ STATISTICHE (129)
@@ -12048,14 +12101,11 @@
     var M = p.Mod;
     if (!M || !M.p) return "";
     var m = mercatoScheda(p);
-    var h = '<div class="scheda"><h3>Il nostro modello</h3>' + tripla("modello", num(M.p[0]), num(M.p[1]), num(M.p[2]));
+    var h = '<div class="scheda"><h3>Il nostro modello</h3>' + testaBarre(M.p[0], M.p[1], M.p[2]) + tripla("modello", num(M.p[0]), num(M.p[1]), num(M.p[2]));
     if (m) h += tripla(m.da === "Pinnacle" ? "Pinnacle" : m.da === "book 105" ? "AsianOdds" : "mercato", m["1"], m.X, m["2"], temaFonte(m.da));
     var ou = M.ou || {};
-    var gl = [["Over 1.5", ou["1.5"]], ["Over 2.5", ou["2.5"]], ["Over 3.5", ou["3.5"]], ["Gol", M.gg]]
-      .filter(function (x) { return num(x[1]) != null; })
-      .map(function (x) { return '<span class="nw">' + x[0] + " " + f0(num(x[1])) + "%</span>"; });
-    h += "<p>Gol attesi " + esc(p.Casa) + " " + f2(num(M.l[0])) + " \u00b7 " + esc(p.Ospite) + " " + f2(num(M.l[1])) + "</p>";
-    if (gl.length) h += "<p>" + gl.join(" \u00b7 ") + "</p>";
+    h += "<p>Gol attesi: " + esc(p.Casa) + "\u00a0<b>" + f2(num(M.l[0])) + "</b> \u00b7 " + esc(p.Ospite) + "\u00a0<b>" + f2(num(M.l[1])) + "</b></p>" +
+      miniTab([["Over 1.5", ou["1.5"]], ["Over 2.5", ou["2.5"]], ["Over 3.5", ou["3.5"]], ["Gol", M.gg]]);
     if (m && m.da === "Pinnacle") {
       var seg = ["1", "X", "2"], k = 0, mx = 0;
       for (var i = 0; i < 3; i++) { var dd = num(M.p[i]) - m[seg[i]]; if (Math.abs(dd) > Math.abs(mx)) { mx = dd; k = i; } }
@@ -12069,12 +12119,12 @@
     h += '<p class="piccolo">' + nota + "</p>";
     var I = p.ModInfo && p.ModInfo.misura && p.ModInfo.misura.tutte;
     if (I && I.partite >= 300) {
-      h += '<p class="piccolo">Dal vivo, su ' + I.partite.toLocaleString("it-IT") + " partite con la chiusura di Pinnacle: Brier modello " +
+      h += noteChiuse('<p class="piccolo">Dal vivo, su ' + I.partite.toLocaleString("it-IT") + " partite con la chiusura di Pinnacle: Brier modello " +
         String(I.brier_modello).replace(".", ",") + ", Pinnacle " + String(I.brier_pinnacle).replace(".", ",") + " (pi\u00f9 basso = meglio)." +
-        (I.con_elo && I.con_elo.partite >= 300 ? " Elo, stesse partite: " + String(I.con_elo.brier_elo).replace(".", ",") + " contro " + String(I.con_elo.brier_modello).replace(".", ",") + " del modello." : "") + "</p>";
+        (I.con_elo && I.con_elo.partite >= 300 ? " Elo, stesse partite: " + String(I.con_elo.brier_elo).replace(".", ",") + " contro " + String(I.con_elo.brier_modello).replace(".", ",") + " del modello." : "") + "</p>");
     } else {
-      h += '<p class="piccolo">Il modello impara dalle chiusure di Pinnacle raccolte dall\u201911/11: nei primi due o tre mesi migliora da solo. ' +
-        "Nella prova su dieci anni (100.733 partite mai viste) ha chiuso due terzi della distanza fra un rating da soli risultati e il mercato.</p>";
+      h += noteChiuse('<p class="piccolo">Il modello impara dalle chiusure di Pinnacle raccolte dall\u201911/11: nei primi due o tre mesi migliora da solo. ' +
+        "Nella prova su dieci anni (100.733 partite mai viste) ha chiuso due terzi della distanza fra un rating da soli risultati e il mercato.</p>");
     }
     return h + "</div>";
   }
@@ -12179,14 +12229,15 @@
     var mk = mercatoScheda(p);
     if (mk && (mk.da === "altro book" || mk.da === "book 105") && A) mk = null;      // e' gia' il 105, non due volte
     var titolo = [p.Elo && p.Elo.p ? "Elo" : "", mk ? (mk.da === "Pinnacle" ? "Pinnacle" : "mercato") : "", B.p ? "BeSoccer" : "", A ? "AsianOdds" : ""].filter(Boolean);
-    var h = '<div class="scheda"><h3>' + esc(titolo.length > 1 ? titolo.slice(0, -1).join(", ") + " e " + titolo[titolo.length - 1] : (titolo[0] || "BeSoccer")) + "</h3>", leg = [];
-    if (p.Elo && p.Elo.p) { h += tripla("Elo", p.Elo.p[0], p.Elo.p[1], p.Elo.p[2], "t-elo"); leg.push(["#1f7a4d", "il nostro Elo"]); }
-    if (mk) { var tmk = temaFonte(mk.da); h += tripla(mk.da === "Pinnacle" ? "Pinnacle" : "Mercato", mk["1"], mk.X, mk["2"], tmk);
-      leg.push([{ "t-pin": "#1f4f9a", "t-ao": "#9a5b00", "t-fm": "#4338ca" }[tmk] || "#1f4f9a", mk.da === "Pinnacle" ? "Pinnacle" : "mercato"]); }
-    if (A) { h += tripla("AsianOdds", A[0], A[1], A[2], "t-ao"); leg.push(["#9a5b00", "Pinnacle letto da AsianOdds"]); }
-    if (B.p) { h += tripla("BeSoccer", num(B.p[0]), num(B.p[1]), num(B.p[2]), "t-bs"); leg.push(["#6a3fa0", "ELO di BeSoccer"]); }
-    if (leg.length > 1) h += '<div class="fonti-col">' + leg.map(function (x) { return '<span><i style="background:' + x[0] + '"></i>' + esc(x[1]) + "</span>"; }).join("") +
-      "<span>(in ogni barra 1 \u00b7 X \u00b7 2)</span></div>";
+    var h = '<div class="scheda"><h3>' + esc(titolo.length > 1 ? titolo.slice(0, -1).join(", ") + " e " + titolo[titolo.length - 1] : (titolo[0] || "BeSoccer")) + "</h3>";
+    // (299) 1, X, 2 in testa invece della legenda, che ripeteva i nomi
+    var primaB = p.Elo && p.Elo.p ? p.Elo.p : mk ? [mk["1"], mk.X, mk["2"]] : A || B.p;
+    if (p.Elo && p.Elo.p) { h += tripla("Elo", p.Elo.p[0], p.Elo.p[1], p.Elo.p[2], "t-elo"); }
+    if (mk) { var tmk = temaFonte(mk.da); h += tripla(mk.da === "Pinnacle" ? "Pinnacle" : "Mercato", mk["1"], mk.X, mk["2"], tmk); }
+    if (A) { h += tripla("AsianOdds", A[0], A[1], A[2], "t-ao"); }
+    if (B.p) { h += tripla("BeSoccer", num(B.p[0]), num(B.p[1]), num(B.p[2]), "t-bs"); }
+    if (primaB) h = h.replace("</h3>", function () { return "</h3>" + testaBarre(primaB[0], primaB[1], primaB[2]); });
+    var note = "";
     if (A) {
       var gap = null, seg = "";
       if (mk && mk.da === "Pinnacle") [mk["1"], mk.X, mk["2"]].forEach(function (v, i) {
@@ -12197,18 +12248,19 @@
         : Math.abs(gap) >= AO_SCARTO
         ? "<b>Le due letture di Pinnacle non sono d'accordo</b>: " + f1(Math.abs(gap)) + " punti sul " + seg + ". \u00c8 lo stesso bookmaker letto in due momenti: " +
           "il prezzo si \u00e8 mosso fra una lettura e l'altra (di solito per una notizia o per soldi informati)."
-        : "Le due letture di Pinnacle sono d'accordo: scarto massimo " + f1(Math.abs(gap)) + " punti.") +
-        '<br><span class="piccolo">AsianOdds letto dal server' + esc(aoOra(p.AoAgg)) + "; il Pinnacle del fornitore dei dati si legge ogni ora, AsianOdds tre volte al giorno.</span></p>";
+        : "AsianOdds \u00e8 Pinnacle letto da l\u00ec. Le due letture sono d'accordo: scarto massimo " + f1(Math.abs(gap)) + " punti.") + "</p>";
+      note += '<p class="piccolo">La barra AsianOdds \u00e8 Pinnacle letto da AsianOdds, dal server' + esc(aoOra(p.AoAgg)) + "; il Pinnacle del fornitore dei dati si legge ogni ora, AsianOdds tre volte al giorno.</p>";
     }
     var r = [];
     if (B.elo) r.push("Rating ELO BeSoccer " + esc(p.Casa) + " " + f0(num(B.elo[0])) + " \u00b7 " + esc(p.Ospite) + " " + f0(num(B.elo[1])));
     if (B.xg) r.push("Gol attesi " + f2(num(B.xg[0])) + " \u2013 " + f2(num(B.xg[1])) + " (totale " + f2(num(B.xg[0]) + num(B.xg[1])) + ")");
     if (r.length) h += "<p>" + r.join("<br>") + "</p>";
     h += golBesoccer(B.xg);
-    if (B.p || B.xg) h += '<p class="piccolo">Il rating ELO di BeSoccer \u00e8 su una sua scala, non confrontabile col nostro. Letto dal server' +
+    if (golBesoccer(B.xg)) note += NOTA_GOL_BS;
+    if (B.p || B.xg) note += '<p class="piccolo">' + (B.p ? "La barra BeSoccer viene dal suo ELO. " : "") + 'Il rating ELO di BeSoccer \u00e8 su una sua scala, non confrontabile col nostro. Letto dal server' +
       (p.BsAgg ? " il " + esc(String(p.BsAgg).slice(8, 10) + "/" + String(p.BsAgg).slice(5, 7) + " alle " + String(p.BsAgg).slice(11, 16)) : "") +
       (B.url ? ' \u00b7 <a href="' + esc(B.url) + '" target="_blank" rel="noopener">la partita su BeSoccer</a>' : "") + ".</p>";
-    return h + "</div>";
+    return h + noteChiuse(note) + "</div>";
   }
   // (237) I MERCATI GOL DI BESOCCER: Over/Under, Gol/No gol, multigol e
   // risultati esatti, calcolati qui dai suoi gol attesi con Poisson (gol di
@@ -12251,9 +12303,10 @@
     h += '<div class="tab-scorre"><table class="mercati"><thead><tr><th>Risultato esatto</th>' +
       top.map(function (x) { return "<th>" + x.r + "</th>"; }).join("") + "</tr></thead><tbody><tr><td>i 5 pi\u00f9 probabili</td>" +
       top.map(function (x) { return "<td>" + f1(100 * x.q) + "%</td>"; }).join("") + "</tr></tbody></table></div>";
-    return h + '<p class="piccolo">Calcolati dai gol attesi di BeSoccer: non sono un altro parere, sono gli stessi numeri letti in un altro modo, ' +
-      "per questo non contano nel consenso delle fonti. Multigol 2-4 = da 2 a 4 gol in tutta la partita.</p>";
+    return h;
   }
+  var NOTA_GOL_BS = '<p class="piccolo">I gol secondo BeSoccer sono calcolati dai suoi gol attesi: non sono un altro parere, sono gli stessi numeri letti in un altro modo, ' +
+      "per questo non contano nel consenso delle fonti. Multigol 2-4 = da 2 a 4 gol in tutta la partita.</p>";
   function bloccoPredApi(p) {
     var P = p.Pred;
     if (!P || !P.p || P.p[0] == null) return "";
@@ -12280,15 +12333,87 @@
         CONF.vista = b.dataset.cv;
         $cont.querySelectorAll(".conf [data-cv]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
         var c = $cont.querySelector(".conf .conf-corpo");
-        if (c) c.innerHTML = corpoConfronto(p);
+        if (c) { c.innerHTML = corpoConfronto(p); schedaLarga(c); }
       });
     });
   }
 
+  // (299) la scheda su schermo largo: barre a sinistra e testo a destra, gli
+  // elenchi lunghi su due colonne. Sposta solo i pezzi, nello stesso ordine:
+  // sotto i 900 px non fa niente.
+  var SC_LARGO = window.matchMedia ? window.matchMedia("(min-width: 900px)") : { matches: false };
+  function schedaLarga(radice) {
+    if (!SC_LARGO.matches || !radice) return;
+    var e = function (el, sel) { return !!el && el.matches(sel); };
+    var blocco = function (cls, prima, pezzi) {
+      var d = document.createElement("div");
+      d.className = cls;
+      prima.parentNode.insertBefore(d, prima);
+      pezzi.forEach(function (x) { d.appendChild(x); });
+      return d;
+    };
+    var due = function (sx, dx) {
+      var d = blocco("sc-due", sx[0], []);
+      [sx, dx].forEach(function (v) { var c = document.createElement("div"); v.forEach(function (x) { c.appendChild(x); }); d.appendChild(c); });
+    };
+    // i fratelli di fila, da el in poi, che rispondono a sel
+    var fila = function (el, sel) { var v = []; while (e(el, sel)) { v.push(el); el = el.nextElementSibling; } return v; };
+    var BAR = ".tr-testa, .tripla", TESTI = "p, .mini-tab, details.sc-note";
+    [radice].concat([].slice.call(radice.querySelectorAll(".scheda, .conf-corpo"))).forEach(function (sc) {
+      if (sc.querySelector(":scope > .sc-due, :scope > .sc-col, :scope > .sc-griglia")) return;
+      var figli = function (sel) { return [].slice.call(sc.children).filter(function (x) { return e(x, sel); }); };
+      // 1. barre 1-X-2
+      var t;
+      while (!e(sc, ".testa-partita") && (t = figli(BAR)[0])) {
+        var sx = fila(t, BAR), poi = sx[sx.length - 1].nextElementSibling, dx = [];
+        if (e(poi, ".pin-tab")) {
+          // mercato: sotto le barre i tre riquadri, sotto la tabella le note
+          var q = poi.nextElementSibling;
+          dx = [poi].concat(fila(e(q, ".pq-segno") ? q.nextElementSibling : q, TESTI));
+          if (e(q, ".pq-segno")) sx.push(q);
+        } else if (e(poi, "p") && e(poi.nextElementSibling, ".tripla")) {
+          dx = fila(poi.nextElementSibling, BAR); sx.push(poi);
+          if (e(sx[0], ".tr-testa")) { var c1 = sx[0].cloneNode(true); c1.classList.add("sc-doppia"); dx.unshift(c1); }
+        } else {
+          dx = fila(poi, TESTI);
+          // un titoletto resta con la sua tabella
+          if (dx.length && e(dx[dx.length - 1].nextElementSibling, ".tab-scorre, table")) dx.pop();
+        }
+        due(sx, dx);
+      }
+      var tb = fila(figli(".tab-scorre")[0], ".tab-scorre");
+      if (tb.length > 1) due(tb.slice(0, 1), tb.slice(1));
+      // 2. elenchi: mercati con la barra, altri mercati
+      [".riga-prezzo", ".mk"].forEach(function (sel) {
+        var v = fila(figli(sel)[0], sel);
+        if (v.length > 3) blocco("sc-col", v[0], v);
+      });
+      // 3. confronto squadre e statistiche: due righe affiancate; i nomi delle
+      // squadre si ripetono sopra la seconda colonna
+      figli(".stat-riga").forEach(function (r) {
+        if (r.parentNode !== sc) return;
+        var v = fila(r, ".stat-riga:not(.forma)"), testa = r.previousElementSibling;
+        if (v.length > 3) {
+          var g = blocco("sc-griglia", r, v);
+          if (e(testa, ".stat-testa")) {
+            var c = testa.cloneNode(true);
+            c.classList.add("sc-doppia"); c.setAttribute("aria-hidden", "true");
+            g.insertBefore(c, g.firstChild); g.insertBefore(testa, c);
+          }
+        } else if (v.length === 1 && e(r.nextElementSibling, "p")) {
+          var gr = e(testa, ".sc-coppie") ? testa : blocco("sc-griglia sc-coppie", r, []);
+          var cella = document.createElement("div"), sp = r.nextElementSibling;
+          cella.appendChild(r); cella.appendChild(sp); gr.appendChild(cella);
+        }
+      });
+    });
+  }
+  if (SC_LARGO.addEventListener) SC_LARGO.addEventListener("change", function () { if (stato.sez === "scheda") schedaLarga($cont); });
   function disegnaSchedaPartita(p, d) {
     var m = mercatoScheda(p);
     $cont.innerHTML = testaScheda(p, d) + bloccoStatistiche(p) + bloccoMercato(p, m) + bloccoAltriMercati(p) + bloccoFormazioni(p, d) + bloccoConfronto(p) + bloccoPrezzi(p, d) + bloccoPoisson(p) + bloccoModello(p) + bloccoBesoccer(p) +
       bloccoFonti(p, m) + bloccoSure(p) + bloccoAltro(p) + piedeScheda(p);
+    schedaLarga($cont);
     collegaConfronto(p);
     collegaSquadreHero();
     $cont.querySelectorAll("input[data-sp]").forEach(function (cb) {
