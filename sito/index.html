@@ -5071,7 +5071,26 @@
     return n;
   }
   function conRisultati(sez, righe, data) {
-    return conRisultatiScheda(sez, righe, data).then(function (r2) { return conRisultatiCal(r2, data); });
+    return conRisultatiScheda(sez, righe, data).then(function (r2) { return conRisultatiCal(r2, data); })
+      .then(function (r3) { return sez === "prezzi" ? conEsitoDalRisultato(r3) : r3; });
+  }
+  // (286) SE C'E' IL RISULTATO FINALE C'E' ANCHE L'ESITO (1/1/2027). conEsiti
+  // lo calcola solo per le righe col numero della partita, e non nei giorni
+  // passati quando l'archivio ha gia' gli altri esiti: una partita trovata
+  // per nome (Newcastle Jets W, prezzo da AsianOdds) mostrava 1-2 col
+  // pronostico in grigio. Qui, per ultimo, si calcola dal risultato che la
+  // scheda mostra. Gli esiti gia' scritti nell'archivio non si toccano.
+  function conEsitoDalRisultato(righe) {
+    if (!Array.isArray(righe)) return righe;
+    return righe.map(function (r) {
+      if (!r || r.Esito || r._esito || num(r.Gol_Casa) == null || num(r.Gol_Ospite) == null) return r;
+      var es = esitoCalcolato(r, num(r.Gol_Casa), num(r.Gol_Ospite));
+      if (!es) return r;
+      var o = {};
+      for (var k in r) o[k] = r[k];
+      if (String(r.InSchedina || "") === "si") o.Esito = es; else o._esito = es;
+      return o;
+    });
   }
   function nomiRiga(r) {
     var c = r.Casa, o = r.Ospite;
