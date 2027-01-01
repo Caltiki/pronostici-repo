@@ -10,7 +10,8 @@ name: Genera pronostici
 #
 # Gli script NON sono qui: si scaricano dal repository privato con i secret
 # SCRIPT_REPO e SCRIPT_TOKEN, come negli altri workflow.
-# Non pubblica niente e non tocca gh-data: permessi di sola lettura.
+# Su gh-data pubblica solo fontiaccordo_*.json (pagina "Fonti d'accordo" del
+# sito): il segno e la percentuale del sistema e il segno di ogni fonte.
 # Niente artifact: qui chiunque potrebbe scaricarli.
 #
 # Si avvia a mano: Actions -> Genera pronostici -> Run workflow.
@@ -102,6 +103,8 @@ jobs:
   genera:
     needs: controllo
     if: needs.controllo.outputs.parti == 'si'
+    permissions:
+      contents: write
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -141,6 +144,7 @@ jobs:
 
       # --no-freeze: resta bloccata solo la riga dei titoli, mai le colonne.
       - name: Genera i pronostici
+        id: genera
         env:
           MIN_FONTI: ${{ inputs.min_fonti }}
         run: python sistema/genera_pronostici.py input output --min-fonti "${MIN_FONTI:-0}" --no-freeze
@@ -186,3 +190,41 @@ jobs:
               sys.exit("Telegram non ha accettato l'invio: {}".format(esito))
           print("Inviato su Telegram.")
           EOF
+
+      # La pagina "Fonti d'accordo". Dopo l'invio, e senza far fallire il giro:
+      # l'Excel e' gia' partito. Solo col Riepilogo completo (min_fonti 0).
+      # La prima volta pubblica_accordo.py aspetta Forebet e FootyStats.
+      - name: Pubblica Fonti d'accordo
+        if: always() && steps.genera.outcome == 'success' && (inputs.min_fonti || '0') == '0'
+        continue-on-error: true
+        env:
+          TOKEN_DATI: ${{ secrets.TOKEN_REPO_DATI || github.token }}
+          REPO_DATI: Caltiki/pronostici-repo
+          BRANCH_DATI: gh-data
+        run: |
+          set -euo pipefail
+          if [ ! -f sistema/pubblica_accordo.py ]; then
+            echo "::warning::sistema/pubblica_accordo.py non e' nel repository: passo saltato."
+            exit 0
+          fi
+          URL="${URL_DATI:-https://x-access-token:${TOKEN_DATI}@github.com/${REPO_DATI}}"
+          rm -rf ghdata
+          git clone -q --depth 1 --branch "${BRANCH_DATI}" "$URL" ghdata
+          python sistema/pubblica_accordo.py input output ghdata
+          cd ghdata
+          git config user.name "caltiki-bot"
+          git config user.email "caltiki-bot@users.noreply.github.com"
+          git add -A -- 'fontiaccordo_*' 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica"
+            exit 0
+          fi
+          git commit -q -m "Update fontiaccordo $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3; do
+            git pull -q --rebase origin "${BRANCH_DATI}" && git push -q origin "HEAD:${BRANCH_DATI}" && { echo "Pubblicato."; exit 0; }
+            echo "push non riuscito, riprovo fra 15 secondi ($i/3)"
+            git rebase --abort 2>/dev/null || true
+            sleep 15
+          done
+          echo "::error::Push su ${BRANCH_DATI} non riuscito dopo tre tentativi."
+          exit 1
