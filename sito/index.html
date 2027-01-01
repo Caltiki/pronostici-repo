@@ -2240,8 +2240,14 @@
   /* (287) PIU' GIORNI INSIEME: il pulsante "Prossimi" e il riquadro con le
      caselle da spuntare. Il riquadro e' un div fermo sullo schermo (niente
      <dialog>, per le WebView vecchie); con tanti giorni va su piu' colonne. */
-  .chips button.giorni-piu::after { content: ""; display: inline-block; margin-left: 8px; vertical-align: 2px;
+  button.giorni-piu::after { content: ""; display: inline-block; margin-left: 8px; vertical-align: 2px;
     border: 5px solid transparent; border-top: 6px solid currentColor; border-bottom: 0; }
+  .strumenti.pano-str button.giorni-piu { flex: 1 1 40%; min-width: 0; display: flex; align-items: center; justify-content: space-between;
+    font: inherit; font-size: .73rem; font-weight: 700; text-align: left; padding: 9px 12px; border-radius: 11px;
+    border: 1px solid rgba(150,190,255,.24); background: rgb(14,39,71); color: #e8f1fc; cursor: pointer; }
+  :root[data-theme="light"] .strumenti.pano-str button.giorni-piu { border-color: rgba(15,23,42,.14); background: #fff; color: var(--testo); }
+  @media (max-width: 560px) { .strumenti.pano-str button.giorni-piu { font-size: .7rem; } }
+  .cal-riga .m b { display: block; font-size: .72rem; line-height: 1.2; color: var(--testo); }
   .sg-velo { position: fixed; z-index: 40; top: 0; right: 0; bottom: 0; left: 0; background: rgba(2,10,24,.66);
     display: flex; align-items: center; justify-content: center; padding: 14px; }
   .sg { width: 100%; max-width: 380px; max-height: 100%; display: flex; flex-direction: column; overflow: hidden;
@@ -3024,7 +3030,7 @@
       if (p[2] && CAMP_SCHEDE.some(function (x) { return x[0] === p[2] && x[0] !== "xg"; })) CAMP.scheda = p[2];
       return;
     }
-    if (p[0] === "cal") { stato.sez = "cal"; if (/^\d{4}-\d{2}-\d{2}$/.test(p[1] || "")) CAL.data = p[1]; return; }
+    if (p[0] === "cal") { stato.sez = "cal"; if (RX_GIORNI.test(p[1] || "")) CAL.data = p[1]; return; }
     if (p[0] === "elo") {
       stato.sez = "elo";
       if (["partite", "classifica", "quanto", "info"].indexOf(p[1]) >= 0) ELO.vista = p[1];
@@ -3048,7 +3054,7 @@
     if (!SEZ[stato.sez] && stato.sez !== "fonti") { stato.sez = "prezzi"; return; }
     if (stato.sez === "fonti") {
       FONTI.vista = p[1] === "partite" ? "partite" : "riepilogo";
-      if (/^\d{4}-\d{2}-\d{2}$/.test(p[2] || "")) FONTI.data = p[2];
+      if (RX_GIORNI.test(p[2] || "")) FONTI.data = p[2];
     }
     if (stato.sez !== "fonti") {
       if (/^\d{4}-\d{2}-\d{2}$/.test(p[1] || "") || (RX_GIORNI.test(p[1] || "") && CON_TUTTI[stato.sez])) stato.data[stato.sez] = p[1];
@@ -3282,7 +3288,7 @@
   }
   function etichettaGiorni(d) {
     if (d === "tutti" || !piuGiorni(d)) return etichettaData(d);
-    var v = d.split("+");
+    var v = d.split("+").sort();
     return v.length > 2 ? v.length + " giorni" : v.map(function (x) { return etichettaData(x).replace(/ [a-z]{3}$/, ""); }).join(" + ");
   }
   function apriSceltaGiorni(bot) {
@@ -3381,16 +3387,19 @@
     }).join("");
     // (287) il pulsante delle caselle: acceso se la scelta non e' fra i pulsanti vicini
     var piu = "";
-    if (conTutti && date.some(function (d) { return d >= o; })) {
-      var accP = piuGiorni(attivo) || dopo.indexOf(attivo) >= 0;
+    // (288) conTutti = "passati": le caselle dei giorni gia' giocati (Statistiche)
+    var pas = conTutti === "passati", scelgo = date.filter(function (d) { return pas ? d <= o : d >= o; }).sort();
+    if (pas) scelgo.reverse();
+    if (conTutti && scelgo.length) {
+      var accP = piuGiorni(attivo) || (pas ? prima : dopo).indexOf(attivo) >= 0;
       piu = '<button type="button" class="giorni-piu" aria-haspopup="dialog" aria-pressed="' + accP + '" data-giorni="' +
-        esc(date.filter(function (d) { return d >= o; }).sort().join(",")) + '" data-scelti="' + esc(attivo) + '">' +
-        esc(accP ? etichettaGiorni(attivo) : corto ? "Prossimi" : "Giorni prossimi") + "</button>" +
+        esc(scelgo.join(",")) + '" data-scelti="' + esc(attivo) + '">' +
+        esc(accP ? etichettaGiorni(attivo) : pas ? (corto ? "Precedenti" : "Giorni precedenti") : corto ? "Prossimi" : "Giorni prossimi") + "</button>" +
         '<button type="button" hidden class="piu-scelta" data-attr="' + attr + '" ' + attr + '="' + esc(piuGiorni(attivo) ? attivo : "") + '" aria-pressed="' + piuGiorni(attivo) + '"></button>';
     }
     return chipsHtml(vicini.map(function (x) { return [x, etichettaData(x)]; }), attivo, attr)
-      .replace('role="group">', 'role="group">' + tendina(prima, "Giorni precedenti"))
-      .replace(/<\/div>$/, (conTutti ? piu : tendina(dopo, "Giorni prossimi")) + nascosti + "</div>");
+      .replace('role="group">', 'role="group">' + (pas ? piu : tendina(prima, "Giorni precedenti")))
+      .replace(/<\/div>$/, (conTutti && !pas ? piu : tendina(dopo, "Giorni prossimi")) + nascosti + "</div>");
   }
   document.addEventListener("change", function (e) {
     var sl = e.target;
@@ -3628,9 +3637,8 @@
     }
     h += '<div class="strumenti pano-str">' +
       '<input type="search" id="cerca" placeholder="Squadra o campionato" value="' + esc(stato.cerca) + '" autocomplete="off">' +
-      '<select id="pano-giorno" aria-label="Giorno"><option value="">Tutti i giorni</option>' + PANO.date.map(function (d) {
-        return '<option value="' + d + '"' + (d === PANO.giorno ? " selected" : "") + ">" + esc(etichettaData(d)) + "</option>";
-      }).join("") + "</select>" +
+      '<button type="button" class="giorni-piu" aria-haspopup="dialog" data-giorni="' + esc(PANO.date.join(",")) + '" data-scelti="' + esc(PANO.giorno || "tutti") + '">' +
+        esc(PANO.giorno ? etichettaGiorni(PANO.giorno) : "Tutti i giorni") + '</button><button type="button" hidden class="piu-scelta" id="pano-giorno" data-attr="data-pgiorno"></button>' +
       '<select id="pano-min" aria-label="Probabilità minima">' + PANO_MIN.map(function (m) {
         return '<option value="' + m[0] + '"' + (m[0] === PANO.min ? " selected" : "") + ">" + m[1] + "</option>";
       }).join("") + "</select>" +
@@ -3656,7 +3664,10 @@
     });
     var tm = null, c = document.getElementById("cerca");
     c.addEventListener("input", function () { clearTimeout(tm); tm = setTimeout(function () { stato.cerca = c.value.trim(); PANO.limite = 100; panoRighe(); }, 150); });
-    document.getElementById("pano-giorno").addEventListener("change", function (e) { PANO.giorno = e.target.value; PANO.limite = 100; panoRighe(); });
+    document.getElementById("pano-giorno").addEventListener("click", function (e) {
+      var g = e.currentTarget.getAttribute("data-pgiorno");
+      PANO.giorno = g === "tutti" ? "" : g; PANO.limite = 100; panoFiltri(); panoRighe();
+    });
     document.getElementById("pano-min").addEventListener("change", function (e) { PANO.min = Number(e.target.value) || 0; PANO.limite = 100; panoRighe(); });
     document.getElementById("pano-calo").addEventListener("change", function (e) {
       PANO.calo = !!e.target.value;
@@ -3671,10 +3682,11 @@
     var $r = document.getElementById("pano-righe");
     if (!$r) return;
     var q = (stato.cerca || "").toLowerCase();
+    var gg = PANO.giorno ? PANO.giorno.split("+") : null;
     var v = (PANO.righe || []).filter(function (r) {
       if (PANO.cat && String(r.Gruppo || "") !== PANO.cat) return false;
       if (PANO.sub && etichettaSel(r) !== PANO.sub) return false;
-      if (PANO.giorno && r.Data !== PANO.giorno) return false;
+      if (gg && gg.indexOf(r.Data) < 0) return false;
       if (PANO.min && !((num(r.Prob) || 0) >= PANO.min)) return false;
       if (PANO.calo && panoCalo(r) == null) return false;
       return !q || trovaCerca(testoCerca(r), q);
@@ -3782,7 +3794,9 @@
         .catch(function () { return { date: date }; });
     });
   }
-  var CON_TUTTI = { mercato: 1, pin: 1, modello: 1, consensus: 1, accordo: 1, sm: 1, poisson: 1 };
+  // (288) PIU' GIORNI ANCHE NEI PRONOSTICI, nel Calendario, in "Tutti i giorni"
+  // e nelle Statistiche partita per partita (Max, 1/1).
+  var CON_TUTTI = { prezzi: 1, mercato: 1, pin: 1, modello: 1, consensus: 1, accordo: 1, sm: 1, poisson: 1 };
   function disegnaGiornata(sez) {
     if (sez === "mercato") applicaFonteMercato();
     var conf = SEZ[sez];
@@ -3901,7 +3915,9 @@
               .then(function (r) {
                 r = (Array.isArray(r) ? r : []).map(function (y) { var z = {}; for (var k in y) z[k] = y[k]; z.Data = x; return z; });
                 return conIdSquadre(r, x);
-              }).catch(function () { return []; });
+              })
+              .then(function (r) { return sez === "prezzi" ? completaPrezzi(r, x) : r; })
+              .catch(function () { return []; });
           })), caricaLoghi()]).then(function (a) { return [].concat.apply([], a[0]); })
         : Promise.all([leggi((passate[d] || prefisso) + d + ".json"), caricaLoghi()])
           .then(function (a) { return righeDellaGiornata(a[0], passate[d]); });
@@ -3911,12 +3927,7 @@
         // (244) i numeri delle squadre dal file Pinnacle del giorno, per gli stemmi
         carica = carica.then(function (righe) { return conIdSquadre(righe, d); });
       }
-      // (174) le quote Sisal/Lottomatica da BetExplorer, se ci sono
-      // (265) il movimento dall'apertura AsianOdds, dove c'e'
-      if (sez === "prezzi") carica = carica.then(function (righe) { return conMovAo(righe, d); });
-      if (sez === "prezzi") carica = carica.then(function (righe) { return conBex(righe, d); });
-      // (180) le probabilita' 1X2 di xGaura su tutte le partite
-      if (sez === "prezzi") carica = carica.then(function (righe) { return conXgp(righe, d); });
+      if (sez === "prezzi" && !piuGiorni(d)) carica = carica.then(function (righe) { return completaPrezzi(righe, d); });
       return carica.then(function (righe) {
         if (stato.sez !== sez || stato.data[sez] !== d) return;
         disegnaRighe(sez, righe, d);
@@ -3940,6 +3951,14 @@
         "Non riesco a leggere i dati (" + esc(e.message) + "). " +
         "Riprova fra qualche minuto: se il giro notturno sta scrivendo, i file arrivano dopo.");
     });
+  }
+
+  // Quello che si aggiunge alle righe dei Pronostici di un giorno:
+  // (265) il movimento dall'apertura AsianOdds, dove c'e'
+  // (174) le quote Sisal/Lottomatica da BetExplorer, se ci sono
+  // (180) le probabilita' 1X2 di xGaura su tutte le partite
+  function completaPrezzi(righe, d) {
+    return Promise.resolve(conMovAo(righe, d)).then(function (r) { return conBex(r, d); }).then(function (r) { return conXgp(r, d); });
   }
 
   function collegaTesta(sez) {
@@ -4302,6 +4321,9 @@
       ". Tocca \u2713 o \u2717 per vedere solo quelle.</p>";
   }
   function disegnaPerPartita(sez, visibili, tutte, data, $r, mercato) {
+    // (288) con piu' giorni insieme ogni partita dice il suo
+    var giorni = piuGiorni(data);
+    var quandoG = function (r) { return giorni && r.Data ? '<span class="pano-quando">' + esc(etichettaData(r.Data)) + "</span>" : ""; };
     var gruppi = [], dove = {};
     visibili.forEach(function (r) {
       var k = (r.Data || "") + "|" + String(r.Partita || (r.Casa + " - " + r.Ospite)).toLowerCase();
@@ -4338,7 +4360,8 @@
     gruppi.sort(function (a, b) {
       if (o === "file") return maxProb(b) - maxProb(a);
       if (o === "margine") return minMarg(a) - minMarg(b);
-      return String(a[0].Ora || "").localeCompare(String(b[0].Ora || "")) ||
+      return (giorni ? String(a[0].Data || "").localeCompare(String(b[0].Data || "")) : 0) ||
+        String(a[0].Ora || "").localeCompare(String(b[0].Ora || "")) ||
         String(a[0].Partita || "").localeCompare(String(b[0].Partita || ""));
     });
     // Le partite finite in cima, come nelle altre viste.
@@ -4420,14 +4443,14 @@
         var titoloEp = ep === "presa" ? (pron ? "pronostico uscito" : "proposta uscita") : (pron ? "pronostico non uscito" : "proposta non uscita");
         // (173) una partita con un esito solo resta la riga di sempre: la
         // scheda con dentro un esito solo sarebbe piu' lunga, non piu' corta
-        if (mercato && g.length === 1) return conAggancio(dentro, sez, r0);
+        if (mercato && g.length === 1) return conAggancio(dentro.replace('<div class="alto">', '<div class="alto">' + quandoG(r0)), sez, r0);
         if (mercato) {
           // (173) la partita una volta sola, gli esiti sotto gia' aperti; il
           // margine e' lo stesso per tutti: sta in testa, una volta
           var fidM = fiducia(num(r0.Margine), r0.Fonte);
           return '<div class="riga partitona mercato' + (scelte_ ? " scelta" : "") + (es ? " finita" : "") + '">' +
             '<div class="mercato-corpo"><details><summary><div class="corpo">' +
-            '<div class="alto"><span>' + esc(r0.Ora || "") + "</span>" +
+            '<div class="alto">' + quandoG(r0) + "<span>" + esc(r0.Ora || "") + "</span>" +
             (r0.Fonte === "Pinnacle" ? '<span class="timbro-pin" title="Prezzi da Pinnacle">Pinnacle</span>' : "") +
             (gol ? risHtml(gol, null, "risultato finale") : "") +
             (r0.Campionato ? '<span class="chip chip-lega" data-lega="' + esc(r0.Campionato) + '" title="Tocca: solo le partite di questo campionato">' + esc(r0.Campionato) + "</span>" : "") +
@@ -4441,7 +4464,7 @@
             '<div class="dentro-partita">' +
             '<div class="info-api" data-casa="' + esc(r0.Casa || "") + '" data-ospite="' + esc(r0.Ospite || "") + '" data-ora="' + esc(r0.Ora || "") + '" data-id="' + esc(r0.ID_API || "") + '"></div>' +
             xgpHtml((g.filter(function (x) { return x._xgp; })[0] || {})._xgp) +
-            (r0.Casa && r0.Ospite ? '<p class="aggancio" data-alias="' + esc(aliasDi(sez, r0)) + '"></p>' : "") +
+            (r0.Casa && r0.Ospite ? '<p class="aggancio" data-giorno="' + esc(r0.Data || data) + '" data-alias="' + esc(aliasDi(sez, r0)) + '"></p>' : "") +
             "</div></details>" +
             '<div class="dentro-partita esiti">' + dentro + "</div></div></div>";
         }
@@ -4452,7 +4475,7 @@
             : epSegno ? '<span class="spunta esito proposta" title="' + titoloEp + '" aria-label="' + titoloEp + '">' +
               (epSegno === "presa" ? "\u2713" : "\u2717") + "</span>" : "") +
           '<details><summary><div class="corpo">' +
-          '<div class="alto"><span>' + esc(r0.Ora || "") + "</span>" +
+          '<div class="alto">' + quandoG(r0) + "<span>" + esc(r0.Ora || "") + "</span>" +
           // (119) Prezzo da Pinnacle: lo dice il timbro, non piu' la scritta
           // "quota Pinnacle" accanto (erano due cose uguali).
           (r0.Fonte === "Pinnacle" ? '<span class="timbro-pin" title="Prezzi da Pinnacle">Pinnacle</span>' : "") +
@@ -4480,7 +4503,7 @@
           '<div class="dentro-partita">' +
           '<div class="info-api" data-casa="' + esc(r0.Casa || "") + '" data-ospite="' + esc(r0.Ospite || "") + '" data-ora="' + esc(r0.Ora || "") + '" data-id="' + esc(r0.ID_API || "") + '"></div>' +
           xgpHtml((g.filter(function (x) { return x._xgp; })[0] || {})._xgp) + dentro +
-          (r0.Casa && r0.Ospite ? '<p class="aggancio" data-alias="' + esc(aliasDi(sez, r0)) + '"></p>' : "") +
+          (r0.Casa && r0.Ospite ? '<p class="aggancio" data-giorno="' + esc(r0.Data || data) + '" data-alias="' + esc(aliasDi(sez, r0)) + '"></p>' : "") +
           "</div></details></div>";
     }
     if (gruppi.length > mostrateG.length) {
@@ -4494,7 +4517,10 @@
     if (mercato) collegaAgganci($r, data);
     // Il link alla scheda si riempie quando si apre la partita.
     $r.querySelectorAll(".partitona > details").forEach(function (det) {
-      det.addEventListener("toggle", function () { if (det.open) { riempiAggancio(det, data); riempiInfoApi(det, data); } });
+      det.addEventListener("toggle", function () { if (!det.open) return;
+        var pg = det.querySelector(".aggancio"), g = (pg && pg.dataset.giorno) || data;
+        riempiAggancio(det, g); riempiInfoApi(det, g);
+      });
     });
     $r.querySelectorAll("[data-esito]").forEach(function (b) {
       b.addEventListener("click", function () {
@@ -5554,7 +5580,7 @@
     var perdita = conB * pr - 1, d0 = m.scelta[0].r.Data, agg = BEX_AGG[d0] ? String(BEX_AGG[d0]).slice(11, 16) : "";
     var h = '<ol class="costr-lista">' + m.scelta.map(function (x) {
       var y = quotaBook(x.r, altro);
-      return "<li><b>" + esc(x.r.Partita || "") + "</b> <span class=\"piccolo\">" + esc(x.r.Ora || "") + "</span><br>" + esc(etichettaSel(x.r)) + " \u00b7 " +
+      return "<li><b>" + esc(x.r.Partita || "") + "</b> <span class=\"piccolo\">" + (piuGiorni(stato.data.prezzi) && x.r.Data ? esc(etichettaData(x.r.Data)) + " " : "") + esc(x.r.Ora || "") + "</span><br>" + esc(etichettaSel(x.r)) + " \u00b7 " +
         pv(x.p * 100) + " \u00b7 equa " + f2(x.e) + " \u00b7 " + esc(B) + " <b>" + f2(x.qb) + "</b> " + scartoHtml(x.qb, x.e) +
         (y ? ' <span class="piccolo">(' + esc(altro) + " " + f2(y.q) + ")</span>" : "") + "</li>";
     }).join("") + "</ol>" +
@@ -5593,7 +5619,7 @@
     var bon = bonusPer(nEv), conBonus = tipica * (1 + bon);
     var perdita = conBonus * pr - 1;
     h += '<ol class="costr-lista">' + m.scelta.map(function (x) {
-      return "<li><b>" + esc(x.r.Partita || "") + "</b> <span class=\"piccolo\">" + esc(x.r.Ora || "") + "</span><br>" + esc(etichettaSel(x.r)) + " \u00b7 " +
+      return "<li><b>" + esc(x.r.Partita || "") + "</b> <span class=\"piccolo\">" + (piuGiorni(stato.data.prezzi) && x.r.Data ? esc(etichettaData(x.r.Data)) + " " : "") + esc(x.r.Ora || "") + "</span><br>" + esc(etichettaSel(x.r)) + " \u00b7 " +
         pv(x.p * 100) + " \u00b7 quota minima <b>" + f2(x.e) + "</b></li>";
     }).join("") + "</ol>" +
       '<div class="riepilogo"><div><b>' + pv(pr * 100).replace(/<[^>]+>/g, "") + "</b><span>probabilit\u00e0 di vincerla</span></div>" +
@@ -9740,7 +9766,7 @@
     return '<div class="riga"><details><summary>' +
       '<span class="segno">' + esc(p.Esito) + "</span>" +
       '<div class="corpo">' +
-      '<div class="alto"><span>' + esc(p.Ora || "") + "</span>" + (p.Lega ? '<span class="chip chip-lega" data-lega="' + esc(p.Lega) + '" title="Tocca: solo le partite di questo campionato">' + esc(p.Lega) + "</span>" : "") + "</div>" +
+      '<div class="alto">' + (p._data ? '<span class="pano-quando">' + esc(etichettaData(p._data)) + "</span>" : "") + "<span>" + esc(p.Ora || "") + "</span>" + (p.Lega ? '<span class="chip chip-lega" data-lega="' + esc(p.Lega) + '" title="Tocca: solo le partite di questo campionato">' + esc(p.Lega) + "</span>" : "") + "</div>" +
       '<div class="partita">' + partitaHtml(p.Casa, p.Ospite, "", campiRiga(p)) + "</div>" +
       '<div class="pron-lista">' + prons.map(pillPron).join("") + "</div>" +
       (m ? tripla("mercato", m.P1, m.PX, m.P2) : "") +
@@ -9763,12 +9789,13 @@
         collegaTestaFonti();
         return;
       }
-      if (date.indexOf(FONTI.data) < 0) FONTI.data = date[0];
+      FONTI.data = sceltaGiorni(FONTI.data, date);
+      if (date.indexOf(FONTI.data) < 0 && !piuGiorni(FONTI.data)) FONTI.data = date[0];
       var d = FONTI.data;
       scriviHash();
       var opz = [["", "Tutte le fonti"]].concat(Object.keys(NOMI_FONTI).map(function (k) { return [k, NOMI_FONTI[k]]; }));
       var testa = testaFonti() +
-        chipsDateHtml(date, d, "data-fdata") +
+        chipsDateHtml(date, d, "data-fdata", "passati") +
         '<div class="strumenti">' +
         '<input type="search" id="cerca" placeholder="Squadra o campionato" value="' + esc(stato.cerca) + '" autocomplete="off">' +
         '<select id="fonte-sel" aria-label="Fonte">' + opz.map(function (o) {
@@ -9779,9 +9806,13 @@
       $cont.querySelectorAll("[data-fdata]").forEach(function (b) {
         b.addEventListener("click", function () { FONTI.data = b.dataset.fdata; stato.limite = PASSO; disegna(); });
       });
-      var att = $cont.querySelector('[data-fdata][aria-pressed="true"]:not([hidden])') || $cont.querySelector("select.giorni-altri.scelto");
+      var att = $cont.querySelector('[data-fdata][aria-pressed="true"]:not([hidden])') || $cont.querySelector('.giorni-piu[aria-pressed="true"], select.giorni-altri.scelto');
       if (att && att.scrollIntoView) att.scrollIntoView({ block: "nearest", inline: "center" });
-      return leggi("risultati_" + d + ".json").then(function (partite) {
+      return (piuGiorni(d) ? Promise.all(giorniDi(d, date).map(function (x) {
+        return leggi("risultati_" + x + ".json").catch(function () { return []; }).then(function (v) {
+          return (Array.isArray(v) ? v : []).map(function (p) { var z = {}; for (var k in p) z[k] = p[k]; z._data = x; return z; });
+        });
+      })).then(function (v) { return [].concat.apply([], v); }) : leggi("risultati_" + d + ".json")).then(function (partite) {
         if (stato.sez !== "fonti" || FONTI.vista !== "partite" || FONTI.data !== d) return;
         var t = null, c = document.getElementById("cerca");
         c.addEventListener("input", function () {
@@ -13164,34 +13195,50 @@
       PRO_CAL = a[4] || null;
       var ix = a[0], date = (ix.date || []).filter(function (d) { return d >= giornoRoma(-1); }).sort();
       if (!date.length) throw new Error("nessuna data");
-      if (date.indexOf(CAL.data) < 0) CAL.data = date.indexOf(oggi()) >= 0 ? oggi() : date[0];
+      var futuri = date.filter(function (x) { return x >= oggi(); });
+      CAL.data = sceltaGiorni(CAL.data, futuri);
+      if (date.indexOf(CAL.data) < 0 && !piuGiorni(CAL.data)) CAL.data = date.indexOf(oggi()) >= 0 ? oggi() : date[0];
       var d = CAL.data;
       document.getElementById("aggiornato").textContent = testoAggiornato("Calendario", ix.updated);
       var t = Math.floor(Date.now() / 600000);
-      return Promise.all([
-        leggiUrl(BASE + "calendario_" + d + ".json?t=" + t, "calendario_" + d),
-        leggi("partite_api_" + d + ".json").catch(function () { return {}; }),
-        d >= oggi() ? leggi("scheda_" + d + ".json").catch(function () { return null; }) : null,
-        d <= oggi() ? leggiUrl(BASE + "statistiche_" + d + ".json?t=" + t, "statistiche_" + d).catch(function () { return null; }) : null,
-        caricaFinite(d)
-      ]).then(function (b) {
+      // (288) uno o piu' giorni: ognuno coi suoi file, poi un elenco solo
+      var piu = piuGiorni(d);
+      return Promise.all((piu ? giorniDi(d, futuri) : [d]).map(function (g) {
+        return Promise.all([
+          leggiUrl(BASE + "calendario_" + g + ".json?t=" + t, "calendario_" + g).catch(function (e) { if (!piu) throw e; return []; }),
+          leggi("partite_api_" + g + ".json").catch(function () { return {}; }),
+          g >= oggi() ? leggi("scheda_" + g + ".json").catch(function () { return null; }) : null,
+          g <= oggi() ? leggiUrl(BASE + "statistiche_" + g + ".json?t=" + t, "statistiche_" + g).catch(function () { return null; }) : null,
+          caricaFinite(g)
+        ]).then(function (b) { b.giorno = g; return b; });
+      })).then(function (tutti) {
         if (stato.sez !== "cal" || CAL.data !== d) return;
-        var lista = sistemaStati(Array.isArray(b[0]) ? b[0] : [], d, b[4]), mappa = b[1] && typeof b[1] === "object" ? b[1] : {};
-        CAL.stat = b[3] && typeof b[3] === "object" ? b[3] : {};
-        var sito = {};
-        for (var k in mappa) sito[String(mappa[k])] = true;
-        // IL COLLEGAMENTO ALLA SCHEDA (130): "sul sito" porta alla scheda
-        // della partita. partite_api da' i nomi come li scrive ogni fonte;
-        // si cerca la riga nella tabella "alias" delle schede, con i nomi
-        // esattamente uguali. Se non c'e', l'etichetta resta senza link.
-        linkSchede(sito, mappa, b[2], d);
+        var lista = [], sito = {};
+        CAL.stat = {};
+        tutti.forEach(function (b) {
+          var g = b.giorno, mappa = b[1] && typeof b[1] === "object" ? b[1] : {}, suoi = {}, k;
+          sistemaStati(Array.isArray(b[0]) ? b[0] : [], g, b[4]).forEach(function (x) {
+            var z = {};
+            for (var c in x) z[c] = x[c];
+            z._data = piu ? g : "";
+            lista.push(z);
+          });
+          if (b[3] && typeof b[3] === "object") for (k in b[3]) CAL.stat[k] = b[3][k];
+          for (k in mappa) suoi[String(mappa[k])] = true;
+          // IL COLLEGAMENTO ALLA SCHEDA (130): "sul sito" porta alla scheda
+          // della partita. partite_api da' i nomi come li scrive ogni fonte;
+          // si cerca la riga nella tabella "alias" delle schede, con i nomi
+          // esattamente uguali. Se non c'e', l'etichetta resta senza link.
+          linkSchede(suoi, mappa, b[2], g);
+          for (k in suoi) if (typeof sito[k] !== "string") sito[k] = suoi[k];
+        });
         $cont.innerHTML = '<h2 class="reg-tit">Calendario</h2>' +
-          '<p class="descr">Tutte le partite del giorno, anche quelle che le fonti del sito non seguono. ' +
+          '<p class="descr">Tutte le partite ' + (piu ? "dei giorni scelti" : "del giorno") + ', anche quelle che le fonti del sito non seguono. ' +
           "<b>sul sito</b> = la partita ha pronostici o prezzi nelle altre sezioni: toccalo per aprirne la scheda. Il timbro dice se ha le quote Pinnacle; " +
           "<b>statistiche</b>, sulle nostre partite finite, apre tiri, possesso, xG e il resto. " +
           "Sotto ogni partita, dove ci sono, le probabilità 1X2 di Pinnacle (senza margine) e quelle dell’Elo; " +
           "<b>Più prevedibili</b> mette in fila le partite in cui un esito supera il 60%. Prevedibile non vuol dire conveniente: conta la quota del tuo book contro l’equa.</p>" +
-          chipsHtml(date.map(function (x) { return [x, etichettaData(x)]; }), d, "data-cdata") +
+          chipsDateHtml(date, d, "data-cdata", futuri.length > 1) +
           chipsHtml([["tutte", "Tutte"], ["prev", "Più prevedibili"], ["sito", "Sul sito"], ["pin", "Con Pinnacle"], ["live", "In corso"], ["stat", "Con statistiche"]], CAL.filtro, "data-cfiltro") +
           '<div class="strumenti"><input type="search" id="cerca-cal" placeholder="Squadra, campionato o paese" value="' + esc(CAL.cerca) + '" autocomplete="off">' +
           '<select id="ordine-cal" aria-label="Ordine"><option value="lega"' + (CAL.ordine === "lega" ? " selected" : "") + '>Per campionato</option>' +
@@ -13395,7 +13442,7 @@
         if (ga !== gb) return ga - gb;
         var pa = pm[a.id], pb = pm[b.id];
         if ((pa == null) !== (pb == null)) return pa == null ? 1 : -1;
-        return (pb || 0) - (pa || 0) || String(a.ora || "").localeCompare(String(b.ora || ""));
+        return (pb || 0) - (pa || 0) || String(a._data || "").localeCompare(String(b._data || "")) || String(a.ora || "").localeCompare(String(b.ora || ""));
       });
       var conP = righe.filter(function (x) { return pm[x.id] != null; }).length;
       $l.innerHTML = '<p class="conta">' + righe.length + (righe.length === 1 ? " partita" : " partite") + " dalla pi\u00f9 probabile \u00b7 " + conP +
@@ -13439,7 +13486,7 @@
     if (!righe.length) h += messaggio("vuoto", "Nessuna partita con questi filtri.");
     var apri = q || CAL.filtro !== "tutte";
     h += leghe.map(function (k) {
-      var v = gruppi[k].sort(function (a, b) { return String(a.ora).localeCompare(String(b.ora)) || String(a.casa).localeCompare(String(b.casa)); });
+      var v = gruppi[k].sort(function (a, b) { return String(a._data || "").localeCompare(String(b._data || "")) || String(a.ora).localeCompare(String(b.ora)) || String(a.casa).localeCompare(String(b.casa)); });
       var aperto = CAL.aperti[k] != null ? CAL.aperti[k] : (apri || !!conSito[k]);
       return '<details class="cal-lega" data-lega="' + esc(k) + '"' + (aperto ? " open" : "") + "><summary><span class=\"nome-lega\">" + esc(k) + "</span>" +
         ' <small>' + v.length + (conSito[k] ? " · sul sito" : "") + "</small></summary>" +
@@ -13456,7 +13503,7 @@
   // titoli la lista di mille righe sembrava mescolata.
   function ordinaPerOra(righe) {
     return righe.sort(function (a, b) {
-      return String(a.ora || "").localeCompare(String(b.ora || "")) || String(a.lega || "").localeCompare(String(b.lega || "")) ||
+      return String(a._data || "").localeCompare(String(b._data || "")) || String(a.ora || "").localeCompare(String(b.ora || "")) || String(a.lega || "").localeCompare(String(b.lega || "")) ||
         String(a.casa).localeCompare(String(b.casa));
     });
   }
@@ -13464,11 +13511,12 @@
     var fasce = [], dove = {};
     righe.forEach(function (x) {
       var h = /^\d{1,2}:/.test(String(x.ora || "")) ? String(x.ora).split(":")[0].padStart(2, "0") : "--";
-      if (!(h in dove)) { dove[h] = fasce.length; fasce.push({ h: h, v: [] }); }
-      fasce[dove[h]].v.push(x);
+      var k = (x._data || "") + h;
+      if (!(k in dove)) { dove[k] = fasce.length; fasce.push({ h: h, g: x._data, v: [] }); }
+      fasce[dove[k]].v.push(x);
     });
     return fasce.map(function (f) {
-      return '<div class="cal-lega cal-prev"><div class="cal-fascia">' + (f.h === "--" ? "Orario da definire" : "Ore " + f.h) +
+      return '<div class="cal-lega cal-prev"><div class="cal-fascia">' + (f.g ? esc(etichettaData(f.g)) + " \u00b7 " : "") + (f.h === "--" ? "Orario da definire" : "Ore " + f.h) +
         " <small>" + f.v.length + (f.v.length === 1 ? " partita" : " partite") + "</small></div>" +
         f.v.map(function (x) { return rigaCal(x, sito, true); }).join("") + "</div>";
     }).join("");
@@ -13477,7 +13525,7 @@
     var pin = PIN_G.perId[String(x.id)], s = statoCal(x), ns = !!sito[String(x.id)];
     var st = (CAL.stat || {})[String(x.id)];
     var stH = st ? righeStatistiche(st, x.casa, x.ospite) : "";
-    return '<div class="cal-riga' + (ns ? " cal-sito" : "") + '"><span class="m">' + esc(x.ora || "") + "</span>" +
+    return '<div class="cal-riga' + (ns ? " cal-sito" : "") + '"><span class="m">' + (x._data ? "<b>" + esc(etichettaData(x._data).replace(/ [a-z]{3}$/, "")) + "</b>" : "") + esc(x.ora || "") + "</span>" +
       "<span>" + (conLega && x.lega ? '<small class="cal-lega-nome">' + esc(x.lega) + "</small>" : "") +
       logoId(x.casa, x.ic, false, x.lega) + esc(x.casa) + " – " + logoId(x.ospite, x.io, false, x.lega) + esc(x.ospite) +
       (ns ? (typeof sito[String(x.id)] === "string"
