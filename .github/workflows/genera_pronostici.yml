@@ -1,0 +1,104 @@
+name: Genera pronostici
+
+# =========================================================
+# L'Excel completo dei pronostici, senza il PC.
+#
+# 1. sistema/prepara_input.py prende le fonti gia' pubblicate su gh-data e
+#    le scrive negli Excel che il sistema sa leggere;
+# 2. sistema/genera_pronostici.py fa il calcolo, lo stesso del PC;
+# 3. l'Excel arriva sul bot Telegram con l'elenco delle fonti usate.
+#
+# Gli script NON sono qui: si scaricano dal repository privato con i secret
+# SCRIPT_REPO e SCRIPT_TOKEN, come negli altri workflow.
+# Non pubblica niente e non tocca gh-data: permessi di sola lettura.
+# Niente artifact: qui chiunque potrebbe scaricarli.
+#
+# Si avvia a mano: Actions -> Genera pronostici -> Run workflow.
+# =========================================================
+on:
+  workflow_dispatch:
+    inputs:
+      min_fonti:
+        description: 'Fonti minime nel Riepilogo (0 = tutte le partite)'
+        type: choice
+        default: '0'
+        options: ['0', '1', '2', '3', '4']
+
+concurrency:
+  group: genera-pronostici
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  genera:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ secrets.SCRIPT_REPO }}
+          token: ${{ secrets.SCRIPT_TOKEN }}
+          persist-credentials: false
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      # Le stesse versioni del PC, cosi' i numeri si possono confrontare.
+      - name: Installa dipendenze
+        run: pip install -q pandas==3.1.2 numpy==2.4.6 openpyxl==3.1.5 requests
+
+      - name: Prepara le fonti
+        run: python sistema/prepara_input.py input
+
+      # --no-freeze: resta bloccata solo la riga dei titoli, mai le colonne.
+      - name: Genera i pronostici
+        env:
+          MIN_FONTI: ${{ inputs.min_fonti }}
+        run: python sistema/genera_pronostici.py input output --min-fonti "${MIN_FONTI:-0}" --no-freeze
+
+      - name: Invia su Telegram
+        if: always()
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+        run: |
+          python - << 'EOF'
+          import glob, os, sys
+          try:
+              import requests
+          except ImportError:
+              sys.exit("requests non installato: il giro si e' fermato prima.")
+          token, chat = os.environ.get("TG_TOKEN"), os.environ.get("TG_CHAT_ID")
+          if not token or not chat:
+              sys.exit("TG_TOKEN o TG_CHAT_ID mancano: Excel non inviato.")
+
+          def manda(metodo, dati, file=None):
+              # Mai stampare l'errore di requests: contiene l'indirizzo col token.
+              try:
+                  r = requests.post("https://api.telegram.org/bot{}/{}".format(token, metodo),
+                                    data=dict(dati, chat_id=chat), files=file, timeout=120)
+                  return r.status_code
+              except requests.RequestException as e:
+                  return type(e).__name__
+
+          try:
+              fonti = open("input/riepilogo_fonti.txt", encoding="utf-8").read().strip()
+          except OSError:
+              fonti = "Il giro si e' fermato prima di leggere le fonti."
+          excel = sorted(glob.glob("output/Pronostici_*.xlsx"))
+          if excel:
+              with open(excel[-1], "rb") as f:
+                  esito = manda("sendDocument",
+                                {"caption": ("Pronostici generati su GitHub\n\n" + fonti)[:1000]},
+                                {"document": (os.path.basename(excel[-1]), f)})
+          else:
+              esito = manda("sendMessage", {"text": "Pronostici NON generati su GitHub.\n\n" + fonti[:3000]})
+          if esito != 200:
+              sys.exit("Telegram non ha accettato l'invio: {}".format(esito))
+          print("Inviato su Telegram.")
+          EOF
