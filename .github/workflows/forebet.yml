@@ -1,0 +1,90 @@
+name: Forebet
+
+# =========================================================
+# L'Excel di Forebet sul bot, con i dati letti dall'app del telefono.
+#
+# Il sito NON si apre da qui: lo legge solo il telefono, che mette i dati
+# nel repository privato (forebet/giro.json) e poi avvia questo lavoro.
+#
+# Lo script e i dati si scaricano dal repository privato con i secret
+# SCRIPT_REPO e SCRIPT_TOKEN, come negli altri workflow.
+# Non pubblica niente e non tocca gh-data: permessi di sola lettura.
+# Niente artifact: qui chiunque potrebbe scaricarli.
+#
+# Si avvia dall'app, oppure a mano: Actions -> Forebet -> Run workflow.
+# =========================================================
+on:
+  repository_dispatch:
+    types: [forebet]
+  workflow_dispatch:
+
+concurrency:
+  group: forebet
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  excel:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ secrets.SCRIPT_REPO }}
+          token: ${{ secrets.SCRIPT_TOKEN }}
+          persist-credentials: false
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installa dipendenze
+        run: pip install -q pandas==3.1.2 numpy==2.4.6 openpyxl==3.1.5 requests
+
+      - name: Prepara l'Excel
+        run: python sistema/forebet_giro.py excel output
+
+      - name: Invia su Telegram
+        if: always()
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+        run: |
+          python - << 'EOF'
+          import glob, os, sys
+          try:
+              import requests
+          except ImportError:
+              sys.exit("requests non installato: il giro si e' fermato prima.")
+          token, chat = os.environ.get("TG_TOKEN"), os.environ.get("TG_CHAT_ID")
+          if not token or not chat:
+              sys.exit("TG_TOKEN o TG_CHAT_ID mancano: Excel non inviato.")
+
+          def manda(metodo, dati, file=None):
+              # Mai stampare l'errore di requests: contiene l'indirizzo col token.
+              try:
+                  r = requests.post("https://api.telegram.org/bot{}/{}".format(token, metodo),
+                                    data=dict(dati, chat_id=chat), files=file, timeout=120)
+                  return r.status_code
+              except requests.RequestException as e:
+                  return type(e).__name__
+
+          try:
+              testo = open("output/messaggio.txt", encoding="utf-8").read().strip()
+          except OSError:
+              testo = "Forebet: il lavoro su GitHub si e' fermato prima di creare l'Excel."
+          excel = sorted(glob.glob("output/forebet_full_*.xlsx"))
+          if excel:
+              with open(excel[-1], "rb") as f:
+                  esito = manda("sendDocument", {"caption": testo[:1000]},
+                                {"document": (os.path.basename(excel[-1]), f)})
+          else:
+              esito = manda("sendMessage", {"text": testo[:3000]})
+          if esito != 200:
+              sys.exit("Telegram non ha accettato l'invio: {}".format(esito))
+          print("Inviato su Telegram.")
+          EOF
