@@ -58,7 +58,8 @@
   "Mercato": "OU 1.5",
   "Sel": "Over",
   "Prob": 74.7,
-  "Equa": 1.34
+  "Equa": 1.34,
+  "InSchedina": "si"
  },
  {
   "Data": "2027-01-27",
@@ -424,8 +425,7 @@
   "Mercato": "Esito + Gol",
   "Sel": "X2 + Under 4.5",
   "Prob": 61.7,
-  "Equa": 1.62,
-  "InSchedina": "si"
+  "Equa": 1.62
  },
  {
   "Data": "2027-01-27",
@@ -1959,6 +1959,26 @@
   "Gol_attesi": 2.67,
   "Margine": 4.5,
   "Movimento": 0.1,
+  "Principale": "",
+  "Schedina": "si",
+  "Fonte": "AsianOdds",
+  "Gruppo": "Under Over",
+  "Mercato": "OU 1.5",
+  "Sel": "Under",
+  "Prob": 25.3,
+  "Equa": 3.95
+ },
+ {
+  "Data": "2027-01-27",
+  "Ora": "22:00",
+  "Campionato": "Brazil: Serie A",
+  "Partita": "Vitoria - Cruzeiro",
+  "Casa": "Vitoria",
+  "Ospite": "Cruzeiro",
+  "Linea_OU": 2.5,
+  "Gol_attesi": 2.67,
+  "Margine": 4.5,
+  "Movimento": 0.7,
   "Principale": "",
   "Schedina": "si",
   "Fonte": "AsianOdds",
