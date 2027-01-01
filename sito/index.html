@@ -2237,6 +2237,39 @@
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%2306182e'/%3E%3C/svg%3E") !important;
   }
   .chips select:is(.giorni-altri, .chips-menu) option, .chips select:is(.giorni-altri, .chips-menu) optgroup { color: #151a22; background: #fff; font-weight: 600; }
+  /* (287) PIU' GIORNI INSIEME: il pulsante "Prossimi" e il riquadro con le
+     caselle da spuntare. Il riquadro e' un div fermo sullo schermo (niente
+     <dialog>, per le WebView vecchie); con tanti giorni va su piu' colonne. */
+  .chips button.giorni-piu::after { content: ""; display: inline-block; margin-left: 8px; vertical-align: 2px;
+    border: 5px solid transparent; border-top: 6px solid currentColor; border-bottom: 0; }
+  .sg-velo { position: fixed; z-index: 40; top: 0; right: 0; bottom: 0; left: 0; background: rgba(2,10,24,.66);
+    display: flex; align-items: center; justify-content: center; padding: 14px; }
+  .sg { width: 100%; max-width: 380px; max-height: 100%; display: flex; flex-direction: column; overflow: hidden;
+    border-radius: 16px; border: 1px solid rgba(150,190,255,.28); background: #0e2747; color: #e8f1fc; box-shadow: 0 24px 60px rgba(0,0,0,.5); }
+  .sg.largo { max-width: 820px; }
+  .sg h3 { margin: 0; padding: 14px 16px 10px; font-size: 1rem; }
+  .sg-lista { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 0 8px; }
+  .sg.largo .sg-giorni { display: grid; grid-template-columns: repeat(auto-fill, minmax(138px, 1fr)); }
+  .sg label { display: flex; align-items: center; justify-content: space-between; padding: 11px 10px; cursor: pointer;
+    border-top: 1px solid rgba(150,190,255,.16); font-size: .92rem; font-weight: 600; }
+  .sg.largo label { padding: 9px 10px; font-size: .85rem; }
+  .sg label.sg-tutti { border-top: 0; font-weight: 800; }
+  .sg input { width: 21px; height: 21px; margin: 0 0 0 10px; flex: none; accent-color: #5ea8ff; cursor: pointer; }
+  .sg-piede { display: flex; padding: 12px 16px 14px; border-top: 1px solid rgba(150,190,255,.28); }
+  .sg-piede button { flex: 1; font: inherit; font-size: .88rem; font-weight: 700; padding: 11px 8px; border-radius: 10px; cursor: pointer;
+    border: 1px solid #1f62a8; background: #0c4580; color: #e8f1fc; }
+  .sg-piede button + button { margin-left: 10px; flex: 2; background: #5ea8ff; border-color: #5ea8ff; color: #06182e; }
+  .sg-piede button:disabled { opacity: .45; cursor: default; }
+  /* sulla TV l'elenco non si puo' scorrere col telecomando: deve starci tutto */
+  .app-tv .sg h3 { padding: 9px 16px 5px; }
+  .app-tv .sg label { padding: 5px 10px; }
+  .app-tv .sg-piede { padding: 8px 16px; }
+  .app-tv .sg-piede button { padding: 8px; }
+  :root[data-theme="light"] .sg { background: #fff; color: #10243c; border-color: #c9d6e6; }
+  :root[data-theme="light"] .sg label, :root[data-theme="light"] .sg-piede { border-color: #dde6f0; }
+  :root[data-theme="light"] .sg input { accent-color: #0b4f92; }
+  :root[data-theme="light"] .sg-piede button { background: #eef4fb; border-color: #c9d6e6; color: #10243c; }
+  :root[data-theme="light"] .sg-piede button + button { background: #0b4f92; border-color: #0b4f92; color: #fff; }
   /* (277) APP TV: SCHEDE UN PO' PIU' STRETTE (23/12). Sulla TV le schede
      prendevano tutta la larghezza e i dati a destra finivano lontani dai
      nomi. Il contenuto della pagina si stringe del 12% e resta in mezzo;
@@ -2995,7 +3028,7 @@
     if (p[0] === "elo") {
       stato.sez = "elo";
       if (["partite", "classifica", "quanto", "info"].indexOf(p[1]) >= 0) ELO.vista = p[1];
-      if (/^(\d{4}-\d{2}-\d{2}|tutti)$/.test(p[2] || "")) ELO.data = p[2];
+      if (RX_GIORNI.test(p[2] || "")) ELO.data = p[2];
       return;
     }
     if (p[0] === "xg") {
@@ -3018,7 +3051,7 @@
       if (/^\d{4}-\d{2}-\d{2}$/.test(p[2] || "")) FONTI.data = p[2];
     }
     if (stato.sez !== "fonti") {
-      if (/^\d{4}-\d{2}-\d{2}$/.test(p[1] || "") || (p[1] === "tutti" && CON_TUTTI[stato.sez])) stato.data[stato.sez] = p[1];
+      if (/^\d{4}-\d{2}-\d{2}$/.test(p[1] || "") || (RX_GIORNI.test(p[1] || "") && CON_TUTTI[stato.sez])) stato.data[stato.sez] = p[1];
       var viste = SEZ[stato.sez].viste;
       if (p[2] && viste.some(function (v) { return v[0] === p[2]; })) stato.vista[stato.sez] = p[2];
       if (stato.sez === "pin" && (p[2] === "calo" || p[2] === "modello" || p[2] === "sharp")) stato.ordine.pin = "mov";
@@ -3229,8 +3262,89 @@
   // nome. Per non toccare le pagine, ogni giorno della tendina ha anche il
   // suo pulsante nascosto con lo stesso attributo: la tendina "clicca"
   // quello, e ogni pagina fa quello che faceva prima.
-  // (283) conTutti: in cima alla tendina "Prossimi" la voce "Tutti insieme"
-  // (valore "tutti"), per la pagina Elo.
+  // (283) conTutti: le pagine che sanno mostrare piu' giorni in un elenco.
+  // (287) PIU' GIORNI INSIEME (Max, 1/1): li' al posto della tendina "Prossimi"
+  // c'e' un pulsante che apre le caselle da spuntare. La giornata scelta puo'
+  // essere una data, "tutti", o piu' date unite da "+" (anche nell'indirizzo).
+  var RX_GIORNI = /^(tutti|\d{4}-\d{2}-\d{2}(\+\d{4}-\d{2}-\d{2})*)$/;
+  function piuGiorni(d) { return d === "tutti" || String(d || "").indexOf("+") > 0; }
+  // le date di una scelta, fra quelle che la pagina ha da oggi in avanti
+  function giorniDi(d, futuri) {
+    if (d === "tutti") return futuri.slice();
+    var v = String(d || "").split("+");
+    return futuri.filter(function (x) { return v.indexOf(x) >= 0; });
+  }
+  // la stessa scelta per questa pagina: le date che non ha si tolgono
+  function sceltaGiorni(d, futuri) {
+    if (!piuGiorni(d)) return d;
+    var v = giorniDi(d, futuri);
+    return v.length < 2 ? v[0] || null : d === "tutti" || v.length === futuri.length ? "tutti" : v.join("+");
+  }
+  function etichettaGiorni(d) {
+    if (d === "tutti" || !piuGiorni(d)) return etichettaData(d);
+    var v = d.split("+");
+    return v.length > 2 ? v.length + " giorni" : v.map(function (x) { return etichettaData(x).replace(/ [a-z]{3}$/, ""); }).join(" + ");
+  }
+  function apriSceltaGiorni(bot) {
+    var date = bot.getAttribute("data-giorni").split(","), prima = bot.getAttribute("data-scelti").split("+");
+    var tutti = prima[0] === "tutti", velo = document.createElement("div");
+    velo.className = "sg-velo";
+    velo.innerHTML = '<div class="sg' + (date.length > 12 ? " largo" : "") + '" role="dialog" aria-modal="true" aria-label="Scegli i giorni"><h3>Scegli uno o più giorni</h3>' +
+      '<div class="sg-lista"><label class="sg-tutti"><span>Tutti insieme</span><input type="checkbox" value="tutti"></label><div class="sg-giorni">' +
+      date.map(function (d) {
+        return "<label><span>" + esc(etichettaData(d)) + '</span><input type="checkbox" value="' + esc(d) + '"' + (tutti || prima.indexOf(d) >= 0 ? " checked" : "") + "></label>";
+      }).join("") + '</div></div><div class="sg-piede"><button type="button" data-sg="annulla">Annulla</button><button type="button" data-sg="mostra">Mostra</button></div></div>';
+    document.body.appendChild(velo);
+    var t = velo.querySelector(".sg-tutti input"), g = [].slice.call(velo.querySelectorAll(".sg-giorni input")), ok = velo.querySelector('[data-sg="mostra"]');
+    function scelti() { return g.filter(function (x) { return x.checked; }).map(function (x) { return x.value; }); }
+    function conta() {
+      var n = scelti().length;
+      t.checked = n === g.length; t.indeterminate = n > 0 && n < g.length;
+      ok.disabled = !n;
+      ok.textContent = n > 1 ? "Mostra " + n + " giorni" : "Mostra";
+    }
+    // nell'app del telefono il tasto Indietro chiude il riquadro
+    var indietroApp = window.__caltikiIndietro;
+    if (indietroApp) window.__caltikiIndietro = function () { chiudi(); return true; };
+    function chiudi() {
+      if (!velo.parentNode) return;
+      velo.parentNode.removeChild(velo);
+      if (indietroApp) window.__caltikiIndietro = indietroApp;
+      document.removeEventListener("keydown", tasti, true);
+      window.removeEventListener("hashchange", chiudi);
+      if (document.contains(bot)) bot.focus({ preventScroll: true });
+    }
+    function tasti(e) {
+      if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); chiudi(); return; }
+      if (e.key !== "Tab") return;
+      var f = [].slice.call(velo.querySelectorAll("input, button:not(:disabled)")), i = f.indexOf(document.activeElement);
+      if (i < 0 || (e.shiftKey ? i === 0 : i === f.length - 1)) { e.preventDefault(); f[e.shiftKey && i >= 0 ? f.length - 1 : 0].focus(); }
+    }
+    document.addEventListener("keydown", tasti, true);
+    window.addEventListener("hashchange", chiudi);
+    velo.addEventListener("change", function (e) {
+      if (e.target === t) g.forEach(function (x) { x.checked = t.checked; });
+      conta();
+    });
+    velo.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-sg]");
+      if (e.target === velo || (b && b.getAttribute("data-sg") === "annulla")) return chiudi();
+      if (!b || b.disabled) return;
+      var v = scelti(), val = v.length === g.length && v.length > 1 ? "tutti" : v.join("+");
+      chiudi();
+      // la pagina fa quello che fa per ogni altro giorno: si clicca il suo pulsante nascosto
+      var nasc = $cont.querySelector("button.piu-scelta");
+      if (!nasc) return;
+      nasc.setAttribute(nasc.getAttribute("data-attr"), val);
+      nasc.click();
+    });
+    conta();
+    ok.focus({ preventScroll: true });
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target && e.target.closest ? e.target.closest("button.giorni-piu") : null;
+    if (b && !document.querySelector(".sg-velo")) apriSceltaGiorni(b);
+  });
   function chipsDateHtml(date, attivo, attr, conTutti) {
     var o = oggi();
     var t = new Date(o + "T12:00:00Z");
@@ -3246,10 +3360,8 @@
       if (!vicini.length) vicini = date.slice().sort().slice(-3);
     }
     var altri = date.filter(function (d) { return vicini.indexOf(d) < 0; });
-    if (conTutti) altri = altri.concat("tutti");
-    if (!altri.length) return chipsHtml(vicini.map(function (x) { return [x, etichettaData(x)]; }), attivo, attr);
-    var dopo = altri.filter(function (d) { return d > o && d !== "tutti"; }).sort();
-    if (conTutti) dopo.unshift("tutti");
+    if (!altri.length && !conTutti) return chipsHtml(vicini.map(function (x) { return [x, etichettaData(x)]; }), attivo, attr);
+    var dopo = altri.filter(function (d) { return d > o; }).sort();
     var prima = altri.filter(function (d) { return d < o; }).sort().reverse();
     // (264) DUE TENDINE, Max: "Altri giorni" non si capiva. "Giorni
     // precedenti" prima di Ieri e "Giorni prossimi" dopo Domani; si accende
@@ -3267,9 +3379,18 @@
     var nascosti = altri.map(function (d) {
       return '<button type="button" hidden ' + attr + '="' + esc(d) + '" aria-pressed="' + (d === attivo) + '"></button>';
     }).join("");
+    // (287) il pulsante delle caselle: acceso se la scelta non e' fra i pulsanti vicini
+    var piu = "";
+    if (conTutti && date.some(function (d) { return d >= o; })) {
+      var accP = piuGiorni(attivo) || dopo.indexOf(attivo) >= 0;
+      piu = '<button type="button" class="giorni-piu" aria-haspopup="dialog" aria-pressed="' + accP + '" data-giorni="' +
+        esc(date.filter(function (d) { return d >= o; }).sort().join(",")) + '" data-scelti="' + esc(attivo) + '">' +
+        esc(accP ? etichettaGiorni(attivo) : corto ? "Prossimi" : "Giorni prossimi") + "</button>" +
+        '<button type="button" hidden class="piu-scelta" data-attr="' + attr + '" ' + attr + '="' + esc(piuGiorni(attivo) ? attivo : "") + '" aria-pressed="' + piuGiorni(attivo) + '"></button>';
+    }
     return chipsHtml(vicini.map(function (x) { return [x, etichettaData(x)]; }), attivo, attr)
       .replace('role="group">', 'role="group">' + tendina(prima, "Giorni precedenti"))
-      .replace(/<\/div>$/, tendina(dopo, "Giorni prossimi") + nascosti + "</div>");
+      .replace(/<\/div>$/, (conTutti ? piu : tendina(dopo, "Giorni prossimi")) + nascosti + "</div>");
   }
   document.addEventListener("change", function (e) {
     var sl = e.target;
@@ -3748,7 +3869,8 @@
       // giorni prossimi, come nella pagina Elo.
       var futuriTutti = CON_TUTTI[sez] ? date.filter(function (x) { return x >= oggi(); }) : [];
       var tuttiOk = futuriTutti.length > 1;
-      if (date.indexOf(stato.data[sez]) < 0 && !(tuttiOk && stato.data[sez] === "tutti")) stato.data[sez] = dataIniziale(date);
+      stato.data[sez] = sceltaGiorni(stato.data[sez], futuriTutti);
+      if (date.indexOf(stato.data[sez]) < 0 && !(tuttiOk && piuGiorni(stato.data[sez]))) stato.data[sez] = dataIniziale(date);
       var d = stato.data[sez];
       scriviHash();
 
@@ -3769,8 +3891,8 @@
 
       var carica = sez === "sure"
         ? Promise.all([caricaFavoriti(d), caricaLoghi()]).then(function (a) { return a[0]; })
-        : d === "tutti"
-        ? Promise.all([Promise.all(futuriTutti.map(function (x) {
+        : piuGiorni(d)
+        ? Promise.all([Promise.all(giorniDi(d, futuriTutti).map(function (x) {
             return leggi(prefisso + x + ".json").catch(function () { return []; })
               .then(function (r) { return righeDellaGiornata(r); })
               // (284) ogni giornata si completa coi file del suo giorno, poi si uniscono
@@ -3783,8 +3905,8 @@
           })), caricaLoghi()]).then(function (a) { return [].concat.apply([], a[0]); })
         : Promise.all([leggi((passate[d] || prefisso) + d + ".json"), caricaLoghi()])
           .then(function (a) { return righeDellaGiornata(a[0], passate[d]); });
-      if (conf.arricchisci && d !== "tutti") carica = carica.then(function (righe) { return conf.arricchisci(righe, d); });
-      if (d !== "tutti") {
+      if (conf.arricchisci && !piuGiorni(d)) carica = carica.then(function (righe) { return conf.arricchisci(righe, d); });
+      if (!piuGiorni(d)) {
         carica = carica.then(function (righe) { return conRisultati(sez, righe, d); });
         // (244) i numeri delle squadre dal file Pinnacle del giorno, per gli stemmi
         carica = carica.then(function (righe) { return conIdSquadre(righe, d); });
@@ -3865,7 +3987,7 @@
       stato.fonteCm = e.target.value; stato.limite = PASSO; disegna();
     });
     // Le date attive restano in vista anche quando la riga scorre.
-    var att = $cont.querySelector('[data-data][aria-pressed="true"]:not([hidden])') || $cont.querySelector("select.giorni-altri.scelto");
+    var att = $cont.querySelector('[data-data][aria-pressed="true"]:not([hidden])') || $cont.querySelector('.giorni-piu[aria-pressed="true"], select.giorni-altri.scelto');
     if (att && att.scrollIntoView) att.scrollIntoView({ block: "nearest", inline: "center" });
   }
 
@@ -4009,12 +4131,12 @@
         ? "In questa giornata, in questa vista, nessuna partita ha un pronostico di " +
           esc(nomeCm(stato.fonteCm)) +
           ". Prova un altro giorno, la vista \u201cTutte\u201d o un'altra fonte."
-        : vuotoPerVista(sez, vista, tutte.length, data).replace(" del tutti", " di tutti i giorni"));
+        : vuotoPerVista(sez, vista, tutte.length, data).replace(" del " + data, data === "tutti" ? " di tutti i giorni" : piuGiorni(data) ? " dei giorni scelti" : " del " + data));
       return;
     }
     if (!visibili.length) {
       $r.innerHTML = messaggio("vuoto", "Nessuna riga corrisponde a “" + esc(stato.cerca) + "”" +
-        (vista !== "tutte" ? " in questa vista" : "") + (data === "tutti" ? " in tutti i giorni." : " in questa giornata.")) +
+        (vista !== "tutte" ? " in questa vista" : "") + (data === "tutti" ? " in tutti i giorni." : piuGiorni(data) ? " nei giorni scelti." : " in questa giornata.")) +
         '<div id="altrove" class="altrove"><p class="piccolo">Cerco negli altri giorni&hellip;</p></div>';
       cercaAltrove(sez, data, stato.cerca, tutte);
       return;
@@ -4043,7 +4165,7 @@
       mostrate.map(function (r, i) {
         var h = SEZ[sez].riga(r, i), e = ESITO_SEZ[sez] ? ESITO_SEZ[sez](r) : null;
         if (sez === "prezzi" && VISTE_MERCATO[vista]) h = h.replace('<div class="riga', '<div class="riga compatta');
-        if (data === "tutti" && r.Data) h = h.replace('<div class="alto"><span>', '<div class="alto"><span class="pano-quando">' + esc(etichettaData(r.Data)) + '</span><span>');
+        if (piuGiorni(data) && r.Data) h = h.replace('<div class="alto"><span>', '<div class="alto"><span class="pano-quando">' + esc(etichettaData(r.Data)) + '</span><span>');
         if (e) h = coloraRis(h, e.esito);
         return conAggancio(spuntaRisultato(h, r), sez, r);
       }).join("") + "</div>";
@@ -4794,7 +4916,7 @@
       return String(a.Lega || "").localeCompare(String(b.Lega || "")) || String(a.Casa || "").localeCompare(String(b.Casa || ""));
     });
     // (284) in "Tutti insieme" l'orario e' giorno e ora
-    if (o === "ora") v.sort(stato.data[sez] === "tutti"
+    if (o === "ora") v.sort(piuGiorni(stato.data[sez])
       ? function (a, b) { return ((a.Data || "") + (a.Ora || "")).localeCompare((b.Data || "") + (b.Ora || "")); }
       : function (a, b) { return (a.Ora || "").localeCompare(b.Ora || ""); });
     else if (o === "margine") v.sort(function (a, b) {
@@ -8021,7 +8143,7 @@
       ]);
     }
     if (stato.vista.pin === "modello") {
-      var nMod = stato.data.pin === "tutti" ? Object.keys(PIN_MOD_N).reduce(function (a, g) { return g >= oggi() ? a + PIN_MOD_N[g] : a; }, 0) : PIN_MOD_N[stato.data.pin];
+      var nMod = piuGiorni(stato.data.pin) ? giorniDi(stato.data.pin, Object.keys(PIN_MOD_N).filter(function (g) { return g >= oggi(); })).reduce(function (a, g) { return a + PIN_MOD_N[g]; }, 0) : PIN_MOD_N[stato.data.pin];
       return tessere([
         [String(v.length), v.length === 1 ? "partita lontana da Pinnacle" : "partite lontane da Pinnacle"],
         [nMod == null ? "-" : String(nMod), "partite Pinnacle col modello, in tutto", "#modello"],
@@ -13554,7 +13676,9 @@
       // elenco solo, con gli stessi filtri e ordini (orario = giorno e ora).
       var futuri = date.filter(function (x) { return x >= oggi(); });
       var tuttiOk = futuri.length > 1;
-      if (date.indexOf(ELO.data) < 0 && !(tuttiOk && ELO.data === "tutti")) ELO.data = date.indexOf(oggi()) >= 0 ? oggi() : date.filter(function (x) { return x >= oggi(); })[0] || date[date.length - 1];
+      ELO.data = sceltaGiorni(ELO.data, futuri);
+      if (date.indexOf(ELO.data) < 0 && !(tuttiOk && piuGiorni(ELO.data))) ELO.data = date.indexOf(oggi()) >= 0 ? oggi() : date.filter(function (x) { return x >= oggi(); })[0] || date[date.length - 1];
+      futuri = giorniDi(piuGiorni(ELO.data) ? ELO.data : "tutti", futuri);
       var d = ELO.data, t = Math.floor(Date.now() / 600000), passato = d < oggi() && pas && pas.giorni[d];
       if (ELO.esitoData !== d) { ELO.esitoData = d; ELO.esito = ""; ELO.limite = 100; }
       var cp = (pas && pas.campi) || [];
@@ -13573,13 +13697,13 @@
       };
       var giorno = function (g) {
         return Promise.all([
-          leggiUrl(BASE + "calendario_" + g + ".json?t=" + t, "calendario_" + g).catch(function (e) { if (d !== "tutti") throw e; return []; }),
+          leggiUrl(BASE + "calendario_" + g + ".json?t=" + t, "calendario_" + g).catch(function (e) { if (!piuGiorni(d)) throw e; return []; }),
           leggi("partite_api_" + g + ".json").catch(function () { return {}; }),
           leggi("scheda_" + g + ".json").catch(function () { return null; }),
           caricaFinite(g)
         ]);
       };
-      return (d === "tutti" ? Promise.all(futuri.map(giorno)) : passato ? Promise.all([
+      return (piuGiorni(d) ? Promise.all(futuri.map(giorno)) : passato ? Promise.all([
         null,
         leggi("partite_api_" + d + ".json").catch(function () { return {}; }),
         leggi("scheda_" + d + ".json").catch(function () { return null; }),
@@ -13600,7 +13724,7 @@
               _pre: probPas(o),
               _elo: [o.elo_casa, o.elo_ospite], _pin: pinD[String(o.id)] || null };
           });
-        } else if (d === "tutti") {
+        } else if (piuGiorni(d)) {
           lista = [];
           b.forEach(function (z, i) {
             var g = futuri[i], sg = {};
@@ -13611,11 +13735,11 @@
           });
           conPrima(lista);
         } else lista = conPrima(sistemaStati(Array.isArray(b[0]) ? b[0] : [], d, b[3]));
-        if (d !== "tutti") for (var k in (b[1] || {})) sito[String(b[1][k])] = true;
+        if (!piuGiorni(d)) for (var k in (b[1] || {})) sito[String(b[1][k])] = true;
         // nei giorni passati senza partite_api il filtro "Sul sito" non avrebbe niente da mostrare
         ELO.ignoraSito = !!passato && !Object.keys(sito).length;
         // (137) "Tutto su questa partita": stesso aggancio del Calendario
-        if (d !== "tutti") linkSchede(sito, b[1] || {}, b[2], d);
+        if (!piuGiorni(d)) linkSchede(sito, b[1] || {}, b[2], d);
         ELO.passato = !!passato;
         var conId = lista.filter(function (x) { return x.ic != null && x.io != null; }).length;
         // (200) giorno, filtro, ricerca e ordine in una barra sola: su PC
@@ -13635,7 +13759,7 @@
         // oggi restava fuori, in fondo a destra. Si scorre solo la riga, in
         // orizzontale (scrollIntoView puo' muovere anche la pagina); su PC la
         // riga va a capo e non scorre, quindi non cambia niente.
-        var attE = $c.querySelector('[data-edata][aria-pressed="true"]:not([hidden])') || $c.querySelector("select.giorni-altri.scelto");
+        var attE = $c.querySelector('[data-edata][aria-pressed="true"]:not([hidden])') || $c.querySelector('.giorni-piu[aria-pressed="true"], select.giorni-altri.scelto');
         if (attE && attE.parentNode) {
           var rgE = attE.parentNode, bA = attE.getBoundingClientRect(), bR = rgE.getBoundingClientRect();
           rgE.scrollLeft += (bA.left - bR.left) - (rgE.clientWidth - bA.width) / 2;
@@ -13717,7 +13841,7 @@
     h += '<p class="conta">' + righe.length + (righe.length === 1 ? " partita" : " partite") + " · " + conElo + " con l’Elo di tutte e due" +
       (diversi ? " · " + diversi + " fra campionati diversi" : "") + "</p>";
     // (283) tutti i giorni insieme sono centinaia di righe: 100 alla volta
-    var quanteR = righe.length, tuttiG = ELO.data === "tutti";
+    var quanteR = righe.length, tuttiG = piuGiorni(ELO.data);
     if (tuttiG) righe = righe.slice(0, ELO.limite);
     if (!righe.length) h += messaggio("vuoto", "Nessuna partita con questi filtri.");
     h += righe.map(function (r) {
