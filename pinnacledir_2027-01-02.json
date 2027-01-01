@@ -31,7 +31,11 @@
   "Elo Osp": null,
   "Max 1X2": 2000,
   "Max AH": 2000,
-  "Max OU": 1500
+  "Max OU": 1500,
+  "Q AH 1": 2.03,
+  "Q AH 2": 1.87,
+  "Q Over": 1.917,
+  "Q Under": 1.952
  },
  {
   "Data": "2027-01-02",
@@ -65,7 +69,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.893,
+  "Q AH 2": 1.943,
+  "Q Over": 2.03,
+  "Q Under": 1.8
  },
  {
   "Data": "2027-01-02",
@@ -99,7 +107,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.885,
+  "Q AH 2": 1.952,
+  "Q Over": 1.806,
+  "Q Under": 2.02
  },
  {
   "Data": "2027-01-02",
@@ -133,7 +145,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.781,
+  "Q AH 2": 2.07,
+  "Q Over": 1.893,
+  "Q Under": 1.926
  },
  {
   "Data": "2027-01-02",
@@ -167,7 +183,11 @@
   "Elo Osp": null,
   "Max 1X2": 200,
   "Max AH": 200,
-  "Max OU": 150
+  "Max OU": 150,
+  "Q AH 1": 1.943,
+  "Q AH 2": 1.847,
+  "Q Over": 1.84,
+  "Q Under": 1.952
  },
  {
   "Data": "2027-01-02",
@@ -201,7 +221,11 @@
   "Elo Osp": null,
   "Max 1X2": 2000,
   "Max AH": 2000,
-  "Max OU": 1500
+  "Max OU": 1500,
+  "Q AH 1": 1.971,
+  "Q AH 2": 1.917,
+  "Q Over": 2.04,
+  "Q Under": 1.84
  },
  {
   "Data": "2027-01-02",
@@ -235,7 +259,11 @@
   "Elo Osp": null,
   "Max 1X2": 200,
   "Max AH": 200,
-  "Max OU": 150
+  "Max OU": 150,
+  "Q AH 1": 1.847,
+  "Q AH 2": 1.943,
+  "Q Over": 1.909,
+  "Q Under": 1.877
  },
  {
   "Data": "2027-01-02",
@@ -269,7 +297,11 @@
   "Elo Osp": null,
   "Max 1X2": 200,
   "Max AH": 200,
-  "Max OU": 150
+  "Max OU": 150,
+  "Q AH 1": 1.943,
+  "Q AH 2": 1.877,
+  "Q Over": 2.02,
+  "Q Under": 1.813
  },
  {
   "Data": "2027-01-02",
@@ -303,7 +335,11 @@
   "Elo Osp": null,
   "Max 1X2": 4500,
   "Max AH": 4500,
-  "Max OU": 3000
+  "Max OU": 3000,
+  "Q AH 1": 1.885,
+  "Q AH 2": 2.03,
+  "Q Over": 1.82,
+  "Q Under": 2.08
  },
  {
   "Data": "2027-01-02",
@@ -312,32 +348,36 @@
   "Casa": "Mirandes",
   "Ospite": "Cultural Leonesa",
   "Q1 Apre": 2.29,
-  "Q1": 2.09,
+  "Q1": 2.14,
   "QX Apre": 3.12,
-  "QX": 3.3,
+  "QX": 3.13,
   "Q2 Apre": 3.05,
-  "Q2": 3.3,
-  "Drift 1": -8.73,
-  "Drift X": 5.77,
-  "Drift 2": 8.2,
-  "P1": 44.1,
-  "PX": 27.9,
-  "P2": 27.9,
-  "Margine": 8.5,
-  "P1 Shin": 44.8,
-  "PX Shin": 27.6,
-  "P2 Shin": 27.6,
-  "Mov": 3.9,
+  "Q2": 3.36,
+  "Drift 1": -6.55,
+  "Drift X": 0.32,
+  "Drift 2": 10.16,
+  "P1": 43.1,
+  "PX": 29.5,
+  "P2": 27.4,
+  "Margine": 8.4,
+  "P1 Shin": 43.7,
+  "PX Shin": 29.2,
+  "P2 Shin": 27.1,
+  "Mov": 2.9,
   "Notevole": false,
   "AH Apre": -0.25,
   "AH": -0.25,
   "OU Apre": 2.25,
-  "OU": 2.5,
+  "OU": 2.25,
   "Elo Casa": null,
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 1.84,
+  "Q AH 2": 1.952,
+  "Q Over": 1.781,
+  "Q Under": 2.02
  },
  {
   "Data": "2027-01-02",
@@ -371,7 +411,11 @@
   "Elo Osp": null,
   "Max 1X2": 4500,
   "Max AH": 4500,
-  "Max OU": 3000
+  "Max OU": 3000,
+  "Q AH 1": 2.07,
+  "Q AH 2": 1.84,
+  "Q Over": 1.877,
+  "Q Under": 2.01
  },
  {
   "Data": "2027-01-02",
@@ -405,7 +449,11 @@
   "Elo Osp": null,
   "Max 1X2": 900,
   "Max AH": 900,
-  "Max OU": 600
+  "Max OU": 600,
+  "Q AH 1": 1.87,
+  "Q AH 2": 2.01,
+  "Q Over": 1.917,
+  "Q Under": 1.935
  },
  {
   "Data": "2027-01-02",
@@ -439,7 +487,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 2.01,
+  "Q AH 2": 1.813,
+  "Q Over": 1.855,
+  "Q Under": 1.952
  },
  {
   "Data": "2027-01-02",
@@ -473,7 +525,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.952,
+  "Q AH 2": 1.862,
+  "Q Over": 1.971,
+  "Q Under": 1.833
  },
  {
   "Data": "2027-01-02",
@@ -507,7 +563,11 @@
   "Elo Osp": null,
   "Max 1X2": 150,
   "Max AH": 150,
-  "Max OU": 125
+  "Max OU": 125,
+  "Q AH 1": 2.12,
+  "Q AH 2": 1.735,
+  "Q Over": 1.8,
+  "Q Under": 2.01
  },
  {
   "Data": "2027-01-02",
@@ -541,7 +601,11 @@
   "Elo Osp": null,
   "Max 1X2": 150,
   "Max AH": 150,
-  "Max OU": 125
+  "Max OU": 125,
+  "Q AH 1": 1.87,
+  "Q AH 2": 1.952,
+  "Q Over": 1.847,
+  "Q Under": 1.952
  },
  {
   "Data": "2027-01-02",
@@ -575,7 +639,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.901,
+  "Q AH 2": 1.917,
+  "Q Over": 1.794,
+  "Q Under": 2.02
  },
  {
   "Data": "2027-01-02",
@@ -609,7 +677,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.943,
+  "Q AH 2": 1.877,
+  "Q Over": 1.862,
+  "Q Under": 1.943
  },
  {
   "Data": "2027-01-02",
@@ -643,7 +715,11 @@
   "Elo Osp": null,
   "Max 1X2": 4500,
   "Max AH": 4500,
-  "Max OU": 3000
+  "Max OU": 3000,
+  "Q AH 1": 2.01,
+  "Q AH 2": 1.901,
+  "Q Over": 1.971,
+  "Q Under": 1.917
  },
  {
   "Data": "2027-01-02",
@@ -677,7 +753,11 @@
   "Elo Osp": null,
   "Max 1X2": 1200,
   "Max AH": 1200,
-  "Max OU": 900
+  "Max OU": 900,
+  "Q AH 1": 1.847,
+  "Q AH 2": 2.03,
+  "Q Over": 1.935,
+  "Q Under": 1.917
  },
  {
   "Data": "2027-01-02",
@@ -711,7 +791,11 @@
   "Elo Osp": null,
   "Max 1X2": 250,
   "Max AH": 250,
-  "Max OU": 250
+  "Max OU": 250,
+  "Q AH 1": 1.806,
+  "Q AH 2": 2.03,
+  "Q Over": 1.781,
+  "Q Under": 2.04
  },
  {
   "Data": "2027-01-02",
@@ -745,7 +829,11 @@
   "Elo Osp": null,
   "Max 1X2": 250,
   "Max AH": 250,
-  "Max OU": 250
+  "Max OU": 250,
+  "Q AH 1": 1.893,
+  "Q AH 2": 1.926,
+  "Q Over": 1.826,
+  "Q Under": 1.98
  },
  {
   "Data": "2027-01-02",
@@ -779,7 +867,11 @@
   "Elo Osp": null,
   "Max 1X2": 250,
   "Max AH": 250,
-  "Max OU": 250
+  "Max OU": 250,
+  "Q AH 1": 1.82,
+  "Q AH 2": 2.01,
+  "Q Over": 1.943,
+  "Q Under": 1.862
  },
  {
   "Data": "2027-01-02",
@@ -813,7 +905,11 @@
   "Elo Osp": null,
   "Max 1X2": 250,
   "Max AH": 250,
-  "Max OU": 250
+  "Max OU": 250,
+  "Q AH 1": 1.826,
+  "Q AH 2": 1.98,
+  "Q Over": 1.98,
+  "Q Under": 1.813
  },
  {
   "Data": "2027-01-02",
@@ -847,7 +943,11 @@
   "Elo Osp": null,
   "Max 1X2": 250,
   "Max AH": 250,
-  "Max OU": 250
+  "Max OU": 250,
+  "Q AH 1": 1.926,
+  "Q AH 2": 1.893,
+  "Q Over": 1.935,
+  "Q Under": 1.87
  },
  {
   "Data": "2027-01-02",
@@ -881,7 +981,11 @@
   "Elo Osp": null,
   "Max 1X2": 250,
   "Max AH": 250,
-  "Max OU": 250
+  "Max OU": 250,
+  "Q AH 1": 1.943,
+  "Q AH 2": 1.877,
+  "Q Over": 1.847,
+  "Q Under": 1.962
  },
  {
   "Data": "2027-01-02",
@@ -915,7 +1019,11 @@
   "Elo Osp": null,
   "Max 1X2": 900,
   "Max AH": 900,
-  "Max OU": 600
+  "Max OU": 600,
+  "Q AH 1": 1.99,
+  "Q AH 2": 1.84,
+  "Q Over": 1.893,
+  "Q Under": 1.909
  },
  {
   "Data": "2027-01-02",
@@ -949,7 +1057,11 @@
   "Elo Osp": null,
   "Max 1X2": 4500,
   "Max AH": 4500,
-  "Max OU": 3000
+  "Max OU": 3000,
+  "Q AH 1": 1.935,
+  "Q AH 2": 1.971,
+  "Q Over": 1.971,
+  "Q Under": 1.917
  },
  {
   "Data": "2027-01-02",
@@ -983,7 +1095,11 @@
   "Elo Osp": null,
   "Max 1X2": 4500,
   "Max AH": 4500,
-  "Max OU": 3000
+  "Max OU": 3000,
+  "Q AH 1": 1.971,
+  "Q AH 2": 1.935,
+  "Q Over": 2.06,
+  "Q Under": 1.84
  },
  {
   "Data": "2027-01-02",
@@ -1017,7 +1133,11 @@
   "Elo Osp": null,
   "Max 1X2": 900,
   "Max AH": 900,
-  "Max OU": 600
+  "Max OU": 600,
+  "Q AH 1": 1.833,
+  "Q AH 2": 1.99,
+  "Q Over": 1.82,
+  "Q Under": 1.99
  },
  {
   "Data": "2027-01-02",
@@ -1051,7 +1171,11 @@
   "Elo Osp": null,
   "Max 1X2": 150,
   "Max AH": 150,
-  "Max OU": 125
+  "Max OU": 125,
+  "Q AH 1": 1.909,
+  "Q AH 2": 1.909,
+  "Q Over": 1.826,
+  "Q Under": 1.98
  },
  {
   "Data": "2027-01-02",
@@ -1085,7 +1209,11 @@
   "Elo Osp": null,
   "Max 1X2": 600,
   "Max AH": 600,
-  "Max OU": 450
+  "Max OU": 450,
+  "Q AH 1": 1.962,
+  "Q AH 2": 1.893,
+  "Q Over": 1.885,
+  "Q Under": 1.952
  },
  {
   "Data": "2027-01-02",
@@ -1119,7 +1247,11 @@
   "Elo Osp": null,
   "Max 1X2": 600,
   "Max AH": 600,
-  "Max OU": 450
+  "Max OU": 450,
+  "Q AH 1": 1.917,
+  "Q AH 2": 1.935,
+  "Q Over": 2.05,
+  "Q Under": 1.8
  },
  {
   "Data": "2027-01-02",
@@ -1153,7 +1285,11 @@
   "Elo Osp": null,
   "Max 1X2": 600,
   "Max AH": 600,
-  "Max OU": 450
+  "Max OU": 450,
+  "Q AH 1": 1.926,
+  "Q AH 2": 1.909,
+  "Q Over": 1.99,
+  "Q Under": 1.84
  },
  {
   "Data": "2027-01-02",
@@ -1187,7 +1323,11 @@
   "Elo Osp": null,
   "Max 1X2": 500,
   "Max AH": 500,
-  "Max OU": 375
+  "Max OU": 375,
+  "Q AH 1": 1.926,
+  "Q AH 2": 1.893,
+  "Q Over": 1.901,
+  "Q Under": 1.901
  },
  {
   "Data": "2027-01-02",
@@ -1221,7 +1361,11 @@
   "Elo Osp": null,
   "Max 1X2": 500,
   "Max AH": 500,
-  "Max OU": 375
+  "Max OU": 375,
+  "Q AH 1": 1.893,
+  "Q AH 2": 1.926,
+  "Q Over": 1.952,
+  "Q Under": 1.847
  },
  {
   "Data": "2027-01-02",
@@ -1255,7 +1399,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.971,
+  "Q AH 2": 1.855,
+  "Q Over": 1.901,
+  "Q Under": 1.901
  },
  {
   "Data": "2027-01-02",
@@ -1289,7 +1437,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.862,
+  "Q AH 2": 1.962,
+  "Q Over": 2.01,
+  "Q Under": 1.8
  },
  {
   "Data": "2027-01-02",
@@ -1323,7 +1475,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.962,
+  "Q AH 2": 1.855,
+  "Q Over": 2.01,
+  "Q Under": 1.8
  },
  {
   "Data": "2027-01-02",
@@ -1357,7 +1513,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.813,
+  "Q AH 2": 2.02,
+  "Q Over": 1.885,
+  "Q Under": 1.917
  },
  {
   "Data": "2027-01-02",
@@ -1391,7 +1551,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.833,
+  "Q AH 2": 1.99,
+  "Q Over": 1.787,
+  "Q Under": 2.03
  },
  {
   "Data": "2027-01-02",
@@ -1425,7 +1589,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 2.03,
+  "Q AH 2": 1.8,
+  "Q Over": 2.0,
+  "Q Under": 1.806
  },
  {
   "Data": "2027-01-02",
@@ -1459,7 +1627,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.971,
+  "Q AH 2": 1.847,
+  "Q Over": 1.855,
+  "Q Under": 1.952
  },
  {
   "Data": "2027-01-02",
@@ -1493,7 +1665,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.99,
+  "Q AH 2": 1.833,
+  "Q Over": 1.862,
+  "Q Under": 1.943
  },
  {
   "Data": "2027-01-02",
@@ -1527,7 +1703,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 2.02,
+  "Q AH 2": 1.806,
+  "Q Over": 1.794,
+  "Q Under": 2.03
  },
  {
   "Data": "2027-01-02",
@@ -1561,7 +1741,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.833,
+  "Q AH 2": 1.99,
+  "Q Over": 1.952,
+  "Q Under": 1.847
  },
  {
   "Data": "2027-01-02",
@@ -1595,7 +1779,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.885,
+  "Q AH 2": 1.926,
+  "Q Over": 1.82,
+  "Q Under": 1.99
  },
  {
   "Data": "2027-01-02",
@@ -1629,7 +1817,11 @@
   "Elo Osp": null,
   "Max 1X2": 150,
   "Max AH": 150,
-  "Max OU": 125
+  "Max OU": 125,
+  "Q AH 1": 1.87,
+  "Q AH 2": 1.943,
+  "Q Over": 1.962,
+  "Q Under": 1.847
  },
  {
   "Data": "2027-01-02",
@@ -1663,7 +1855,11 @@
   "Elo Osp": null,
   "Max 1X2": 150,
   "Max AH": 150,
-  "Max OU": 125
+  "Max OU": 125,
+  "Q AH 1": 1.855,
+  "Q AH 2": 1.962,
+  "Q Over": 1.917,
+  "Q Under": 1.885
  },
  {
   "Data": "2027-01-02",
@@ -1697,7 +1893,11 @@
   "Elo Osp": null,
   "Max 1X2": 150,
   "Max AH": 150,
-  "Max OU": 125
+  "Max OU": 125,
+  "Q AH 1": 1.8,
+  "Q AH 2": 2.03,
+  "Q Over": 2.0,
+  "Q Under": 1.813
  },
  {
   "Data": "2027-01-02",
@@ -1731,7 +1931,11 @@
   "Elo Osp": null,
   "Max 1X2": 150,
   "Max AH": 150,
-  "Max OU": 125
+  "Max OU": 125,
+  "Q AH 1": 1.877,
+  "Q AH 2": 1.943,
+  "Q Over": 1.901,
+  "Q Under": 1.901
  },
  {
   "Data": "2027-01-02",
@@ -1765,7 +1969,11 @@
   "Elo Osp": null,
   "Max 1X2": 150,
   "Max AH": 150,
-  "Max OU": 125
+  "Max OU": 125,
+  "Q AH 1": 2.0,
+  "Q AH 2": 1.826,
+  "Q Over": 1.971,
+  "Q Under": 1.84
  },
  {
   "Data": "2027-01-02",
@@ -1799,7 +2007,11 @@
   "Elo Osp": null,
   "Max 1X2": 150,
   "Max AH": 150,
-  "Max OU": 125
+  "Max OU": 125,
+  "Q AH 1": 1.99,
+  "Q AH 2": 1.833,
+  "Q Over": 1.877,
+  "Q Under": 1.926
  },
  {
   "Data": "2027-01-02",
@@ -1833,7 +2045,11 @@
   "Elo Osp": null,
   "Max 1X2": 150,
   "Max AH": 150,
-  "Max OU": 125
+  "Max OU": 125,
+  "Q AH 1": 1.901,
+  "Q AH 2": 1.917,
+  "Q Over": 1.877,
+  "Q Under": 1.926
  },
  {
   "Data": "2027-01-02",
@@ -1867,7 +2083,11 @@
   "Elo Osp": null,
   "Max 1X2": 150,
   "Max AH": 150,
-  "Max OU": 125
+  "Max OU": 125,
+  "Q AH 1": 1.833,
+  "Q AH 2": 1.99,
+  "Q Over": 1.909,
+  "Q Under": 1.893
  },
  {
   "Data": "2027-01-02",
@@ -1901,7 +2121,11 @@
   "Elo Osp": null,
   "Max 1X2": 150,
   "Max AH": 150,
-  "Max OU": 125
+  "Max OU": 125,
+  "Q AH 1": 1.926,
+  "Q AH 2": 1.893,
+  "Q Over": 1.855,
+  "Q Under": 1.943
  },
  {
   "Data": "2027-01-02",
@@ -1935,7 +2159,11 @@
   "Elo Osp": null,
   "Max 1X2": 150,
   "Max AH": 150,
-  "Max OU": 125
+  "Max OU": 125,
+  "Q AH 1": 2.03,
+  "Q AH 2": 1.806,
+  "Q Over": 1.885,
+  "Q Under": 1.917
  },
  {
   "Data": "2027-01-02",
@@ -1969,7 +2197,11 @@
   "Elo Osp": null,
   "Max 1X2": 150,
   "Max AH": 150,
-  "Max OU": 125
+  "Max OU": 125,
+  "Q AH 1": 1.82,
+  "Q AH 2": 2.01,
+  "Q Over": 1.794,
+  "Q Under": 2.03
  },
  {
   "Data": "2027-01-02",
@@ -2003,7 +2235,11 @@
   "Elo Osp": null,
   "Max 1X2": 150,
   "Max AH": 150,
-  "Max OU": 125
+  "Max OU": 125,
+  "Q AH 1": 1.98,
+  "Q AH 2": 1.84,
+  "Q Over": 1.82,
+  "Q Under": 1.99
  },
  {
   "Data": "2027-01-02",
@@ -2037,7 +2273,11 @@
   "Elo Osp": null,
   "Max 1X2": 4500,
   "Max AH": 4500,
-  "Max OU": 3000
+  "Max OU": 3000,
+  "Q AH 1": 1.826,
+  "Q AH 2": 2.07,
+  "Q Over": 1.885,
+  "Q Under": 1.98
  },
  {
   "Data": "2027-01-02",
@@ -2071,7 +2311,11 @@
   "Elo Osp": null,
   "Max 1X2": 4500,
   "Max AH": 4500,
-  "Max OU": 3000
+  "Max OU": 3000,
+  "Q AH 1": 2.01,
+  "Q AH 2": 1.893,
+  "Q Over": 1.926,
+  "Q Under": 1.952
  },
  {
   "Data": "2027-01-02",
@@ -2084,15 +2328,15 @@
   "QX Apre": 6.3,
   "QX": 6.81,
   "Q2 Apre": 8.65,
-  "Q2": 10.72,
+  "Q2": 10.71,
   "Drift 1": -0.32,
   "Drift X": 8.1,
-  "Drift 2": 23.93,
+  "Drift 2": 23.82,
   "P1": 76.9,
   "PX": 14.1,
   "P2": 9.0,
   "Margine": 4.1,
-  "P1 Shin": 78.3,
+  "P1 Shin": 78.2,
   "PX Shin": 13.5,
   "P2 Shin": 8.2,
   "Mov": 2.5,
@@ -2105,7 +2349,11 @@
   "Elo Osp": null,
   "Max 1X2": 4500,
   "Max AH": 4500,
-  "Max OU": 3000
+  "Max OU": 3000,
+  "Q AH 1": 1.833,
+  "Q AH 2": 2.06,
+  "Q Over": 1.909,
+  "Q Under": 1.962
  },
  {
   "Data": "2027-01-02",
@@ -2139,7 +2387,11 @@
   "Elo Osp": null,
   "Max 1X2": 4500,
   "Max AH": 4500,
-  "Max OU": 3000
+  "Max OU": 3000,
+  "Q AH 1": 1.917,
+  "Q AH 2": 1.98,
+  "Q Over": 2.06,
+  "Q Under": 1.84
  },
  {
   "Data": "2027-01-02",
@@ -2173,7 +2425,11 @@
   "Elo Osp": null,
   "Max 1X2": 4500,
   "Max AH": 4500,
-  "Max OU": 3000
+  "Max OU": 3000,
+  "Q AH 1": 2.05,
+  "Q AH 2": 1.862,
+  "Q Over": 2.03,
+  "Q Under": 1.862
  },
  {
   "Data": "2027-01-02",
@@ -2207,7 +2463,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.98,
+  "Q AH 2": 1.84,
+  "Q Over": 1.909,
+  "Q Under": 1.893
  },
  {
   "Data": "2027-01-02",
@@ -2241,7 +2501,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.909,
+  "Q AH 2": 1.909,
+  "Q Over": 2.0,
+  "Q Under": 1.813
  },
  {
   "Data": "2027-01-02",
@@ -2275,7 +2539,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.8,
+  "Q AH 2": 2.04,
+  "Q Over": 2.03,
+  "Q Under": 1.794
  },
  {
   "Data": "2027-01-02",
@@ -2309,7 +2577,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.901,
+  "Q AH 2": 1.917,
+  "Q Over": 1.84,
+  "Q Under": 1.962
  },
  {
   "Data": "2027-01-02",
@@ -2343,7 +2615,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 2.05,
+  "Q AH 2": 1.787,
+  "Q Over": 1.833,
+  "Q Under": 1.98
  },
  {
   "Data": "2027-01-02",
@@ -2377,7 +2653,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.794,
+  "Q AH 2": 2.04,
+  "Q Over": 1.82,
+  "Q Under": 1.99
  },
  {
   "Data": "2027-01-02",
@@ -2411,7 +2691,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.855,
+  "Q AH 2": 1.971,
+  "Q Over": 1.82,
+  "Q Under": 1.99
  },
  {
   "Data": "2027-01-02",
@@ -2445,7 +2729,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.855,
+  "Q AH 2": 1.962,
+  "Q Over": 1.893,
+  "Q Under": 1.909
  },
  {
   "Data": "2027-01-02",
@@ -2479,7 +2767,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.862,
+  "Q AH 2": 1.962,
+  "Q Over": 1.8,
+  "Q Under": 2.01
  },
  {
   "Data": "2027-01-02",
@@ -2513,7 +2805,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.8,
+  "Q AH 2": 2.04,
+  "Q Over": 1.935,
+  "Q Under": 1.87
  },
  {
   "Data": "2027-01-02",
@@ -2547,7 +2843,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 1.794,
+  "Q AH 2": 2.01,
+  "Q Over": 1.813,
+  "Q Under": 1.98
  },
  {
   "Data": "2027-01-02",
@@ -2581,7 +2881,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 1.862,
+  "Q AH 2": 1.926,
+  "Q Over": 1.943,
+  "Q Under": 1.84
  },
  {
   "Data": "2027-01-02",
@@ -2615,7 +2919,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 1.917,
+  "Q AH 2": 1.87,
+  "Q Over": 1.935,
+  "Q Under": 1.855
  },
  {
   "Data": "2027-01-02",
@@ -2649,7 +2957,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 1.893,
+  "Q AH 2": 1.893,
+  "Q Over": 1.8,
+  "Q Under": 2.0
  },
  {
   "Data": "2027-01-02",
@@ -2683,7 +2995,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 1.794,
+  "Q AH 2": 2.0,
+  "Q Over": 1.806,
+  "Q Under": 1.99
  },
  {
   "Data": "2027-01-02",
@@ -2717,7 +3033,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 1.917,
+  "Q AH 2": 1.87,
+  "Q Over": 1.806,
+  "Q Under": 1.99
  },
  {
   "Data": "2027-01-02",
@@ -2751,7 +3071,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 1.826,
+  "Q AH 2": 1.971,
+  "Q Over": 1.847,
+  "Q Under": 1.943
  },
  {
   "Data": "2027-01-02",
@@ -2785,7 +3109,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 1.847,
+  "Q AH 2": 1.943,
+  "Q Over": 2.01,
+  "Q Under": 1.794
  },
  {
   "Data": "2027-01-02",
@@ -2819,7 +3147,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 1.758,
+  "Q AH 2": 2.06,
+  "Q Over": 1.952,
+  "Q Under": 1.84
  },
  {
   "Data": "2027-01-02",
@@ -2853,7 +3185,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 1.962,
+  "Q AH 2": 1.826,
+  "Q Over": 1.893,
+  "Q Under": 1.893
  },
  {
   "Data": "2027-01-02",
@@ -2887,7 +3223,11 @@
   "Elo Osp": null,
   "Max 1X2": 900,
   "Max AH": 900,
-  "Max OU": 600
+  "Max OU": 600,
+  "Q AH 1": 1.901,
+  "Q AH 2": 1.971,
+  "Q Over": 2.0,
+  "Q Under": 1.855
  },
  {
   "Data": "2027-01-02",
@@ -2921,7 +3261,11 @@
   "Elo Osp": null,
   "Max 1X2": 900,
   "Max AH": 900,
-  "Max OU": 600
+  "Max OU": 600,
+  "Q AH 1": 1.893,
+  "Q AH 2": 1.971,
+  "Q Over": 1.971,
+  "Q Under": 1.877
  },
  {
   "Data": "2027-01-02",
@@ -2955,7 +3299,11 @@
   "Elo Osp": null,
   "Max 1X2": 900,
   "Max AH": 900,
-  "Max OU": 600
+  "Max OU": 600,
+  "Q AH 1": 2.02,
+  "Q AH 2": 1.855,
+  "Q Over": 1.833,
+  "Q Under": 2.03
  },
  {
   "Data": "2027-01-02",
@@ -2989,7 +3337,11 @@
   "Elo Osp": null,
   "Max 1X2": 4500,
   "Max AH": 4500,
-  "Max OU": 3000
+  "Max OU": 3000,
+  "Q AH 1": 1.917,
+  "Q AH 2": 1.99,
+  "Q Over": 2.12,
+  "Q Under": 1.794
  },
  {
   "Data": "2027-01-02",
@@ -3023,7 +3375,11 @@
   "Elo Osp": null,
   "Max 1X2": 1200,
   "Max AH": 1200,
-  "Max OU": 900
+  "Max OU": 900,
+  "Q AH 1": 1.917,
+  "Q AH 2": 1.952,
+  "Q Over": 1.926,
+  "Q Under": 1.926
  },
  {
   "Data": "2027-01-02",
@@ -3032,22 +3388,22 @@
   "Casa": "Maccabi Netanya",
   "Ospite": "Hapoel Ramat Gan",
   "Q1 Apre": 1.543,
-  "Q1": 1.426,
+  "Q1": 1.415,
   "QX Apre": 4.23,
-  "QX": 4.71,
+  "QX": 4.74,
   "Q2 Apre": 5.12,
-  "Q2": 6.45,
-  "Drift 1": -7.58,
-  "Drift X": 11.35,
-  "Drift 2": 25.98,
-  "P1": 65.6,
-  "PX": 19.9,
-  "P2": 14.5,
-  "Margine": 6.9,
-  "P1 Shin": 67.3,
-  "PX Shin": 19.2,
-  "P2 Shin": 13.6,
-  "Mov": 5.6,
+  "Q2": 6.57,
+  "Drift 1": -8.3,
+  "Drift X": 12.06,
+  "Drift 2": 28.32,
+  "P1": 66.1,
+  "PX": 19.7,
+  "P2": 14.2,
+  "Margine": 7.0,
+  "P1 Shin": 67.8,
+  "PX Shin": 19.0,
+  "P2 Shin": 13.2,
+  "Mov": 6.1,
   "Notevole": false,
   "AH Apre": -1.0,
   "AH": -1.25,
@@ -3057,7 +3413,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.926,
+  "Q AH 2": 1.893,
+  "Q Over": 1.901,
+  "Q Under": 1.901
  },
  {
   "Data": "2027-01-02",
@@ -3091,7 +3451,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 1.98,
+  "Q AH 2": 1.813,
+  "Q Over": 2.0,
+  "Q Under": 1.794
  },
  {
   "Data": "2027-01-02",
@@ -3125,7 +3489,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.917,
+  "Q AH 2": 1.901,
+  "Q Over": 1.952,
+  "Q Under": 1.855
  },
  {
   "Data": "2027-01-02",
@@ -3159,7 +3527,11 @@
   "Elo Osp": null,
   "Max 1X2": 150,
   "Max AH": 150,
-  "Max OU": 125
+  "Max OU": 125,
+  "Q AH 1": 1.758,
+  "Q AH 2": 2.09,
+  "Q Over": 1.943,
+  "Q Under": 1.862
  },
  {
   "Data": "2027-01-02",
@@ -3193,7 +3565,11 @@
   "Elo Osp": null,
   "Max 1X2": 3000,
   "Max AH": 3000,
-  "Max OU": 1500
+  "Max OU": 1500,
+  "Q AH 1": 2.07,
+  "Q AH 2": 1.847,
+  "Q Over": 1.877,
+  "Q Under": 2.01
  },
  {
   "Data": "2027-01-02",
@@ -3202,23 +3578,23 @@
   "Casa": "Bnei Sakhnin",
   "Ospite": "Hapoel Haifa",
   "Q1 Apre": 2.93,
-  "Q1": 2.65,
+  "Q1": 2.6,
   "QX Apre": 2.93,
   "QX": 2.96,
   "Q2 Apre": 2.58,
-  "Q2": 2.9,
-  "Drift 1": -9.56,
+  "Q2": 2.97,
+  "Drift 1": -11.26,
   "Drift X": 1.02,
-  "Drift 2": 12.4,
-  "P1": 35.6,
+  "Drift 2": 15.12,
+  "P1": 36.3,
   "PX": 31.9,
-  "P2": 32.5,
-  "Margine": 6.0,
-  "P1 Shin": 35.7,
+  "P2": 31.8,
+  "Margine": 5.9,
+  "P1 Shin": 36.4,
   "PX Shin": 31.8,
-  "P2 Shin": 32.5,
-  "Mov": 3.7,
-  "Notevole": false,
+  "P2 Shin": 31.7,
+  "Mov": 4.4,
+  "Notevole": true,
   "AH Apre": 0.0,
   "AH": 0.0,
   "OU Apre": 2.0,
@@ -3227,7 +3603,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.787,
+  "Q AH 2": 2.05,
+  "Q Over": 1.82,
+  "Q Under": 1.99
  },
  {
   "Data": "2027-01-02",
@@ -3236,22 +3616,22 @@
   "Casa": "Hapoel Jerusalem",
   "Ospite": "Ironi Tiberias",
   "Q1 Apre": 1.84,
-  "Q1": 2.04,
+  "Q1": 2.08,
   "QX Apre": 3.66,
-  "QX": 3.56,
+  "QX": 3.53,
   "Q2 Apre": 3.87,
-  "Q2": 3.42,
-  "Drift 1": 10.87,
-  "Drift X": -2.73,
-  "Drift 2": -11.63,
-  "P1": 46.1,
-  "PX": 26.4,
-  "P2": 27.5,
-  "Margine": 6.3,
-  "P1 Shin": 46.7,
-  "PX Shin": 26.1,
-  "P2 Shin": 27.2,
-  "Mov": 4.5,
+  "Q2": 3.36,
+  "Drift 1": 13.04,
+  "Drift X": -3.55,
+  "Drift 2": -13.18,
+  "P1": 45.3,
+  "PX": 26.7,
+  "P2": 28.0,
+  "Margine": 6.2,
+  "P1 Shin": 45.8,
+  "PX Shin": 26.4,
+  "P2 Shin": 27.8,
+  "Mov": 5.3,
   "Notevole": false,
   "AH Apre": -0.5,
   "AH": -0.25,
@@ -3261,7 +3641,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.813,
+  "Q AH 2": 2.02,
+  "Q Over": 1.943,
+  "Q Under": 1.862
  },
  {
   "Data": "2027-01-02",
@@ -3295,7 +3679,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 2.01,
+  "Q AH 2": 1.787,
+  "Q Over": 1.99,
+  "Q Under": 1.8
  },
  {
   "Data": "2027-01-02",
@@ -3329,7 +3717,11 @@
   "Elo Osp": null,
   "Max 1X2": 250,
   "Max AH": 250,
-  "Max OU": 250
+  "Max OU": 250,
+  "Q AH 1": 2.0,
+  "Q AH 2": 1.833,
+  "Q Over": 1.826,
+  "Q Under": 1.98
  },
  {
   "Data": "2027-01-02",
@@ -3363,7 +3755,11 @@
   "Elo Osp": null,
   "Max 1X2": 250,
   "Max AH": 250,
-  "Max OU": 250
+  "Max OU": 250,
+  "Q AH 1": 1.885,
+  "Q AH 2": 1.935,
+  "Q Over": 1.806,
+  "Q Under": 2.01
  },
  {
   "Data": "2027-01-02",
@@ -3397,7 +3793,11 @@
   "Elo Osp": null,
   "Max 1X2": 250,
   "Max AH": 250,
-  "Max OU": 250
+  "Max OU": 250,
+  "Q AH 1": 1.943,
+  "Q AH 2": 1.877,
+  "Q Over": 1.8,
+  "Q Under": 2.02
  },
  {
   "Data": "2027-01-02",
@@ -3431,7 +3831,11 @@
   "Elo Osp": null,
   "Max 1X2": 250,
   "Max AH": 250,
-  "Max OU": 250
+  "Max OU": 250,
+  "Q AH 1": 2.01,
+  "Q AH 2": 1.813,
+  "Q Over": 1.99,
+  "Q Under": 1.82
  },
  {
   "Data": "2027-01-02",
@@ -3465,7 +3869,11 @@
   "Elo Osp": null,
   "Max 1X2": 900,
   "Max AH": 900,
-  "Max OU": 600
+  "Max OU": 600,
+  "Q AH 1": 1.935,
+  "Q AH 2": 1.87,
+  "Q Over": 1.99,
+  "Q Under": 1.806
  },
  {
   "Data": "2027-01-02",
@@ -3499,7 +3907,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 1.952,
+  "Q AH 2": 1.84,
+  "Q Over": 1.781,
+  "Q Under": 2.02
  },
  {
   "Data": "2027-01-02",
@@ -3533,7 +3945,11 @@
   "Elo Osp": null,
   "Max 1X2": 150,
   "Max AH": 150,
-  "Max OU": 125
+  "Max OU": 125,
+  "Q AH 1": 1.862,
+  "Q AH 2": 1.962,
+  "Q Over": 1.885,
+  "Q Under": 1.917
  },
  {
   "Data": "2027-01-02",
@@ -3567,7 +3983,11 @@
   "Elo Osp": null,
   "Max 1X2": 4500,
   "Max AH": 4500,
-  "Max OU": 3000
+  "Max OU": 3000,
+  "Q AH 1": 2.12,
+  "Q AH 2": 1.813,
+  "Q Over": 1.87,
+  "Q Under": 2.02
  },
  {
   "Data": "2027-01-02",
@@ -3576,22 +3996,22 @@
   "Casa": "Bournemouth",
   "Ospite": "Aston Villa",
   "Q1 Apre": 2.16,
-  "Q1": 2.31,
+  "Q1": 2.3,
   "QX Apre": 3.74,
-  "QX": 3.79,
+  "QX": 3.7,
   "Q2 Apre": 3.05,
-  "Q2": 2.99,
-  "Drift 1": 6.94,
-  "Drift X": 1.34,
-  "Drift 2": -1.97,
-  "P1": 42.0,
-  "PX": 25.6,
-  "P2": 32.4,
+  "Q2": 3.07,
+  "Drift 1": 6.48,
+  "Drift X": -1.07,
+  "Drift 2": 0.66,
+  "P1": 42.2,
+  "PX": 26.2,
+  "P2": 31.6,
   "Margine": 3.1,
-  "P1 Shin": 42.2,
-  "PX Shin": 25.4,
-  "P2 Shin": 32.4,
-  "Mov": 1.7,
+  "P1 Shin": 42.4,
+  "PX Shin": 26.1,
+  "P2 Shin": 31.6,
+  "Mov": 1.5,
   "Notevole": false,
   "AH Apre": -0.25,
   "AH": -0.25,
@@ -3601,7 +4021,11 @@
   "Elo Osp": null,
   "Max 1X2": 4500,
   "Max AH": 4500,
-  "Max OU": 3000
+  "Max OU": 3000,
+  "Q AH 1": 2.01,
+  "Q AH 2": 1.901,
+  "Q Over": 1.935,
+  "Q Under": 1.952
  },
  {
   "Data": "2027-01-02",
@@ -3635,7 +4059,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 2.04,
+  "Q AH 2": 1.787,
+  "Q Over": 2.0,
+  "Q Under": 1.806
  },
  {
   "Data": "2027-01-02",
@@ -3669,7 +4097,11 @@
   "Elo Osp": null,
   "Max 1X2": 4500,
   "Max AH": 4500,
-  "Max OU": 3000
+  "Max OU": 3000,
+  "Q AH 1": 1.87,
+  "Q AH 2": 2.04,
+  "Q Over": 1.99,
+  "Q Under": 1.901
  },
  {
   "Data": "2027-01-02",
@@ -3703,7 +4135,11 @@
   "Elo Osp": null,
   "Max 1X2": 1200,
   "Max AH": 1200,
-  "Max OU": 900
+  "Max OU": 900,
+  "Q AH 1": 1.855,
+  "Q AH 2": 2.02,
+  "Q Over": 2.06,
+  "Q Under": 1.806
  },
  {
   "Data": "2027-01-02",
@@ -3737,7 +4173,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 2.05,
+  "Q AH 2": 1.758,
+  "Q Over": 1.826,
+  "Q Under": 1.962
  },
  {
   "Data": "2027-01-02",
@@ -3771,7 +4211,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 1.847,
+  "Q AH 2": 1.935,
+  "Q Over": 1.917,
+  "Q Under": 1.87
  },
  {
   "Data": "2027-01-02",
@@ -3805,7 +4249,11 @@
   "Elo Osp": null,
   "Max 1X2": 600,
   "Max AH": 600,
-  "Max OU": 450
+  "Max OU": 450,
+  "Q AH 1": 1.926,
+  "Q AH 2": 1.926,
+  "Q Over": 1.943,
+  "Q Under": 1.893
  },
  {
   "Data": "2027-01-02",
@@ -3839,7 +4287,11 @@
   "Elo Osp": null,
   "Max 1X2": 600,
   "Max AH": 600,
-  "Max OU": 450
+  "Max OU": 450,
+  "Q AH 1": 2.0,
+  "Q AH 2": 1.855,
+  "Q Over": 1.962,
+  "Q Under": 1.877
  },
  {
   "Data": "2027-01-02",
@@ -3873,7 +4325,11 @@
   "Elo Osp": null,
   "Max 1X2": 600,
   "Max AH": 600,
-  "Max OU": 450
+  "Max OU": 450,
+  "Q AH 1": 1.862,
+  "Q AH 2": 2.0,
+  "Q Over": 1.893,
+  "Q Under": 1.943
  },
  {
   "Data": "2027-01-02",
@@ -3907,7 +4363,11 @@
   "Elo Osp": null,
   "Max 1X2": 600,
   "Max AH": 600,
-  "Max OU": 450
+  "Max OU": 450,
+  "Q AH 1": 1.763,
+  "Q AH 2": 2.12,
+  "Q Over": 1.787,
+  "Q Under": 2.07
  },
  {
   "Data": "2027-01-02",
@@ -3941,7 +4401,11 @@
   "Elo Osp": null,
   "Max 1X2": 600,
   "Max AH": 600,
-  "Max OU": 450
+  "Max OU": 450,
+  "Q AH 1": 1.98,
+  "Q AH 2": 1.877,
+  "Q Over": 1.833,
+  "Q Under": 2.01
  },
  {
   "Data": "2027-01-02",
@@ -3975,7 +4439,11 @@
   "Elo Osp": null,
   "Max 1X2": 600,
   "Max AH": 600,
-  "Max OU": 450
+  "Max OU": 450,
+  "Q AH 1": 1.99,
+  "Q AH 2": 1.87,
+  "Q Over": 1.82,
+  "Q Under": 2.03
  },
  {
   "Data": "2027-01-02",
@@ -4009,7 +4477,11 @@
   "Elo Osp": null,
   "Max 1X2": 400,
   "Max AH": 400,
-  "Max OU": 300
+  "Max OU": 300,
+  "Q AH 1": 1.794,
+  "Q AH 2": 2.04,
+  "Q Over": 1.926,
+  "Q Under": 1.877
  },
  {
   "Data": "2027-01-02",
@@ -4043,7 +4515,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 1.971,
+  "Q AH 2": 1.82,
+  "Q Over": 1.893,
+  "Q Under": 1.893
  },
  {
   "Data": "2027-01-02",
@@ -4077,7 +4553,11 @@
   "Elo Osp": null,
   "Max 1X2": 4500,
   "Max AH": 4500,
-  "Max OU": 3000
+  "Max OU": 3000,
+  "Q AH 1": 1.826,
+  "Q AH 2": 2.1,
+  "Q Over": 2.02,
+  "Q Under": 1.87
  },
  {
   "Data": "2027-01-02",
@@ -4111,7 +4591,11 @@
   "Elo Osp": null,
   "Max 1X2": 3000,
   "Max AH": 3000,
-  "Max OU": 1500
+  "Max OU": 1500,
+  "Q AH 1": 2.12,
+  "Q AH 2": 1.806,
+  "Q Over": 2.08,
+  "Q Under": 1.826
  },
  {
   "Data": "2027-01-02",
@@ -4145,7 +4629,11 @@
   "Elo Osp": null,
   "Max 1X2": 3000,
   "Max AH": 3000,
-  "Max OU": 1500
+  "Max OU": 1500,
+  "Q AH 1": 1.962,
+  "Q AH 2": 1.943,
+  "Q Over": 1.847,
+  "Q Under": 2.05
  },
  {
   "Data": "2027-01-02",
@@ -4179,7 +4667,11 @@
   "Elo Osp": null,
   "Max 1X2": 3000,
   "Max AH": 3000,
-  "Max OU": 1500
+  "Max OU": 1500,
+  "Q AH 1": 1.8,
+  "Q AH 2": 2.14,
+  "Q Over": 2.09,
+  "Q Under": 1.82
  },
  {
   "Data": "2027-01-02",
@@ -4213,7 +4705,11 @@
   "Elo Osp": null,
   "Max 1X2": 3000,
   "Max AH": 3000,
-  "Max OU": 1500
+  "Max OU": 1500,
+  "Q AH 1": 1.901,
+  "Q AH 2": 2.01,
+  "Q Over": 1.952,
+  "Q Under": 1.935
  },
  {
   "Data": "2027-01-02",
@@ -4247,7 +4743,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 1.787,
+  "Q AH 2": 2.01,
+  "Q Over": 1.826,
+  "Q Under": 1.971
  },
  {
   "Data": "2027-01-02",
@@ -4281,7 +4781,11 @@
   "Elo Osp": null,
   "Max 1X2": 4500,
   "Max AH": 4500,
-  "Max OU": 3000
+  "Max OU": 3000,
+  "Q AH 1": 1.901,
+  "Q AH 2": 1.98,
+  "Q Over": 1.909,
+  "Q Under": 1.962
  },
  {
   "Data": "2027-01-02",
@@ -4315,7 +4819,11 @@
   "Elo Osp": null,
   "Max 1X2": 100,
   "Max AH": 100,
-  "Max OU": 100
+  "Max OU": 100,
+  "Q AH 1": 1.962,
+  "Q AH 2": 1.826,
+  "Q Over": 1.893,
+  "Q Under": 1.893
  },
  {
   "Data": "2027-01-02",
@@ -4349,7 +4857,11 @@
   "Elo Osp": null,
   "Max 1X2": 1200,
   "Max AH": 1200,
-  "Max OU": 900
+  "Max OU": 900,
+  "Q AH 1": 1.885,
+  "Q AH 2": 1.98,
+  "Q Over": 2.03,
+  "Q Under": 1.833
  },
  {
   "Data": "2027-01-02",
@@ -4383,6 +4895,10 @@
   "Elo Osp": null,
   "Max 1X2": 1200,
   "Max AH": 1200,
-  "Max OU": 900
+  "Max OU": 900,
+  "Q AH 1": 2.03,
+  "Q AH 2": 1.855,
+  "Q Over": 1.84,
+  "Q Under": 2.02
  }
 ]
