@@ -2291,6 +2291,42 @@
   }
   .dito-su svg { width: 22px; height: 22px; }
   :root[data-theme="light"] .dito-su.si { background: #0c4580; border-color: #fff; color: #fff; }
+  /* (285) IL PRONOSTICO IN EVIDENZA (1/1/2027, chiesto da Max): un riquadro
+     subito sotto le squadre col segno in grande e, a destra, quota equa e
+     probabilita'. Azzurro da giocare, verde con la V se uscito, rosso con la
+     X se no; grigio se manca il risultato o c'e' rimborso. */
+  .pron-box { --pb-f: #173d72; --pb-b: #5ea8ff; --pb-t: #8fc4ff; --pb-e: #d5e0f5; --pb-q: #fff;
+    display: flex; justify-content: space-between; align-items: center; gap: 10px; margin: 10px 0 8px; padding: 10px 14px;
+    border: 2px solid var(--pb-b); border-radius: 12px; background: var(--pb-f); }
+  .pron-box.vinto { --pb-f: #12483c; --pb-b: #43dc8c; --pb-t: #5ff0a4; }
+  .pron-box.perso { --pb-f: #4d2033; --pb-b: #ff6b7a; --pb-t: #ff98a3; }
+  .pron-box.neutro { --pb-f: #24344f; --pb-b: #6f819f; --pb-t: #d5e0f5; }
+  :root[data-theme="light"] .pron-box { --pb-f: #e3effd; --pb-b: #2f7fd6; --pb-t: #0b4a86; --pb-e: #41506a; --pb-q: #0f172a; }
+  :root[data-theme="light"] .pron-box.vinto { --pb-f: #def5e7; --pb-b: #16a34a; --pb-t: #116932; }
+  :root[data-theme="light"] .pron-box.perso { --pb-f: #fde6e8; --pb-b: #dc2626; --pb-t: #a81c1c; }
+  :root[data-theme="light"] .pron-box.neutro { --pb-f: #eef1f5; --pb-b: #94a3b8; --pb-t: #41506a; }
+  .pron-box .pb-sx { min-width: 0; }
+  .pron-box .pb-et { display: block; margin-bottom: 2px; color: var(--pb-e); font-size: .75rem; line-height: 1.2; }
+  .pron-box .pb-sel { display: block; color: var(--pb-t); font-size: 1.6rem; font-weight: 800; line-height: 1.12; letter-spacing: -.02em; overflow-wrap: break-word; }
+  .pron-box .pb-sel.lungo { font-size: 1.3rem; }
+  .pron-box .pb-segno { white-space: nowrap; }
+  .pron-box .pb-dx { flex: none; text-align: right; }
+  .pron-box .pb-q { display: block; color: var(--pb-q); font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 1.75rem; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+  .pron-box .pb-p { display: block; margin-top: 3px; color: var(--pb-t); font-size: .92rem; font-weight: 800; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  /* le quote dei book si riferiscono al riquadro: un po' piu' leggibili */
+  .pron-box ~ .bex-riga { font-size: .92rem; }
+  .pron-box ~ .bex-riga .bex b { font-size: 1rem; }
+  .pron-box ~ .calo-riga { margin-top: 4px; }
+  /* la riga che stacca Elo, barre e quote 1X2 (solo in colonna, e solo se
+     sotto c'e' davvero qualcosa) */
+  .pron-stacco { height: 1px; margin: 12px 0 10px; background: var(--bordo); }
+  .riga.compatta .pron-stacco, .pron-stacco:has(+ .prob-carta > .pc-merc:empty + .pc-elo:empty) { display: none; }
+  @media (min-width: 900px) { .pron-stacco { display: none; } }
+  /* "Tutte": il numero delle probabilita' sale nell'angolo, cosi' il
+     riquadro prende tutta la larghezza della scheda */
+  .riga.partitona.con-pron > details > summary { position: relative; }
+  .riga.partitona.con-pron > details > summary > .numero { position: absolute; top: 16px; right: 16px; }
+  .riga.partitona.con-pron > details > summary > .corpo > .alto { padding-right: 76px; min-height: 34px; align-content: flex-start; }
 </style>
 </head>
 <body>
@@ -4247,7 +4283,7 @@
           var i = mostrate.length; mostrate.push(r);
           // (238) il campionato lo dice gia' la testa della scheda; resta
           // sulla riga solo quando la riga E' la scheda (mercato, un esito)
-          return rigaPrezzo(r, i, !(mercato && g.length === 1));
+          return rigaPrezzo(r, i, !(mercato && g.length === 1), !(mercato && g.length === 1));
         }).join("");
         var scelte_ = g.filter(function (r) { return scelte[chiave(r)]; }).length;
         // L'esito della giocata IN SCHEDINA sulla scheda chiusa, come nella
@@ -4289,7 +4325,7 @@
         }
         // (173) fuori schedina niente segno a sinistra: basta il risultato colorato
         var epSegno = null;
-        return '<div class="riga partitona' + (scelte_ ? " scelta" : "") + (es ? " finita" : "") + (senzaPr ? " senza-pron" : "") + '">' +
+        return '<div class="riga partitona' + (scelte_ ? " scelta" : "") + (es ? " finita" : "") + (senzaPr ? " senza-pron" : " con-pron") + '">' +
           (es ? '<span class="spunta esito ' + esc(es) + '" title="' + titoloEs + '" aria-label="' + titoloEs + '">' + segnoEs + "</span>"
             : epSegno ? '<span class="spunta esito proposta" title="' + titoloEp + '" aria-label="' + titoloEp + '">' +
               (epSegno === "presa" ? "\u2713" : "\u2717") + "</span>" : "") +
@@ -4309,12 +4345,15 @@
             return fp ? '<span class="pill pill-marg ' + fp[0] + '" data-marg="' + fp[0] + '" title="' + esc(fp[1]) + ' \u00b7 tocca: solo queste">margine ' + f1(num(r0.Margine)) + "%</span>" : ""; })() +
           pillConsenso(g.filter(function (x) { return x._cons; })[0]) +
           (eAltroBook(r0.Fonte) ? '<span class="chip" title="Pinnacle non quota questa partita: prezzo da ' + esc(r0.Fonte) + '">quota ' + esc(r0.Fonte) + "</span>" : "") + "</div>" +
-          '<div class="partita">' + partitaHtml(r0.Casa, r0.Ospite, r0.Partita, campiRiga(r0)) + "</div>" + PROB_CARTA + sqHtml(r0) +
+          '<div class="partita">' + partitaHtml(r0.Casa, r0.Ospite, r0.Partita, campiRiga(r0)) + "</div>" +
             (senzaPr
-            ? '<div class="sel nessun-pron">Nessun pronostico dal 60% con quota equa almeno 1.40' + (scelte_ ? " · " + scelte_ + " nella multipla" : "") + "</div>"
-            : '<div class="sel">' + (pron ? "<b>Pronostico:</b> " : "<b>Proposta:</b> ") + '<span class="q-n' + (eVerde(num(top.Prob)) ? " verde" : "") + '">' + esc(etichettaSel(top)) +
-          " · " + f0(num(top.Prob)) + "%</span>" + (pron && equaDi(top) ? ' <span class="eq-pron">quota equa ' + f2(equaDi(top)) + "</span>" : "") +
-          (scelte_ ? " · " + scelte_ + " nella multipla" : "") + "</div>" + bexHtml(top) + caloHtml(top)) +
+            ? PROB_CARTA + sqHtml(r0) + '<div class="sel nessun-pron">Nessun pronostico dal 60% con quota equa almeno 1.40' + (scelte_ ? " · " + scelte_ + " nella multipla" : "") + "</div>"
+            // (285) il pronostico in evidenza, poi le quote dei book, poi il resto
+            : pronBox(pron ? "Pronostico" : "Proposta", top,
+                esTop === "presa" || esTop === "sbagliata" ? esTop : esTop || gol || (r0.Data && r0.Data < oggi()) ? "neutro" : "",
+                esTop ? "\u21ba" : r0.Data && r0.Data < oggi() && !gol ? "\u2013" : "") +
+              (scelte_ ? '<div class="sel">' + scelte_ + " nella multipla</div>" : "") +
+              bexHtml(top) + caloHtml(top) + PRON_STACCO + PROB_CARTA + sqHtml(r0)) +
           '</div><div class="numero"><b>' + g.length + "</b><span>" + (g.length === 1 ? "probabilità" : "probabilità") + "</span></div></summary>" +
           '<div class="dentro-partita">' +
           '<div class="info-api" data-casa="' + esc(r0.Casa || "") + '" data-ospite="' + esc(r0.Ospite || "") + '" data-ora="' + esc(r0.Ora || "") + '" data-id="' + esc(r0.ID_API || "") + '"></div>' +
@@ -5664,7 +5703,23 @@
     var grande = stato.sez === "prezzi" && stato.vista.prezzi === "schedina";      // nella Schedina piu' grandi
     return '<div class="bex-riga' + (grande ? " grande" : "") + '">' + pezzi.join(" \u00b7 ") + scartoHtml(meglio, eq) + "</div>";
   }
-  function rigaPrezzo(r, i, senzaLega) {
+  // (285) il riquadro del pronostico. esito: "presa", "sbagliata", "neutro"
+  // (rimborso o risultato mancante) o niente se e' da giocare.
+  function pronBox(et, r, esito, segno) {
+    var sel = etichettaSel(r), eq = equaDi(r), p = num(r.Prob);
+    var c = esito === "presa" ? " vinto" : esito === "sbagliata" ? " perso" : esito ? " neutro" : "";
+    var sg = esito === "presa" ? "\u2713" : esito === "sbagliata" ? "\u2717" : segno || "";
+    var t = esito === "presa" ? "vinto" : esito === "sbagliata" ? "perso" : segno === "\u21ba" ? "rimborso" : "risultato non disponibile";
+    return '<div class="pron-box' + c + '"><div class="pb-sx"><span class="pb-et">' + esc(et) + "</span>" +
+      '<b class="pb-sel' + (sel.length > 9 ? " lungo" : "") + '">' + esc(sel) +
+      (sg ? ' <span class="pb-segno" role="img" title="' + t + '" aria-label="' + t + '">' + sg + "</span>" : "") + "</b></div>" +
+      '<div class="pb-dx">' + (eq != null ? '<span class="pb-q" title="Quota equa">' + f2(eq) + "</span>" : "") +
+      (p != null ? '<span class="pb-p" title="Probabilit\u00e0">' + f0(p) + "%</span>" : "") + "</div></div>";
+  }
+  var PRON_STACCO = '<div class="pron-stacco"></div>';
+  // dentro: la riga sta dentro la scheda di una partita (un esito fra gli
+  // altri): resta piccola com'era, senza riquadro
+  function rigaPrezzo(r, i, senzaLega, dentro) {
     var prob = num(r.Prob), equa = num(r.Equa), marg = num(r.Margine);
     var linea = r.Linea_OU, gol = num(r.Gol_attesi), mov = num(r.Movimento);
     var merc = String(r.Mercato || ""), sel = String(r.Sel || "");
@@ -5751,7 +5806,7 @@
       '<div class="alto"><span>' + esc(r.Ora || "") + "</span>" +
       // Dentro la scheda della partita il punteggio sta gia' in testa.
       (gol && stato.vista.prezzi !== "partite" ? risHtml(gol, es || esR) : "") +
-      (r.Gruppo ? '<span class="chip">' + esc(r.Gruppo) + "</span>" : "") +
+      (dentro && r.Gruppo ? '<span class="chip">' + esc(r.Gruppo) + "</span>" : "") +
       // DA DOVE VIENE LA QUOTA (112), accanto al margine: e' il margine di
       // quel book. "più book" = la migliore fra piu' bookmaker.
       fonteQuotaHtml(r.Fonte, r) +
@@ -5761,11 +5816,17 @@
       (fid ? '<span class="pill pill-marg ' + fid[0] + '" data-marg="' + fid[0] + '" title="' + esc(fid[1]) + ' \u00b7 tocca: solo queste">margine ' + f1(marg) + "%</span>" : "") +
       (r._fresca ? '<span class="pill fresca" title="Quota Pinnacle aggiornata">\u21bb ' + esc(r._fresca) + "</span>" : "") +
       "</div>" +
-      '<div class="partita">' + partitaHtml(r.Casa, r.Ospite, r.Partita, campiRiga(r)) + "</div>" + PROB_CARTA +
-      '<div class="sel"><b class="esito-sel">' + esc(etichettaSel(r)) + "</b></div>" + bexHtml(r) + caloHtml(r) +
+      '<div class="partita">' + partitaHtml(r.Casa, r.Ospite, r.Partita, campiRiga(r)) + "</div>" +
+      (dentro
+        ? PROB_CARTA + '<div class="sel"><b class="esito-sel">' + esc(etichettaSel(r)) + "</b></div>" + bexHtml(r) + caloHtml(r)
+        // (285) nei Mercati sono tutte le probabilita', anche basse: li' il
+        // riquadro porta il nome del mercato e non "Pronostico"
+        : pronBox(stato.sez === "prezzi" && stato.vista.prezzi === "schedina" ? "Pronostico" : r.Gruppo || "Probabilit\u00e0", r,
+            esR === "presa" || esR === "sbagliata" ? esR : esR || gol || passata ? "neutro" : "",
+            esR ? "\u21ba" : passata && !gol ? "\u2013" : "") + bexHtml(r) + caloHtml(r) + PRON_STACCO + PROB_CARTA) +
       (prob != null ? '<div class="pbar"><i style="width:' + Math.min(100, prob) + '%"></i></div>' : "") +
       "</div>" +
-      '<div class="numero"><b>' + f2(equa) + "</b><span>" + pctNumero(prob, margineStretto(r)) + "</span></div>" +
+      (dentro ? '<div class="numero"><b>' + f2(equa) + "</b><span>" + pctNumero(prob, margineStretto(r)) + "</span></div>" : "") +
       "</summary>" +
       '<div class="dettaglio">' + det.join("") + "</div>" +
       "</details></div>";
