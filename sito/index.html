@@ -153,19 +153,21 @@
   .bex-riga.grande .bex b { font-size: .92rem; }
   .bex-riga .bex, .bex-riga .bex-scarto { white-space: nowrap; }
   /* (202) quote in calo */
-  .calo-riga { font-size: .78rem; color: var(--male); margin-top: 2px; }
+  /* (289) colori come nell'Excel: verde se la quota scende, rosso se sale */
+  .calo-riga { font-size: .78rem; color: var(--buono); margin-top: 2px; }
+  .calo-riga.sale { color: var(--male); }
   .calo-riga b { font-weight: 700; }
   .calo-riga .piccolo { color: var(--tenue); }
   .calo-filtro { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 4px 0 10px; }
-  .calo-filtro .chip-calo { padding: 7px 12px; border: 1px solid var(--bordo); border-radius: 9px; background: var(--scheda); color: var(--male);
+  .calo-filtro .chip-calo { padding: 7px 12px; border: 1px solid var(--bordo); border-radius: 9px; background: var(--scheda); color: var(--buono);
     font: inherit; font-size: .8rem; font-weight: 700; cursor: pointer; box-shadow: var(--ombra); }
-  .calo-filtro .chip-calo.attivo { border-color: var(--male); box-shadow: 0 0 0 1px var(--male), var(--ombra); }
+  .calo-filtro .chip-calo.attivo { border-color: var(--buono); box-shadow: 0 0 0 1px var(--buono), var(--ombra); }
   .calo-filtro .chip-calo:disabled { opacity: .5; cursor: default; }
   .calo-filtro .chip-link { font-size: .78rem; }
   .riga.calo .calo-esito { margin-top: 8px; padding: 8px 10px; border: 1px solid var(--bordo); border-radius: var(--raggio-sm); font-size: .86rem; line-height: 1.45; }
   .riga.calo .calo-esito.valore { border-color: var(--buono); background: var(--buono-tenue); }
   .riga.calo .ce-testa { font-weight: 700; }
-  .riga.calo .ce-testa .mv-giu { margin-left: 4px; }
+  .riga.calo .ce-testa .mv-su { margin-left: 4px; }
   .riga.calo .ce-book .calo-ok b { color: var(--buono); }
   .riga.calo .ce-giudizio { color: var(--tenue); font-size: .8rem; }
   .riga.calo .calo-esito.valore .ce-giudizio { color: var(--buono); font-weight: 600; }
@@ -2111,11 +2113,11 @@
   }
   :root[data-theme="light"] .altrove button.vai-altrove b,
   :root[data-theme="light"] .altrove button.vai-altrove > span:last-child { color: #dbe7f5 !important; }
-  /* "Quote in calo": il triangolo resta rosso chiaro; acceso, bianco con la scritta rossa */
-  :root[data-theme="light"] .calo-filtro .chip-calo { color: #ffd9d9 !important; }
+  /* "Quote in calo": (289) verde chiaro come le quote che scendono; acceso, bianco con la scritta verde */
+  :root[data-theme="light"] .calo-filtro .chip-calo { color: #c9f7da !important; }
   :root[data-theme="light"] .calo-filtro .chip-calo.attivo,
   :root[data-theme="light"] .calo-filtro .chip-calo.attivo:hover {
-    background: #fff !important; border-color: #fff !important; color: var(--male) !important; box-shadow: 0 6px 18px rgba(0,0,0,.22);
+    background: #fff !important; border-color: #fff !important; color: var(--buono) !important; box-shadow: 0 6px 18px rgba(0,0,0,.22);
   }
   :root[data-theme="light"] .multipla button:disabled, :root[data-theme="light"] .calo-filtro .chip-calo:disabled { opacity: .45; }
   :root[data-theme="light"] .sez-guscio::before {
@@ -2176,9 +2178,9 @@
   :root:not([data-theme="light"]) .multipla .reg-modo button[aria-pressed="true"] {
     background: #5ea8ff !important; border-color: #5ea8ff !important; color: #06182e !important; box-shadow: 0 6px 18px rgba(0,0,0,.35);
   }
-  :root:not([data-theme="light"]) .calo-filtro .chip-calo { color: #ffc2c5 !important; }
+  :root:not([data-theme="light"]) .calo-filtro .chip-calo { color: #b9f5d6 !important; }
   :root:not([data-theme="light"]) .calo-filtro .chip-calo.attivo {
-    background: #ff6b72 !important; border-color: #ff6b72 !important; color: #1a0608 !important;
+    background: #43e09d !important; border-color: #43e09d !important; color: #04210f !important;
   }
   :root:not([data-theme="light"]) .altrove button.vai-altrove b,
   :root:not([data-theme="light"]) .altrove button.vai-altrove > span:last-child { color: #dbe7f5 !important; }
@@ -4785,10 +4787,23 @@
     });
     return best;
   }
+  // (289) LA QUOTA CHE SALE (1/1/2027, Roma - Frosinone: 1.40 -> 1.49 e la
+  // scheda non diceva niente). Stessa soglia e stessa base del calo, solo su
+  // Pinnacle: il mercato crede meno al pronostico.
+  function prezzoInSalita(r) {
+    var m = num(r.Mov_Sel);
+    return m != null && m <= -CALO_PUNTI ? { d: -m } : null;
+  }
   // per il filtro: solo le partite ancora da giocare
   function inCaloAperto(r) { return nonIniziata(r) && !!prezzoInCalo(r); }
   function caloHtml(r) {
-    var c = r ? prezzoInCalo(r) : null;
+    var c = r ? prezzoInCalo(r) : null, su = r && !c ? prezzoInSalita(r) : null;
+    if (su) {
+      var ps = num(r.Prob), es = num(r.Equa);
+      return '<div class="calo-riga sale">\u25b2 <b>' + esc(etichettaSel(r)) + "</b> in salita su Pinnacle" +
+        (ps != null && es != null ? ": quota equa " + f2(100 / (ps + su.d)) + " \u2192 " + f2(es) : "") +
+        ' <span class="piccolo">(probabilit\u00e0 \u2212' + f1(su.d) + (r._movAo ? " punti dall\u2019apertura)" : " punti dalla prima lettura)") + "</span></div>";
+    }
     if (!c) return "";
     // (205) si dice QUALE quota scende: quella del pronostico, non l'1X2
     // della griglia prima/ora che sta sopra
@@ -8334,7 +8349,7 @@
         : "Sisal e Lottomatica sono già sotto l'equa nuova " + f2(c.eq) + ": niente da prendere.";
       return '<div class="calo-esito' + (c.valore ? " valore" : "") + '">' +
         '<div class="ce-testa"><b class="seg">' + c.s + "</b> " + esc(chi) +
-          ' <span class="mv-giu">\u25bc ' + f0((1 - c.eq / c.eq0) * 100) + "%</span></div>" +
+          ' <span class="mv-su">\u25bc ' + f0((1 - c.eq / c.eq0) * 100) + "%</span></div>" +
         '<div class="ce-pin">Quota equa <span class="piccolo">' + f2(c.eq0) + "</span> \u2192 <b>" + f2(c.eq) + "</b>" +
           ' <span class="piccolo">(probabilit\u00e0 +' + f1(c.d) + " punti)</span></div>" +
         (bk ? '<div class="ce-book">' + bk + "</div>" : "") +
