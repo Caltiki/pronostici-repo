@@ -2373,7 +2373,7 @@
      "Fonti d'accordo": Pinnacle, Sisal e Lottomatica per il pronostico del
      riquadro sopra. Il bordo azzurro segna la quota migliore fra i due book,
      con accanto lo scarto dalla quota equa. */
-  .pq-quote { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0 0 7px; }
+  .pq-quote { display: grid; grid-template-columns: repeat(3, minmax(min-content, 1fr)); gap: 8px; margin: 0 0 7px; }
   .pq-quote > div { border: 1px solid var(--bordo); border-radius: 8px; padding: 5px 4px; text-align: center; min-width: 0; }
   .pq-quote i { display: block; font-style: normal; font-size: .69rem; line-height: 1.35; color: var(--tenue); }
   .pq-quote b { font-size: 1rem; line-height: 1.35; color: var(--testo); font-variant-numeric: tabular-nums; }
@@ -2381,7 +2381,7 @@
   .pq-quote .meglio { border-color: #5ea8ff; box-shadow: inset 0 0 0 1px #5ea8ff; }
   :root[data-theme="light"] .pq-quote .meglio { border-color: #2f7fd6; box-shadow: inset 0 0 0 1px #2f7fd6; }
   .pq-quote .valore b { color: var(--buono); }
-  .pq-quote .bex-scarto { margin-left: 5px; font-size: .78rem; font-weight: 600; white-space: nowrap; color: var(--tenue); }
+  .pq-quote .bex-scarto { display: inline-block; margin: 0 1px 0 4px; font-size: .78rem; font-weight: 600; white-space: nowrap; color: var(--tenue); }
   .pq-quote .bex-scarto.su { color: var(--buono); }
   .pq-quote .bex-scarto.giu { color: var(--male); }
   /* (295) gli stessi riquadri nelle altre pagine: sopra c'e' scritto a quale
@@ -2390,10 +2390,24 @@
   .pq-segno .pq-quote { margin: 0; }
   .pq-segno .pq-et { font-size: .74rem; line-height: 1.35; color: var(--tenue); margin: 0 0 4px; }
   .pq-segno .pq-et b { color: var(--testo); font-weight: 700; }
-  .pq-segno .pq-quote .bex-scarto { margin-left: 4px; }
   .pin-tab + .pq-segno { margin: 12px 0 10px; }
+  /* (297) SUL TELEFONO I RIQUADRI STANNO SOTTO A TUTTO, larghi quanto la
+     scheda: nella colonna del testo, con la spunta a sinistra e il numero a
+     destra, "Lottomatica" usciva dal bordo (Max, 1/1/2027, pagina Elo) */
+  .riga summary.con-pq-largo { flex-wrap: wrap; row-gap: 8px; }
+  .riga summary > .pq-largo { flex: 0 0 100%; max-width: none; box-sizing: border-box; min-width: 0; margin: 0; }
   @media (max-width: 640px) {
+    .pq-quote, .fa-quote { gap: 5px; }
+    .pq-quote > div, .fa-quote > div { padding-left: 2px; padding-right: 2px; }
+    .fa-quote { grid-template-columns: repeat(3, minmax(min-content, 1fr)); }
     .pq-segno .pq-quote { gap: 5px; }
+    /* i caratteri seguono la larghezza: nome, prezzo e scarto stanno sempre
+       nel riquadro e su una riga, anche con il testo del telefono ingrandito */
+    #contenuto :is(.pq-quote, .fa-quote) > div > i { font-size: min(.69rem, 2.9vw); letter-spacing: -.01em; white-space: nowrap; }
+    #contenuto :is(.pq-quote, .fa-quote) > div > b { font-size: min(1rem, 4.4vw); }
+    #contenuto .pq-quote .bex-scarto { font-size: min(.78rem, 3.2vw); margin-left: 3px; }
+    #contenuto .calo-esito .pq-quote > div > b { font-size: min(.95rem, 4vw); }
+    #contenuto .calo-esito .pq-quote .bex-scarto { font-size: min(.78rem, 2.9vw); margin-left: 2px; }
     .pq-segno .pq-quote > div { padding: 5px 1px; }
     .pq-segno .pq-quote i { font-size: .63rem; letter-spacing: -.01em; }
     /* AsianOdds e Modello come Pinnacle (156): il numero grande va nell'angolo,
@@ -2404,7 +2418,29 @@
     #contenuto:is([data-sez="mercato"], [data-sez="modello"]) .riga > details > summary > .numero span { font-size: .62rem; display: block; }
     #contenuto:is([data-sez="mercato"], [data-sez="modello"]) .riga > details > summary > .corpo > .alto { padding-right: 112px; min-height: 38px; align-content: flex-start; }
   }
-  .cal-riga .pq-segno { max-width: 400px; margin: 6px 0 3px; }
+  .cal-riga > .pq-segno { grid-column: 2 / -1; width: 100%; max-width: 400px; margin: 0 0 3px; font-weight: 400; }
+  @media (max-width: 640px) {
+    .cal-riga > .pq-segno { grid-column: 1 / -1; max-width: none; }
+    .cal-riga { grid-template-columns: 48px minmax(0, 1fr) auto; }
+    .cal-prob > div.nw { white-space: normal; }
+  }
+  /* (297) SUL PC I RIQUADRI STANNO A DESTRA, dove prima c'era il vuoto (Max,
+     1/1/2027, Calendario): una colonna uguale per tutte le righe. Lo stesso in
+     "Fonti d'accordo" e "Quote in calo", che a destra non hanno le barre */
+  @media (min-width: 900px) {
+    .cal-riga:has(> .pq-segno) { grid-template-columns: 48px minmax(0, 1fr) auto 380px; column-gap: 12px; }
+    .cal-riga > .pq-segno { grid-column: 4; grid-row: 1; margin: 2px 0; }
+    .cal-riga:has(> .pq-segno) > .r { max-width: 190px; }
+    .cal-lega:has(.pq-segno) .cal-riga:not(:has(> .pq-segno)) > .r { margin-right: 392px; max-width: 190px; }
+  }
+  @media (min-width: 1100px) {
+    #contenuto .riga summary .corpo:is(:has(> .fa-quote), :has(> .calo-lista)) { display: grid; grid-template-columns: minmax(0, 1fr) 440px; column-gap: 24px; }
+    #contenuto .riga summary .corpo:is(:has(> .fa-quote), :has(> .calo-lista)) > * { grid-column: 1; }
+    #contenuto .riga summary .corpo:is(:has(> .fa-quote), :has(> .calo-lista)) > .alto { grid-column: 1 / -1; }
+    #contenuto .calo-lista > .calo-esito { max-width: none; }
+    #contenuto .calo-lista > .calo-esito:first-child { margin-top: 0; }
+    #contenuto .riga summary .corpo > :is(.fa-quote, .calo-lista) { grid-column: 2 !important; grid-row: 2 / span 6; align-self: center; width: 100%; max-width: none; margin: 0 !important; }
+  }
   /* (296) QUOTE IN CALO PIU' COMPATTE (Max, 1/1/2027): il blocco largo quanto
      serve, i riquadri come nelle altre pagine e l'apertura in una riga sotto */
   .riga.calo .calo-esito, .calo-esito { max-width: 440px; box-sizing: border-box; }
@@ -4279,6 +4315,7 @@
         (visibili.length - mostrate.length) + ")</button>";
     }
     $r.innerHTML = html;
+    pqPosto($r);
 
     var a = document.getElementById("altre");
     if (a) a.addEventListener("click", function () { stato.limite += PASSO; ridisegnaRighe(); });
@@ -6054,18 +6091,37 @@
   function pqCarta(riga, r) {
     if (stato.sez === "prezzi" || stato.sez === "pano" || !riga || riga.dataset.pq) return;
     var corpo = riga.querySelector("summary .corpo");
-    if (!corpo || corpo.querySelector(".pq-quote, .fa-quote")) return;
+    if (!corpo || riga.querySelector("summary .pq-quote, summary .fa-quote")) return;
     riga.dataset.pq = "1";
     var s = riga.querySelector("summary .segno"), seg = s ? s.textContent.trim().toUpperCase() : "";
     bexPin(r.Data).then(function () {
-      if (corpo.isConnected && !corpo.querySelector(".pq-quote")) corpo.insertAdjacentHTML("beforeend", pqSegno(r, seg));
+      if (!corpo.isConnected || riga.querySelector("summary .pq-quote")) return;
+      corpo.insertAdjacentHTML("beforeend", pqSegno(r, seg));
+      pqPosto(riga);
     });
   }
+  // (297) dove sta il blocco: in fondo alla colonna del testo sul PC, in una
+  // riga sua sotto tutta la scheda sul telefono. Si rimette a posto se lo
+  // schermo cambia larghezza (telefono girato).
+  var PQ_TEL = window.matchMedia ? window.matchMedia("(max-width: 640px)") : { matches: false };
+  function pqPosto(radice) {
+    (radice || $cont).querySelectorAll("summary .pq-segno, summary .fa-quote").forEach(function (el) {
+      var sm = el.closest("summary"), co = sm.querySelector(".corpo"), dove = PQ_TEL.matches ? sm : co;
+      if (!dove || el.parentNode === dove) return;
+      el.classList.toggle("pq-largo", PQ_TEL.matches);
+      sm.classList.toggle("con-pq-largo", PQ_TEL.matches);
+      dove.appendChild(el);
+    });
+  }
+  if (PQ_TEL.addEventListener) PQ_TEL.addEventListener("change", function () { pqPosto(); });
   function pqCalendario() {
     $cont.querySelectorAll(".mov-cal[data-pid]").forEach(function (el) {
       var r = PIN_G.perId[el.dataset.pid];
       el.removeAttribute("data-pid");
-      if (r) bexPin(r.Data).then(function () { if (el.isConnected) el.insertAdjacentHTML("afterend", pqSegno(r, "")); });
+      if (r) bexPin(r.Data).then(function () { if (!el.isConnected) return;
+        var riga = el.closest(".cal-riga");   // (297) sul PC a destra, sotto sugli schermi stretti
+        (riga || el).insertAdjacentHTML(riga ? "beforeend" : "afterend", pqSegno(r, ""));
+       });
     });
   }
   // (285) il riquadro del pronostico. esito: "presa", "sbagliata", "neutro"
@@ -8706,7 +8762,7 @@
         (r.Lega ? '<span class="chip chip-lega" data-lega="' + esc(r.Lega) + '" title="Tocca: solo le partite di questo campionato">' + esc(r.Lega) + "</span>" : "") +
         (r._form && r._form.titolari ? '<span class="pill stretto">formazioni</span>' : "") + "</div>" +
       '<div class="partita">' + partitaHtmlId(r.Casa, r.Ospite, r.ID_Casa, r.ID_Ospite, campiRiga(r)) + "</div>" +
-      esiti + "</div>" +
+      '<div class="calo-lista">' + esiti + "</div></div>" +
       '<div class="numero"><b>' + (top ? "\u2212" + f0((1 - top.eq / top.eq0) * 100) + "%" : "-") + "</b><span>quota equa sul " + esc(top ? top.s : "-") + "</span></div>" +
       "</summary>" +
       '<div class="dettaglio">' + det.join("") + "</div>" +
