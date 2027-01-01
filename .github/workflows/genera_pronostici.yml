@@ -14,8 +14,22 @@ name: Genera pronostici
 # Niente artifact: qui chiunque potrebbe scaricarli.
 #
 # Si avvia a mano: Actions -> Genera pronostici -> Run workflow.
+#
+# E PARTE DA SOLO DUE VOLTE AL GIORNO (1/1/2027), ora di Roma:
+#   mattina      dalle 9:11, quando ci sono le quote di Sisal e Lottomatica
+#                del giro delle 8:07 (pubblicate fra le 8:18 e le 8:52)
+#   pomeriggio   dalle 14:11, dopo il giro quote delle 13:07 (13:21-13:56)
+# GitHub ritarda i giri programmati e a volte li salta: per questo ogni
+# giro ha piu' tentativi. Il job 'controllo' fa passare solo il primo
+# utile; gli altri si fermano in pochi secondi senza mandare niente. Se un
+# giro fallisce, il tentativo dopo ci riprova.
+# Gli orari qui sotto sono UTC. L'ora legale non richiede modifiche: i
+# tentativi coprono tutte e due le stagioni e 'controllo' guarda l'ora di Roma.
 # =========================================================
 on:
+  schedule:
+    - cron: '11,41 7-9 * * *'      # mattina
+    - cron: '11,41 12-14 * * *'    # pomeriggio
   workflow_dispatch:
     inputs:
       min_fonti:
@@ -32,7 +46,62 @@ permissions:
   contents: read
 
 jobs:
+  # Serve davvero questo giro? A mano sempre. Da solo: una volta la mattina
+  # e una il pomeriggio. 'concurrency' mette in fila i giri, quindi qui il
+  # precedente e' gia' finito. Nel dubbio si parte: meglio un Excel in piu'.
+  controllo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    outputs:
+      parti: ${{ steps.serve.outputs.parti }}
+    steps:
+      - name: Serve questo giro?
+        id: serve
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENTO: ${{ github.event_name }}
+        run: |
+          python3 - << 'EOF'
+          import json, os, urllib.parse, urllib.request
+          from datetime import datetime, timezone
+          from zoneinfo import ZoneInfo
+
+          def decidi():
+              if os.environ["EVENTO"] != "schedule":
+                  return True, "avviato a mano"
+              ora = datetime.now(ZoneInfo("Europe/Rome"))
+              mattina = ora.replace(hour=8, minute=55, second=0, microsecond=0)
+              pomeriggio = ora.replace(hour=13, minute=58, second=0, microsecond=0)
+              if ora < mattina:
+                  return False, "troppo presto, le quote del mattino non ci sono ancora"
+              nome, inizio = ("pomeriggio", pomeriggio) if ora >= pomeriggio else ("mattina", mattina)
+              da = inizio.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+              url = "{}/repos/{}/actions/workflows/genera_pronostici.yml/runs?{}".format(
+                  os.environ["GITHUB_API_URL"], os.environ["GITHUB_REPOSITORY"],
+                  urllib.parse.urlencode({"status": "success", "created": ">=" + da, "per_page": 20}))
+              try:
+                  req = urllib.request.Request(url, headers={
+                      "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                      "Accept": "application/vnd.github+json"})
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      riusciti = json.load(r)["total_count"]
+              except Exception as e:
+                  return True, "elenco dei giri non leggibile ({}), nel dubbio si parte".format(type(e).__name__)
+              if riusciti:
+                  return False, "il giro di {} c'e' gia' stato".format(nome)
+              return True, "giro di {}".format(nome)
+
+          parti, perche = decidi()
+          print("{}: {}".format("SI PARTE" if parti else "FERMO", perche))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("parti={}\n".format("si" if parti else "no"))
+          EOF
+
   genera:
+    needs: controllo
+    if: needs.controllo.outputs.parti == 'si'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
