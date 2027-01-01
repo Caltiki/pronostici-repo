@@ -2706,6 +2706,9 @@
         if (!r.ok) throw new Error((nome || file) + ": risposta " + r.status);
         return r.json().then(riparaTesti);
       });
+      // (291) il file Pinnacle del giorno esce di qui gia' con l'1X2 piu' recente
+      var gPin = /^pinnacle_(\d{4}-\d{2}-\d{2})(\.json)?$/.exec(nome || "");
+      if (gPin) cache[file] = cache[file].then(function (l) { return conDiretto(l, gPin[1]); });
       // Un errore non deve restare in cache: al prossimo giro si riprova.
       cache[file].catch(function () { delete cache[file]; });
     }
@@ -7889,6 +7892,156 @@
       return g.year + "-" + g.month + "-" + g.day + " " + (g.hour === "24" ? "00" : g.hour) + ":" + g.minute;
     } catch (e) { return null; }
   }
+  // (291) L'1X2 DA PINNACLE DIRETTO (1/1/2027). Il fornitore dei dati rilegge
+  // Pinnacle ogni qualche ora: Roma - Frosinone era a 1.46 delle 04:03 con
+  // Pinnacle gia' a 1.49. Il server legge il sito di Pinnacle ogni ora
+  // (pinnacledir_<data>.json): dove quella lettura e' piu' recente del prezzo
+  // del fornitore, quote, probabilita' e margine dell'1X2 si prendono da li',
+  // in tutte le pagine. Linee Under/Over, Gol/NoGol quotato e prima lettura
+  // restano del fornitore. Stesse regole di prezzi_equi.py (Diretto). Se il
+  // file manca, e' vecchio o la partita non si riconosce, non cambia niente.
+  // Se pinnacledir_ sparisce si legge asianodds_, ma solo le righe con
+  // "Q Over", che scrive lo stesso programma e non AsianOdds.
+  // DIRETTO_1X2 = false torna a prima.
+  var DIRETTO_1X2 = true, DIR_ORE = 12, DIR_PONTE_MIN = 75;
+  function msRoma(t) {                    // "2027-01-01 12:11" ora di Roma -> ms
+    var u = Date.parse(String(t || "").slice(0, 16).replace(" ", "T") + ":00Z");
+    if (isNaN(u)) return null;
+    for (var h = 1; h <= 2; h++) if (romaDaIso(new Date(u - h * 3600000).toISOString()) === String(t).slice(0, 16).replace("T", " ")) return u - h * 3600000;
+    return u - 3600000;
+  }
+  function conDiretto(righe, d) {
+    if (!DIRETTO_1X2 || !Array.isArray(righe) || d < oggi()) return righe;
+    var b = Math.floor(Date.now() / 600000);
+    var prova = function (nome) {
+      return leggiUrl(BASE + nome + "_index.json?t=" + b, nome + "_index").then(function (ix) {
+        var ms = msRoma(ix && ix.updated);
+        if (ms == null || Date.now() - ms > DIR_ORE * 3600000) return null;
+        return leggiUrl(BASE + nome + "_" + d + ".json?t=" + b, nome + "_" + d).then(function (l) {
+          l = (Array.isArray(l) ? l : []).filter(function (x) { return x && (nome !== "asianodds" || "Q Over" in x); });
+          return { ms: ms, letto: String(ix.updated).slice(0, 16), righe: l };
+        }, function () { return { ms: ms, letto: "", righe: [] }; });
+      }, function () { return null; });
+    };
+    var c = prova("pinnacledir").then(function (x) { return x || prova("asianodds"); }).then(function (dir) {
+      if (dir && dir.righe.length) righe.forEach(function (r) { applicaDiretto(r, dir); });
+      return righe;
+    }).catch(function () { return righe; });
+    // se il file diretto non arriva non si tiene ferma la pagina
+    return Promise.race([c, new Promise(function (ok) { setTimeout(function () { ok(righe); }, 6000); })]);
+  }
+  // come simile(), ma "Wigan" e "Wigan Athletic" sono la stessa squadra:
+  // un nome e' l'inizio dell'altro e in piu' non c'e' donne, giovani, riserve
+  function simileDir(a, b) {
+    var v = simile(a, b);
+    var pul = function (t) { return String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim(); };
+    a = pul(a); b = pul(b);
+    var corto = a.length <= b.length ? a : b, lungo = corto === a ? b : a;
+    if (corto.length >= 4 && lungo.indexOf(corto + " ") === 0 && !/\b(w|women|ladies|femminile|u\d\d|b|ii|res|reserves|youth)\b/.test(lungo.slice(corto.length))) v = Math.max(v, 0.8);
+    return v;
+  }
+  function applicaDiretto(r, dir) {
+    if (!r || !r.Ora || !nonIniziata(r)) return;
+    var pv = [num(r["P1 Shin"]), num(r["PX Shin"]), num(r["P2 Shin"])];
+    if (pv.some(function (v) { return v == null; })) return;
+    // "Aggiornato" (UTC) e' l'ora del prezzo, "Letto" quella in cui si e' scaricato
+    var ms = r.Aggiornato ? Date.parse(String(r.Aggiornato).slice(0, 16).replace(" ", "T") + ":00Z") : msRoma(r.Letto);
+    if (ms != null && !isNaN(ms) && ms >= dir.ms) return;
+    var cand = [];
+    dir.righe.forEach(function (x) {
+      if (String(x.Ora || "").slice(0, 5) !== String(r.Ora).slice(0, 5)) return;
+      var p = [num(x["P1 Shin"]), num(x["PX Shin"]), num(x["P2 Shin"])], q = [num(x.Q1), num(x.QX), num(x.Q2)];
+      if (p.some(function (v) { return v == null || v <= 0; }) || q.some(function (v) { return v == null || v <= 1; })) return;
+      var sc = simileDir(r.Casa, x.Casa), so = simileDir(r.Ospite, x.Ospite);
+      var scarto = Math.max(Math.abs(p[0] - pv[0]), Math.abs(p[1] - pv[1]), Math.abs(p[2] - pv[2]));
+      var due = Math.min(sc, so) >= 0.5 && (sc + so) / 2 >= BEX_SOGLIA;
+      if (due ? scarto <= 25 : Math.max(sc, so) >= 0.75 && scarto <= 6) cand.push({ x: x, p: p, q: q, due: due });
+    });
+    var sicure = cand.filter(function (c) { return c.due; });
+    if (sicure.length) cand = sicure;
+    if (cand.length !== 1) return;
+    var c = cand[0];
+    r["P1 Shin"] = c.p[0]; r["PX Shin"] = c.p[1]; r["P2 Shin"] = c.p[2];
+    r.Q1 = c.q[0]; r.QX = c.q[1]; r.Q2 = c.q[2];
+    if (num(c.x.Margine) != null) r.Margine = num(c.x.Margine);
+    r.Letto = dir.letto; r._dir = dir.letto;
+  }
+  // I PRONOSTICI CON L'1X2 PIU' RECENTE. I prezzi si calcolano poche volte al
+  // giorno (prezzi_equi.py); qui, sulle partite con l'1X2 da Pinnacle diretto,
+  // si rifanno con le sue stesse formule il segno, le combo e il Gol/NoGol non
+  // quotato. I gol attesi (linea Under/Over) restano quelli del calcolo.
+  var CAL_PUNTI = [[0, -0.6], [0.05, -0.8], [0.15, -0.8], [0.25, -0.2], [0.35, -0.2], [0.45, 0.3], [0.55, 0.6],
+    [0.65, 1.5], [0.75, 1.8], [0.85, 0.8], [0.95, 0], [1, 0]];
+  function calibra1x2(p) {
+    var c = p.map(function (v) {
+      var x = v / 100, k = 0;
+      for (var i = 0; i + 1 < CAL_PUNTI.length; i++) {
+        var a = CAL_PUNTI[i], b = CAL_PUNTI[i + 1];
+        if (a[0] <= x && x <= b[0]) { k = a[1] + (b[1] - a[1]) * (x - a[0]) / (b[0] - a[0]); break; }
+      }
+      return Math.max(0.1, v + k);
+    }), t = c[0] + c[1] + c[2];
+    return c.map(function (v) { return 100 * v / t; });
+  }
+  function grigliaGol(lt, p1) {
+    var pois = function (l) { var o = [Math.exp(-l)]; for (var k = 1; k < 13; k++) o[k] = o[k - 1] * l / k; return o; };
+    var lo = 0.01, hi = 0.99, A, B;
+    for (var i = 0; i < 50; i++) {
+      var q = (lo + hi) / 2, v = 0, cum = 0;
+      A = pois(lt * q); B = pois(lt * (1 - q));
+      for (var a = 1; a < 13; a++) { cum += B[a - 1]; v += A[a] * cum; }
+      if (v < p1) lo = q; else hi = q;
+    }
+    return function (cond) {
+      var s = 0;
+      for (var a = 0; a < 13; a++) for (var b = 0; b < 13; b++) if (cond(a, b)) s += A[a] * B[b];
+      return s;
+    };
+  }
+  function condGol(sel) {
+    var t = String(sel || "").split("+"), sg = t[0].trim(), g = (t[1] || "").trim(), m = /^(Over|Under) (\d+(?:\.\d+)?)$/.exec(g);
+    var S = { "1": function (a, b) { return a > b; }, "2": function (a, b) { return a < b; },
+      "1X": function (a, b) { return a >= b; }, "X2": function (a, b) { return a <= b; } }[sg];
+    var G = m ? function (a, b) { return m[1] === "Over" ? a + b > +m[2] : a + b < +m[2]; }
+      : g === "Gol" ? function (a, b) { return a >= 1 && b >= 1; } : g === "NoGol" ? function (a, b) { return a === 0 || b === 0; } : null;
+    return S && G ? function (a, b) { return S(a, b) && G(a, b); } : null;
+  }
+  function prezziDaDiretto(righe, perId) {
+    var fatte = {};
+    righe.forEach(function (r) {
+      var pin = r && r.Fonte === "Pinnacle" && r.ID_API != null ? perId[String(r.ID_API)] : null;
+      if (!pin || !pin._dir || !nonIniziata(r)) return;
+      var k = String(r.ID_API), f = fatte[k], lt = num(r.Gol_attesi);
+      if (!f) {
+        var g = [num(pin["P1 Shin"]), num(pin["PX Shin"]), num(pin["P2 Shin"])];
+        if (g.some(function (v) { return v == null; })) return;
+        f = fatte[k] = { g: g, p: calibra1x2(g) };
+      }
+      var p = null, sg = String(r.Sel || "").split("+")[0].trim(), i = { "1": 0, "X": 1, "2": 2 };
+      if (r.Mercato === "1X2") p = sg in i ? f.p[i[sg]] / 100 : null;
+      else if (lt > 0 && (r.Mercato === "Esito + Gol" || (r.Mercato === "BTTS" && num(pin["P Gol"]) == null))) {
+        if (!f.P) f.P = grigliaGol(lt, f.p[0] / 100);
+        if (r.Mercato === "BTTS") { p = f.P(function (a, b) { return a >= 1 && b >= 1; }); if (r.Sel === "NoGol") p = 1 - p; }
+        else { var c = condGol(r.Sel); p = c ? f.P(c) : null; }
+      }
+      if (num(pin.Margine) != null) r.Margine = num(pin.Margine);
+      if (p == null || !(p > 0.01 && p < 0.995)) return;
+      if (r._probCalc == null) r._probCalc = num(r.Prob);
+      r.Prob = Math.round(p * 1000) / 10; r.Equa = Math.round(100 / p) / 100;
+      if (r.Mercato === "1X2") {
+        r._prob_giro = r._probCalc;
+        // l'ora accanto al prezzo solo se e' cambiato dall'ultimo calcolo
+        r._fresca = Math.abs(r.Prob - r._probCalc) >= 0.1 ? String(pin.Letto || "").slice(11, 16) : null;
+      }
+      var pr = pin.Prima, m = null;
+      if (Array.isArray(pr) && num(pr[0]) != null && num(pr[1]) != null && num(pr[2]) != null) {
+        var mv = { "1": f.g[0] - num(pr[0]), "X": f.g[1] - num(pr[1]), "2": f.g[2] - num(pr[2]) };
+        if (sg in mv) m = mv[sg]; else if (sg === "1X" || sg === "X2" || sg === "12") m = mv[sg[0]] + mv[sg[1]];
+      }
+      if (m != null && isFinite(m)) r.Mov_Sel = Math.round(m * 10) / 10;
+      r._movAo = false;
+    });
+  }
   function applicaFresche(righe, fq) {
     var q = fq && fq.quote;
     if (!q) return righe;
@@ -7897,6 +8050,10 @@
       if (!x || !Array.isArray(x.q) || !Array.isArray(x.p)) return;
       var letto = romaDaIso(x.t);
       if (!letto || (r.Letto && String(r.Letto).slice(0, 16) >= letto)) return;
+      // (291) il ponte rilegge il prezzo del fornitore, che puo' essere di ore
+      // prima: vince su Pinnacle diretto solo se questo e' rimasto indietro
+      if (r._dir && msRoma(letto) - msRoma(r._dir) < DIR_PONTE_MIN * 60000) return;
+      r._dir = null;
       r.Q1 = x.q[0]; r.QX = x.q[1]; r.Q2 = x.q[2];
       r["P1 Shin"] = x.p[0]; r["PX Shin"] = x.p[1]; r["P2 Shin"] = x.p[2];
       if (x.m != null) r.Margine = x.m;
@@ -14406,6 +14563,7 @@
     ]).then(function (a) {
       var perId = {};
       (Array.isArray(a[1]) ? a[1] : []).forEach(function (x) { if (x && x.ID_API != null) perId[String(x.ID_API)] = x; });
+      prezziDaDiretto(righe, perId);     // (291)
       righe.forEach(function (r) {
         if (!r || r.ID_API == null || r._movAo) return;
         var pin = perId[String(r.ID_API)], ao = pin ? aoApertura(pin) : null;
