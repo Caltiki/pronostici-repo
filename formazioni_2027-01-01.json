@@ -3303,7 +3303,42 @@
     "partite_squadra": 24,
     "quota_gol": 0
    }
-  ]
+  ],
+  "titolari": {
+   "Burnley": {
+    "modulo": "4-3-3",
+    "titolari": [
+     "M. Weiß",
+     "O. Sonne",
+     "A. Ahmedhodžić",
+     "Igor",
+     "C. Roberts",
+     "J. Laurent",
+     "Max Alleyne",
+     "U. Raghouber",
+     "L. Ramazani",
+     "A. Ramsey",
+     "J. Banel"
+    ]
+   },
+   "Sheffield Utd": {
+    "modulo": "4-4-2",
+    "titolari": [
+     "M. Cooper",
+     "H. Choudhury",
+     "J. Tanganga",
+     "L. Kitching",
+     "R. Norrington-Davies",
+     "R. Donovan",
+     "Sydie Peck",
+     "O. Arblaster",
+     "H. Burrows",
+     "B. Brereton",
+     "J. Ayew"
+    ]
+   }
+  },
+  "partita": "Burnley - Sheffield Utd"
  },
  "1557552": {
   "assenti": [
@@ -3925,5 +3960,42 @@
    }
   },
   "partita": "Al-Nassr - Al-Hilal Saudi FC"
+ },
+ "1576056": {
+  "titolari": {
+   "Colwyn Bay": {
+    "modulo": "",
+    "titolari": [
+     "C. Bratley",
+     "M. Halstead",
+     "J. Williams",
+     "E. Roberts",
+     "D. Poole",
+     "J. Kenny",
+     "G. Hughes",
+     "S. Forde",
+     "J. Davies",
+     "A. Davies",
+     "L. Sirrell"
+    ]
+   },
+   "Caernarfon Town": {
+    "modulo": "",
+    "titolari": [
+     "C. Roberts",
+     "H. Charsley",
+     "Z. Clarke",
+     "N. Edwards",
+     "C. Marriott",
+     "Paulo Mendes",
+     "B. Nash",
+     "D. Smith",
+     "O. Zanzala",
+     "J. Piggott",
+     "R. Sears"
+    ]
+   }
+  },
+  "partita": "Colwyn Bay - Caernarfon Town"
  }
 }
