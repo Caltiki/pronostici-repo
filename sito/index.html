@@ -2384,6 +2384,38 @@
   .pq-quote .bex-scarto { margin-left: 5px; font-size: .78rem; font-weight: 600; white-space: nowrap; color: var(--tenue); }
   .pq-quote .bex-scarto.su { color: var(--buono); }
   .pq-quote .bex-scarto.giu { color: var(--male); }
+  /* (295) gli stessi riquadri nelle altre pagine: sopra c'e' scritto a quale
+     segno si riferiscono, larghi come in "Fonti d'accordo" */
+  .pq-segno { max-width: 460px; margin: 8px 0 2px; }
+  .pq-segno .pq-quote { margin: 0; }
+  .pq-segno .pq-et { font-size: .74rem; line-height: 1.35; color: var(--tenue); margin: 0 0 4px; }
+  .pq-segno .pq-et b { color: var(--testo); font-weight: 700; }
+  .pq-segno .pq-quote .bex-scarto { margin-left: 4px; }
+  .pin-tab + .pq-segno { margin: 12px 0 10px; }
+  @media (max-width: 640px) {
+    .pq-segno .pq-quote { gap: 5px; }
+    .pq-segno .pq-quote > div { padding: 5px 1px; }
+    .pq-segno .pq-quote i { font-size: .63rem; letter-spacing: -.01em; }
+    /* AsianOdds e Modello come Pinnacle (156): il numero grande va nell'angolo,
+       altrimenti sul telefono i riquadri non ci stanno */
+    #contenuto:is([data-sez="mercato"], [data-sez="modello"]) .riga > details > summary { position: relative; }
+    #contenuto:is([data-sez="mercato"], [data-sez="modello"]) .riga > details > summary > .numero { position: absolute; top: 12px; right: 16px; min-width: 0; margin: 0; text-align: right; }
+    #contenuto:is([data-sez="mercato"], [data-sez="modello"]) .riga > details > summary > .numero b { font-size: 1.25rem; line-height: 1.1; }
+    #contenuto:is([data-sez="mercato"], [data-sez="modello"]) .riga > details > summary > .numero span { font-size: .62rem; display: block; }
+    #contenuto:is([data-sez="mercato"], [data-sez="modello"]) .riga > details > summary > .corpo > .alto { padding-right: 112px; min-height: 38px; align-content: flex-start; }
+  }
+  .cal-riga .pq-segno { max-width: 400px; margin: 6px 0 3px; }
+  /* (296) QUOTE IN CALO PIU' COMPATTE (Max, 1/1/2027): il blocco largo quanto
+     serve, i riquadri come nelle altre pagine e l'apertura in una riga sotto */
+  .riga.calo .calo-esito, .calo-esito { max-width: 440px; box-sizing: border-box; }
+  #contenuto .riga .calo-esito { margin-top: 6px; padding: 6px 9px; font-size: .8rem; line-height: 1.4; }
+  .calo-esito .ce-su { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; }
+  .calo-esito .pq-quote { gap: 6px; margin: 4px 0 3px; }
+  .calo-esito .pq-quote > div { padding: 2px 2px 3px; }
+  .calo-esito .pq-quote i { font-size: .65rem; }
+  .calo-esito .pq-quote b { font-size: .95rem; }
+  .calo-esito .ce-ap { font-size: .72rem; color: var(--tenue); }
+  #contenuto .calo-esito .ce-giudizio { font-size: .74rem; }
   /* la riga che stacca Elo, barre e quote 1X2 (solo in colonna, e solo se
      sotto c'e' davvero qualcosa) */
   .pron-stacco { height: 1px; margin: 12px 0 10px; background: var(--bordo); }
@@ -5971,19 +6003,20 @@
   // (293) i tre riquadri sotto il pronostico. Una quota che manca e' un
   // trattino; se mancano tutte e tre non si mostra niente.
   function quoteBoxHtml(r) {
-    var eq = equaDi(r), pin = quotaPin(r), meglio = null;
-    var libri = BEX_BOOK.map(function (b) {
-      var x = quotaBook(r, b);
-      if (x && (meglio == null || x.q > meglio)) meglio = x.q;
-      return [b, x];
-    });
+    var eq = equaDi(r), pin = quotaPin(r), libri = BEX_BOOK.map(function (b) { return [b, quotaBook(r, b)]; });
+    return pqBox(pin, eq, libri, "quota non disponibile per questo esito");
+  }
+  // i riquadri: quota Pinnacle, quota equa, [[book, {q, a}], ...]
+  function pqBox(pin, eq, libri, senzaPin) {
+    var meglio = null;
+    libri.forEach(function (l) { if (l[1] && (meglio == null || l[1].q > meglio)) meglio = l[1].q; });
     if (pin == null && meglio == null) return "";
     var casella = function (n, q, cl, tit, dopo) {
       return '<div class="' + (q == null ? "manca" : cl) + '" title="' + esc(tit) + '"><i>' + esc(n) + "</i><b>" +
         (q == null ? "\u2013" : f2(q)) + "</b>" + (dopo || "") + "</div>";
     };
     return '<div class="pq-quote">' +
-      casella("Pinnacle", pin, "", pin == null ? "Pinnacle: quota non disponibile per questo esito" : "Pinnacle " + f2(pin) + ", col suo margine") +
+      casella("Pinnacle", pin, "", "Pinnacle" + (pin == null ? ": " + (senzaPin || "quota non disponibile") : " " + f2(pin) + ", col suo margine")) +
       libri.map(function (l) {
         var b = l[0], x = l[1];
         if (!x) return casella(b, null, "", b + ": quota non letta");
@@ -5991,8 +6024,49 @@
         return casella(b, x.q, (top ? "meglio" : "") + (val ? " valore" : ""),
           b + " " + f2(x.q) + (x.a != null ? " (apertura " + f2(x.a) + ")" : "") +
             (eq != null ? (val ? ": paga pi\u00f9 della quota equa " : x.q === eq ? ": uguale alla quota equa " : ": sotto la quota equa ") + f2(eq) : ""),
-          top ? scartoHtml(x.q, eq) : "");
+          top ? "<wbr>" + scartoHtml(x.q, eq) : "");
       }).join("") + "</div>";
+  }
+  // (295) I RIQUADRI NELLE ALTRE PAGINE (chiesto da Max, 1/1/2027): le quote
+  // 1X2 per il segno indicato dalla riga. Dove la pagina non da' un segno
+  // secco (Calendario, doppie) vale il favorito di Pinnacle, e c'e' scritto.
+  // r: riga Pinnacle, con r._bex se la partita e' su BetExplorer.
+  function pqSegno(r, seg) {
+    var p = [num(r["P1 Shin"]), num(r["PX Shin"]), num(r["P2 Shin"])], suo = /^[1X2]$/.test(seg || "");
+    if (!suo) {
+      if (p.some(function (v) { return v == null; })) return "";
+      seg = "1X2"[p.indexOf(Math.max.apply(null, p))];
+    }
+    var pr = p["1X2".indexOf(seg)], q = num(r["Q" + seg]);
+    var h = pqBox(q != null && q > 1 ? q : null, pr > 0 ? 100 / pr : null, BEX_BOOK.map(function (b) {
+      return [b, quotaBook({ _bex: r._bex, Mercato: "1X2", Sel: seg }, b)];
+    }));
+    return h ? '<div class="pq-segno"><div class="pq-et">Quote <b>' + articolo(seg) + "</b>" + (suo ? "" : ", favorito di Pinnacle") + "</div>" + h + "</div>" : "";
+  }
+  // Sisal e Lottomatica per le partite Pinnacle di un giorno, una volta sola
+  var BEX_PIN = {};
+  function bexPin(d) {
+    if (!BEX_PIN[d]) BEX_PIN[d] = conBex(PIN_G.lista.filter(function (r) { return r.Data === d; }), d).catch(function () { return null; });
+    return BEX_PIN[d];
+  }
+  // in fondo alla scheda chiusa della partita. Restano fuori i Pronostici
+  // (hanno i loro, sul pronostico consigliato) e "Fonti d'accordo".
+  function pqCarta(riga, r) {
+    if (stato.sez === "prezzi" || stato.sez === "pano" || !riga || riga.dataset.pq) return;
+    var corpo = riga.querySelector("summary .corpo");
+    if (!corpo || corpo.querySelector(".pq-quote, .fa-quote")) return;
+    riga.dataset.pq = "1";
+    var s = riga.querySelector("summary .segno"), seg = s ? s.textContent.trim().toUpperCase() : "";
+    bexPin(r.Data).then(function () {
+      if (corpo.isConnected && !corpo.querySelector(".pq-quote")) corpo.insertAdjacentHTML("beforeend", pqSegno(r, seg));
+    });
+  }
+  function pqCalendario() {
+    $cont.querySelectorAll(".mov-cal[data-pid]").forEach(function (el) {
+      var r = PIN_G.perId[el.dataset.pid];
+      el.removeAttribute("data-pid");
+      if (r) bexPin(r.Data).then(function () { if (el.isConnected) el.insertAdjacentHTML("afterend", pqSegno(r, "")); });
+    });
   }
   // (285) il riquadro del pronostico. esito: "presa", "sbagliata", "neutro"
   // (rimborso o risultato mancante) o niente se e' da giocare.
@@ -8602,20 +8676,21 @@
     var cal = (r._calo || []).slice().sort(function (a, b) { return (b.valore - a.valore) || (b.d - a.d); });
     var esiti = cal.map(function (c) {
       var chi = c.s === "1" ? r.Casa : c.s === "2" ? r.Ospite : "pareggio";
-      var bk = c.books.map(function (b) {
-        var sopra = b.q > c.eq;
-        return '<span class="nw' + (sopra ? " calo-ok" : "") + '">' + esc(b.b) + " <b>" + f2(b.q) + "</b>" +
-          (b.a != null && Math.abs(b.a - b.q) >= 0.005 ? ' <span class="piccolo">(apertura ' + f2(b.a) + ")</span>" : "") + "</span>";
-      }).join(" \u00b7 ");
+      // (295) anche qui i tre riquadri; l'apertura dei book in una riga sotto
+      var qp = num(r["Q" + c.s]), bk = pqBox(qp != null && qp > 1 ? qp : null, c.eq, BEX_BOOK.map(function (n) {
+        return [n, c.books.filter(function (b) { return b.b === n; })[0] || null];
+      }));
+      var apb = c.books.filter(function (b) { return b.a != null && Math.abs(b.a - b.q) >= 0.005; }).map(function (b) { return esc(b.b) + " " + f2(b.a); });
+      if (apb.length) bk += '<div class="ce-ap">Apertura: ' + apb.join(" \u00b7 ") + "</div>";
       var giudizio = !c.books.length ? "Sisal e Lottomatica non letti per questa partita."
         : c.valore ? "Il book paga ancora più dell'equa nuova " + f2(c.eq) + "."
         : "Sisal e Lottomatica sono già sotto l'equa nuova " + f2(c.eq) + ": niente da prendere.";
       return '<div class="calo-esito' + (c.valore ? " valore" : "") + '">' +
-        '<div class="ce-testa"><b class="seg">' + c.s + "</b> " + esc(chi) +
+        '<div class="ce-su"><div class="ce-testa"><b class="seg">' + c.s + "</b> " + esc(chi) +
           ' <span class="mv-su">\u25bc ' + f0((1 - c.eq / c.eq0) * 100) + "%</span></div>" +
         '<div class="ce-pin">Quota equa <span class="piccolo">' + f2(c.eq0) + "</span> \u2192 <b>" + f2(c.eq) + "</b>" +
-          ' <span class="piccolo">(probabilit\u00e0 +' + f1(c.d) + " punti)</span></div>" +
-        (bk ? '<div class="ce-book">' + bk + "</div>" : "") +
+          ' <span class="piccolo">(probabilit\u00e0 +' + f1(c.d) + " punti)</span></div></div>" +
+        bk +
         '<div class="ce-giudizio">' + giudizio + "</div></div>";
     }).join("");
     var top = cal[0];
@@ -8684,6 +8759,7 @@
       tripla("mercato", p[0], p[1], p[2]) +
       (r._mod ? tripla("modello", r._modP[0], r._modP[1], r._modP[2]) : "") +
       (r._ao ? tripla("AsianOdds", r._aoP[0], r._aoP[1], r._aoP[2]) : "") +
+      pqSegno(r, (mosse ? r._segnoMov : stato.vista.pin === "modello" && r._modSeg ? r._modSeg : sharpVero ? r._aoSeg : top) || r.Segno) +
       "</div>" +
       (stato.vista.pin === "sharp" && r._aoGap != null
         ? '<div class="numero"><b>' + (r._aoGap > 0 ? "+" : "\u2212") + f1(Math.abs(r._aoGap)) + "</b><span>AsianOdds sul " + esc(r._aoSeg) + "</span></div>"
@@ -11052,7 +11128,7 @@
       return '<td class="' + (d > 0 ? "giu" : "su") + '">' + (d > 0 ? "+" : "\u2212") + Math.abs(d).toFixed(1).replace(".", ",") + "</td>";
     })));
     righeT.push(tr("Quota equa", pr.map(function (v) { return "<td>" + (v > 0 ? f2(100 / v) : "") + "</td>"; })));
-    h += '<table class="pin-tab">' + righeT.join("") + "</table>";
+    h += '<table class="pin-tab">' + righeT.join("") + "</table>" + pqSegno(r, "");
     var L = num(r.OU), po = num(r["P Over"]), pg = num(r["P Gol"]);
     var gg = [];
     if (L != null && po != null) gg.push("Over " + L + " " + pv(po));
@@ -11326,7 +11402,9 @@
         p.PinId = t ? t.id : null;
         p.PinData = d;
         var tt = Math.floor(Date.now() / 600000);
-        return Promise.all([calendarioPer(d), p.PinId != null ? formaFile(d) : null,
+        // (295) Sisal e Lottomatica per i riquadri del mercato
+        var bexS = p.Pin && !p.Pin._bex ? conBex([p.Pin], d).catch(function () { return null; }) : Promise.resolve(null);
+        return Promise.all([bexS.then(function () { return calendarioPer(d); }), p.PinId != null ? formaFile(d) : null,
           p.PinId != null ? leggiUrl(BASE + "pinmercati_" + d + ".json?t=" + tt, "pinmercati_" + d).catch(function () { return null; }) : null,
           p.PinId != null && d <= oggi() ? leggiUrl(BASE + "statistiche_" + d + ".json?t=" + tt, "statistiche_" + d).catch(function () { return null; }) : null,
           // (276) l'Elo sempre: serve anche alle partite senza numero e a quelle
@@ -13712,7 +13790,7 @@
     if (q[0] == null || q[1] == null || q[2] == null) return "";
     var m = frecceDati(pin, PRO_CAL);
     var pz = m ? m.pz : ["1", "X", "2"].map(function (sg, i) { return { seg: sg, c: "fermo", q0: null, q1: q[i], f: "" }; });
-    return '<div class="mov-cal"' + (m ? ' title="' + esc(m.titolo) + '"' : "") + '><span class="et">quote</span> ' + pz.map(function (p) {
+    return '<div class="mov-cal" data-pid="' + esc(x.id) + '"' + (m ? ' title="' + esc(m.titolo) + '"' : "") + '><span class="et">quote</span> ' + pz.map(function (p) {
       var mossa = m && p.c !== "fermo";
       return '<span class="nw"><b class="seg">' + p.seg + "</b> " +
         (mossa && p.q0 != null ? '<span class="ap">' + f2(p.q0) + "</span>\u2192" : "") +
@@ -14903,6 +14981,7 @@
     // Nella pagina Pinnacle e in Sure Bets il timbro e il dettaglio delle
     // quote ci sono gia' nella riga: li' solo le frecce (146).
     var soloFrecce = stato.sez === "pin" || stato.sez === "sure";
+    pqCalendario();
     $cont.querySelectorAll("[data-lc]").forEach(function (el) {
       // Solo la riga della partita, non le righe dei prezzi che stanno
       // dentro il suo dettaglio: quelle hanno il loro prezzo (AsianOdds,
@@ -14939,6 +15018,7 @@
         return;
       }
       mercatoCarta(riga, r);
+      pqCarta(riga, r);
       if (soloFrecce || giaTimbro) { aggiungiFrecce(alto, r, riga); return; }
       if (!giaFonte) {
         var span = document.createElement("span");
