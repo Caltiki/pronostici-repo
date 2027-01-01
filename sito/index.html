@@ -758,6 +758,15 @@
   .scheda p.avviso { color: var(--attento); font-weight: 500; }
   .accordo-conta { font-size: .78rem; color: var(--tenue); margin-top: 2px; }
   .accordo-conta b { color: var(--testo); }
+  /* (292) Fonti d'accordo: il segno di ogni fonte e le tre quote */
+  .fa-voti { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 10px; }
+  .fa-voti span { font-size: .75rem; padding: 3px 8px; border-radius: 8px; border: 1px solid var(--bordo); color: var(--tenue); }
+  .fa-voti span.si { color: var(--buono); background: var(--buono-tenue); border-color: transparent; }
+  .fa-voti b { margin-left: 4px; }
+  .fa-quote { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; max-width: 460px; }
+  .fa-quote div { border: 1px solid var(--bordo); border-radius: 8px; padding: 5px 4px; text-align: center; }
+  .fa-quote i { display: block; font-style: normal; font-size: .69rem; color: var(--tenue); }
+  .fa-quote b { font-size: 1rem; }
   .fonte-pill { color: var(--evidenza); border-color: color-mix(in srgb, var(--evidenza) 35%, transparent); }
   .strumenti #fonte-cm { flex: 1; }
   .piede-scheda { margin: 14px 2px 0; font-size: .8rem; color: var(--tenue); }
@@ -1928,17 +1937,17 @@
   .quote-pin .q3 { display: block; white-space: nowrap; }
   .quote-pin .ov { display: block; }
   .riga summary.con-elo-largo { flex-wrap: wrap; row-gap: 2px; }
-  #contenuto[data-sez="pin"] .riga summary .tripla .nome, #contenuto[data-sez="consensus"] .riga summary .tripla .nome, #contenuto[data-sez="accordo"] .riga summary .tripla .nome, #contenuto[data-sez="poisson"] .riga summary .tripla .nome, #contenuto[data-sez="sm"] .riga summary .tripla .nome { width: auto; min-width: 54px; white-space: nowrap; }
+  #contenuto[data-sez="pin"] .riga summary .tripla .nome, #contenuto[data-sez="consensus"] .riga summary .tripla .nome, #contenuto[data-sez="accordo"] .riga summary .tripla .nome, #contenuto[data-sez="fa"] .riga summary .tripla .nome, #contenuto[data-sez="poisson"] .riga summary .tripla .nome, #contenuto[data-sez="sm"] .riga summary .tripla .nome { width: auto; min-width: 54px; white-space: nowrap; }
   /* (209) "senza margine" e "modello" una sotto l'altra: barre allineate */
   #contenuto[data-sez="pin"] .riga summary .tripla .nome { min-width: 7.2em; }
   /* (156) CARD LARGHE in Pinnacle, Consenso, Poisson e (157) Sports Mole: il numero grande sale
      nella prima riga, a destra, e la colonna centrale prende tutta la
      larghezza (prima ~215 pixel: i nomi corti andavano a capo). */
-  #contenuto[data-sez="pin"] .riga > details > summary, #contenuto[data-sez="consensus"] .riga > details > summary, #contenuto[data-sez="accordo"] .riga > details > summary, #contenuto[data-sez="poisson"] .riga > details > summary, #contenuto[data-sez="sm"] .riga > details > summary { position: relative; }
-  #contenuto[data-sez="pin"] .riga > details > summary > .numero, #contenuto[data-sez="consensus"] .riga > details > summary > .numero, #contenuto[data-sez="accordo"] .riga > details > summary > .numero, #contenuto[data-sez="poisson"] .riga > details > summary > .numero, #contenuto[data-sez="sm"] .riga > details > summary > .numero { position: absolute; top: 12px; right: 16px; min-width: 0; text-align: right; }
-  #contenuto[data-sez="pin"] .riga > details > summary > .numero b, #contenuto[data-sez="consensus"] .riga > details > summary > .numero b, #contenuto[data-sez="accordo"] .riga > details > summary > .numero b, #contenuto[data-sez="poisson"] .riga > details > summary > .numero b, #contenuto[data-sez="sm"] .riga > details > summary > .numero b { font-size: 1.25rem; line-height: 1.1; }
-  #contenuto[data-sez="pin"] .riga > details > summary > .numero span, #contenuto[data-sez="consensus"] .riga > details > summary > .numero span, #contenuto[data-sez="accordo"] .riga > details > summary > .numero span, #contenuto[data-sez="poisson"] .riga > details > summary > .numero span, #contenuto[data-sez="sm"] .riga > details > summary > .numero span { font-size: .62rem; display: block; }
-  #contenuto[data-sez="pin"] .riga > details > summary > .corpo > .alto, #contenuto[data-sez="consensus"] .riga > details > summary > .corpo > .alto, #contenuto[data-sez="accordo"] .riga > details > summary > .corpo > .alto, #contenuto[data-sez="poisson"] .riga > details > summary > .corpo > .alto, #contenuto[data-sez="sm"] .riga > details > summary > .corpo > .alto { padding-right: 100px; min-height: 38px; align-content: flex-start; }
+  #contenuto[data-sez="pin"] .riga > details > summary, #contenuto[data-sez="consensus"] .riga > details > summary, #contenuto[data-sez="accordo"] .riga > details > summary, #contenuto[data-sez="fa"] .riga > details > summary, #contenuto[data-sez="poisson"] .riga > details > summary, #contenuto[data-sez="sm"] .riga > details > summary { position: relative; }
+  #contenuto[data-sez="pin"] .riga > details > summary > .numero, #contenuto[data-sez="consensus"] .riga > details > summary > .numero, #contenuto[data-sez="accordo"] .riga > details > summary > .numero, #contenuto[data-sez="fa"] .riga > details > summary > .numero, #contenuto[data-sez="poisson"] .riga > details > summary > .numero, #contenuto[data-sez="sm"] .riga > details > summary > .numero { position: absolute; top: 12px; right: 16px; min-width: 0; text-align: right; }
+  #contenuto[data-sez="pin"] .riga > details > summary > .numero b, #contenuto[data-sez="consensus"] .riga > details > summary > .numero b, #contenuto[data-sez="accordo"] .riga > details > summary > .numero b, #contenuto[data-sez="fa"] .riga > details > summary > .numero b, #contenuto[data-sez="poisson"] .riga > details > summary > .numero b, #contenuto[data-sez="sm"] .riga > details > summary > .numero b { font-size: 1.25rem; line-height: 1.1; }
+  #contenuto[data-sez="pin"] .riga > details > summary > .numero span, #contenuto[data-sez="consensus"] .riga > details > summary > .numero span, #contenuto[data-sez="accordo"] .riga > details > summary > .numero span, #contenuto[data-sez="fa"] .riga > details > summary > .numero span, #contenuto[data-sez="poisson"] .riga > details > summary > .numero span, #contenuto[data-sez="sm"] .riga > details > summary > .numero span { font-size: .62rem; display: block; }
+  #contenuto[data-sez="pin"] .riga > details > summary > .corpo > .alto, #contenuto[data-sez="consensus"] .riga > details > summary > .corpo > .alto, #contenuto[data-sez="accordo"] .riga > details > summary > .corpo > .alto, #contenuto[data-sez="fa"] .riga > details > summary > .corpo > .alto, #contenuto[data-sez="poisson"] .riga > details > summary > .corpo > .alto, #contenuto[data-sez="sm"] .riga > details > summary > .corpo > .alto { padding-right: 100px; min-height: 38px; align-content: flex-start; }
 
   .riga summary .elo-largo { flex: 0 0 100%; box-sizing: border-box; padding-right: 0; margin-top: -4px; min-width: 0; }
   .riga .sel.elo-mini { white-space: nowrap; font-size: clamp(.66rem, 3.25vw, .85rem); overflow: hidden; text-overflow: ellipsis; }
@@ -2794,11 +2803,21 @@
      "\u00e8 in Statistiche \u2192 Consensus per accordo."]
   ];
   var AC_ORDINI = [["file", "Per orario"], ["prob", "Per probabilit\u00e0"]];
-  var GRUPPO_CONSENSO = [["consensus", "Media delle fonti"], ["accordo", "Statarea + WebPronostici"], ["sm", "Sports Mole"]];
+  // (292) FONTI D'ACCORDO (1/1/2027): il segno del sistema di "Genera
+  // pronostici" e quante fonti dicono lo stesso. Il file lo scrive
+  // pubblica_accordo.py due volte al giorno: solo segni e la percentuale del
+  // sistema, mai i dati delle fonti. Il tasto compare quando
+  // fontiaccordo_index.json ha almeno una data.
+  var FA_PRONTO = false;
+  var FA_NOTA = "Quante fonti dicono lo stesso segno. Non sono giocate consigliate: le fonti leggono spesso gli stessi dati " +
+    "e le stesse quote, quindi essere d\u2019accordo non vuol dire che la quota convenga.";
+  var FA_VISTE = [["tutte", "Tutte", FA_NOTA], ["concordi", "Tutte d\u2019accordo", FA_NOTA], ["quattro", "4 fonti o pi\u00f9", FA_NOTA]];
+  var FA_ORDINI = [["ora", "Per orario"], ["prob", "Per probabilit\u00e0"], ["fonti", "Per fonti d\u2019accordo"]];
+  var GRUPPO_CONSENSO = [["fa", "Fonti d\u2019accordo"], ["consensus", "Media delle fonti"], ["accordo", "Statarea + WebPronostici"], ["sm", "Sports Mole"]];
   // (174) Sports Mole e' una scheda di Consenso fonti (17/11), non un voto:
   // il tasto compare quando sportsmole_index.json ha almeno una data.
   function gruppoConsenso(sez) {
-    return GRUPPO_CONSENSO.filter(function (g) { return g[0] !== "sm" || SM_PRONTO || sez === "sm"; });
+    return GRUPPO_CONSENSO.filter(function (g) { return g[0] === "fa" ? FA_PRONTO || sez === "fa" : g[0] !== "sm" || SM_PRONTO || sez === "sm"; });
   }
 
   // IL MERCATO ASIANODDS, la sezione "[A] AsianOdds" di Kodi. Sta dentro
@@ -2984,9 +3003,9 @@
 
   var stato = {
     sez: "prezzi",
-    data: { prezzi: null, mercato: null, consensus: null, accordo: null, poisson: null, sure: null, wdw: null, sm: null, hp: null, fp: null, pin: null, modello: null },
-    vista: { wdw: "tutte", sm: "tutte", hp: "tutte", fp: "tutte", pin: "tutte", prezzi: "partite", mercato: "tutte", modello: "tutte", consensus: "mercato", accordo: "tutte", poisson: "tutte", sure: "75" },
-    ordine: { wdw: "prob", sm: "prob", hp: "ora", fp: "ora", pin: "ora", prezzi: "ora", mercato: "file", modello: "ora", consensus: "file", accordo: "file", poisson: "file", sure: "prob" },
+    data: { prezzi: null, mercato: null, consensus: null, accordo: null, fa: null, poisson: null, sure: null, wdw: null, sm: null, hp: null, fp: null, pin: null, modello: null },
+    vista: { wdw: "tutte", sm: "tutte", hp: "tutte", fp: "tutte", pin: "tutte", prezzi: "partite", mercato: "tutte", modello: "tutte", consensus: "mercato", accordo: "tutte", fa: "tutte", poisson: "tutte", sure: "75" },
+    ordine: { wdw: "prob", sm: "prob", hp: "ora", fp: "ora", pin: "ora", prezzi: "ora", mercato: "file", modello: "ora", consensus: "file", accordo: "file", fa: "ora", poisson: "file", sure: "prob" },
     cerca: "",
     fonteCm: "",
     esito: "",
@@ -3118,6 +3137,8 @@
     accordo: { indice: "consensus_index.json", prefisso: "consensus_", viste: AC_VISTE, ordini: AC_ORDINI,
                tiene: function () { return true; }, riepilogo: riepilogoAccordo, riga: rigaAccordo, nota: "",
                arricchisci: arricchisciAccordo },
+    fa: { indice: "fontiaccordo_index.json", prefisso: "fontiaccordo_", viste: FA_VISTE, ordini: FA_ORDINI,
+          tiene: faTiene, riepilogo: riepilogoFa, riga: rigaFa, arricchisci: arricchisciFa, nota: "" },
     poisson: { indice: "poisson_index.json", prefisso: "poisson_", viste: PO_VISTE, ordini: PO_ORDINI,
                tiene: poTiene, riepilogo: riepilogoPoisson, riga: rigaPoisson, nota: "" },
     wdw: { indice: "footystatswdw_index.json", prefisso: "footystatswdw_", viste: WD_VISTE, ordini: WD_ORDINI,
@@ -3487,7 +3508,7 @@
   // suo ritmo, e passando dall'una all'altra l'ora sembrava tornare
   // indietro. "Statarea + WebPronostici · aggiornato oggi alle 00:29".
   var NOMI_AGG = { prezzi: "Pronostici", mercato: "Mercato", consensus: "Media delle fonti",
-    accordo: "Statarea + WebPronostici", poisson: "Gol attesi", sure: "Quote", pin: "Mercato", modello: "Modello",
+    accordo: "Statarea + WebPronostici", fa: "Fonti d\u2019accordo", poisson: "Gol attesi", sure: "Quote", pin: "Mercato", modello: "Modello",
     sm: "Sports Mole", fp: "FootballPark", wdw: "FootyStats", hp: "HeroPredict" };
   function testoAggiornato(nome, t) {
     var m = /^(\d{4}-\d{2}-\d{2})[ T](\d{2}:\d{2})/.exec(String(t || ""));
@@ -3760,7 +3781,7 @@
     $cont.setAttribute("data-sez", stato.sez || "");
     scriviHash();
     document.querySelectorAll("nav.sezioni button[data-sez]").forEach(function (b) {
-      var accesa = stato.sez === "pano" ? "prezzi" : (stato.sez === "accordo" || stato.sez === "sm") ? "consensus" : (stato.sez === "mercato" || stato.sez === "modello") ? "pin" : (stato.sez === "wdw" || stato.sez === "hp" || stato.sez === "fp") ? "prezzi" :
+      var accesa = stato.sez === "pano" ? "prezzi" : (stato.sez === "accordo" || stato.sez === "fa" || stato.sez === "sm") ? "consensus" : (stato.sez === "mercato" || stato.sez === "modello") ? "pin" : (stato.sez === "wdw" || stato.sez === "hp" || stato.sez === "fp") ? "prezzi" :
         stato.sez === "xg" ? (CAMP.versoXG ? "camp" : "poisson") : stato.sez;
       b.setAttribute("aria-current", String(b.dataset.sez === accesa));
     });
@@ -3803,7 +3824,7 @@
   }
   // (288) PIU' GIORNI ANCHE NEI PRONOSTICI, nel Calendario, in "Tutti i giorni"
   // e nelle Statistiche partita per partita (Max, 1/1).
-  var CON_TUTTI = { prezzi: 1, mercato: 1, pin: 1, modello: 1, consensus: 1, accordo: 1, sm: 1, poisson: 1 };
+  var CON_TUTTI = { prezzi: 1, mercato: 1, pin: 1, modello: 1, consensus: 1, accordo: 1, fa: 1, sm: 1, poisson: 1 };
   function disegnaGiornata(sez) {
     if (sez === "mercato") applicaFonteMercato();
     var conf = SEZ[sez];
@@ -3896,7 +3917,7 @@
       scriviHash();
 
       var vista = viste.filter(function (v) { return v[0] === stato.vista[sez]; })[0];
-      var testa = (sez === "consensus" || sez === "accordo" || sez === "sm" ? chipsHtml(gruppoConsenso(sez), sez, "data-gruppo") : "") +
+      var testa = (sez === "consensus" || sez === "accordo" || sez === "fa" || sez === "sm" ? chipsHtml(gruppoConsenso(sez), sez, "data-gruppo") : "") +
         // (174) la fila sopra le date solo se ha almeno due tasti
         ((sez === "prezzi" || sez === "wdw" || sez === "hp" || sez === "fp") && gruppoPronostici(sez).length > 1 ? chipsHtml(gruppoPronostici(sez), sez, "data-gruppo") : "") +
         (sez === "pin" || sez === "mercato" || sez === "modello" ? chipsHtml(GRUPPO_MERCATO, sez, "data-gruppo") : "") +
@@ -3940,6 +3961,16 @@
         disegnaRighe(sez, righe, d);
       });
     }).catch(function (e) {
+      if (sez === "fa") {       // un vecchio link prima della prima pubblicazione
+        $cont.innerHTML = chipsHtml(gruppoConsenso(sez), sez, "data-gruppo") + messaggio("vuoto", "Fonti d\u2019accordo non \u00e8 leggibile adesso. Riprova fra qualche minuto.");
+        $cont.querySelectorAll("[data-gruppo]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            if (b.dataset.gruppo === sez) return;
+            stato.sez = b.dataset.gruppo; stato.cerca = ""; stato.limite = PASSO; disegna();
+          });
+        });
+        return;
+      }
       if (sez === "wdw" || sez === "sm" || sez === "hp" || sez === "fp" || sez === "pin") {
         // Prima del primo giro l'indice non c'e': non e' un guasto.
         var chi = sez === "sm" ? "Sports Mole" : sez === "hp" ? "HeroPredict" : sez === "fp" ? "FootballPark" : sez === "pin" ? "Pinnacle" : "FootyStats";
@@ -4671,6 +4702,7 @@
     consensus: function (r) { return esitoSegno(r.Segno, r, [num(r.P1), num(r.PX), num(r.P2)]); },
     accordo: function (r) { return esitoSegno(r["Pron Combinato"], r, [num(r["P_1 %"]), num(r["P_X %"]), num(r["P_2 %"])]); },
     poisson: function (r) { return esitoSegno(r.Segno, r, [num(r.P1), num(r.PX), num(r.P2)]); },
+    fa: function (r) { return esitoSegno(r.Segno, r, null, r.P); },
     sm: function (r) { return esitoSegno(r.Segno, r, null, r._fav); },
     fp: function (r) { return esitoSegno(r.Segno, r, null, r._fav); },
     wdw: function (r) {
@@ -5052,6 +5084,7 @@
       if (vista === "stretto") return "Nessuna delle " + n + " selezioni del " + data + " ha il margine sotto il 3%. Prova un'altra vista.";
       return "Nessuna selezione di questo tipo fra le " + n + " del " + data + ". Prova \u201cTutte le partite\u201d.";
     }
+    if (sez === "fa") return "Nessuna delle " + n + " partite del " + data + (vista === "quattro" ? " ha almeno quattro fonti." : " ha almeno due fonti tutte sullo stesso segno.") + " Prova \u201cTutte\u201d.";
     if (vista === "mercato") return "Nessuna delle " + n + " partite del " + data + " ha la linea del mercato.";
     return "Su tutte e " + n + " le partite del " + data + " si esprime una fonte sola. Prova “Tutte”.";
   }
@@ -9150,6 +9183,77 @@
       "</details></div>";
   }
 
+  // ------------------------------------------- (292) fonti d'accordo
+
+  // Le quote: Pinnacle dal file del giorno per numero di partita (con l'1X2
+  // diretto dove e' piu' recente) e, dove il fornitore non ce l'ha, da
+  // Pinnacle diretto per ora e nomi; Sisal e Lottomatica da BetExplorer.
+  function arricchisciFa(righe, d) {
+    var t = Math.floor(Date.now() / 600000);
+    righe = (Array.isArray(righe) ? righe : []).map(function (r) {
+      var voti = Array.isArray(r.Voti) ? r.Voti : [];
+      if (r.ID_Casa != null) segnaIdCoppia(r.Casa, r.Ospite, r.ID_Casa, r.ID_Ospite);
+      return Object.assign({}, r, { _prob: num(r.P) != null ? num(r.P) / 100 : null, _voti: voti,
+        Fonti: voti.filter(function (v) { return v[1] === r.Segno; }).length,
+        Elenco: voti.map(function (v) { return v[0]; }).join(", ") });
+    });
+    var vuoto = function () { return []; };
+    return Promise.all([
+      leggiUrl(BASE + "pinnacle_" + d + ".json?t=" + t, "pinnacle_" + d).catch(vuoto),
+      leggiUrl(BASE + "pinnacledir_" + d + ".json?t=" + t, "pinnacledir_" + d).catch(vuoto),
+      conBex(righe, d).catch(vuoto)
+    ]).then(function (a) {
+      var perId = {}, dir = Array.isArray(a[1]) ? a[1] : [];
+      (Array.isArray(a[0]) ? a[0] : []).forEach(function (p) { if (p && p.ID_API != null) perId[String(p.ID_API)] = p; });
+      righe.forEach(function (r) {
+        var p = r.ID_API != null ? perId[String(r.ID_API)] : null;
+        if (!p || num(p["Q" + r.Segno]) == null) {
+          var c = dir.filter(function (x) {
+            if (String(x.Ora || "").slice(0, 5) !== r.Ora) return false;
+            var sc = simileDir(r.Casa, x.Casa), so = simileDir(r.Ospite, x.Ospite);
+            return Math.min(sc, so) >= 0.5 && (sc + so) / 2 >= BEX_SOGLIA;
+          });
+          p = c.length === 1 ? c[0] : null;
+        }
+        r._qPin = p ? num(p["Q" + r.Segno]) : null;
+      });
+      return righe;
+    });
+  }
+  function faConcordi(r) { return r._voti.length >= 2 && r.Fonti === r._voti.length; }
+  function faTiene(r, tipo) {
+    return tipo === "concordi" ? faConcordi(r) : tipo === "quattro" ? r._voti.length >= 4 : true;
+  }
+  function riepilogoFa(v) {
+    return tessere([
+      [String(v.length), "partite"],
+      [String(v.filter(faConcordi).length), "tutte d\u2019accordo, 2 fonti o pi\u00f9", "facon", faConcordi],
+      [String(v.filter(function (r) { return r._voti.length >= 4; }).length), "con 4 fonti o pi\u00f9", "fa4", function (r) { return r._voti.length >= 4; }]
+    ]);
+  }
+  function rigaFa(r) {
+    var tot = r._voti.length, e = { "1": "q1", "X": "q2", "2": "q3" }[r.Segno];
+    var book = function (b) { var x = r._bex && r._bex[b] && r._bex[b]["1x2"]; return x ? num(x[e]) : null; };
+    var casella = function (n, q) { return "<div><i>" + n + "</i><b>" + (q != null ? f2(q) : "\u2013") + "</b></div>"; };
+    return '<div class="riga"><details><summary>' +
+      '<span class="segno">' + esc(r.Segno) + "</span>" +
+      '<div class="corpo">' +
+      '<div class="alto"><span>' + esc(r.Ora || "") + "</span>" + golHtml(r) + legaRiga(r.Lega) + "</div>" +
+      '<div class="partita">' + partitaHtml(r.Casa, r.Ospite, "", campiRiga(r)) + "</div>" +
+      '<div class="accordo-conta">D\u2019accordo ' + articolo(r.Segno) + ": <b>" + r.Fonti + "</b> " +
+        (tot === 1 ? "fonte su 1" : "su " + tot + " fonti") + "</div>" +
+      '<div class="fa-voti">' + r._voti.map(function (x) {
+        return "<span" + (x[1] === r.Segno ? ' class="si"' : "") + ">" + esc(x[0]) + "<b>" + esc(x[1]) + "</b></span>";
+      }).join("") + "</div>" +
+      '<div class="fa-quote" title="Quota ' + articolo(r.Segno) + '">' + casella("Pinnacle", r._qPin) + casella("Sisal", book("Sisal")) + casella("Lottomatica", book("Lottomatica")) + "</div>" +
+      "</div>" +
+      '<div class="numero">' + pB(num(r.P)) + "<span>" + articolo(r.Segno) + "</span></div>" +
+      "</summary>" +
+      '<div class="dettaglio"><p>La percentuale \u00e8 quella del sistema, non la media delle fonti. Le quote sono ' + articolo(r.Segno) + ".</p>" +
+      (r.Fonti === 0 ? '<p class="avviso">Qui il sistema indica un segno diverso da tutte le fonti.</p>' : "") + "</div>" +
+      "</details></div>";
+  }
+
   // ------------------------------------------------------- best picks
   //
   // BEST PICKS (6/11): i segni SECCHI del consenso Statarea + WebPronostici
@@ -13147,9 +13251,9 @@
   function vaiHome(e) {
     if (e) e.preventDefault();
     stato.sez = "prezzi";
-    stato.data = { prezzi: null, mercato: null, consensus: null, accordo: null, poisson: null, sure: null, wdw: null, sm: null, hp: null, fp: null, pin: null };
-    stato.vista = { wdw: "tutte", sm: "tutte", hp: "tutte", fp: "tutte", pin: "tutte", prezzi: "partite", mercato: "tutte", modello: "tutte", consensus: "mercato", accordo: "tutte", poisson: "tutte", sure: "75" };
-    stato.ordine = { wdw: "prob", sm: "prob", hp: "ora", fp: "ora", pin: "ora", prezzi: "ora", mercato: "file", modello: "ora", consensus: "file", accordo: "file", poisson: "file", sure: "prob" };
+    stato.data = { prezzi: null, mercato: null, consensus: null, accordo: null, fa: null, poisson: null, sure: null, wdw: null, sm: null, hp: null, fp: null, pin: null };
+    stato.vista = { wdw: "tutte", sm: "tutte", hp: "tutte", fp: "tutte", pin: "tutte", prezzi: "partite", mercato: "tutte", modello: "tutte", consensus: "mercato", accordo: "tutte", fa: "tutte", poisson: "tutte", sure: "75" };
+    stato.ordine = { wdw: "prob", sm: "prob", hp: "ora", fp: "ora", pin: "ora", prezzi: "ora", mercato: "file", modello: "ora", consensus: "file", accordo: "file", fa: "ora", poisson: "file", sure: "prob" };
     stato.cerca = "";
     stato.fonteCm = "";
     stato.esito = "";
@@ -15069,11 +15173,26 @@
       }
     }
   }, function () { /* nessun dato: il tasto resta nascosto */ });
+  // (292) Fonti d'accordo: stessa regola, come prima scheda del Consenso.
+  leggi("fontiaccordo_index.json").then(function (ix) {
+    if (!ix || !Array.isArray(ix.date) || !ix.date.length) return;
+    FA_PRONTO = true;
+    var m = $cont.querySelector('[data-gruppo="consensus"]');
+    if (!m || $cont.querySelector('[data-gruppo="fa"]')) return;
+    var b = document.createElement("button");
+    b.type = "button"; b.setAttribute("data-gruppo", "fa"); b.setAttribute("aria-pressed", "false");
+    b.textContent = "Fonti d\u2019accordo";
+    b.addEventListener("click", function () {
+      if (!stato.data.fa) stato.data.fa = stato.data[stato.sez];
+      stato.sez = "fa"; stato.cerca = ""; stato.limite = PASSO; disegna();
+    });
+    m.parentNode.insertBefore(b, m);
+  }, function () { /* nessun dato: il tasto resta nascosto */ });
   // Sports Mole: stessa regola di FootyStats.
   leggi("sportsmole_index.json").then(function (ix) {
     if (!ix || !Array.isArray(ix.date) || !ix.date.length) return;
     SM_PRONTO = true;
-    if (stato.sez === "consensus" || stato.sez === "accordo") {
+    if (stato.sez === "consensus" || stato.sez === "accordo" || stato.sez === "fa") {
       var m = $cont.querySelector('[data-gruppo="accordo"]');
       if (m && !$cont.querySelector('[data-gruppo="sm"]')) {
         var sez = stato.sez;
