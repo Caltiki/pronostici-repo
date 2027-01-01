@@ -2337,8 +2337,8 @@
      probabilita'. Azzurro da giocare, verde con la V se uscito, rosso con la
      X se no; grigio se manca il risultato o c'e' rimborso. */
   .pron-box { --pb-f: #173d72; --pb-b: #5ea8ff; --pb-t: #8fc4ff; --pb-e: #d5e0f5; --pb-q: #fff;
-    display: flex; justify-content: space-between; align-items: center; gap: 10px; margin: 10px 0 8px; padding: 10px 14px;
-    border: 2px solid var(--pb-b); border-radius: 12px; background: var(--pb-f); }
+    display: flex; justify-content: space-between; align-items: center; gap: 10px; margin: 8px 0 7px; padding: 6px 11px;
+    border: 1.5px solid var(--pb-b); border-radius: 10px; background: var(--pb-f); }
   .pron-box.vinto { --pb-f: #12483c; --pb-b: #43dc8c; --pb-t: #5ff0a4; }
   .pron-box.perso { --pb-f: #4d2033; --pb-b: #ff6b7a; --pb-t: #ff98a3; }
   .pron-box.neutro { --pb-f: #24344f; --pb-b: #6f819f; --pb-t: #d5e0f5; }
@@ -2346,14 +2346,16 @@
   :root[data-theme="light"] .pron-box.vinto { --pb-f: #def5e7; --pb-b: #16a34a; --pb-t: #116932; }
   :root[data-theme="light"] .pron-box.perso { --pb-f: #fde6e8; --pb-b: #dc2626; --pb-t: #a81c1c; }
   :root[data-theme="light"] .pron-box.neutro { --pb-f: #eef1f5; --pb-b: #94a3b8; --pb-t: #41506a; }
-  .pron-box .pb-sx { min-width: 0; }
-  .pron-box .pb-et { display: block; margin-bottom: 2px; color: var(--pb-e); font-size: .75rem; line-height: 1.2; }
-  .pron-box .pb-sel { display: block; color: var(--pb-t); font-size: 1.6rem; font-weight: 800; line-height: 1.12; letter-spacing: -.02em; overflow-wrap: break-word; }
-  .pron-box .pb-sel.lungo { font-size: 1.3rem; }
+  /* (290) TUTTO SU UNA RIGA (Max, 1/1: era troppo grande rispetto alla
+     pagina): etichetta piccola e segno a sinistra, quota e probabilita' a
+     destra. Se il segno e' lungo e lo schermo stretto, l'etichetta va sopra. */
+  .pron-box .pb-sx { min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; }
+  .pron-box .pb-et { color: var(--pb-e); font-size: .7rem; line-height: 1.25; white-space: nowrap; }
+  .pron-box .pb-sel { color: var(--pb-t); font-size: 1.08rem; font-weight: 800; line-height: 1.3; letter-spacing: -.015em; }
   .pron-box .pb-segno { white-space: nowrap; }
-  .pron-box .pb-dx { flex: none; text-align: right; }
-  .pron-box .pb-q { display: block; color: var(--pb-q); font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 1.75rem; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
-  .pron-box .pb-p { display: block; margin-top: 3px; color: var(--pb-t); font-size: .92rem; font-weight: 800; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .pron-box .pb-dx { flex: none; display: flex; align-items: baseline; gap: 8px; }
+  .pron-box .pb-q { color: var(--pb-q); font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 1.3rem; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .pron-box .pb-p { color: var(--pb-t); font-size: .85rem; font-weight: 800; line-height: 1.1; font-variant-numeric: tabular-nums; }
   /* le quote dei book si riferiscono al riquadro: un po' piu' leggibili */
   .pron-box ~ .bex-riga { font-size: .92rem; }
   .pron-box ~ .bex-riga .bex b { font-size: 1rem; }
@@ -5893,7 +5895,7 @@
     var sg = esito === "presa" ? "\u2713" : esito === "sbagliata" ? "\u2717" : segno || "";
     var t = esito === "presa" ? "vinto" : esito === "sbagliata" ? "perso" : segno === "\u21ba" ? "rimborso" : "risultato non disponibile";
     return '<div class="pron-box' + c + '"><div class="pb-sx"><span class="pb-et">' + esc(et) + "</span>" +
-      '<b class="pb-sel' + (sel.length > 9 ? " lungo" : "") + '">' + esc(sel) +
+      '<b class="pb-sel">' + esc(sel) +
       (sg ? ' <span class="pb-segno" role="img" title="' + t + '" aria-label="' + t + '">' + sg + "</span>" : "") + "</b></div>" +
       '<div class="pb-dx">' + (eq != null ? '<span class="pb-q" title="Quota equa">' + f2(eq) + "</span>" : "") +
       (p != null ? '<span class="pb-p" title="Probabilit\u00e0">' + f0(p) + "%</span>" : "") + "</div></div>";
