@@ -1939,7 +1939,7 @@
   .riga summary.con-elo-largo { flex-wrap: wrap; row-gap: 2px; }
   #contenuto[data-sez="pin"] .riga summary .tripla .nome, #contenuto[data-sez="consensus"] .riga summary .tripla .nome, #contenuto[data-sez="accordo"] .riga summary .tripla .nome, #contenuto[data-sez="fa"] .riga summary .tripla .nome, #contenuto[data-sez="poisson"] .riga summary .tripla .nome, #contenuto[data-sez="sm"] .riga summary .tripla .nome { width: auto; min-width: 54px; white-space: nowrap; }
   /* (209) "senza margine" e "modello" una sotto l'altra: barre allineate */
-  #contenuto[data-sez="pin"] .riga summary .tripla .nome { min-width: 7.2em; }
+  #contenuto[data-sez="pin"] .riga summary .tripla .nome { min-width: 5.4em; }
   /* (156) CARD LARGHE in Pinnacle, Consenso, Poisson e (157) Sports Mole: il numero grande sale
      nella prima riga, a destra, e la colonna centrale prende tutta la
      larghezza (prima ~215 pixel: i nomi corti andavano a capo). */
@@ -2384,6 +2384,32 @@
   .pq-quote .bex-scarto { display: inline-block; margin: 0 1px 0 4px; font-size: .78rem; font-weight: 600; white-space: nowrap; color: var(--tenue); }
   .pq-quote .bex-scarto.su { color: var(--buono); }
   .pq-quote .bex-scarto.giu { color: var(--male); }
+  /* (300) NELLE LISTE LE BARRE SONO TUTTE DELLA STESSA MISURA (Max, 1/1/2027:
+     "non sono grandi uguali, sono ancora stirate"). La misura e' una sola,
+     --barra, quella che ci sta anche nella scheda piu' stretta (con la
+     striscia della spunta); il numero grande sta sempre nell'angolo in alto,
+     anche in Mercato, Modello, Elo e nelle partite senza pronostico. */
+  #contenuto:is([data-sez="mercato"], [data-sez="modello"], [data-sez="elo"]) .riga > details > summary { position: relative; }
+  #contenuto:is([data-sez="mercato"], [data-sez="modello"], [data-sez="elo"]) .riga > details > summary > .numero { position: absolute; top: 12px; right: 16px; min-width: 0; margin: 0; text-align: right; }
+  #contenuto:is([data-sez="mercato"], [data-sez="modello"], [data-sez="elo"]) .riga > details > summary > .numero b { font-size: 1.25rem; line-height: 1.1; }
+  #contenuto:is([data-sez="mercato"], [data-sez="modello"], [data-sez="elo"]) .riga > details > summary > .numero span { font-size: .62rem; display: block; }
+  #contenuto:is([data-sez="mercato"], [data-sez="modello"], [data-sez="elo"]) .riga > details > summary > .corpo > .alto { padding-right: 112px; min-height: 38px; align-content: flex-start; }
+  :root { --largo: min(100vw - 64px, 1136px); --barra: 320px; }
+  @media (min-width: 700px) { html.app-tv, html.app-pc { --largo: calc(min(100vw - 64px, 1136px) * .88); } }
+  #contenuto .riga .tripla .barre { flex: 0 1 var(--barra); }
+  @media (max-width: 640px) {
+    :root { --barra: min(100vw - 215px, 240px); }
+    #contenuto .riga summary .tripla .nome { width: 4.5em; min-width: 54px; }
+    #contenuto[data-sez="pin"] .riga summary .tripla .nome { width: 56px; min-width: 56px; font-size: .68rem; }
+    #contenuto:is([data-sez="pin"], [data-sez="modello"]) .riga > details > summary > .corpo > .alto { min-height: 54px; }
+  }
+  @media (min-width: 641px) {
+    #contenuto:is([data-sez="mercato"], [data-sez="modello"]) .riga > details > summary > .corpo > .alto { padding-right: 170px; }
+  }
+  @media (min-width: 900px) {
+    :root { --barra: clamp(165px, (var(--largo) - 150px) * .4 - 72px, 320px); }
+    #contenuto .riga summary .tripla { justify-content: flex-end; }
+  }
   /* (299) SUL PC LE BARRE NON STANNO PIU' STIRATE per tutta la scheda (Max,
      1/1/2027): barre a sinistra e testo a destra, elenchi su due colonne.
      I blocchi li prepara schedaLarga(), solo da 900 px in su. */
@@ -2473,13 +2499,6 @@
     #contenuto .calo-esito .pq-quote .bex-scarto { font-size: min(.78rem, 2.9vw); margin-left: 2px; }
     .pq-segno .pq-quote > div { padding: 5px 1px; }
     .pq-segno .pq-quote i { font-size: .63rem; letter-spacing: -.01em; }
-    /* AsianOdds e Modello come Pinnacle (156): il numero grande va nell'angolo,
-       altrimenti sul telefono i riquadri non ci stanno */
-    #contenuto:is([data-sez="mercato"], [data-sez="modello"]) .riga > details > summary { position: relative; }
-    #contenuto:is([data-sez="mercato"], [data-sez="modello"]) .riga > details > summary > .numero { position: absolute; top: 12px; right: 16px; min-width: 0; margin: 0; text-align: right; }
-    #contenuto:is([data-sez="mercato"], [data-sez="modello"]) .riga > details > summary > .numero b { font-size: 1.25rem; line-height: 1.1; }
-    #contenuto:is([data-sez="mercato"], [data-sez="modello"]) .riga > details > summary > .numero span { font-size: .62rem; display: block; }
-    #contenuto:is([data-sez="mercato"], [data-sez="modello"]) .riga > details > summary > .corpo > .alto { padding-right: 112px; min-height: 38px; align-content: flex-start; }
   }
   .cal-riga > .pq-segno { grid-column: 2 / -1; width: 100%; max-width: 400px; margin: 0 0 3px; font-weight: 400; }
   @media (max-width: 640px) {
@@ -2522,9 +2541,9 @@
   @media (min-width: 900px) { .pron-stacco { display: none; } }
   /* "Tutte": il numero delle probabilita' sale nell'angolo, cosi' il
      riquadro prende tutta la larghezza della scheda */
-  .riga.partitona.con-pron > details > summary { position: relative; }
-  .riga.partitona.con-pron > details > summary > .numero { position: absolute; top: 16px; right: 16px; }
-  .riga.partitona.con-pron > details > summary > .corpo > .alto { padding-right: 76px; min-height: 34px; align-content: flex-start; }
+  .riga.partitona:is(.con-pron, .senza-pron) > details > summary { position: relative; }
+  .riga.partitona:is(.con-pron, .senza-pron) > details > summary > .numero { position: absolute; top: 16px; right: 16px; }
+  .riga.partitona:is(.con-pron, .senza-pron) > details > summary > .corpo > .alto { padding-right: 76px; min-height: 34px; align-content: flex-start; }
 </style>
 </head>
 <body>
