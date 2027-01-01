@@ -124,6 +124,21 @@ jobs:
       - name: Prepara le fonti
         run: python sistema/prepara_input.py input
 
+      # Le statistiche squadre lette dall'app FootyStats del telefono. Dopo le altre
+      # fonti, che vogliono la cartella vuota. Se mancano si va avanti lo stesso.
+      - name: Aggiungi FootyStats
+        run: |
+          if [ -f sistema/footystats_giro.py ]; then
+            python sistema/footystats_giro.py squadre input
+          fi
+
+      # I pronostici letti dall'app Forebet del telefono. Se mancano si va avanti lo stesso.
+      - name: Aggiungi Forebet
+        run: |
+          if [ -f sistema/forebet_giro.py ]; then
+            python sistema/forebet_giro.py pronostici input
+          fi
+
       # --no-freeze: resta bloccata solo la riga dei titoli, mai le colonne.
       - name: Genera i pronostici
         env:
