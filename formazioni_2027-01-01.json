@@ -252,11 +252,44 @@
  },
  "1563376": {
   "assenti": [
+   "A. Armstrong (Wolves)",
+   "J. Bellegarde (Wolves)",
    "R. Jiménez (Wolves)",
    "Zak Norton Sturge (Millwall)",
+   "C. Taylor (Millwall)",
    "M. Luongo (Millwall)"
   ],
   "assenti_peso": [
+   {
+    "nome": "C. Taylor",
+    "squadra": "Millwall",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 24,
+    "tit": 24,
+    "min": 2165,
+    "gol": 2,
+    "ass": 3,
+    "voto": 7.08,
+    "gol_squadra": 37,
+    "partite_squadra": 27,
+    "quota_gol": 5
+   },
+   {
+    "nome": "A. Armstrong",
+    "squadra": "Wolves",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 25,
+    "tit": 21,
+    "min": 1945,
+    "gol": 10,
+    "ass": 1,
+    "voto": 6.84,
+    "gol_squadra": 42,
+    "partite_squadra": 26,
+    "quota_gol": 24
+   },
    {
     "nome": "Zak Norton Sturge",
     "squadra": "Millwall",
@@ -271,6 +304,21 @@
     "gol_squadra": 37,
     "partite_squadra": 27,
     "quota_gol": 0
+   },
+   {
+    "nome": "J. Bellegarde",
+    "squadra": "Wolves",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 12,
+    "tit": 4,
+    "min": 521,
+    "gol": 1,
+    "ass": 0,
+    "voto": 6.74,
+    "gol_squadra": 42,
+    "partite_squadra": 26,
+    "quota_gol": 2
    },
    {
     "nome": "R. Jiménez",
@@ -293,7 +341,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Jumpers Knee"
    }
-  ]
+  ],
+  "titolari": {
+   "Millwall": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "L. Jensen",
+     "R. Leonard",
+     "T. Crama",
+     "J. Cooper",
+     "E. Baggott",
+     "Jenson Metcalfe",
+     "D. Mazou-Sacko",
+     "C. Neghli",
+     "M. Servais",
+     "K. Lisbie",
+     "L. Dykes"
+    ]
+   },
+   "Wolves": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "José Sá",
+     "K. Trippier",
+     "Y. Mosquera",
+     "L. Krejčí",
+     "G. Konan",
+     "B. Traoré",
+     "M. Munetsi",
+     "M. Mane",
+     "J. James",
+     "Rodrigo Gomes",
+     "S. Neave"
+    ]
+   }
+  },
+  "partita": "Millwall - Wolves"
  },
  "1564507": {
   "assenti": [
@@ -307,8 +390,8 @@
    "C. Ashia (Huddersfield)",
    "H. Kane (Huddersfield)",
    "W. Grainger (Sheffield Wednesday)",
-   "S. Fusire (Sheffield Wednesday)",
-   "A. Maynard-Brewer (Sheffield Wednesday)"
+   "A. Maynard-Brewer (Sheffield Wednesday)",
+   "S. Fusire (Sheffield Wednesday)"
   ],
   "assenti_peso": [
    {
@@ -491,13 +574,13 @@
    "K. Łopata (Barnsley)",
    "Amani Richards (Barnsley)",
    "J. Shepherd (Barnsley)",
+   "Fábio Jaló (Barnsley)",
    "D. Johnson (Barnsley)",
    "T. Noslin (Barnsley)",
-   "Fábio Jaló (Barnsley)",
-   "C. Roberts (Notts County)",
-   "Maziar Kouhyar (Notts County)",
    "E. Acquah (Notts County)",
    "R. Longelo-Mbule (Notts County)",
+   "C. Roberts (Notts County)",
+   "Maziar Kouhyar (Notts County)",
    "B. Enoru (Notts County)",
    "M. Platt (Notts County)"
   ],
@@ -673,10 +756,17 @@
   "assenti": [
    "L. Miller (Blackburn)",
    "T. Cantwell (Blackburn)",
+   "R. Morishita (Blackburn)",
+   "H. Carter (Blackburn)",
+   "Tom Atcheson (Blackburn)",
    "R. Alebiosu (Blackburn)",
    "M. Clarke (Derby)",
+   "D. Murkin (Derby)",
    "P. Agyemang (Derby)",
-   "D. Murkin (Derby)"
+   "R. Hedges (Derby)",
+   "F. Bilbija (Derby)",
+   "J. Robinson (Derby)",
+   "A. Mowatt (Derby)"
   ],
   "assenti_peso": [
    {
@@ -695,6 +785,36 @@
     "quota_gol": 18
    },
    {
+    "nome": "A. Mowatt",
+    "squadra": "Derby",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 20,
+    "tit": 15,
+    "min": 1455,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.93,
+    "gol_squadra": 24,
+    "partite_squadra": 25,
+    "quota_gol": 0
+   },
+   {
+    "nome": "H. Carter",
+    "squadra": "Blackburn",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 17,
+    "tit": 13,
+    "min": 1265,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.74,
+    "gol_squadra": 34,
+    "partite_squadra": 26,
+    "quota_gol": 0
+   },
+   {
     "nome": "R. Alebiosu",
     "squadra": "Blackburn",
     "tipo": "Missing Fixture",
@@ -710,6 +830,66 @@
     "quota_gol": 0
    },
    {
+    "nome": "R. Morishita",
+    "squadra": "Blackburn",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 19,
+    "tit": 16,
+    "min": 1248,
+    "gol": 2,
+    "ass": 3,
+    "voto": 6.69,
+    "gol_squadra": 34,
+    "partite_squadra": 26,
+    "quota_gol": 6
+   },
+   {
+    "nome": "R. Hedges",
+    "squadra": "Derby",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 17,
+    "tit": 15,
+    "min": 1194,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.76,
+    "gol_squadra": 24,
+    "partite_squadra": 25,
+    "quota_gol": 0
+   },
+   {
+    "nome": "Tom Atcheson",
+    "squadra": "Blackburn",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 14,
+    "tit": 13,
+    "min": 1012,
+    "gol": 0,
+    "ass": 1,
+    "voto": 6.57,
+    "gol_squadra": 34,
+    "partite_squadra": 26,
+    "quota_gol": 0
+   },
+   {
+    "nome": "J. Robinson",
+    "squadra": "Derby",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 11,
+    "tit": 7,
+    "min": 748,
+    "gol": 1,
+    "ass": 0,
+    "voto": 6.72,
+    "gol_squadra": 24,
+    "partite_squadra": 25,
+    "quota_gol": 4
+   },
+   {
     "nome": "M. Clarke",
     "squadra": "Derby",
     "tipo": "Missing Fixture",
@@ -723,6 +903,21 @@
     "gol_squadra": 24,
     "partite_squadra": 25,
     "quota_gol": 0
+   },
+   {
+    "nome": "F. Bilbija",
+    "squadra": "Derby",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 11,
+    "tit": 1,
+    "min": 231,
+    "gol": 1,
+    "ass": 0,
+    "voto": 5.49,
+    "gol_squadra": 24,
+    "partite_squadra": 25,
+    "quota_gol": 4
    },
    {
     "nome": "P. Agyemang",
@@ -768,9 +963,9 @@
    "J. Marriott (Reading)",
    "H. Roberts (Reading)",
    "R. Barnett (Milton Keynes Dons)",
+   "C. MacGillivray (Milton Keynes Dons)",
    "A. Gilbey (Milton Keynes Dons)",
    "B. Wiles (Milton Keynes Dons)",
-   "C. MacGillivray (Milton Keynes Dons)",
    "K. Wilson (Milton Keynes Dons)",
    "S. Nombe (Milton Keynes Dons)"
   ],
@@ -906,11 +1101,11 @@
  "1564509": {
   "assenti": [
    "L. Harris (Wigan)",
+   "A. Sarcevic (Bradford)",
    "D. Costelloe (Wigan)",
    "C. Barrett (Wigan)",
    "Archie Harris (Wigan)",
    "Kieran Morgan (Bradford)",
-   "A. Sarcevic (Bradford)",
    "R. Welch (Bradford)",
    "T. Wright (Bradford)",
    "B. Pointon (Bradford)"
@@ -1143,9 +1338,25 @@
   "assenti": [
    "Welington (Southampton)",
    "C. Robinson (Cardiff)",
+   "Y. Salech (Cardiff)",
    "C. Chambers (Cardiff)"
   ],
   "assenti_peso": [
+   {
+    "nome": "Y. Salech",
+    "squadra": "Cardiff",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 23,
+    "tit": 21,
+    "min": 1894,
+    "gol": 11,
+    "ass": 4,
+    "voto": 6.96,
+    "gol_squadra": 47,
+    "partite_squadra": 26,
+    "quota_gol": 23
+   },
    {
     "nome": "Welington",
     "squadra": "Southampton",
@@ -1189,7 +1400,9 @@
    "M. Solomon (West Ham)",
    "K. Lamadrid (West Ham)",
    "L. Tolaj (Bristol City)",
-   "S. Twine (Bristol City)"
+   "L. McNally (Bristol City)",
+   "S. Twine (Bristol City)",
+   "G. Yah (Bristol City)"
   ],
   "assenti_peso": [
    {
@@ -1236,6 +1449,36 @@
     "gol_squadra": 20,
     "partite_squadra": 25,
     "quota_gol": 10
+   },
+   {
+    "nome": "G. Yah",
+    "squadra": "Bristol City",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 17,
+    "tit": 8,
+    "min": 705,
+    "gol": 0,
+    "ass": 0,
+    "voto": 5.73,
+    "gol_squadra": 20,
+    "partite_squadra": 25,
+    "quota_gol": 0
+   },
+   {
+    "nome": "L. McNally",
+    "squadra": "Bristol City",
+    "tipo": "Missing Fixture",
+    "motivo": "Inactive",
+    "pres": 7,
+    "tit": 7,
+    "min": 561,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.64,
+    "gol_squadra": 20,
+    "partite_squadra": 25,
+    "quota_gol": 0
    },
    {
     "nome": "K. Lamadrid",
@@ -1346,9 +1589,9 @@
  },
  "1563381": {
   "assenti": [
-   "C. Townsend (West Brom)",
    "R. Nzingoula (West Brom)",
    "T. Bany (West Brom)",
+   "C. Townsend (West Brom)",
    "E. Bocat (Stoke City)",
    "S. Ingelsson (Stoke City)"
   ],
@@ -1454,11 +1697,11 @@
  },
  "1563379": {
   "assenti": [
-   "B. Manuel (Swansea)",
    "Gonçalo Franco (Swansea)",
    "M. Stamenić (Swansea)",
    "H. Knibbs (Charlton)",
    "C. Kelman (Charlton)",
+   "B. Manuel (Swansea)",
    "C. Sichenje (Charlton)"
   ],
   "assenti_peso": [
@@ -1548,6 +1791,7 @@
  "1563382": {
   "assenti": [
    "S. Revan (Wrexham)",
+   "N. Broadhead (Wrexham)",
    "C. O&apos;Hare (Wrexham)"
   ],
   "assenti_peso": [
@@ -1567,6 +1811,21 @@
     "quota_gol": 0
    },
    {
+    "nome": "N. Broadhead",
+    "squadra": "Wrexham",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 8,
+    "tit": 7,
+    "min": 549,
+    "gol": 1,
+    "ass": 0,
+    "voto": 6.75,
+    "gol_squadra": 26,
+    "partite_squadra": 25,
+    "quota_gol": 4
+   },
+   {
     "nome": "S. Revan",
     "squadra": "Wrexham",
     "tipo": "Missing Fixture",
@@ -1577,12 +1836,13 @@
  "1564510": {
   "assenti": [
    "B. Nelson (Leicester)",
-   "W. Burns (Leicester)",
-   "B. De Cordova-Reid (Leicester)",
    "L. Thomas (Leicester)",
+   "B. De Cordova-Reid (Leicester)",
+   "W. Burns (Leicester)",
    "C. McFarlane (Leicester)",
    "W. Smallbone (Leicester)",
    "J. Grimmer (Wycombe)",
+   "D. Harvie (Wycombe)",
    "Armando Quitirna (Wycombe)"
   ],
   "assenti_peso": [
@@ -1600,6 +1860,21 @@
     "gol_squadra": 51,
     "partite_squadra": 27,
     "quota_gol": 2
+   },
+   {
+    "nome": "D. Harvie",
+    "squadra": "Wycombe",
+    "tipo": "Missing Fixture",
+    "motivo": "Yellow Card",
+    "pres": 21,
+    "tit": 20,
+    "min": 1765,
+    "gol": 2,
+    "ass": 2,
+    "voto": 6.88,
+    "gol_squadra": 46,
+    "partite_squadra": 22,
+    "quota_gol": 4
    },
    {
     "nome": "J. Grimmer",
@@ -1703,9 +1978,9 @@
   "assenti": [
    "Donnell McNeilly (AFC Wimbledon)",
    "M. Browne (AFC Wimbledon)",
-   "A. Smith (AFC Wimbledon)",
    "M. Stevens (AFC Wimbledon)",
    "D. Richards (AFC Wimbledon)",
+   "A. Smith (AFC Wimbledon)",
    "S. Hughes (Peterborough)",
    "D. Ormerod (Peterborough)",
    "M. Garbett (Peterborough)",
@@ -1850,14 +2125,15 @@
  "1564504": {
   "assenti": [
    "S. Dembélé (Oxford United)",
-   "P. Kioso (Oxford United)",
    "Jamie Carson McDonnell (Oxford United)",
+   "P. Kioso (Oxford United)",
+   "M. Harris (Oxford United)",
    "M. Helik (Oxford United)",
    "O. O&apos;Neill (Leyton Orient)",
    "N. Oyekunle (Leyton Orient)",
    "T. Archibald (Leyton Orient)",
-   "F. Stevens (Leyton Orient)",
-   "O. Dovin (Leyton Orient)"
+   "O. Dovin (Leyton Orient)",
+   "F. Stevens (Leyton Orient)"
   ],
   "assenti_peso": [
    {
@@ -1874,6 +2150,21 @@
     "gol_squadra": 33,
     "partite_squadra": 27,
     "quota_gol": 3
+   },
+   {
+    "nome": "M. Harris",
+    "squadra": "Oxford United",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 22,
+    "tit": 18,
+    "min": 1555,
+    "gol": 7,
+    "ass": 1,
+    "voto": 6.72,
+    "gol_squadra": 47,
+    "partite_squadra": 25,
+    "quota_gol": 15
    },
    {
     "nome": "S. Dembélé",
@@ -1999,16 +2290,32 @@
  },
  "1564501": {
   "assenti": [
-   "D. Robinson (Doncaster)",
    "H. Clifton (Doncaster)",
+   "D. Robinson (Doncaster)",
    "W. Keane (Doncaster)",
-   "D. Taylor (Blackpool)",
-   "J. Earl (Blackpool)",
    "L. Clarkson (Blackpool)",
+   "A. Morgan (Blackpool)",
+   "J. Earl (Blackpool)",
+   "D. Taylor (Blackpool)",
    "F. Horsfall (Blackpool)",
    "M. Ihiekwe (Blackpool)"
   ],
   "assenti_peso": [
+   {
+    "nome": "A. Morgan",
+    "squadra": "Blackpool",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 24,
+    "tit": 19,
+    "min": 1643,
+    "gol": 2,
+    "ass": 3,
+    "voto": 7.0,
+    "gol_squadra": 33,
+    "partite_squadra": 26,
+    "quota_gol": 6
+   },
    {
     "nome": "L. Clarkson",
     "squadra": "Blackpool",
@@ -2127,6 +2434,7 @@
    "C. Campbell (Stevenage)",
    "L. James-Wildin (Stevenage)",
    "D. Kemp (Stevenage)",
+   "T. Taylor (Stevenage)",
    "N. Patten (Bromley)",
    "T. Watson (Bromley)",
    "A. Jackson (Bromley)",
@@ -2162,6 +2470,21 @@
     "gol_squadra": 36,
     "partite_squadra": 25,
     "quota_gol": 11
+   },
+   {
+    "nome": "T. Taylor",
+    "squadra": "Stevenage",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 21,
+    "tit": 5,
+    "min": 553,
+    "gol": 0,
+    "ass": 0,
+    "voto": 6.54,
+    "gol_squadra": 36,
+    "partite_squadra": 25,
+    "quota_gol": 0
    },
    {
     "nome": "A. Jackson",
