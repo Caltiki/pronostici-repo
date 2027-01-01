@@ -2369,6 +2369,21 @@
   .pron-box ~ .bex-riga { font-size: .92rem; }
   .pron-box ~ .bex-riga .bex b { font-size: 1rem; }
   .pron-box ~ .calo-riga { margin-top: 4px; }
+  /* (293) LE QUOTE IN TRE RIQUADRI (1/1/2027, chiesto da Max), come in
+     "Fonti d'accordo": Pinnacle, Sisal e Lottomatica per il pronostico del
+     riquadro sopra. Il bordo azzurro segna la quota migliore fra i due book,
+     con accanto lo scarto dalla quota equa. */
+  .pq-quote { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0 0 7px; }
+  .pq-quote > div { border: 1px solid var(--bordo); border-radius: 8px; padding: 5px 4px; text-align: center; min-width: 0; }
+  .pq-quote i { display: block; font-style: normal; font-size: .69rem; line-height: 1.35; color: var(--tenue); }
+  .pq-quote b { font-size: 1rem; line-height: 1.35; color: var(--testo); font-variant-numeric: tabular-nums; }
+  .pq-quote .manca b { color: var(--tenue); font-weight: 400; }
+  .pq-quote .meglio { border-color: #5ea8ff; box-shadow: inset 0 0 0 1px #5ea8ff; }
+  :root[data-theme="light"] .pq-quote .meglio { border-color: #2f7fd6; box-shadow: inset 0 0 0 1px #2f7fd6; }
+  .pq-quote .valore b { color: var(--buono); }
+  .pq-quote .bex-scarto { margin-left: 5px; font-size: .78rem; font-weight: 600; white-space: nowrap; color: var(--tenue); }
+  .pq-quote .bex-scarto.su { color: var(--buono); }
+  .pq-quote .bex-scarto.giu { color: var(--male); }
   /* la riga che stacca Elo, barre e quote 1X2 (solo in colonna, e solo se
      sotto c'e' davvero qualcosa) */
   .pron-stacco { height: 1px; margin: 12px 0 10px; background: var(--bordo); }
@@ -3606,7 +3621,7 @@
           return d <= giornoRoma(1) ? arricchisciPrezzi(r, d) : r;
         });
         if (d <= giornoRoma(1)) c = c.then(function (r) { return conRisultati("prezzi", r, d); });
-        c = c.then(function (r) { return conIdSquadre(r, d); }).then(function (r) { return conMovAo(r, d); }).then(function (r) { return conBex(r, d); });
+        c = c.then(function (r) { return conIdSquadre(r, d); }).then(function (r) { return conMovAo(r, d); }).then(function (r) { return conPin(r, d); }).then(function (r) { return conBex(r, d); });
         return c.catch(function () { return []; }).then(function (r) {
           fatti++;
           if ($s && $s.isConnected) $s.textContent = "Carico i giorni: " + fatti + " su " + date.length + "…";
@@ -3996,7 +4011,7 @@
   // (174) le quote Sisal/Lottomatica da BetExplorer, se ci sono
   // (180) le probabilita' 1X2 di xGaura su tutte le partite
   function completaPrezzi(righe, d) {
-    return Promise.resolve(conMovAo(righe, d)).then(function (r) { return conBex(r, d); }).then(function (r) { return conXgp(r, d); });
+    return Promise.resolve(conMovAo(righe, d)).then(function (r) { return conPin(r, d); }).then(function (r) { return conBex(r, d); }).then(function (r) { return conXgp(r, d); });
   }
 
   function collegaTesta(sez) {
@@ -4536,7 +4551,7 @@
                 esTop === "presa" || esTop === "sbagliata" ? esTop : esTop || gol || (r0.Data && r0.Data < oggi()) ? "neutro" : "",
                 esTop ? "\u21ba" : r0.Data && r0.Data < oggi() && !gol ? "\u2013" : "") +
               (scelte_ ? '<div class="sel">' + scelte_ + " nella multipla</div>" : "") +
-              bexHtml(top) + caloHtml(top) + PRON_STACCO + PROB_CARTA + sqHtml(r0)) +
+              quoteBoxHtml(top) + caloHtml(top) + PRON_STACCO + PROB_CARTA + sqHtml(r0)) +
           '</div><div class="numero"><b>' + g.length + "</b><span>" + (g.length === 1 ? "probabilità" : "probabilità") + "</span></div></summary>" +
           '<div class="dentro-partita">' +
           '<div class="info-api" data-casa="' + esc(r0.Casa || "") + '" data-ospite="' + esc(r0.Ospite || "") + '" data-ora="' + esc(r0.Ora || "") + '" data-id="' + esc(r0.ID_API || "") + '"></div>' +
@@ -4683,7 +4698,12 @@
   // pagina: quale pronostico e con che probabilita' (in %). Le doppie
   // (1X, X2, 12) valgono se esce uno dei due segni, con la somma delle due
   // probabilita'. Il risultato e' il punteggio della riga (dalla scheda o
-  // dal calendario). Pinnacle no: e' il mercato, il metro degli altri.
+  // dal calendario).
+  // (294) ANCHE PINNACLE (chiesto da Max, 1/1/2027): e' il mercato, il metro
+  // degli altri, quindi le caselle dicono com'e' andata la giornata, non se
+  // conviene giocare i favoriti. Vale il segno favorito, e solo in "Tutte le
+  // partite": nelle altre viste il segno a sinistra e' un altro (quello che
+  // si e' mosso, quello del modello) e il conto non tornerebbe con le spunte.
   function esitoSegno(seg, r, p, prob) {
     seg = String(seg || "").toUpperCase().trim();
     if (!/^(1|X|2|1X|X2|12)$/.test(seg)) return null;
@@ -4698,6 +4718,7 @@
     return { esito: seg.indexOf(u) >= 0 ? "presa" : "sbagliata", prob: pr };
   }
   var ESITO_SEZ = {
+    pin: function (r) { return stato.vista.pin === "tutte" ? esitoSegno(r.Segno, r, r._p) : null; },
     modello: function (r) { return esitoSegno(r.Segno, r, r._modP); },
     consensus: function (r) { return esitoSegno(r.Segno, r, [num(r.P1), num(r.PX), num(r.P2)]); },
     accordo: function (r) { return esitoSegno(r["Pron Combinato"], r, [num(r["P_1 %"]), num(r["P_X %"]), num(r["P_2 %"])]); },
@@ -4736,7 +4757,7 @@
     var attese = pr.length === es.length ? pr.reduce(function (a, x) { return a + x; }, 0) / pr.length : null;
     return caselleEsito(prese, es.length - prese, attese, ["vinte", "perse"], stato.esito) +
       '<p class="conta">Su ' + es.length + (es.length === 1 ? " partita finita" : " partite finite") +
-      " del pronostico di questa pagina. Tocca \u2713 o \u2717 per vedere solo quelle. " +
+      (sez === "pin" ? ": vinte quando esce il segno favorito di Pinnacle; attese \u00e8 la sua probabilit\u00e0 media, senza margine" : " del pronostico di questa pagina") + ". Tocca \u2713 o \u2717 per vedere solo quelle. " +
       "Un giorno solo \u00e8 quasi tutto caso." + LINK_STORICO + "</p>";
   }
   // (231) I RIQUADRI CHE FILTRANO. Una voce [numero, etichetta, chiave,
@@ -5460,6 +5481,7 @@
         o.Equa = Math.round(100 / num(x.p[i]) * 100) / 100;
         if (x.m != null) o.Margine = x.m;
         o._fresca = letto.slice(11, 16);
+        if (Array.isArray(x.q)) o._pinPonte = num(x.q[i]);     // (293) il prezzo vero della stessa lettura
         return o;
       });
     });
@@ -5923,6 +5945,55 @@
     var grande = stato.sez === "prezzi" && stato.vista.prezzi === "schedina";      // nella Schedina piu' grandi
     return '<div class="bex-riga' + (grande ? " grande" : "") + '">' + pezzi.join(" \u00b7 ") + scartoHtml(meglio, eq) + "</div>";
   }
+  // (293) LA QUOTA DI PINNACLE PER LA RIGA, quella vera col margine dentro: il
+  // numero nel riquadro del pronostico e' invece la quota equa, senza margine.
+  // C'e' per 1X2 e linee Under/Over; combo e Gol/NoGol il file non le ha.
+  function conPin(righe, d) {
+    if (!Array.isArray(righe) || !righe.length || !d) return righe;
+    return leggiUrl(BASE + "pinnacle_" + d + ".json?t=" + Math.floor(Date.now() / 600000), "pinnacle_" + d).then(function (l) {
+      var perId = {};
+      (Array.isArray(l) ? l : []).forEach(function (x) { if (x && x.ID_API != null) perId[String(x.ID_API)] = x; });
+      righe.forEach(function (r) { if (r && r.ID_API != null && perId[String(r.ID_API)]) r._pin = perId[String(r.ID_API)]; });
+      return righe;
+    }).catch(function () { return righe; });
+  }
+  function quotaPin(r) {
+    var c = r && r._pin ? bexChiave(r) : null, q = null;
+    if (!c) return null;
+    // se l'equa viene dal ponte, anche il prezzo: non due letture diverse
+    if (c.k === "1x2") q = r._pinPonte != null && !r._pin._dir ? r._pinPonte : num(r._pin["Q" + c.e]);
+    else if (c.k.indexOf("ou ") === 0) {
+      var l = (r._pin["Linee OU"] || {})[c.k.slice(3)];
+      q = Array.isArray(l) ? num(l[c.e === "Over" ? 0 : 1]) : null;
+    }
+    return q != null && q > 1 ? q : null;
+  }
+  // (293) i tre riquadri sotto il pronostico. Una quota che manca e' un
+  // trattino; se mancano tutte e tre non si mostra niente.
+  function quoteBoxHtml(r) {
+    var eq = equaDi(r), pin = quotaPin(r), meglio = null;
+    var libri = BEX_BOOK.map(function (b) {
+      var x = quotaBook(r, b);
+      if (x && (meglio == null || x.q > meglio)) meglio = x.q;
+      return [b, x];
+    });
+    if (pin == null && meglio == null) return "";
+    var casella = function (n, q, cl, tit, dopo) {
+      return '<div class="' + (q == null ? "manca" : cl) + '" title="' + esc(tit) + '"><i>' + esc(n) + "</i><b>" +
+        (q == null ? "\u2013" : f2(q)) + "</b>" + (dopo || "") + "</div>";
+    };
+    return '<div class="pq-quote">' +
+      casella("Pinnacle", pin, "", pin == null ? "Pinnacle: quota non disponibile per questo esito" : "Pinnacle " + f2(pin) + ", col suo margine") +
+      libri.map(function (l) {
+        var b = l[0], x = l[1];
+        if (!x) return casella(b, null, "", b + ": quota non letta");
+        var top = x.q === meglio, val = eq != null && x.q > eq;
+        return casella(b, x.q, (top ? "meglio" : "") + (val ? " valore" : ""),
+          b + " " + f2(x.q) + (x.a != null ? " (apertura " + f2(x.a) + ")" : "") +
+            (eq != null ? (val ? ": paga pi\u00f9 della quota equa " : x.q === eq ? ": uguale alla quota equa " : ": sotto la quota equa ") + f2(eq) : ""),
+          top ? scartoHtml(x.q, eq) : "");
+      }).join("") + "</div>";
+  }
   // (285) il riquadro del pronostico. esito: "presa", "sbagliata", "neutro"
   // (rimborso o risultato mancante) o niente se e' da giocare.
   function pronBox(et, r, esito, segno) {
@@ -6043,7 +6114,7 @@
         // riquadro porta il nome del mercato e non "Pronostico"
         : pronBox(stato.sez === "prezzi" && stato.vista.prezzi === "schedina" ? "Pronostico" : r.Gruppo || "Probabilit\u00e0", r,
             esR === "presa" || esR === "sbagliata" ? esR : esR || gol || passata ? "neutro" : "",
-            esR ? "\u21ba" : passata && !gol ? "\u2013" : "") + bexHtml(r) + caloHtml(r) + PRON_STACCO + PROB_CARTA) +
+            esR ? "\u21ba" : passata && !gol ? "\u2013" : "") + quoteBoxHtml(r) + caloHtml(r) + PRON_STACCO + PROB_CARTA) +
       (prob != null ? '<div class="pbar"><i style="width:' + Math.min(100, prob) + '%"></i></div>' : "") +
       "</div>" +
       (dentro ? '<div class="numero"><b>' + f2(equa) + "</b><span>" + pctNumero(prob, margineStretto(r)) + "</span></div>" : "") +
