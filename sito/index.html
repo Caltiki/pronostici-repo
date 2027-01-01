@@ -2384,6 +2384,28 @@
   .pq-quote .bex-scarto { display: inline-block; margin: 0 1px 0 4px; font-size: .78rem; font-weight: 600; white-space: nowrap; color: var(--tenue); }
   .pq-quote .bex-scarto.su { color: var(--buono); }
   .pq-quote .bex-scarto.giu { color: var(--male); }
+  /* (298) Partite live: segni, quote e probabilita' di Pinnacle */
+  .info.lv-pin-et { margin-top: 7px; }
+  .info.lv-pin-et b { font-weight: 600; }
+  .mov-griglia.lv-pin { margin-top: 2px; font-size: .92rem; }
+  .mov-griglia.lv-pin > * { justify-self: center; text-align: center; }
+  .mov-griglia.lv-pin > .et { justify-self: start; text-align: left; }
+  .lv-pin .lv-q .q { font-weight: 800; }
+  .lv-pin .lv-p .q { color: #7db8ff; font-weight: 700; }
+  :root[data-theme="light"] .lv-pin .lv-p .q { color: #1d5fb8; }
+  @media (max-width: 560px) {
+    .mov-griglia.lv-pin { font-size: min(.92rem, 4.2vw); }
+    .mov-griglia.lv-pin .et { font-size: min(.72rem, 3.3vw); }
+    .mov-griglia.lv-pin b.seg { font-size: min(.8rem, 3.6vw); }
+  }
+  /* sul PC la tabellina sta a destra, accanto al risultato */
+  @media (min-width: 900px) {
+    .lv-riga .corpo:has(> .lv-pin-box) { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 32px; }
+    .lv-riga .corpo:has(> .lv-pin-box) > * { grid-column: 1; }
+    .lv-riga .corpo > .lv-pin-box { grid-column: 2; grid-row: 1 / span 5; align-self: center; margin-right: 24px; }
+    .lv-pin-box .info.lv-pin-et { margin-top: 0; }
+    .lv-riga:has(.lv-pin-box) > .lv-ris { min-width: 64px; text-align: right; }
+  }
   /* (295) gli stessi riquadri nelle altre pagine: sopra c'e' scritto a quale
      segno si riferiscono, larghi come in "Fonti d'accordo" */
   .pq-segno { max-width: 460px; margin: 8px 0 2px; }
@@ -14640,8 +14662,13 @@
     if (rr) info.push("<div class=\"info\">Espulsioni: <b>" + esc(rr) + "</b></div>");
     if (pin) {
       var pp = [num(pin["P1 Shin"]), num(pin["PX Shin"]), num(pin["P2 Shin"])];
-      info.push("<div class=\"info\">Pinnacle prima del via: <span class=nw><b class=seg>1</b> " + qv(pin.Q1) + "</span>" + " · <span class=nw><b class=seg>X</b> " + qv(pin.QX) + "</span>" + " · <span class=nw><b class=seg>2</b> " + qv(pin.Q2) + "</span>" +
-        (pp[0] != null ? " (<span class=nw><b class=seg>1</b> " + pv(pp[0]) + "</span>" + " · <span class=nw><b class=seg>X</b> " + pv(pp[1]) + "</span>" + " · <span class=nw><b class=seg>2</b> " + pv(pp[2]) + "</span>" + ")" : "") + "</div>");
+      // (298) una tabellina, con i segni in giallo come nel resto del sito:
+      // quote in bianco, probabilita' in azzurro (Max, 1/1/2027)
+      var casLv = function (v, c) { return '<span class="' + c + '">' + v + "</span>"; };
+      info.push('<div class="lv-pin-box"><div class="info lv-pin-et">Pinnacle <b>prima del via</b></div>' +
+        '<div class="mov-riga mov-griglia lv-pin"><span></span>' + casLv('<b class="seg">1</b>', "") + casLv('<b class="seg">X</b>', "") + casLv('<b class="seg">2</b>', "") +
+        '<span class="et">quota</span>' + [pin.Q1, pin.QX, pin.Q2].map(function (q) { return casLv(qv(q), "lv-q"); }).join("") +
+        (pp[0] != null ? '<span class="et">probabilit\u00e0</span>' + pp.map(function (p) { return casLv(pv(p), "lv-p"); }).join("") : "") + "</div></div>");
     }
     var g = (x.gc == null ? "-" : x.gc) + "\u2013" + (x.go == null ? "-" : x.go);
     var pill = '<span class="live' + (golFresco(x) ? " fresco" : "") + '" title="' + esc(titoloLive(x)) + '">' + esc(minutoLive(x)) + "</span>";
