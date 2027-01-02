@@ -1,45 +1,744 @@
 [
  {
+  "Casa": "Inter Milan",
+  "Ospite": "Sassuolo",
+  "Ora": "12:30",
+  "Data": "2027-01-03",
+  "Lega": "Serie A",
+  "Giornata": "Gameweek 17",
+  "P1": 75.44,
+  "PX": 15.96,
+  "P2": 8.58,
+  "P_GG": 46.44,
+  "P_NG": 53.56,
+  "P_O15": 81.32,
+  "P_U15": 18.68,
+  "P_O25": 61.22,
+  "P_U25": 38.78,
+  "P_O35": 38.7,
+  "P_U35": 61.3,
+  "P_O45": 28.01,
+  "P_U45": 71.99,
+  "PT1": 58.48,
+  "PTX": 30.46,
+  "PT2": 11.06,
+  "P_Primo_Casa": 75.2,
+  "P_Nessun_Gol": 4.81,
+  "P_Primo_Ospite": 19.99,
+  "Esatto": "2-0",
+  "P_Esatto": 12.16,
+  "Esatti": {
+   "casa": [
+    [
+     "2-0",
+     12.16
+    ],
+    [
+     "1-0",
+     11.07
+    ],
+    [
+     "3-0",
+     9.91
+    ],
+    [
+     "2-1",
+     9.3
+    ],
+    [
+     "3-1",
+     6.96
+    ],
+    [
+     "3-2",
+     2.96
+    ],
+    [
+     "Other",
+     23.08
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     7.09
+    ],
+    [
+     "0-0",
+     4.81
+    ],
+    [
+     "2-2",
+     3.27
+    ],
+    [
+     "Other",
+     0.08
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     2.8
+    ],
+    [
+     "1-2",
+     2.79
+    ],
+    [
+     "Other",
+     0.45
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 68.72,
+   "equal_8": 8.79,
+   "under_8": 22.49,
+   "over_9": 58.97,
+   "equal_9": 9.75,
+   "under_9": 31.28,
+   "over_10.5": 48.93,
+   "under_10.5": 51.07
+  },
+  "Linee_Casa": {
+   "over_1.5": 69.16,
+   "under_1.5": 30.84,
+   "over_2.5": 43.72,
+   "under_2.5": 56.28,
+   "over_3.5": 23.16,
+   "under_3.5": 76.84
+  },
+  "Linee_Ospite": {
+   "over_0.5": 38.97,
+   "under_0.5": 61.03,
+   "over_1.5": 12.82,
+   "under_1.5": 87.18,
+   "over_2.5": 2.95,
+   "under_2.5": 97.05,
+   "over_3.5": 0.53,
+   "under_3.5": 99.47
+  },
+  "WeSay": "4-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Jan 3, 2027 11.30am",
+  "Url": "https://www.sportsmole.co.uk/football/serie-a/inter-milan-vs-sassuolo_game_264999.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/inter-milan/preview/inter-milan-vs-sassuolo-prediction-team-news-lineups_612295.html",
+  "Id": "264999"
+ },
+ {
+  "Casa": "Rangers",
+  "Ospite": "Celtic",
+  "Ora": "13:00",
+  "Data": "2027-01-03",
+  "Lega": "Scottish Premiership",
+  "Giornata": "Gameweek 22",
+  "P1": 49.93,
+  "PX": 23.22,
+  "P2": 26.85,
+  "P_GG": 65.89,
+  "P_NG": 34.11,
+  "P_O15": 85.71,
+  "P_U15": 14.29,
+  "P_O25": 67.65,
+  "P_U25": 32.35,
+  "P_O35": 46.01,
+  "P_U35": 53.99,
+  "P_O45": 29.69,
+  "P_U45": 70.31,
+  "PT1": 42.81,
+  "PTX": 37.19,
+  "PT2": 20.0,
+  "P_Primo_Casa": 61.95,
+  "P_Nessun_Gol": 3.6,
+  "P_Primo_Ospite": 34.45,
+  "Esatto": "2-1",
+  "P_Esatto": 9.68,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     9.68
+    ],
+    [
+     "1-0",
+     6.54
+    ],
+    [
+     "2-0",
+     6.06
+    ],
+    [
+     "3-1",
+     5.87
+    ],
+    [
+     "3-0",
+     4.3
+    ],
+    [
+     "3-2",
+     3.94
+    ],
+    [
+     "Other",
+     13.54
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     8.81
+    ],
+    [
+     "2-2",
+     7.46
+    ],
+    [
+     "0-0",
+     3.6
+    ],
+    [
+     "3-3",
+     2.47
+    ],
+    [
+     "Other",
+     0.87
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     6.21
+    ],
+    [
+     "0-1",
+     4.14
+    ],
+    [
+     "0-2",
+     3.19
+    ],
+    [
+     "2-3",
+     3.17
+    ],
+    [
+     "1-3",
+     3.0
+    ],
+    [
+     "0-3",
+     1.44
+    ],
+    [
+     "Other",
+     5.7
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 73.64,
+   "equal_8": 8.6,
+   "under_8": 17.76,
+   "over_9": 63.71,
+   "equal_9": 9.93,
+   "under_9": 26.36,
+   "over_10.5": 53.14,
+   "under_10.5": 46.86
+  },
+  "Linee_Casa": {
+   "over_1.5": 57.36,
+   "under_1.5": 42.64,
+   "over_2.5": 30.99,
+   "under_2.5": 69.01,
+   "over_3.5": 14.41,
+   "under_3.5": 85.59
+  },
+  "Linee_Ospite": {
+   "over_0.5": 65.95,
+   "under_0.5": 34.05,
+   "over_1.5": 37.45,
+   "under_1.5": 62.55,
+   "over_2.5": 16.65,
+   "under_2.5": 83.35,
+   "over_3.5": 6.57,
+   "under_3.5": 93.43
+  },
+  "WeSay": "2-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Jan 3, 2027 12.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/scottish-premiership/rangers-vs-celtic_game_265000.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/rangers/old-firm-derby/preview/rangers-vs-celtic-prediction-team-news-lineups_612291.html",
+  "Id": "265000"
+ },
+ {
+  "Casa": "Villarreal",
+  "Ospite": "Sevilla",
+  "Ora": "14:00",
+  "Data": "2027-01-03",
+  "Lega": "La Liga",
+  "Giornata": "Gameweek 18",
+  "P1": 49.66,
+  "PX": 24.37,
+  "P2": 25.97,
+  "P_GG": 60.25,
+  "P_NG": 39.75,
+  "P_O15": 82.6,
+  "P_U15": 17.4,
+  "P_O25": 61.9,
+  "P_U25": 38.1,
+  "P_O35": 38.71,
+  "P_U35": 61.29,
+  "P_O45": 23.73,
+  "P_U45": 76.27,
+  "PT1": 34.12,
+  "PTX": 39.38,
+  "PT2": 26.5,
+  "P_Primo_Casa": 53.6,
+  "P_Nessun_Gol": 4.66,
+  "P_Primo_Ospite": 41.74,
+  "Esatto": "1-1",
+  "P_Esatto": 10.33,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     9.82
+    ],
+    [
+     "1-0",
+     7.67
+    ],
+    [
+     "2-0",
+     7.09
+    ],
+    [
+     "3-1",
+     5.48
+    ],
+    [
+     "3-0",
+     4.63
+    ],
+    [
+     "3-2",
+     3.69
+    ],
+    [
+     "Other",
+     11.28
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.33
+    ],
+    [
+     "2-2",
+     6.84
+    ],
+    [
+     "0-0",
+     4.66
+    ],
+    [
+     "3-3",
+     2.03
+    ],
+    [
+     "Other",
+     0.51
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     6.95
+    ],
+    [
+     "0-1",
+     5.07
+    ],
+    [
+     "0-2",
+     3.29
+    ],
+    [
+     "1-3",
+     2.65
+    ],
+    [
+     "2-3",
+     2.48
+    ],
+    [
+     "0-3",
+     1.79
+    ],
+    [
+     "Other",
+     3.74
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 66.3,
+   "equal_8": 10.89,
+   "under_8": 22.81,
+   "over_9": 54.36,
+   "equal_9": 11.94,
+   "under_9": 33.7,
+   "over_10.5": 42.47,
+   "under_10.5": 57.53
+  },
+  "Linee_Casa": {
+   "over_1.5": 53.85,
+   "under_1.5": 46.15,
+   "over_2.5": 27.62,
+   "under_2.5": 72.38,
+   "over_3.5": 11.79,
+   "under_3.5": 88.21
+  },
+  "Linee_Ospite": {
+   "over_0.5": 64.67,
+   "under_0.5": 35.33,
+   "over_1.5": 33.97,
+   "under_1.5": 66.03,
+   "over_2.5": 13.2,
+   "under_2.5": 86.8,
+   "over_3.5": 4.25,
+   "under_3.5": 95.75
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Jan 3, 2027 1.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/la-liga/villarreal-vs-sevilla_game_264977.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/villarreal/preview/villarreal-vs-sevilla-prediction-team-news-lineups_612327.html",
+  "Id": "264977"
+ },
+ {
+  "Casa": "Chelsea",
+  "Ospite": "Newcastle United",
+  "Ora": "15:00",
+  "Data": "2027-01-03",
+  "Lega": "Premier League",
+  "Giornata": "Gameweek 19",
+  "P1": 45.4,
+  "PX": 22.24,
+  "P2": 32.36,
+  "P_GG": 69.68,
+  "P_NG": 30.32,
+  "P_O15": 87.89,
+  "P_U15": 12.11,
+  "P_O25": 71.19,
+  "P_U25": 28.81,
+  "P_O35": 50.01,
+  "P_U35": 49.99,
+  "P_O45": 33.72,
+  "P_U45": 66.28,
+  "PT1": 34.28,
+  "PTX": 37.14,
+  "PT2": 28.59,
+  "P_Primo_Casa": 55.24,
+  "P_Nessun_Gol": 3.03,
+  "P_Primo_Ospite": 41.73,
+  "Esatto": "2-1",
+  "P_Esatto": 8.51,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     8.51
+    ],
+    [
+     "3-1",
+     5.35
+    ],
+    [
+     "1-0",
+     5.16
+    ],
+    [
+     "2-0",
+     4.94
+    ],
+    [
+     "3-2",
+     4.84
+    ],
+    [
+     "3-0",
+     3.41
+    ],
+    [
+     "Other",
+     13.18
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     8.42
+    ],
+    [
+     "2-2",
+     7.13
+    ],
+    [
+     "0-0",
+     3.03
+    ],
+    [
+     "3-3",
+     2.83
+    ],
+    [
+     "Other",
+     0.83
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.21
+    ],
+    [
+     "0-1",
+     3.91
+    ],
+    [
+     "2-3",
+     3.86
+    ],
+    [
+     "1-3",
+     3.81
+    ],
+    [
+     "0-2",
+     3.35
+    ],
+    [
+     "0-3",
+     2.04
+    ],
+    [
+     "Other",
+     8.18
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 64.79,
+   "equal_8": 10.55,
+   "under_8": 24.66,
+   "over_9": 53.42,
+   "equal_9": 11.37,
+   "under_9": 35.21,
+   "over_10.5": 42.19,
+   "under_10.5": 57.81
+  },
+  "Linee_Casa": {
+   "over_1.5": 54.88,
+   "under_1.5": 45.12,
+   "over_2.5": 30.44,
+   "under_2.5": 69.56,
+   "over_3.5": 14.01,
+   "under_3.5": 85.99
+  },
+  "Linee_Ospite": {
+   "over_0.5": 70.27,
+   "under_0.5": 29.73,
+   "over_1.5": 44.08,
+   "under_1.5": 55.92,
+   "over_2.5": 21.55,
+   "under_2.5": 78.45,
+   "over_3.5": 9.01,
+   "under_3.5": 90.99
+  },
+  "WeSay": "2-2",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Jan 3, 2027 2.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/premier-league/chelsea-vs-newcastle-united_game_265004.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/chelsea/top-four-race/preview/chelsea-vs-newcastle-prediction-team-news-lineups_612326.html",
+  "Id": "265004"
+ },
+ {
+  "Casa": "Como",
+  "Ospite": "Lecce",
+  "Ora": "15:00",
+  "Data": "2027-01-03",
+  "Lega": "Serie A",
+  "Giornata": "Gameweek 17",
+  "P1": 73.83,
+  "PX": 16.99,
+  "P2": 9.22,
+  "P_GG": 42.08,
+  "P_NG": 57.92,
+  "P_O15": 77.71,
+  "P_U15": 22.29,
+  "P_O25": 55.05,
+  "P_U25": 44.95,
+  "P_O35": 33.49,
+  "P_U35": 66.51,
+  "P_O45": 23.86,
+  "P_U45": 76.14,
+  "PT1": 59.04,
+  "PTX": 30.6,
+  "PT2": 10.35,
+  "P_Primo_Casa": 73.7,
+  "P_Nessun_Gol": 5.69,
+  "P_Primo_Ospite": 20.61,
+  "Esatto": "2-0",
+  "P_Esatto": 13.18,
+  "Esatti": {
+   "casa": [
+    [
+     "2-0",
+     13.18
+    ],
+    [
+     "1-0",
+     12.92
+    ],
+    [
+     "3-0",
+     10.11
+    ],
+    [
+     "2-1",
+     8.68
+    ],
+    [
+     "3-1",
+     6.34
+    ],
+    [
+     "3-2",
+     2.3
+    ],
+    [
+     "Other",
+     20.29
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     8.12
+    ],
+    [
+     "0-0",
+     5.69
+    ],
+    [
+     "2-2",
+     2.83
+    ],
+    [
+     "Other",
+     0.01
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     3.73
+    ],
+    [
+     "1-2",
+     2.5
+    ],
+    [
+     "0-2",
+     1.34
+    ],
+    [
+     "Other",
+     0.33
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 60.45,
+   "equal_8": 10.52,
+   "under_8": 29.03,
+   "over_9": 49.51,
+   "equal_9": 10.94,
+   "under_9": 39.55,
+   "over_10.5": 39.01,
+   "under_10.5": 60.99
+  },
+  "Linee_Casa": {
+   "over_1.5": 64.67,
+   "under_1.5": 35.33,
+   "over_2.5": 39.41,
+   "under_2.5": 60.59,
+   "over_3.5": 20.3,
+   "under_3.5": 79.7
+  },
+  "Linee_Ospite": {
+   "over_0.5": 37.86,
+   "under_0.5": 62.14,
+   "over_1.5": 10.99,
+   "under_1.5": 89.01,
+   "over_2.5": 2.02,
+   "under_2.5": 97.98,
+   "over_3.5": 0.34,
+   "under_3.5": 99.66
+  },
+  "WeSay": "2-0",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Jan 3, 2027 2.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/serie-a/como-vs-lecce_game_265002.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/como/preview/como-vs-lecce-prediction-team-news-lineups_612205.html",
+  "Id": "265002"
+ },
+ {
   "Casa": "Le Mans",
   "Ospite": "Lyon",
   "Ora": "15:00",
   "Data": "2027-01-03",
   "Lega": "Ligue 1",
   "Giornata": "Gameweek 15",
-  "P1": 33.35,
+  "P1": 33.38,
   "PX": 27.77,
-  "P2": 38.85,
-  "P_GG": 50.46,
-  "P_NG": 49.54,
-  "P_O15": 70.38,
-  "P_U15": 29.62,
-  "P_O25": 44.97,
-  "P_U25": 55.03,
-  "P_O35": 23.84,
-  "P_U35": 76.16,
-  "P_O45": 12.41,
-  "P_U45": 87.59,
+  "P2": 38.88,
+  "P_GG": 50.53,
+  "P_NG": 49.47,
+  "P_O15": 70.52,
+  "P_U15": 29.48,
+  "P_O25": 45.07,
+  "P_U25": 54.93,
+  "P_O35": 23.91,
+  "P_U35": 76.06,
+  "P_O45": 12.46,
+  "P_U45": 87.54,
   "PT1": 29.11,
   "PTX": 44.08,
   "PT2": 26.81,
-  "P_Primo_Casa": 46.81,
-  "P_Nessun_Gol": 8.88,
-  "P_Primo_Ospite": 44.31,
+  "P_Primo_Casa": 46.82,
+  "P_Nessun_Gol": 8.85,
+  "P_Primo_Ospite": 44.33,
   "Esatto": "1-1",
-  "P_Esatto": 12.99,
+  "P_Esatto": 12.98,
   "Esatti": {
    "casa": [
     [
      "1-0",
-     9.95
+     9.94
     ],
     [
      "2-1",
-     7.57
+     7.58
     ],
     [
      "2-0",
-     5.65
+     5.67
     ],
     [
      "3-1",
@@ -47,47 +746,47 @@
     ],
     [
      "3-0",
-     2.18
+     2.19
     ],
     [
      "3-2",
-     1.93
+     1.94
     ],
     [
      "Other",
-     3.13
+     3.14
     ]
    ],
    "pareggio": [
     [
      "1-1",
-     12.99
+     12.98
     ],
     [
      "0-0",
-     8.88
+     8.85
     ],
     [
      "2-2",
-     4.98
+     5.0
     ],
     [
      "Other",
-     0.04
+     0.05
     ]
    ],
    "ospite": [
     [
      "0-1",
-     10.74
+     10.73
     ],
     [
      "1-2",
-     8.47
+     8.48
     ],
     [
      "0-2",
-     6.79
+     6.81
     ],
     [
      "1-3",
@@ -95,7 +794,7 @@
     ],
     [
      "0-3",
-     2.9
+     2.91
     ],
     [
      "2-3",
@@ -103,7 +802,7 @@
     ],
     [
      "Other",
-     4.11
+     4.12
     ]
    ]
   },
@@ -118,22 +817,22 @@
    "under_10.5": 65.33
   },
   "Linee_Casa": {
-   "over_1.5": 31.61,
-   "under_1.5": 68.39,
-   "over_2.5": 11.09,
-   "under_2.5": 88.91,
-   "over_3.5": 3.17,
-   "under_3.5": 96.83
+   "over_1.5": 31.71,
+   "under_1.5": 68.29,
+   "over_2.5": 11.14,
+   "under_2.5": 88.86,
+   "over_3.5": 3.19,
+   "under_3.5": 96.81
   },
   "Linee_Ospite": {
-   "over_0.5": 70.16,
-   "under_0.5": 29.84,
-   "over_1.5": 35.93,
-   "under_1.5": 64.07,
-   "over_2.5": 13.76,
-   "under_2.5": 86.24,
-   "over_3.5": 4.15,
-   "under_3.5": 95.85
+   "over_0.5": 70.25,
+   "under_0.5": 29.75,
+   "over_1.5": 36.03,
+   "under_1.5": 63.97,
+   "over_2.5": 13.8,
+   "under_2.5": 86.2,
+   "over_3.5": 4.17,
+   "under_3.5": 95.83
   },
   "WeSay": "1-2",
   "WeSay_Segno": "2",
@@ -141,5 +840,2313 @@
   "Url": "https://www.sportsmole.co.uk/football/ligue-1/le-mans-vs-lyon_game_265003.html",
   "Url_Preview": "https://www.sportsmole.co.uk/football/le-mans/preview/le-mans-vs-lyon-prediction-team-news-lineups_612255.html",
   "Id": "265003"
+ },
+ {
+  "Casa": "Udinese",
+  "Ospite": "Atalanta BC",
+  "Ora": "15:00",
+  "Data": "2027-01-03",
+  "Lega": "Serie A",
+  "Giornata": "Gameweek 17",
+  "P1": 24.99,
+  "PX": 23.5,
+  "P2": 51.55,
+  "P_GG": 58.79,
+  "P_NG": 41.21,
+  "P_O15": 79.84,
+  "P_U15": 20.16,
+  "P_O25": 57.91,
+  "P_U25": 42.09,
+  "P_O35": 35.38,
+  "P_U35": 64.62,
+  "P_O45": 21.25,
+  "P_U45": 78.75,
+  "PT1": 21.72,
+  "PTX": 36.39,
+  "PT2": 41.88,
+  "P_Primo_Casa": 36.44,
+  "P_Nessun_Gol": 5.35,
+  "P_Primo_Ospite": 58.21,
+  "Esatto": "1-1",
+  "P_Esatto": 10.43,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     6.41
+    ],
+    [
+     "1-0",
+     6.14
+    ],
+    [
+     "2-0",
+     3.54
+    ],
+    [
+     "3-1",
+     2.41
+    ],
+    [
+     "3-2",
+     2.14
+    ],
+    [
+     "3-0",
+     1.56
+    ],
+    [
+     "Other",
+     2.8
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.43
+    ],
+    [
+     "2-2",
+     6.07
+    ],
+    [
+     "0-0",
+     5.35
+    ],
+    [
+     "3-3",
+     1.39
+    ],
+    [
+     "Other",
+     0.25
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     9.76
+    ],
+    [
+     "0-1",
+     8.71
+    ],
+    [
+     "0-2",
+     7.95
+    ],
+    [
+     "1-3",
+     5.65
+    ],
+    [
+     "0-3",
+     4.81
+    ],
+    [
+     "2-3",
+     3.67
+    ],
+    [
+     "Other",
+     11.0
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 62.55,
+   "equal_8": 10.64,
+   "under_8": 26.81,
+   "over_9": 51.32,
+   "equal_9": 11.23,
+   "under_9": 37.45,
+   "over_10.5": 40.42,
+   "under_10.5": 59.58
+  },
+  "Linee_Casa": {
+   "over_1.5": 30.24,
+   "under_1.5": 69.76,
+   "over_2.5": 10.55,
+   "under_2.5": 89.45,
+   "over_3.5": 3.05,
+   "under_3.5": 96.95
+  },
+  "Linee_Ospite": {
+   "over_0.5": 80.65,
+   "under_0.5": 19.35,
+   "over_1.5": 52.69,
+   "under_1.5": 47.31,
+   "over_2.5": 26.77,
+   "under_2.5": 73.23,
+   "over_3.5": 11.25,
+   "under_3.5": 88.75
+  },
+  "WeSay": "1-3",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Jan 3, 2027 2.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/serie-a/udinese-vs-atalanta-bc_game_265001.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/udinese/preview/udinese-vs-atalanta-prediction-team-news-lineups_612339.html",
+  "Id": "265001"
+ },
+ {
+  "Casa": "St Mirren",
+  "Ospite": "Aberdeen",
+  "Ora": "15:30",
+  "Data": "2027-01-03",
+  "Lega": "Scottish Premiership",
+  "Giornata": "Gameweek 22",
+  "P1": 33.79,
+  "PX": 25.76,
+  "P2": 40.52,
+  "P_GG": 55.94,
+  "P_NG": 44.06,
+  "P_O15": 76.54,
+  "P_U15": 23.46,
+  "P_O25": 52.98,
+  "P_U25": 47.02,
+  "P_O35": 31.3,
+  "P_U35": 68.7,
+  "P_O45": 17.96,
+  "P_U45": 82.04,
+  "PT1": 26.94,
+  "PTX": 40.4,
+  "PT2": 32.66,
+  "P_Primo_Casa": 46.75,
+  "P_Nessun_Gol": 6.53,
+  "P_Primo_Ospite": 46.72,
+  "Esatto": "1-1",
+  "P_Esatto": 11.68,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     8.4
+    ],
+    [
+     "2-1",
+     7.55
+    ],
+    [
+     "2-0",
+     5.46
+    ],
+    [
+     "3-1",
+     3.35
+    ],
+    [
+     "3-2",
+     2.64
+    ],
+    [
+     "3-0",
+     2.34
+    ],
+    [
+     "Other",
+     4.04
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.68
+    ],
+    [
+     "0-0",
+     6.53
+    ],
+    [
+     "2-2",
+     5.85
+    ],
+    [
+     "3-3",
+     1.44
+    ],
+    [
+     "Other",
+     0.26
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     8.59
+    ],
+    [
+     "1-2",
+     8.46
+    ],
+    [
+     "0-2",
+     6.43
+    ],
+    [
+     "1-3",
+     4.13
+    ],
+    [
+     "0-3",
+     3.33
+    ],
+    [
+     "2-3",
+     2.69
+    ],
+    [
+     "Other",
+     6.89
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 72.88,
+   "equal_8": 9.65,
+   "under_8": 17.46,
+   "over_9": 61.62,
+   "equal_9": 11.27,
+   "under_9": 27.12,
+   "over_10.5": 49.71,
+   "under_10.5": 50.29
+  },
+  "Linee_Casa": {
+   "over_1.5": 35.62,
+   "under_1.5": 64.38,
+   "over_2.5": 14.07,
+   "under_2.5": 85.93,
+   "over_3.5": 4.3,
+   "under_3.5": 95.7
+  },
+  "Linee_Ospite": {
+   "over_0.5": 73.29,
+   "under_0.5": 26.71,
+   "over_1.5": 42.12,
+   "under_1.5": 57.88,
+   "over_2.5": 18.74,
+   "under_2.5": 81.26,
+   "over_3.5": 7.15,
+   "under_3.5": 92.85
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Jan 3, 2027 2.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/scottish-premiership/st-mirren-vs-aberdeen_game_265005.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/st-mirren/preview/st-mirren-vs-aberdeen-prediction-team-news-lineups_612336.html",
+  "Id": "265005"
+ },
+ {
+  "Casa": "Real Madrid",
+  "Ospite": "Getafe",
+  "Ora": "16:15",
+  "Data": "2027-01-03",
+  "Lega": "La Liga",
+  "Giornata": "Gameweek 18",
+  "P1": 78.21,
+  "PX": 15.27,
+  "P2": 6.56,
+  "P_GG": 43.4,
+  "P_NG": 56.6,
+  "P_O15": 79.68,
+  "P_U15": 20.32,
+  "P_O25": 59.06,
+  "P_U25": 40.94,
+  "P_O35": 39.59,
+  "P_U35": 60.38,
+  "P_O45": 30.24,
+  "P_U45": 69.76,
+  "PT1": 58.04,
+  "PTX": 32.05,
+  "PT2": 9.91,
+  "P_Primo_Casa": 75.75,
+  "P_Nessun_Gol": 5.69,
+  "P_Primo_Ospite": 18.56,
+  "Esatto": "2-0",
+  "P_Esatto": 13.42,
+  "Esatti": {
+   "casa": [
+    [
+     "2-0",
+     13.42
+    ],
+    [
+     "1-0",
+     11.92
+    ],
+    [
+     "3-0",
+     10.62
+    ],
+    [
+     "2-1",
+     7.45
+    ],
+    [
+     "3-1",
+     6.14
+    ],
+    [
+     "3-2",
+     2.81
+    ],
+    [
+     "Other",
+     25.84
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     6.31
+    ],
+    [
+     "0-0",
+     5.69
+    ],
+    [
+     "2-2",
+     2.78
+    ],
+    [
+     "Other",
+     0.01
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     2.76
+    ],
+    [
+     "1-2",
+     1.39
+    ],
+    [
+     "Other",
+     0.46
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 67.03,
+   "equal_8": 9.86,
+   "under_8": 23.1,
+   "over_9": 56.23,
+   "equal_9": 10.8,
+   "under_9": 32.97,
+   "over_10.5": 45.35,
+   "under_10.5": 54.65
+  },
+  "Linee_Casa": {
+   "over_1.5": 70.19,
+   "under_1.5": 29.81,
+   "over_2.5": 45.91,
+   "under_2.5": 54.09,
+   "over_3.5": 25.85,
+   "under_3.5": 74.15
+  },
+  "Linee_Ospite": {
+   "over_0.5": 32.56,
+   "under_0.5": 67.44,
+   "over_1.5": 9.9,
+   "under_1.5": 90.1,
+   "over_2.5": 2.05,
+   "under_2.5": 97.95,
+   "over_3.5": 0.47,
+   "under_3.5": 99.53
+  },
+  "WeSay": "2-0",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Jan 3, 2027 3.15pm",
+  "Url": "https://www.sportsmole.co.uk/football/la-liga/real-madrid-vs-getafe_game_264979.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/real-madrid/race-for-the-la-liga-title/preview/real-madrid-vs-getafe-prediction-team-news-lineups_612303.html",
+  "Id": "264979"
+ },
+ {
+  "Casa": "Moreirense",
+  "Ospite": "Academico de Viseu",
+  "Ora": "16:30",
+  "Data": "2027-01-03",
+  "Lega": "Primeira Liga",
+  "Giornata": "Gameweek 16",
+  "P1": 36.02,
+  "PX": 25.59,
+  "P2": 38.39,
+  "P_GG": 56.03,
+  "P_NG": 43.97,
+  "P_O15": 75.81,
+  "P_U15": 24.19,
+  "P_O25": 52.28,
+  "P_U25": 47.72,
+  "P_O35": 29.97,
+  "P_U35": 70.03,
+  "P_O45": 16.69,
+  "P_U45": 83.31,
+  "PT1": 27.25,
+  "PTX": 45.76,
+  "PT2": 26.99,
+  "P_Primo_Casa": 50.2,
+  "P_Nessun_Gol": 6.68,
+  "P_Primo_Ospite": 43.12,
+  "Esatto": "1-1",
+  "P_Esatto": 11.97,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     8.62
+    ],
+    [
+     "2-1",
+     8.17
+    ],
+    [
+     "2-0",
+     5.47
+    ],
+    [
+     "3-1",
+     3.71
+    ],
+    [
+     "3-2",
+     2.85
+    ],
+    [
+     "3-0",
+     2.6
+    ],
+    [
+     "Other",
+     4.59
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.97
+    ],
+    [
+     "0-0",
+     6.68
+    ],
+    [
+     "2-2",
+     5.73
+    ],
+    [
+     "3-3",
+     1.14
+    ],
+    [
+     "Other",
+     0.07
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     8.88
+    ],
+    [
+     "1-2",
+     8.61
+    ],
+    [
+     "0-2",
+     6.09
+    ],
+    [
+     "1-3",
+     3.85
+    ],
+    [
+     "0-3",
+     2.92
+    ],
+    [
+     "2-3",
+     2.67
+    ],
+    [
+     "Other",
+     5.37
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 52.98,
+   "equal_8": 12.2,
+   "under_8": 34.82,
+   "over_9": 41.02,
+   "equal_9": 11.96,
+   "under_9": 47.02,
+   "over_10.5": 30.28,
+   "under_10.5": 69.72
+  },
+  "Linee_Casa": {
+   "over_1.5": 37.0,
+   "under_1.5": 63.0,
+   "over_2.5": 14.96,
+   "under_2.5": 85.04,
+   "over_3.5": 4.66,
+   "under_3.5": 95.34
+  },
+  "Linee_Ospite": {
+   "over_0.5": 72.03,
+   "under_0.5": 27.97,
+   "over_1.5": 39.3,
+   "under_1.5": 60.7,
+   "over_2.5": 16.02,
+   "under_2.5": 83.98,
+   "over_3.5": 5.44,
+   "under_3.5": 94.56
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Jan 3, 2027 3.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/primeira-liga/moreirense-vs-academico-de-viseu_game_264824.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/moreirense/preview/moreirense-vs-viseu-prediction-team-news-lineups_612337.html",
+  "Id": "264824"
+ },
+ {
+  "Casa": "SC Farense",
+  "Ospite": "Academica de Coimbra",
+  "Ora": "16:30",
+  "Data": "2027-01-03",
+  "Lega": "Taca de Portugal - 8th Finals",
+  "Giornata": "",
+  "P1": 38.15,
+  "PX": 24.97,
+  "P2": 36.87,
+  "P_GG": 56.0,
+  "P_NG": 44.0,
+  "P_O15": 77.51,
+  "P_U15": 22.49,
+  "P_O25": 55.4,
+  "P_U25": 44.55,
+  "P_O35": 32.03,
+  "P_U35": 67.97,
+  "P_O45": 18.73,
+  "P_U45": 81.27,
+  "PT1": 27.96,
+  "PTX": 44.43,
+  "PT2": 27.61,
+  "P_Primo_Casa": 47.54,
+  "P_Nessun_Gol": 5.83,
+  "P_Primo_Ospite": 46.63,
+  "Esatto": "1-1",
+  "P_Esatto": 11.3,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     8.68
+    ],
+    [
+     "1-0",
+     8.31
+    ],
+    [
+     "2-0",
+     5.51
+    ],
+    [
+     "3-1",
+     3.98
+    ],
+    [
+     "3-0",
+     3.35
+    ],
+    [
+     "3-2",
+     3.05
+    ],
+    [
+     "Other",
+     5.28
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.3
+    ],
+    [
+     "0-0",
+     5.83
+    ],
+    [
+     "2-2",
+     5.81
+    ],
+    [
+     "3-3",
+     1.54
+    ],
+    [
+     "Other",
+     0.49
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     8.36
+    ],
+    [
+     "1-2",
+     8.36
+    ],
+    [
+     "0-2",
+     5.31
+    ],
+    [
+     "1-3",
+     3.51
+    ],
+    [
+     "0-3",
+     2.97
+    ],
+    [
+     "2-3",
+     2.58
+    ],
+    [
+     "Other",
+     5.79
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 69.91,
+   "equal_8": 9.15,
+   "under_8": 20.95,
+   "over_9": 59.66,
+   "equal_9": 10.25,
+   "under_9": 30.1,
+   "over_10.5": 49.06,
+   "under_10.5": 50.94
+  },
+  "Linee_Casa": {
+   "over_1.5": 40.27,
+   "under_1.5": 59.73,
+   "over_2.5": 17.69,
+   "under_2.5": 82.31,
+   "over_3.5": 5.77,
+   "under_3.5": 94.23
+  },
+  "Linee_Ospite": {
+   "over_0.5": 71.73,
+   "under_0.5": 28.27,
+   "over_1.5": 39.41,
+   "under_1.5": 60.59,
+   "over_2.5": 16.88,
+   "under_2.5": 83.12,
+   "over_3.5": 6.28,
+   "under_3.5": 93.72
+  },
+  "WeSay": "2-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Jan 3, 2027 3.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/taca-de-portugal/sc-farense-vs-academica-de-coimbra_game_264507.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/sc-farense/preview/farense-vs-academica-prediction-team-news-lineups_612324.html",
+  "Id": "264507"
+ },
+ {
+  "Casa": "Lille",
+  "Ospite": "Strasbourg",
+  "Ora": "17:15",
+  "Data": "2027-01-03",
+  "Lega": "Ligue 1",
+  "Giornata": "Gameweek 15",
+  "P1": 44.44,
+  "PX": 23.61,
+  "P2": 31.95,
+  "P_GG": 60.49,
+  "P_NG": 39.51,
+  "P_O15": 81.7,
+  "P_U15": 18.3,
+  "P_O25": 60.42,
+  "P_U25": 39.58,
+  "P_O35": 37.06,
+  "P_U35": 62.94,
+  "P_O45": 22.28,
+  "P_U45": 77.72,
+  "PT1": 30.31,
+  "PTX": 37.23,
+  "PT2": 32.47,
+  "P_Primo_Casa": 48.34,
+  "P_Nessun_Gol": 4.75,
+  "P_Primo_Ospite": 46.91,
+  "Esatto": "1-1",
+  "P_Esatto": 10.6,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     9.64
+    ],
+    [
+     "1-0",
+     7.58
+    ],
+    [
+     "2-0",
+     6.39
+    ],
+    [
+     "3-1",
+     4.96
+    ],
+    [
+     "3-0",
+     3.87
+    ],
+    [
+     "3-2",
+     3.42
+    ],
+    [
+     "Other",
+     8.59
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.6
+    ],
+    [
+     "2-2",
+     6.26
+    ],
+    [
+     "0-0",
+     4.75
+    ],
+    [
+     "3-3",
+     1.69
+    ],
+    [
+     "Other",
+     0.31
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     7.61
+    ],
+    [
+     "0-1",
+     5.98
+    ],
+    [
+     "0-2",
+     4.28
+    ],
+    [
+     "1-3",
+     3.57
+    ],
+    [
+     "2-3",
+     3.1
+    ],
+    [
+     "0-3",
+     2.24
+    ],
+    [
+     "Other",
+     5.17
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 53.57,
+   "equal_8": 11.5,
+   "under_8": 34.93,
+   "over_9": 42.28,
+   "equal_9": 11.29,
+   "under_9": 46.43,
+   "over_10.5": 32.06,
+   "under_10.5": 67.94
+  },
+  "Linee_Casa": {
+   "over_1.5": 48.23,
+   "under_1.5": 51.77,
+   "over_2.5": 22.84,
+   "under_2.5": 77.16,
+   "over_3.5": 8.9,
+   "under_3.5": 91.1
+  },
+  "Linee_Ospite": {
+   "over_0.5": 68.83,
+   "under_0.5": 31.17,
+   "over_1.5": 37.65,
+   "under_1.5": 62.35,
+   "over_2.5": 16.08,
+   "under_2.5": 83.92,
+   "over_3.5": 5.48,
+   "under_3.5": 94.52
+  },
+  "WeSay": "2-0",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Jan 3, 2027 4.15pm",
+  "Url": "https://www.sportsmole.co.uk/football/ligue-1/lille-vs-strasbourg_game_265006.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/lille/preview/lille-vs-strasbourg-prediction-team-news-lineups_612334.html",
+  "Id": "265006"
+ },
+ {
+  "Casa": "Paris FC",
+  "Ospite": "Le Havre",
+  "Ora": "17:15",
+  "Data": "2027-01-03",
+  "Lega": "Ligue 1",
+  "Giornata": "Gameweek 15",
+  "P1": 63.36,
+  "PX": 21.5,
+  "P2": 15.14,
+  "P_GG": 50.54,
+  "P_NG": 49.46,
+  "P_O15": 77.07,
+  "P_U15": 22.93,
+  "P_O25": 54.25,
+  "P_U25": 45.75,
+  "P_O35": 32.21,
+  "P_U35": 67.79,
+  "P_O45": 20.28,
+  "P_U45": 79.72,
+  "PT1": 50.33,
+  "PTX": 35.01,
+  "PT2": 14.66,
+  "P_Primo_Casa": 65.59,
+  "P_Nessun_Gol": 6.17,
+  "P_Primo_Ospite": 28.24,
+  "Esatto": "1-0",
+  "P_Esatto": 11.98,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     11.98
+    ],
+    [
+     "2-0",
+     10.71
+    ],
+    [
+     "2-1",
+     10.15
+    ],
+    [
+     "3-0",
+     7.05
+    ],
+    [
+     "3-1",
+     6.33
+    ],
+    [
+     "3-2",
+     3.17
+    ],
+    [
+     "Other",
+     13.97
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.01
+    ],
+    [
+     "0-0",
+     6.17
+    ],
+    [
+     "2-2",
+     4.44
+    ],
+    [
+     "Other",
+     0.04
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     4.8
+    ],
+    [
+     "1-2",
+     4.24
+    ],
+    [
+     "0-2",
+     2.09
+    ],
+    [
+     "2-3",
+     1.22
+    ],
+    [
+     "1-3",
+     1.17
+    ],
+    [
+     "Other",
+     1.03
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 52.42,
+   "equal_8": 11.62,
+   "under_8": 35.95,
+   "over_9": 41.06,
+   "equal_9": 11.36,
+   "under_9": 47.58,
+   "over_10.5": 30.84,
+   "under_10.5": 69.16
+  },
+  "Linee_Casa": {
+   "over_1.5": 57.93,
+   "under_1.5": 42.07,
+   "over_2.5": 31.41,
+   "under_2.5": 68.59,
+   "over_3.5": 14.01,
+   "under_3.5": 85.99
+  },
+  "Linee_Ospite": {
+   "over_0.5": 50.14,
+   "under_0.5": 49.86,
+   "over_1.5": 18.85,
+   "under_1.5": 81.15,
+   "over_2.5": 4.91,
+   "under_2.5": 95.09,
+   "over_3.5": 1.07,
+   "under_3.5": 98.93
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Jan 3, 2027 4.15pm",
+  "Url": "https://www.sportsmole.co.uk/football/ligue-1/paris-fc-vs-le-havre_game_264974.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/paris-fc/preview/paris-fc-vs-le-havre-prediction-team-news-lineups_612290.html",
+  "Id": "264974"
+ },
+ {
+  "Casa": "Manchester City",
+  "Ospite": "Tottenham Hotspur",
+  "Ora": "17:30",
+  "Data": "2027-01-03",
+  "Lega": "Premier League",
+  "Giornata": "Gameweek 19",
+  "P1": 64.47,
+  "PX": 19.42,
+  "P2": 16.11,
+  "P_GG": 57.71,
+  "P_NG": 42.29,
+  "P_O15": 83.01,
+  "P_U15": 16.99,
+  "P_O25": 63.13,
+  "P_U25": 36.87,
+  "P_O35": 42.21,
+  "P_U35": 57.79,
+  "P_O45": 28.15,
+  "P_U45": 71.85,
+  "PT1": 50.78,
+  "PTX": 31.61,
+  "PT2": 17.61,
+  "P_Primo_Casa": 64.73,
+  "P_Nessun_Gol": 4.09,
+  "P_Primo_Ospite": 31.18,
+  "Esatto": "2-1",
+  "P_Esatto": 9.55,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     9.55
+    ],
+    [
+     "2-0",
+     9.36
+    ],
+    [
+     "1-0",
+     8.97
+    ],
+    [
+     "3-1",
+     7.19
+    ],
+    [
+     "3-0",
+     6.58
+    ],
+    [
+     "3-2",
+     4.03
+    ],
+    [
+     "Other",
+     18.81
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     8.48
+    ],
+    [
+     "2-2",
+     5.3
+    ],
+    [
+     "0-0",
+     4.09
+    ],
+    [
+     "3-3",
+     1.37
+    ],
+    [
+     "Other",
+     0.18
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     4.21
+    ],
+    [
+     "0-1",
+     3.96
+    ],
+    [
+     "0-2",
+     2.02
+    ],
+    [
+     "2-3",
+     1.79
+    ],
+    [
+     "1-3",
+     1.58
+    ],
+    [
+     "Other",
+     1.97
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 64.56,
+   "equal_8": 9.72,
+   "under_8": 25.72,
+   "over_9": 54.13,
+   "equal_9": 10.43,
+   "under_9": 35.44,
+   "over_10.5": 43.76,
+   "under_10.5": 56.24
+  },
+  "Linee_Casa": {
+   "over_1.5": 64.16,
+   "under_1.5": 35.84,
+   "over_2.5": 38.16,
+   "under_2.5": 61.84,
+   "over_3.5": 18.99,
+   "under_3.5": 81.01
+  },
+  "Linee_Ospite": {
+   "over_0.5": 52.22,
+   "under_0.5": 47.78,
+   "over_1.5": 23.04,
+   "under_1.5": 76.96,
+   "over_2.5": 7.48,
+   "under_2.5": 92.52,
+   "over_3.5": 2.15,
+   "under_3.5": 97.85
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Jan 3, 2027 4.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/premier-league/man-city-vs-spurs_game_265007.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/man-city/preview/man-city-vs-spurs-prediction-team-news-lineups_612253.html",
+  "Id": "265007"
+ },
+ {
+  "Casa": "Parma",
+  "Ospite": "Napoli",
+  "Ora": "18:00",
+  "Data": "2027-01-03",
+  "Lega": "Serie A",
+  "Giornata": "Gameweek 17",
+  "P1": 18.91,
+  "PX": 24.99,
+  "P2": 56.13,
+  "P_GG": 46.03,
+  "P_NG": 53.97,
+  "P_O15": 70.57,
+  "P_U15": 29.43,
+  "P_O25": 45.24,
+  "P_U25": 54.76,
+  "P_O35": 24.61,
+  "P_U35": 75.39,
+  "P_O45": 14.06,
+  "P_U45": 85.94,
+  "PT1": 19.06,
+  "PTX": 41.44,
+  "PT2": 39.49,
+  "P_Primo_Casa": 31.92,
+  "P_Nessun_Gol": 8.77,
+  "P_Primo_Ospite": 59.31,
+  "Esatto": "0-1",
+  "P_Esatto": 13.79,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     6.89
+    ],
+    [
+     "2-1",
+     4.7
+    ],
+    [
+     "2-0",
+     2.96
+    ],
+    [
+     "3-1",
+     1.32
+    ],
+    [
+     "3-2",
+     1.22
+    ],
+    [
+     "Other",
+     1.06
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.32
+    ],
+    [
+     "0-0",
+     8.77
+    ],
+    [
+     "2-2",
+     4.24
+    ],
+    [
+     "Other",
+     0.01
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     13.79
+    ],
+    [
+     "0-2",
+     11.05
+    ],
+    [
+     "1-2",
+     9.35
+    ],
+    [
+     "0-3",
+     5.83
+    ],
+    [
+     "1-3",
+     4.98
+    ],
+    [
+     "2-3",
+     2.43
+    ],
+    [
+     "Other",
+     8.7
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 58.25,
+   "equal_8": 11.6,
+   "under_8": 30.15,
+   "over_9": 46.38,
+   "equal_9": 11.86,
+   "under_9": 41.75,
+   "over_10.5": 35.28,
+   "under_10.5": 64.72
+  },
+  "Linee_Casa": {
+   "over_1.5": 19.34,
+   "under_1.5": 80.66,
+   "over_2.5": 5.01,
+   "under_2.5": 94.99,
+   "over_3.5": 1.07,
+   "under_3.5": 98.93
+  },
+  "Linee_Ospite": {
+   "over_0.5": 79.58,
+   "under_0.5": 20.42,
+   "over_1.5": 48.45,
+   "under_1.5": 51.55,
+   "over_2.5": 22.59,
+   "under_2.5": 77.41,
+   "over_3.5": 8.71,
+   "under_3.5": 91.29
+  },
+  "WeSay": "0-1",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Jan 3, 2027 5.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/serie-a/parma-vs-napoli_game_265008.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/parma/preview/parma-vs-napoli-prediction-team-news-lineups_612218.html",
+  "Id": "265008"
+ },
+ {
+  "Casa": "Malaga",
+  "Ospite": "Elche",
+  "Ora": "18:30",
+  "Data": "2027-01-03",
+  "Lega": "La Liga",
+  "Giornata": "Gameweek 18",
+  "P1": 32.66,
+  "PX": 25.55,
+  "P2": 41.76,
+  "P_GG": 54.61,
+  "P_NG": 45.39,
+  "P_O15": 75.04,
+  "P_U15": 24.96,
+  "P_O25": 52.28,
+  "P_U25": 47.72,
+  "P_O35": 33.27,
+  "P_U35": 66.73,
+  "P_O45": 19.98,
+  "P_U45": 80.02,
+  "PT1": 22.66,
+  "PTX": 40.61,
+  "PT2": 36.74,
+  "P_Primo_Casa": 37.99,
+  "P_Nessun_Gol": 7.29,
+  "P_Primo_Ospite": 54.72,
+  "Esatto": "1-1",
+  "P_Esatto": 10.82,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     8.87
+    ],
+    [
+     "2-1",
+     6.38
+    ],
+    [
+     "2-0",
+     5.87
+    ],
+    [
+     "3-1",
+     3.08
+    ],
+    [
+     "3-2",
+     2.64
+    ],
+    [
+     "3-0",
+     1.98
+    ],
+    [
+     "Other",
+     3.84
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     10.82
+    ],
+    [
+     "0-0",
+     7.29
+    ],
+    [
+     "2-2",
+     5.67
+    ],
+    [
+     "3-3",
+     1.49
+    ],
+    [
+     "Other",
+     0.27
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     8.77
+    ],
+    [
+     "1-2",
+     7.93
+    ],
+    [
+     "0-2",
+     6.06
+    ],
+    [
+     "1-3",
+     4.54
+    ],
+    [
+     "0-3",
+     2.73
+    ],
+    [
+     "2-3",
+     2.73
+    ],
+    [
+     "Other",
+     9.01
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 60.49,
+   "equal_8": 9.89,
+   "under_8": 29.61,
+   "over_9": 50.18,
+   "equal_9": 10.31,
+   "under_9": 39.51,
+   "over_10.5": 40.21,
+   "under_10.5": 59.79
+  },
+  "Linee_Casa": {
+   "over_1.5": 33.95,
+   "under_1.5": 66.05,
+   "over_2.5": 13.3,
+   "under_2.5": 86.7,
+   "over_3.5": 4.11,
+   "under_3.5": 95.89
+  },
+  "Linee_Ospite": {
+   "over_0.5": 72.12,
+   "under_0.5": 27.88,
+   "over_1.5": 43.07,
+   "under_1.5": 56.93,
+   "over_2.5": 20.77,
+   "under_2.5": 79.23,
+   "over_3.5": 9.28,
+   "under_3.5": 90.72
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Jan 3, 2027 5.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/la-liga/malaga-vs-elche_game_264982.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/malaga/preview/malaga-vs-elche-prediction-team-news-lineups_612312.html",
+  "Id": "264982"
+ },
+ {
+  "Casa": "Racing de Santander",
+  "Ospite": "Athletic Bilbao",
+  "Ora": "18:30",
+  "Data": "2027-01-03",
+  "Lega": "La Liga",
+  "Giornata": "Gameweek 18",
+  "P1": 21.86,
+  "PX": 21.22,
+  "P2": 56.92,
+  "P_GG": 61.56,
+  "P_NG": 38.44,
+  "P_O15": 84.38,
+  "P_U15": 15.62,
+  "P_O25": 65.16,
+  "P_U25": 34.84,
+  "P_O35": 44.16,
+  "P_U35": 55.84,
+  "P_O45": 29.83,
+  "P_U45": 70.17,
+  "PT1": 14.9,
+  "PTX": 31.72,
+  "PT2": 53.38,
+  "P_Primo_Casa": 27.84,
+  "P_Nessun_Gol": 4.22,
+  "P_Primo_Ospite": 67.94,
+  "Esatto": "1-2",
+  "P_Esatto": 9.29,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     5.21
+    ],
+    [
+     "1-0",
+     4.5
+    ],
+    [
+     "2-0",
+     2.97
+    ],
+    [
+     "3-1",
+     2.34
+    ],
+    [
+     "3-2",
+     2.22
+    ],
+    [
+     "3-0",
+     1.33
+    ],
+    [
+     "Other",
+     3.29
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     9.02
+    ],
+    [
+     "2-2",
+     5.82
+    ],
+    [
+     "0-0",
+     4.22
+    ],
+    [
+     "3-3",
+     1.72
+    ],
+    [
+     "Other",
+     0.45
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     9.29
+    ],
+    [
+     "0-2",
+     7.22
+    ],
+    [
+     "0-1",
+     6.92
+    ],
+    [
+     "1-3",
+     6.18
+    ],
+    [
+     "0-3",
+     5.17
+    ],
+    [
+     "2-3",
+     4.54
+    ],
+    [
+     "Other",
+     17.61
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 74.95,
+   "equal_8": 8.1,
+   "under_8": 16.95,
+   "over_9": 65.49,
+   "equal_9": 9.46,
+   "under_9": 25.05,
+   "over_10.5": 55.27,
+   "under_10.5": 44.73
+  },
+  "Linee_Casa": {
+   "over_1.5": 29.89,
+   "under_1.5": 70.11,
+   "over_2.5": 11.35,
+   "under_2.5": 88.65,
+   "over_3.5": 3.74,
+   "under_3.5": 96.26
+  },
+  "Linee_Ospite": {
+   "over_0.5": 83.71,
+   "under_0.5": 16.29,
+   "over_1.5": 60.22,
+   "under_1.5": 39.78,
+   "over_2.5": 35.67,
+   "under_2.5": 64.33,
+   "over_3.5": 18.06,
+   "under_3.5": 81.94
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Jan 3, 2027 5.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/la-liga/racing-de-santander-vs-athletic-bilbao_game_264981.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/athletic-bilbao/preview/racing-vs-athletic-bilbao-prediction-team-news-lineups_612315.html",
+  "Id": "264981"
+ },
+ {
+  "Casa": "Gil Vicente",
+  "Ospite": "Braga",
+  "Ora": "19:00",
+  "Data": "2027-01-03",
+  "Lega": "Taca de Portugal - 8th Finals",
+  "Giornata": "",
+  "P1": 28.47,
+  "PX": 24.37,
+  "P2": 47.16,
+  "P_GG": 52.08,
+  "P_NG": 47.92,
+  "P_O15": 75.05,
+  "P_U15": 24.95,
+  "P_O25": 50.58,
+  "P_U25": 49.42,
+  "P_O35": 27.32,
+  "P_U35": 72.68,
+  "P_O45": 15.74,
+  "P_U45": 84.26,
+  "PT1": 23.48,
+  "PTX": 42.01,
+  "PT2": 34.52,
+  "P_Primo_Casa": 40.41,
+  "P_Nessun_Gol": 7.1,
+  "P_Primo_Ospite": 52.49,
+  "Esatto": "1-1",
+  "P_Esatto": 11.39,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     7.49
+    ],
+    [
+     "2-1",
+     6.88
+    ],
+    [
+     "2-0",
+     4.62
+    ],
+    [
+     "3-1",
+     2.59
+    ],
+    [
+     "3-0",
+     2.23
+    ],
+    [
+     "3-2",
+     1.97
+    ],
+    [
+     "Other",
+     2.68
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.39
+    ],
+    [
+     "0-0",
+     7.1
+    ],
+    [
+     "2-2",
+     4.75
+    ],
+    [
+     "3-3",
+     1.0
+    ],
+    [
+     "Other",
+     0.12
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     10.34
+    ],
+    [
+     "1-2",
+     9.34
+    ],
+    [
+     "0-2",
+     8.48
+    ],
+    [
+     "0-3",
+     4.8
+    ],
+    [
+     "1-3",
+     4.23
+    ],
+    [
+     "2-3",
+     2.75
+    ],
+    [
+     "Other",
+     7.22
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 54.9,
+   "equal_8": 11.95,
+   "under_8": 33.15,
+   "over_9": 42.99,
+   "equal_9": 11.91,
+   "under_9": 45.1,
+   "over_10.5": 32.12,
+   "under_10.5": 67.88
+  },
+  "Linee_Casa": {
+   "over_1.5": 29.59,
+   "under_1.5": 70.41,
+   "over_2.5": 10.59,
+   "under_2.5": 89.41,
+   "over_3.5": 2.8,
+   "under_3.5": 97.2
+  },
+  "Linee_Ospite": {
+   "over_0.5": 75.86,
+   "under_0.5": 24.14,
+   "over_1.5": 44.66,
+   "under_1.5": 55.34,
+   "over_2.5": 20.12,
+   "under_2.5": 79.88,
+   "over_3.5": 7.34,
+   "under_3.5": 92.66
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Jan 3, 2027 6.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/taca-de-portugal/gil-vicente-vs-braga_game_264511.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/braga/taca-de-portugal/preview/gil-vicente-vs-braga-prediction-team-news-lineups_612340.html",
+  "Id": "264511"
+ },
+ {
+  "Casa": "Bologna",
+  "Ospite": "Juventus",
+  "Ora": "20:45",
+  "Data": "2027-01-03",
+  "Lega": "Serie A",
+  "Giornata": "Gameweek 17",
+  "P1": 28.61,
+  "PX": 26.63,
+  "P2": 44.79,
+  "P_GG": 53.41,
+  "P_NG": 46.59,
+  "P_O15": 75.0,
+  "P_U15": 25.0,
+  "P_O25": 51.19,
+  "P_U25": 48.81,
+  "P_O35": 28.54,
+  "P_U35": 71.46,
+  "P_O45": 15.8,
+  "P_U45": 84.2,
+  "PT1": 26.74,
+  "PTX": 39.5,
+  "PT2": 33.76,
+  "P_Primo_Casa": 39.87,
+  "P_Nessun_Gol": 7.22,
+  "P_Primo_Ospite": 52.91,
+  "Esatto": "1-1",
+  "P_Esatto": 11.94,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     7.72
+    ],
+    [
+     "2-1",
+     7.2
+    ],
+    [
+     "2-0",
+     4.42
+    ],
+    [
+     "3-1",
+     2.58
+    ],
+    [
+     "3-2",
+     1.96
+    ],
+    [
+     "3-0",
+     1.95
+    ],
+    [
+     "Other",
+     2.79
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     11.94
+    ],
+    [
+     "0-0",
+     7.22
+    ],
+    [
+     "2-2",
+     5.88
+    ],
+    [
+     "3-3",
+     1.29
+    ],
+    [
+     "Other",
+     0.3
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     10.1
+    ],
+    [
+     "1-2",
+     9.36
+    ],
+    [
+     "0-2",
+     7.44
+    ],
+    [
+     "1-3",
+     4.29
+    ],
+    [
+     "0-3",
+     4.14
+    ],
+    [
+     "2-3",
+     2.81
+    ],
+    [
+     "Other",
+     6.65
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 61.9,
+   "equal_8": 10.16,
+   "under_8": 27.94,
+   "over_9": 51.2,
+   "equal_9": 10.69,
+   "under_9": 38.1,
+   "over_10.5": 40.8,
+   "under_10.5": 59.2
+  },
+  "Linee_Casa": {
+   "over_1.5": 31.18,
+   "under_1.5": 68.82,
+   "over_2.5": 10.87,
+   "under_2.5": 89.13,
+   "over_3.5": 3.09,
+   "under_3.5": 96.91
+  },
+  "Linee_Ospite": {
+   "over_0.5": 75.94,
+   "under_0.5": 24.06,
+   "over_1.5": 44.12,
+   "under_1.5": 55.88,
+   "over_2.5": 19.48,
+   "under_2.5": 80.52,
+   "over_3.5": 6.95,
+   "under_3.5": 93.05
+  },
+  "WeSay": "2-2",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Jan 3, 2027 7.45pm",
+  "Url": "https://www.sportsmole.co.uk/football/serie-a/bologna-vs-juventus_game_265009.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/bologna/preview/bologna-vs-juventus-prediction-team-news-lineups_612278.html",
+  "Id": "265009"
+ },
+ {
+  "Casa": "Lens",
+  "Ospite": "Paris Saint-Germain",
+  "Ora": "20:45",
+  "Data": "2027-01-03",
+  "Lega": "Ligue 1",
+  "Giornata": "Gameweek 15",
+  "P1": 19.5,
+  "PX": 19.62,
+  "P2": 60.92,
+  "P_GG": 59.74,
+  "P_NG": 40.26,
+  "P_O15": 84.08,
+  "P_U15": 15.92,
+  "P_O25": 64.74,
+  "P_U25": 35.25,
+  "P_O35": 44.39,
+  "P_U35": 55.61,
+  "P_O45": 30.68,
+  "P_U45": 69.32,
+  "PT1": 22.85,
+  "PTX": 33.95,
+  "PT2": 43.2,
+  "P_Primo_Casa": 37.44,
+  "P_Nessun_Gol": 4.12,
+  "P_Primo_Ospite": 58.44,
+  "Esatto": "1-2",
+  "P_Esatto": 9.11,
+  "Esatti": {
+   "casa": [
+    [
+     "2-1",
+     4.77
+    ],
+    [
+     "1-0",
+     4.26
+    ],
+    [
+     "2-0",
+     2.36
+    ],
+    [
+     "3-2",
+     2.2
+    ],
+    [
+     "3-1",
+     2.15
+    ],
+    [
+     "Other",
+     3.0
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     8.25
+    ],
+    [
+     "2-2",
+     5.19
+    ],
+    [
+     "0-0",
+     4.12
+    ],
+    [
+     "3-3",
+     1.72
+    ],
+    [
+     "Other",
+     0.33
+    ]
+   ],
+   "ospite": [
+    [
+     "1-2",
+     9.11
+    ],
+    [
+     "0-2",
+     8.73
+    ],
+    [
+     "0-1",
+     7.57
+    ],
+    [
+     "1-3",
+     6.35
+    ],
+    [
+     "0-3",
+     5.72
+    ],
+    [
+     "2-3",
+     4.96
+    ],
+    [
+     "Other",
+     18.47
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 59.43,
+   "equal_8": 10.59,
+   "under_8": 29.98,
+   "over_9": 48.51,
+   "equal_9": 10.93,
+   "under_9": 40.57,
+   "over_10.5": 38.1,
+   "under_10.5": 61.9
+  },
+  "Linee_Casa": {
+   "over_1.5": 27.45,
+   "under_1.5": 72.55,
+   "over_2.5": 10.17,
+   "under_2.5": 89.83,
+   "over_3.5": 3.33,
+   "under_3.5": 96.67
+  },
+  "Linee_Ospite": {
+   "over_0.5": 85.52,
+   "under_0.5": 14.48,
+   "over_1.5": 62.78,
+   "under_1.5": 37.22,
+   "over_2.5": 37.55,
+   "under_2.5": 62.45,
+   "over_3.5": 18.8,
+   "under_3.5": 81.2
+  },
+  "WeSay": "1-2",
+  "WeSay_Segno": "2",
+  "Ora_Sito": "Jan 3, 2027 7.45pm",
+  "Url": "https://www.sportsmole.co.uk/football/ligue-1/lens-vs-psg_game_265010.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/lens/preview/lens-vs-psg-prediction-team-news-lineups_612332.html",
+  "Id": "265010"
+ },
+ {
+  "Casa": "Celta Vigo",
+  "Ospite": "Deportivo La Coruna",
+  "Ora": "21:00",
+  "Data": "2027-01-03",
+  "Lega": "La Liga",
+  "Giornata": "Gameweek 18",
+  "P1": 27.81,
+  "PX": 26.15,
+  "P2": 46.04,
+  "P_GG": 52.64,
+  "P_NG": 47.36,
+  "P_O15": 74.87,
+  "P_U15": 25.13,
+  "P_O25": 50.43,
+  "P_U25": 49.57,
+  "P_O35": 28.09,
+  "P_U35": 71.91,
+  "P_O45": 15.49,
+  "P_U45": 84.51,
+  "PT1": 25.6,
+  "PTX": 40.95,
+  "PT2": 33.44,
+  "P_Primo_Casa": 40.68,
+  "P_Nessun_Gol": 7.13,
+  "P_Primo_Ospite": 52.19,
+  "Esatto": "1-1",
+  "P_Esatto": 12.07,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     7.56
+    ],
+    [
+     "2-1",
+     6.96
+    ],
+    [
+     "2-0",
+     4.25
+    ],
+    [
+     "3-1",
+     2.57
+    ],
+    [
+     "3-2",
+     1.99
+    ],
+    [
+     "3-0",
+     1.84
+    ],
+    [
+     "Other",
+     2.65
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.07
+    ],
+    [
+     "0-0",
+     7.13
+    ],
+    [
+     "2-2",
+     5.55
+    ],
+    [
+     "3-3",
+     1.18
+    ],
+    [
+     "Other",
+     0.23
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     10.46
+    ],
+    [
+     "1-2",
+     9.39
+    ],
+    [
+     "0-2",
+     8.11
+    ],
+    [
+     "1-3",
+     4.49
+    ],
+    [
+     "0-3",
+     4.15
+    ],
+    [
+     "2-3",
+     2.63
+    ],
+    [
+     "Other",
+     6.81
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 60.68,
+   "equal_8": 11.4,
+   "under_8": 27.92,
+   "over_9": 48.78,
+   "equal_9": 11.9,
+   "under_9": 39.32,
+   "over_10.5": 37.42,
+   "under_10.5": 62.58
+  },
+  "Linee_Casa": {
+   "over_1.5": 29.85,
+   "under_1.5": 70.15,
+   "over_2.5": 10.46,
+   "under_2.5": 89.54,
+   "over_3.5": 2.88,
+   "under_3.5": 97.12
+  },
+  "Linee_Ospite": {
+   "over_0.5": 76.59,
+   "under_0.5": 23.41,
+   "over_1.5": 44.53,
+   "under_1.5": 55.47,
+   "over_2.5": 19.49,
+   "under_2.5": 80.51,
+   "over_3.5": 7.04,
+   "under_3.5": 92.96
+  },
+  "WeSay": "1-1",
+  "WeSay_Segno": "X",
+  "Ora_Sito": "Jan 3, 2027 8.00pm",
+  "Url": "https://www.sportsmole.co.uk/football/la-liga/celta-vigo-vs-deportivo-la-coruna_game_264985.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/celta-vigo/preview/celta-vigo-vs-deportivo-prediction-team-news-lineups_612316.html",
+  "Id": "264985"
+ },
+ {
+  "Casa": "Vitoria de Guimaraes",
+  "Ospite": "Rio Ave",
+  "Ora": "21:30",
+  "Data": "2027-01-03",
+  "Lega": "Primeira Liga",
+  "Giornata": "Gameweek 16",
+  "P1": 47.61,
+  "PX": 25.61,
+  "P2": 26.78,
+  "P_GG": 52.28,
+  "P_NG": 47.72,
+  "P_O15": 73.87,
+  "P_U15": 26.13,
+  "P_O25": 49.04,
+  "P_U25": 50.96,
+  "P_O35": 27.02,
+  "P_U35": 72.98,
+  "P_O45": 14.94,
+  "P_U45": 85.06,
+  "PT1": 38.44,
+  "PTX": 44.72,
+  "PT2": 16.83,
+  "P_Primo_Casa": 60.52,
+  "P_Nessun_Gol": 7.22,
+  "P_Primo_Ospite": 32.26,
+  "Esatto": "1-1",
+  "P_Esatto": 12.28,
+  "Esatti": {
+   "casa": [
+    [
+     "1-0",
+     11.53
+    ],
+    [
+     "2-1",
+     9.5
+    ],
+    [
+     "2-0",
+     8.34
+    ],
+    [
+     "3-1",
+     4.6
+    ],
+    [
+     "3-0",
+     4.28
+    ],
+    [
+     "3-2",
+     2.64
+    ],
+    [
+     "Other",
+     6.71
+    ]
+   ],
+   "pareggio": [
+    [
+     "1-1",
+     12.28
+    ],
+    [
+     "0-0",
+     7.22
+    ],
+    [
+     "2-2",
+     5.03
+    ],
+    [
+     "3-3",
+     1.0
+    ],
+    [
+     "Other",
+     0.08
+    ]
+   ],
+   "ospite": [
+    [
+     "0-1",
+     7.37
+    ],
+    [
+     "1-2",
+     6.53
+    ],
+    [
+     "0-2",
+     4.21
+    ],
+    [
+     "1-3",
+     2.45
+    ],
+    [
+     "2-3",
+     1.85
+    ],
+    [
+     "0-3",
+     1.71
+    ],
+    [
+     "Other",
+     2.66
+    ]
+   ]
+  },
+  "Corner": {
+   "over_8": 59.77,
+   "equal_8": 11.45,
+   "under_8": 28.78,
+   "over_9": 47.91,
+   "equal_9": 11.86,
+   "under_9": 40.23,
+   "over_10.5": 36.66,
+   "under_10.5": 63.34
+  },
+  "Linee_Casa": {
+   "over_1.5": 44.03,
+   "under_1.5": 55.97,
+   "over_2.5": 19.31,
+   "under_2.5": 80.69,
+   "over_3.5": 6.79,
+   "under_3.5": 93.21
+  },
+  "Linee_Ospite": {
+   "over_0.5": 61.91,
+   "under_0.5": 38.09,
+   "over_1.5": 28.16,
+   "under_1.5": 71.84,
+   "over_2.5": 9.75,
+   "under_2.5": 90.25,
+   "over_3.5": 2.74,
+   "under_3.5": 97.26
+  },
+  "WeSay": "2-1",
+  "WeSay_Segno": "1",
+  "Ora_Sito": "Jan 3, 2027 8.30pm",
+  "Url": "https://www.sportsmole.co.uk/football/primeira-liga/vitoria-de-guimaraes-vs-rio-ave_game_264820.html",
+  "Url_Preview": "https://www.sportsmole.co.uk/football/vitoria-de-guimaraes/preview/guimaraes-vs-rio-ave-prediction-team-news-lineups_612338.html",
+  "Id": "264820"
  }
 ]
