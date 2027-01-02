@@ -1,17 +1,31 @@
 [
  {
+  "Casa": "Wellington Phoenix",
+  "Ospite": "Newcastle Jets",
+  "Ora": null,
+  "Paese": "Australia",
+  "Lega": "A League",
+  "P1": 0.57,
+  "PX": 0.2,
+  "P2": 0.23,
+  "P O2.5": 0.67,
+  "P GG": 0.65,
+  "xG casa": 2.11,
+  "xG ospite": 1.21
+ },
+ {
   "Casa": "Brighton",
   "Ospite": "Manchester United",
   "Ora": "13:30",
   "Paese": "England",
   "Lega": "Premier League",
   "P1": 0.61,
-  "PX": 0.21,
-  "P2": 0.18,
+  "PX": 0.2,
+  "P2": 0.19,
   "P O2.5": 0.61,
-  "P GG": 0.6,
+  "P GG": 0.59,
   "xG casa": 2.19,
-  "xG ospite": 0.95
+  "xG ospite": 0.94
  },
  {
   "Casa": "Arsenal",
@@ -19,12 +33,12 @@
   "Ora": "16:00",
   "Paese": "England",
   "Lega": "Premier League",
-  "P1": 0.75,
-  "PX": 0.16,
+  "P1": 0.76,
+  "PX": 0.15,
   "P2": 0.09,
-  "P O2.5": 0.64,
-  "P GG": 0.55,
-  "xG casa": 2.47,
+  "P O2.5": 0.65,
+  "P GG": 0.56,
+  "xG casa": 2.51,
   "xG ospite": 0.72
  },
  {
@@ -35,11 +49,11 @@
   "Lega": "Premier League",
   "P1": 0.66,
   "PX": 0.2,
-  "P2": 0.15,
-  "P O2.5": 0.62,
-  "P GG": 0.61,
-  "xG casa": 2.29,
-  "xG ospite": 0.98
+  "P2": 0.14,
+  "P O2.5": 0.61,
+  "P GG": 0.6,
+  "xG casa": 2.28,
+  "xG ospite": 0.96
  },
  {
   "Casa": "Liverpool",
@@ -48,12 +62,12 @@
   "Paese": "England",
   "Lega": "Premier League",
   "P1": 0.75,
-  "PX": 0.16,
+  "PX": 0.15,
   "P2": 0.09,
   "P O2.5": 0.68,
   "P GG": 0.57,
-  "xG casa": 2.53,
-  "xG ospite": 0.84
+  "xG casa": 2.54,
+  "xG ospite": 0.83
  },
  {
   "Casa": "Nottingham Forest",
@@ -63,11 +77,11 @@
   "Lega": "Premier League",
   "P1": 0.53,
   "PX": 0.25,
-  "P2": 0.23,
+  "P2": 0.22,
   "P O2.5": 0.46,
   "P GG": 0.55,
-  "xG casa": 1.52,
-  "xG ospite": 0.95
+  "xG casa": 1.53,
+  "xG ospite": 0.94
  },
  {
   "Casa": "Sunderland",
@@ -76,12 +90,12 @@
   "Paese": "England",
   "Lega": "Premier League",
   "P1": 0.42,
-  "PX": 0.26,
+  "PX": 0.27,
   "P2": 0.32,
-  "P O2.5": 0.43,
-  "P GG": 0.53,
-  "xG casa": 1.2,
-  "xG ospite": 1.2
+  "P O2.5": 0.4,
+  "P GG": 0.52,
+  "xG casa": 1.18,
+  "xG ospite": 1.16
  },
  {
   "Casa": "Bournemouth",
@@ -89,12 +103,12 @@
   "Ora": "18:30",
   "Paese": "England",
   "Lega": "Premier League",
-  "P1": 0.39,
-  "PX": 0.23,
-  "P2": 0.37,
-  "P O2.5": 0.59,
-  "P GG": 0.64,
-  "xG casa": 1.55,
+  "P1": 0.4,
+  "PX": 0.24,
+  "P2": 0.36,
+  "P O2.5": 0.6,
+  "P GG": 0.65,
+  "xG casa": 1.57,
   "xG ospite": 1.52
  },
  {
@@ -107,7 +121,7 @@
   "PX": 0.22,
   "P2": 0.61,
   "P O2.5": 0.59,
-  "P GG": 0.61,
+  "P GG": 0.6,
   "xG casa": 1.14,
   "xG ospite": 2.07
  },
@@ -120,10 +134,10 @@
   "P1": 0.36,
   "PX": 0.26,
   "P2": 0.38,
-  "P O2.5": 0.48,
-  "P GG": 0.59,
-  "xG casa": 1.32,
-  "xG ospite": 1.31
+  "P O2.5": 0.47,
+  "P GG": 0.58,
+  "xG casa": 1.31,
+  "xG ospite": 1.29
  },
  {
   "Casa": "Real Sociedad",
@@ -134,10 +148,10 @@
   "P1": 0.58,
   "PX": 0.22,
   "P2": 0.2,
-  "P O2.5": 0.61,
-  "P GG": 0.63,
-  "xG casa": 2.04,
-  "xG ospite": 1.23
+  "P O2.5": 0.62,
+  "P GG": 0.64,
+  "xG casa": 2.05,
+  "xG ospite": 1.24
  },
  {
   "Casa": "Espanyol",
@@ -145,13 +159,13 @@
   "Ora": "21:00",
   "Paese": "Spain",
   "Lega": "La Liga",
-  "P1": 0.11,
+  "P1": 0.12,
   "PX": 0.15,
   "P2": 0.73,
-  "P O2.5": 0.71,
-  "P GG": 0.59,
-  "xG casa": 0.98,
-  "xG ospite": 2.5
+  "P O2.5": 0.72,
+  "P GG": 0.6,
+  "xG casa": 0.99,
+  "xG ospite": 2.52
  },
  {
   "Casa": "Cagliari",
@@ -173,13 +187,13 @@
   "Ora": "15:00",
   "Paese": "Italy",
   "Lega": "Serie A",
-  "P1": 0.21,
-  "PX": 0.18,
-  "P2": 0.61,
+  "P1": 0.25,
+  "PX": 0.21,
+  "P2": 0.54,
   "P O2.5": 0.62,
-  "P GG": 0.61,
-  "xG casa": 1.11,
-  "xG ospite": 2.23
+  "P GG": 0.66,
+  "xG casa": 1.17,
+  "xG ospite": 2.16
  },
  {
   "Casa": "Torino",
@@ -202,12 +216,12 @@
   "Paese": "Italy",
   "Lega": "Serie A",
   "P1": 0.66,
-  "PX": 0.18,
-  "P2": 0.16,
-  "P O2.5": 0.8,
-  "P GG": 0.73,
-  "xG casa": 2.97,
-  "xG ospite": 1.49
+  "PX": 0.17,
+  "P2": 0.17,
+  "P O2.5": 0.82,
+  "P GG": 0.74,
+  "xG casa": 3.01,
+  "xG ospite": 1.52
  },
  {
   "Casa": "Monza",
@@ -215,13 +229,13 @@
   "Ora": "20:45",
   "Paese": "Italy",
   "Lega": "Serie A",
-  "P1": 0.2,
+  "P1": 0.21,
   "PX": 0.24,
   "P2": 0.56,
-  "P O2.5": 0.58,
+  "P O2.5": 0.56,
   "P GG": 0.61,
   "xG casa": 1.23,
-  "xG ospite": 1.9
+  "xG ospite": 1.87
  },
  {
   "Casa": "Stade Brestois 29",
@@ -229,13 +243,13 @@
   "Ora": "17:00",
   "Paese": "France",
   "Lega": "Ligue 1",
-  "P1": 0.37,
+  "P1": 0.36,
   "PX": 0.24,
-  "P2": 0.39,
+  "P2": 0.4,
   "P O2.5": 0.57,
   "P GG": 0.62,
-  "xG casa": 1.49,
-  "xG ospite": 1.51
+  "xG casa": 1.48,
+  "xG ospite": 1.52
  },
  {
   "Casa": "Lorient",
@@ -243,13 +257,13 @@
   "Ora": "21:00",
   "Paese": "France",
   "Lega": "Ligue 1",
-  "P1": 0.56,
-  "PX": 0.25,
-  "P2": 0.19,
+  "P1": 0.58,
+  "PX": 0.24,
+  "P2": 0.18,
   "P O2.5": 0.46,
-  "P GG": 0.55,
-  "xG casa": 1.6,
-  "xG ospite": 0.83
+  "P GG": 0.54,
+  "xG casa": 1.62,
+  "xG ospite": 0.81
  },
  {
   "Casa": "Monaco",
@@ -274,10 +288,10 @@
   "P1": 0.66,
   "PX": 0.21,
   "P2": 0.13,
-  "P O2.5": 0.59,
+  "P O2.5": 0.58,
   "P GG": 0.6,
-  "xG casa": 2.15,
-  "xG ospite": 0.9
+  "xG casa": 2.13,
+  "xG ospite": 0.89
  },
  {
   "Casa": "Estac Troyes",
@@ -285,13 +299,13 @@
   "Ora": "21:00",
   "Paese": "France",
   "Lega": "Ligue 1",
-  "P1": 0.29,
+  "P1": 0.23,
   "PX": 0.22,
-  "P2": 0.49,
+  "P2": 0.55,
   "P O2.5": 0.64,
-  "P GG": 0.68,
-  "xG casa": 1.53,
-  "xG ospite": 2.0
+  "P GG": 0.63,
+  "xG casa": 1.45,
+  "xG ospite": 2.07
  },
  {
   "Casa": "Sporting CP",
@@ -317,7 +331,7 @@
   "PX": 0.23,
   "P2": 0.45,
   "P O2.5": 0.58,
-  "P GG": 0.61,
+  "P GG": 0.62,
   "xG casa": 1.33,
   "xG ospite": 1.73
  },
@@ -327,13 +341,13 @@
   "Ora": "16:00",
   "Paese": "Scotland",
   "Lega": "Premiership",
-  "P1": 0.35,
+  "P1": 0.36,
   "PX": 0.26,
-  "P2": 0.39,
+  "P2": 0.38,
   "P O2.5": 0.5,
   "P GG": 0.59,
-  "xG casa": 1.34,
-  "xG ospite": 1.21
+  "xG casa": 1.35,
+  "xG ospite": 1.2
  },
  {
   "Casa": "Heart Of Midlothian",
@@ -359,7 +373,7 @@
   "PX": 0.25,
   "P2": 0.26,
   "P O2.5": 0.55,
-  "P GG": 0.6,
+  "P GG": 0.61,
   "xG casa": 1.64,
   "xG ospite": 1.31
  },
@@ -370,7 +384,7 @@
   "Paese": "Saudi-Arabia",
   "Lega": "Pro League",
   "P1": 0.54,
-  "PX": 0.2,
+  "PX": 0.21,
   "P2": 0.26,
   "P O2.5": 0.57,
   "P GG": 0.6,
@@ -383,12 +397,12 @@
   "Ora": "15:55",
   "Paese": "Saudi-Arabia",
   "Lega": "Pro League",
-  "P1": 0.27,
+  "P1": 0.26,
   "PX": 0.21,
-  "P2": 0.52,
+  "P2": 0.53,
   "P O2.5": 0.6,
   "P GG": 0.63,
-  "xG casa": 1.31,
+  "xG casa": 1.3,
   "xG ospite": 1.78
  },
  {
@@ -397,41 +411,13 @@
   "Ora": "17:30",
   "Paese": "Saudi-Arabia",
   "Lega": "Pro League",
-  "P1": 0.74,
+  "P1": 0.73,
   "PX": 0.16,
-  "P2": 0.1,
+  "P2": 0.11,
   "P O2.5": 0.73,
   "P GG": 0.6,
   "xG casa": 2.87,
   "xG ospite": 0.96
- },
- {
-  "Casa": "Wellington Phoenix",
-  "Ospite": "Newcastle Jets",
-  "Ora": "05:00",
-  "Paese": "Australia",
-  "Lega": "A League",
-  "P1": 0.52,
-  "PX": 0.22,
-  "P2": 0.26,
-  "P O2.5": 0.64,
-  "P GG": 0.66,
-  "xG casa": 2.03,
-  "xG ospite": 1.23
- },
- {
-  "Casa": "Sydney",
-  "Ospite": "Brisbane Roar",
-  "Ora": "09:40",
-  "Paese": "Australia",
-  "Lega": "A League",
-  "P1": 0.53,
-  "PX": 0.25,
-  "P2": 0.22,
-  "P O2.5": 0.46,
-  "P GG": 0.57,
-  "xG casa": 1.43,
-  "xG ospite": 0.85
  },
  {
   "Casa": "Sydney FC W",
@@ -439,13 +425,13 @@
   "Ora": "06:50",
   "Paese": "Australia",
   "Lega": "A League Women",
-  "P1": 0.39,
-  "PX": 0.23,
-  "P2": 0.38,
-  "P O2.5": 0.59,
-  "P GG": 0.63,
-  "xG casa": 1.48,
-  "xG ospite": 1.65
+  "P1": 0.46,
+  "PX": 0.22,
+  "P2": 0.32,
+  "P O2.5": 0.61,
+  "P GG": 0.62,
+  "xG casa": 1.56,
+  "xG ospite": 1.6
  },
  {
   "Casa": "Canberra United W",
@@ -459,7 +445,7 @@
   "P O2.5": 0.39,
   "P GG": 0.55,
   "xG casa": 0.99,
-  "xG ospite": 1.0
+  "xG ospite": 1.01
  },
  {
   "Casa": "Eastern District",
@@ -467,13 +453,13 @@
   "Ora": "08:00",
   "Paese": "Hong-Kong",
   "Lega": "Premier League",
-  "P1": 0.22,
-  "PX": 0.23,
-  "P2": 0.55,
+  "P1": 0.21,
+  "PX": 0.22,
+  "P2": 0.57,
   "P O2.5": 0.62,
   "P GG": 0.64,
-  "xG casa": 1.28,
-  "xG ospite": 1.96
+  "xG casa": 1.27,
+  "xG ospite": 1.99
  },
  {
   "Casa": "Kowloon City",
@@ -481,13 +467,55 @@
   "Ora": "11:00",
   "Paese": "Hong-Kong",
   "Lega": "Premier League",
-  "P1": 0.4,
+  "P1": 0.42,
   "PX": 0.23,
-  "P2": 0.37,
-  "P O2.5": 0.63,
+  "P2": 0.35,
+  "P O2.5": 0.64,
+  "P GG": 0.67,
+  "xG casa": 1.7,
+  "xG ospite": 1.53
+ },
+ {
+  "Casa": "Abahani",
+  "Ospite": "Fortis",
+  "Ora": "09:30",
+  "Paese": "Bangladesh",
+  "Lega": "Premier League",
+  "P1": 0.3,
+  "PX": 0.22,
+  "P2": 0.49,
+  "P O2.5": 0.62,
+  "P GG": 0.64,
+  "xG casa": 1.44,
+  "xG ospite": 2.1
+ },
+ {
+  "Casa": "Dhaka Wanderers",
+  "Ospite": "Rahmatgonj MFS",
+  "Ora": "09:30",
+  "Paese": "Bangladesh",
+  "Lega": "Premier League",
+  "P1": 0.1,
+  "PX": 0.15,
+  "P2": 0.75,
+  "P O2.5": 0.71,
   "P GG": 0.66,
-  "xG casa": 1.65,
-  "xG ospite": 1.54
+  "xG casa": 0.95,
+  "xG ospite": 2.74
+ },
+ {
+  "Casa": "Sydney",
+  "Ospite": "Brisbane Roar",
+  "Ora": "09:40",
+  "Paese": "Australia",
+  "Lega": "A League",
+  "P1": 0.53,
+  "PX": 0.25,
+  "P2": 0.22,
+  "P O2.5": 0.47,
+  "P GG": 0.57,
+  "xG casa": 1.44,
+  "xG ospite": 0.86
  },
  {
   "Casa": "Juventus U20",
@@ -495,12 +523,12 @@
   "Ora": "11:00",
   "Paese": "Italy",
   "Lega": "Campionato Primavera 1",
-  "P1": 0.37,
-  "PX": 0.23,
-  "P2": 0.41,
-  "P O2.5": 0.63,
-  "P GG": 0.64,
-  "xG casa": 1.62,
+  "P1": 0.38,
+  "PX": 0.22,
+  "P2": 0.39,
+  "P O2.5": 0.64,
+  "P GG": 0.65,
+  "xG casa": 1.65,
   "xG ospite": 1.72
  },
  {
@@ -514,7 +542,7 @@
   "P2": 0.19,
   "P O2.5": 0.57,
   "P GG": 0.63,
-  "xG casa": 1.95,
+  "xG casa": 1.94,
   "xG ospite": 1.06
  },
  {
@@ -558,6 +586,90 @@
   "P GG": 0.63,
   "xG casa": 1.07,
   "xG ospite": 1.83
+ },
+ {
+  "Casa": "Life Sihanoukville",
+  "Ospite": "Kompong Dewa",
+  "Ora": "12:00",
+  "Paese": "Cambodia",
+  "Lega": "C League",
+  "P1": 0.33,
+  "PX": 0.25,
+  "P2": 0.42,
+  "P O2.5": 0.51,
+  "P GG": 0.61,
+  "xG casa": 1.25,
+  "xG ospite": 1.31
+ },
+ {
+  "Casa": "NagaWorld",
+  "Ospite": "National Defense",
+  "Ora": "12:00",
+  "Paese": "Cambodia",
+  "Lega": "C League",
+  "P1": 0.76,
+  "PX": 0.15,
+  "P2": 0.09,
+  "P O2.5": 0.76,
+  "P GG": 0.63,
+  "xG casa": 2.95,
+  "xG ospite": 1.02
+ },
+ {
+  "Casa": "Bắc Ninh",
+  "Ospite": "Văn Hiến",
+  "Ora": "12:00",
+  "Paese": "Vietnam",
+  "Lega": "Cup",
+  "P1": 0.6,
+  "PX": 0.24,
+  "P2": 0.16,
+  "P O2.5": 0.53,
+  "P GG": 0.56,
+  "xG casa": 1.9,
+  "xG ospite": 1.0
+ },
+ {
+  "Casa": "Nam Dinh",
+  "Ospite": "Xuan Thien Phu Tho",
+  "Ora": "12:00",
+  "Paese": "Vietnam",
+  "Lega": "Cup",
+  "P1": 0.75,
+  "PX": 0.16,
+  "P2": 0.09,
+  "P O2.5": 0.62,
+  "P GG": 0.5,
+  "xG casa": 2.03,
+  "xG ospite": 0.7
+ },
+ {
+  "Casa": "Song Lam Nghe An",
+  "Ospite": "Pho Hien",
+  "Ora": "12:00",
+  "Paese": "Vietnam",
+  "Lega": "Cup",
+  "P1": 0.29,
+  "PX": 0.24,
+  "P2": 0.47,
+  "P O2.5": 0.49,
+  "P GG": 0.54,
+  "xG casa": 1.3,
+  "xG ospite": 1.38
+ },
+ {
+  "Casa": "América-SP U20",
+  "Ospite": "Athletic Club MG U20",
+  "Ora": "12:45",
+  "Paese": "Brazil",
+  "Lega": "São Paulo Youth Cup",
+  "P1": 0.21,
+  "PX": 0.23,
+  "P2": 0.55,
+  "P O2.5": 0.52,
+  "P GG": 0.6,
+  "xG casa": 0.91,
+  "xG ospite": 1.72
  },
  {
   "Casa": "Guilsfield",
@@ -607,13 +719,13 @@
   "Ora": "15:00",
   "Paese": "Wales",
   "Lega": "FAW Championship",
-  "P1": 0.84,
-  "PX": 0.11,
+  "P1": 0.83,
+  "PX": 0.12,
   "P2": 0.05,
-  "P O2.5": 0.75,
-  "P GG": 0.47,
-  "xG casa": 3.2,
-  "xG ospite": 0.7
+  "P O2.5": 0.77,
+  "P GG": 0.51,
+  "xG casa": 3.25,
+  "xG ospite": 0.72
  },
  {
   "Casa": "Gresford Athletic",
@@ -735,7 +847,7 @@
   "Lega": "FAW Championship",
   "P1": 0.7,
   "PX": 0.17,
-  "P2": 0.14,
+  "P2": 0.13,
   "P O2.5": 0.73,
   "P GG": 0.66,
   "xG casa": 2.68,
@@ -761,13 +873,13 @@
   "Ora": "15:00",
   "Paese": "Wales",
   "Lega": "FAW Championship",
-  "P1": 0.3,
-  "PX": 0.23,
-  "P2": 0.48,
+  "P1": 0.37,
+  "PX": 0.22,
+  "P2": 0.41,
   "P O2.5": 0.64,
   "P GG": 0.66,
-  "xG casa": 1.58,
-  "xG ospite": 1.71
+  "xG casa": 1.67,
+  "xG ospite": 1.64
  },
  {
   "Casa": "Aberystwyth Town",
@@ -789,12 +901,12 @@
   "Ora": "13:00",
   "Paese": "Spain",
   "Lega": "Primera División RFEF Group 1",
-  "P1": 0.42,
+  "P1": 0.41,
   "PX": 0.27,
   "P2": 0.31,
-  "P O2.5": 0.43,
+  "P O2.5": 0.42,
   "P GG": 0.49,
-  "xG casa": 1.21,
+  "xG casa": 1.19,
   "xG ospite": 0.99
  },
  {
@@ -809,7 +921,7 @@
   "P O2.5": 0.4,
   "P GG": 0.49,
   "xG casa": 1.21,
-  "xG ospite": 0.87
+  "xG ospite": 0.88
  },
  {
   "Casa": "Al Rawdhah",
@@ -817,12 +929,12 @@
   "Ora": "13:05",
   "Paese": "Saudi-Arabia",
   "Lega": "Division 2",
-  "P1": 0.29,
+  "P1": 0.31,
   "PX": 0.26,
-  "P2": 0.44,
+  "P2": 0.43,
   "P O2.5": 0.42,
-  "P GG": 0.53,
-  "xG casa": 0.96,
+  "P GG": 0.46,
+  "xG casa": 0.98,
   "xG ospite": 1.33
  },
  {
@@ -837,7 +949,7 @@
   "P O2.5": 0.52,
   "P GG": 0.52,
   "xG casa": 1.92,
-  "xG ospite": 0.94
+  "xG ospite": 0.95
  },
  {
   "Casa": "Jubbah",
@@ -862,10 +974,10 @@
   "P1": 0.43,
   "PX": 0.26,
   "P2": 0.31,
-  "P O2.5": 0.43,
+  "P O2.5": 0.44,
   "P GG": 0.55,
   "xG casa": 1.35,
-  "xG ospite": 0.99
+  "xG ospite": 1.0
  },
  {
   "Casa": "Melaka",
@@ -873,13 +985,13 @@
   "Ora": "13:15",
   "Paese": "Malaysia",
   "Lega": "Super League",
-  "P1": 0.32,
+  "P1": 0.33,
   "PX": 0.2,
-  "P2": 0.48,
+  "P2": 0.47,
   "P O2.5": 0.61,
   "P GG": 0.66,
-  "xG casa": 1.59,
-  "xG ospite": 1.69
+  "xG casa": 1.6,
+  "xG ospite": 1.67
  },
  {
   "Casa": "Selangor",
@@ -901,13 +1013,13 @@
   "Ora": "13:30",
   "Paese": "Cyprus",
   "Lega": "2. Division",
-  "P1": 0.46,
-  "PX": 0.27,
-  "P2": 0.27,
-  "P O2.5": 0.3,
-  "P GG": 0.42,
+  "P1": 0.39,
+  "PX": 0.28,
+  "P2": 0.34,
+  "P O2.5": 0.39,
+  "P GG": 0.54,
   "xG casa": 0.94,
-  "xG ospite": 0.99
+  "xG ospite": 1.12
  },
  {
   "Casa": "Doxa",
@@ -915,13 +1027,13 @@
   "Ora": "13:30",
   "Paese": "Cyprus",
   "Lega": "2. Division",
-  "P1": 0.35,
-  "PX": 0.24,
-  "P2": 0.41,
-  "P O2.5": 0.62,
-  "P GG": 0.54,
-  "xG casa": 1.52,
-  "xG ospite": 1.67
+  "P1": 0.36,
+  "PX": 0.25,
+  "P2": 0.39,
+  "P O2.5": 0.52,
+  "P GG": 0.55,
+  "xG casa": 1.44,
+  "xG ospite": 1.55
  },
  {
   "Casa": "Halkanoras",
@@ -929,13 +1041,167 @@
   "Ora": "13:30",
   "Paese": "Cyprus",
   "Lega": "2. Division",
-  "P1": 0.33,
-  "PX": 0.25,
-  "P2": 0.41,
+  "P1": 0.32,
+  "PX": 0.26,
+  "P2": 0.42,
   "P O2.5": 0.48,
-  "P GG": 0.48,
-  "xG casa": 1.22,
-  "xG ospite": 1.38
+  "P GG": 0.58,
+  "xG casa": 1.2,
+  "xG ospite": 1.39
+ },
+ {
+  "Casa": "Iraklis Yerolakkou",
+  "Ospite": "MEAP Nisou",
+  "Ora": "13:30",
+  "Paese": "Cyprus",
+  "Lega": "2. Division",
+  "P1": 0.36,
+  "PX": 0.28,
+  "P2": 0.36,
+  "P O2.5": 0.39,
+  "P GG": 0.53,
+  "xG casa": 1.04,
+  "xG ospite": 1.09
+ },
+ {
+  "Casa": "Spartakos Kitiou",
+  "Ospite": "Ethnikos Achna",
+  "Ora": "13:30",
+  "Paese": "Cyprus",
+  "Lega": "2. Division",
+  "P1": 0.17,
+  "PX": 0.21,
+  "P2": 0.62,
+  "P O2.5": 0.54,
+  "P GG": 0.58,
+  "xG casa": 0.88,
+  "xG ospite": 2.05
+ },
+ {
+  "Casa": "Ethiopia Nigd Bank",
+  "Ospite": "Sheger Ketema",
+  "Ora": "13:30",
+  "Paese": "Ethiopia",
+  "Lega": "Premier League",
+  "P1": 0.38,
+  "PX": 0.32,
+  "P2": 0.29,
+  "P O2.5": 0.25,
+  "P GG": 0.46,
+  "xG casa": 0.87,
+  "xG ospite": 0.74
+ },
+ {
+  "Casa": "Welayta Dicha",
+  "Ospite": "Sidama Bunna",
+  "Ora": "14:00",
+  "Paese": "Ethiopia",
+  "Lega": "Premier League",
+  "P1": 0.3,
+  "PX": 0.33,
+  "P2": 0.37,
+  "P O2.5": 0.25,
+  "P GG": 0.45,
+  "xG casa": 0.76,
+  "xG ospite": 0.86
+ },
+ {
+  "Casa": "Welwalo Adigrat Uni",
+  "Ospite": "Ethiopia Bunna",
+  "Ora": "14:00",
+  "Paese": "Ethiopia",
+  "Lega": "Premier League",
+  "P1": 0.34,
+  "PX": 0.31,
+  "P2": 0.35,
+  "P O2.5": 0.29,
+  "P GG": 0.47,
+  "xG casa": 0.89,
+  "xG ospite": 0.9
+ },
+ {
+  "Casa": "Blue Eagles",
+  "Ospite": "Kamuzu Barracks",
+  "Ora": "13:30",
+  "Paese": "Malawi",
+  "Lega": "Super League",
+  "P1": 0.62,
+  "PX": 0.24,
+  "P2": 0.14,
+  "P O2.5": 0.47,
+  "P GG": 0.52,
+  "xG casa": 1.82,
+  "xG ospite": 0.75
+ },
+ {
+  "Casa": "Karonga United",
+  "Ospite": "Silver Strikers",
+  "Ora": "13:30",
+  "Paese": "Malawi",
+  "Lega": "Super League",
+  "P1": 0.15,
+  "PX": 0.26,
+  "P2": 0.58,
+  "P O2.5": 0.4,
+  "P GG": 0.52,
+  "xG casa": 0.76,
+  "xG ospite": 1.53
+ },
+ {
+  "Casa": "Al Thaid",
+  "Ospite": "Al Urooba",
+  "Ora": "13:50",
+  "Paese": "United-Arab-Emirates",
+  "Lega": "Division 1",
+  "P1": 0.15,
+  "PX": 0.24,
+  "P2": 0.61,
+  "P O2.5": 0.52,
+  "P GG": 0.58,
+  "xG casa": 0.85,
+  "xG ospite": 1.87
+ },
+ {
+  "Casa": "Dibba Al-Fujairah",
+  "Ospite": "Dubai City",
+  "Ora": "13:50",
+  "Paese": "United-Arab-Emirates",
+  "Lega": "Division 1",
+  "P1": 0.63,
+  "PX": 0.23,
+  "P2": 0.14,
+  "P O2.5": 0.58,
+  "P GG": 0.59,
+  "xG casa": 1.93,
+  "xG ospite": 0.95
+ },
+ {
+  "Casa": "Emirates Club",
+  "Ospite": "Forte Virtus",
+  "Ora": "13:50",
+  "Paese": "United-Arab-Emirates",
+  "Lega": "Division 1",
+  "P1": 0.48,
+  "PX": 0.23,
+  "P2": 0.29,
+  "P O2.5": 0.55,
+  "P GG": 0.59,
+  "xG casa": 1.71,
+  "xG ospite": 1.19
+ },
+ {
+  "Casa": "Ittifaq",
+  "Ospite": "Al Bataeh",
+  "Ora": "13:55",
+  "Paese": "United-Arab-Emirates",
+  "Lega": "Division 1",
+  "P1": 0.2,
+  "PX": 0.27,
+  "P2": 0.53,
+  "P O2.5": 0.45,
+  "P GG": 0.53,
+  "xG casa": 0.84,
+  "xG ospite": 1.43
  },
  {
   "Casa": "Al-Dhafra",
@@ -960,10 +1226,10 @@
   "P1": 0.11,
   "PX": 0.18,
   "P2": 0.71,
-  "P O2.5": 0.66,
-  "P GG": 0.57,
-  "xG casa": 0.91,
-  "xG ospite": 2.36
+  "P O2.5": 0.64,
+  "P GG": 0.56,
+  "xG casa": 0.9,
+  "xG ospite": 2.34
  },
  {
   "Casa": "Maccabi Haifa",
@@ -985,13 +1251,13 @@
   "Ora": "14:00",
   "Paese": "Tunisia",
   "Lega": "Ligue 1",
-  "P1": 0.19,
-  "PX": 0.3,
-  "P2": 0.51,
-  "P O2.5": 0.29,
+  "P1": 0.3,
+  "PX": 0.32,
+  "P2": 0.37,
+  "P O2.5": 0.28,
   "P GG": 0.46,
-  "xG casa": 0.72,
-  "xG ospite": 1.1
+  "xG casa": 0.83,
+  "xG ospite": 0.97
  },
  {
   "Casa": "ES Tunis",
@@ -999,13 +1265,13 @@
   "Ora": "14:00",
   "Paese": "Tunisia",
   "Lega": "Ligue 1",
-  "P1": 0.6,
-  "PX": 0.27,
-  "P2": 0.13,
-  "P O2.5": 0.35,
-  "P GG": 0.47,
-  "xG casa": 1.43,
-  "xG ospite": 0.55
+  "P1": 0.65,
+  "PX": 0.25,
+  "P2": 0.1,
+  "P O2.5": 0.39,
+  "P GG": 0.46,
+  "xG casa": 1.52,
+  "xG ospite": 0.52
  },
  {
   "Casa": "ES Metlaoui",
@@ -1013,13 +1279,13 @@
   "Ora": "14:00",
   "Paese": "Tunisia",
   "Lega": "Ligue 1",
-  "P1": 0.33,
-  "PX": 0.33,
-  "P2": 0.35,
-  "P O2.5": 0.25,
-  "P GG": 0.45,
-  "xG casa": 0.77,
-  "xG ospite": 0.77
+  "P1": 0.35,
+  "PX": 0.35,
+  "P2": 0.3,
+  "P O2.5": 0.24,
+  "P GG": 0.44,
+  "xG casa": 0.79,
+  "xG ospite": 0.72
  },
  {
   "Casa": "Olympique Béja",
@@ -1027,13 +1293,13 @@
   "Ora": "14:00",
   "Paese": "Tunisia",
   "Lega": "Ligue 1",
-  "P1": 0.18,
-  "PX": 0.24,
-  "P2": 0.58,
-  "P O2.5": 0.42,
-  "P GG": 0.52,
+  "P1": 0.2,
+  "PX": 0.26,
+  "P2": 0.54,
+  "P O2.5": 0.37,
+  "P GG": 0.51,
   "xG casa": 0.81,
-  "xG ospite": 1.49
+  "xG ospite": 1.41
  },
  {
   "Casa": "US Biskra",
@@ -1042,12 +1308,12 @@
   "Paese": "Algeria",
   "Lega": "Ligue 1",
   "P1": 0.3,
-  "PX": 0.32,
-  "P2": 0.38,
-  "P O2.5": 0.27,
-  "P GG": 0.44,
-  "xG casa": 0.73,
-  "xG ospite": 0.94
+  "PX": 0.33,
+  "P2": 0.37,
+  "P O2.5": 0.25,
+  "P GG": 0.43,
+  "xG casa": 0.72,
+  "xG ospite": 0.91
  },
  {
   "Casa": "MB Rouisset",
@@ -1055,27 +1321,13 @@
   "Ora": "14:00",
   "Paese": "Algeria",
   "Lega": "Ligue 1",
-  "P1": 0.42,
+  "P1": 0.4,
   "PX": 0.32,
-  "P2": 0.26,
-  "P O2.5": 0.26,
+  "P2": 0.27,
+  "P O2.5": 0.24,
   "P GG": 0.42,
-  "xG casa": 0.93,
+  "xG casa": 0.9,
   "xG ospite": 0.61
- },
- {
-  "Casa": "Metz",
-  "Ospite": "Nancy",
-  "Ora": "14:00",
-  "Paese": "France",
-  "Lega": "Ligue 2",
-  "P1": 0.33,
-  "PX": 0.26,
-  "P2": 0.42,
-  "P O2.5": 0.48,
-  "P GG": 0.59,
-  "xG casa": 1.22,
-  "xG ospite": 1.37
  },
  {
   "Casa": "Wealdstone",
@@ -1086,10 +1338,10 @@
   "P1": 0.54,
   "PX": 0.24,
   "P2": 0.22,
-  "P O2.5": 0.57,
+  "P O2.5": 0.58,
   "P GG": 0.6,
-  "xG casa": 1.77,
-  "xG ospite": 1.19
+  "xG casa": 1.78,
+  "xG ospite": 1.2
  },
  {
   "Casa": "AFC Fylde",
@@ -1125,13 +1377,13 @@
   "Ora": "16:00",
   "Paese": "England",
   "Lega": "National League",
-  "P1": 0.35,
+  "P1": 0.36,
   "PX": 0.24,
   "P2": 0.4,
-  "P O2.5": 0.55,
-  "P GG": 0.59,
-  "xG casa": 1.3,
-  "xG ospite": 1.52
+  "P O2.5": 0.57,
+  "P GG": 0.6,
+  "xG casa": 1.32,
+  "xG ospite": 1.53
  },
  {
   "Casa": "Carlisle",
@@ -1144,7 +1396,7 @@
   "P2": 0.16,
   "P O2.5": 0.67,
   "P GG": 0.63,
-  "xG casa": 2.46,
+  "xG casa": 2.45,
   "xG ospite": 1.1
  },
  {
@@ -1154,40 +1406,12 @@
   "Paese": "England",
   "Lega": "National League",
   "P1": 0.38,
-  "PX": 0.23,
+  "PX": 0.22,
   "P2": 0.39,
-  "P O2.5": 0.63,
+  "P O2.5": 0.64,
   "P GG": 0.68,
   "xG casa": 1.71,
-  "xG ospite": 1.61
- },
- {
-  "Casa": "Forest Green",
-  "Ospite": "Barrow",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "National League",
-  "P1": 0.42,
-  "PX": 0.24,
-  "P2": 0.34,
-  "P O2.5": 0.58,
-  "P GG": 0.66,
-  "xG casa": 1.61,
-  "xG ospite": 1.43
- },
- {
-  "Casa": "AFC Hornchurch",
-  "Ospite": "Hartlepool",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "National League",
-  "P1": 0.33,
-  "PX": 0.26,
-  "P2": 0.41,
-  "P O2.5": 0.5,
-  "P GG": 0.57,
-  "xG casa": 1.18,
-  "xG ospite": 1.44
+  "xG ospite": 1.62
  },
  {
   "Casa": "Sutton Utd",
@@ -1199,7 +1423,7 @@
   "PX": 0.24,
   "P2": 0.47,
   "P O2.5": 0.53,
-  "P GG": 0.58,
+  "P GG": 0.59,
   "xG casa": 1.18,
   "xG ospite": 1.66
  },
@@ -1210,12 +1434,12 @@
   "Paese": "England",
   "Lega": "National League",
   "P1": 0.56,
-  "PX": 0.24,
-  "P2": 0.2,
+  "PX": 0.18,
+  "P2": 0.26,
   "P O2.5": 0.62,
   "P GG": 0.64,
-  "xG casa": 1.96,
-  "xG ospite": 1.25
+  "xG casa": 1.92,
+  "xG ospite": 1.29
  },
  {
   "Casa": "Woking",
@@ -1228,7 +1452,7 @@
   "P2": 0.24,
   "P O2.5": 0.65,
   "P GG": 0.64,
-  "xG casa": 2.12,
+  "xG casa": 2.13,
   "xG ospite": 1.33
  },
  {
@@ -1240,10 +1464,24 @@
   "P1": 0.53,
   "PX": 0.22,
   "P2": 0.25,
-  "P O2.5": 0.57,
+  "P O2.5": 0.58,
   "P GG": 0.63,
-  "xG casa": 1.79,
-  "xG ospite": 1.25
+  "xG casa": 1.8,
+  "xG ospite": 1.26
+ },
+ {
+  "Casa": "Shorta",
+  "Ospite": "Al Ittihad",
+  "Ora": "14:00",
+  "Paese": "Syria",
+  "Lega": "Premier League",
+  "P1": 0.2,
+  "PX": 0.26,
+  "P2": 0.54,
+  "P O2.5": 0.44,
+  "P GG": 0.55,
+  "xG casa": 0.88,
+  "xG ospite": 1.5
  },
  {
   "Casa": "Eibar",
@@ -1251,13 +1489,69 @@
   "Ora": "14:00",
   "Paese": "Spain",
   "Lega": "Segunda División",
-  "P1": 0.64,
+  "P1": 0.65,
   "PX": 0.21,
-  "P2": 0.15,
+  "P2": 0.14,
   "P O2.5": 0.55,
   "P GG": 0.55,
-  "xG casa": 2.04,
-  "xG ospite": 0.79
+  "xG casa": 2.06,
+  "xG ospite": 0.78
+ },
+ {
+  "Casa": "NAPSA Stars",
+  "Ospite": "Kansanshi Dynamos",
+  "Ora": "14:00",
+  "Paese": "Zambia",
+  "Lega": "Super League",
+  "P1": 0.35,
+  "PX": 0.31,
+  "P2": 0.34,
+  "P O2.5": 0.28,
+  "P GG": 0.46,
+  "xG casa": 0.82,
+  "xG ospite": 0.9
+ },
+ {
+  "Casa": "Nkana",
+  "Ospite": "Power Dynamos",
+  "Ora": "14:00",
+  "Paese": "Zambia",
+  "Lega": "Super League",
+  "P1": 0.3,
+  "PX": 0.31,
+  "P2": 0.38,
+  "P O2.5": 0.28,
+  "P GG": 0.48,
+  "xG casa": 0.79,
+  "xG ospite": 0.9
+ },
+ {
+  "Casa": "Zanaco",
+  "Ospite": "Trident",
+  "Ora": "14:00",
+  "Paese": "Zambia",
+  "Lega": "Super League",
+  "P1": 0.59,
+  "PX": 0.24,
+  "P2": 0.17,
+  "P O2.5": 0.44,
+  "P GG": 0.52,
+  "xG casa": 1.75,
+  "xG ospite": 0.83
+ },
+ {
+  "Casa": "Lusail City",
+  "Ospite": "Al Bidda SC",
+  "Ora": "14:15",
+  "Paese": "Qatar",
+  "Lega": "Emir Cup",
+  "P1": 0.58,
+  "PX": 0.24,
+  "P2": 0.18,
+  "P O2.5": 0.56,
+  "P GG": 0.61,
+  "xG casa": 1.84,
+  "xG ospite": 1.03
  },
  {
   "Casa": "Olympique Khouribga",
@@ -1302,6 +1596,20 @@
   "xG ospite": 0.82
  },
  {
+  "Casa": "Al-Madina",
+  "Ospite": "Asswehly",
+  "Ora": "14:30",
+  "Paese": "Libya",
+  "Lega": "Premier League",
+  "P1": 0.19,
+  "PX": 0.24,
+  "P2": 0.57,
+  "P O2.5": 0.41,
+  "P GG": 0.52,
+  "xG casa": 0.83,
+  "xG ospite": 1.4
+ },
+ {
   "Casa": "Novara",
   "Ospite": "Juventus U23",
   "Ora": "14:30",
@@ -1321,13 +1629,13 @@
   "Ora": "14:30",
   "Paese": "Italy",
   "Lega": "Serie C Girone B",
-  "P1": 0.53,
+  "P1": 0.54,
   "PX": 0.25,
-  "P2": 0.23,
-  "P O2.5": 0.49,
-  "P GG": 0.53,
-  "xG casa": 1.66,
-  "xG ospite": 1.05
+  "P2": 0.22,
+  "P O2.5": 0.52,
+  "P GG": 0.6,
+  "xG casa": 1.7,
+  "xG ospite": 1.06
  },
  {
   "Casa": "Pianese",
@@ -1349,13 +1657,13 @@
   "Ora": "14:30",
   "Paese": "Italy",
   "Lega": "Serie C Girone B",
-  "P1": 0.75,
+  "P1": 0.74,
   "PX": 0.17,
-  "P2": 0.08,
-  "P O2.5": 0.64,
+  "P2": 0.09,
+  "P O2.5": 0.67,
   "P GG": 0.52,
-  "xG casa": 2.57,
-  "xG ospite": 0.83
+  "xG casa": 2.58,
+  "xG ospite": 0.87
  },
  {
   "Casa": "Torres",
@@ -1365,11 +1673,11 @@
   "Lega": "Serie C Girone B",
   "P1": 0.43,
   "PX": 0.27,
-  "P2": 0.29,
-  "P O2.5": 0.42,
-  "P GG": 0.51,
-  "xG casa": 1.25,
-  "xG ospite": 0.97
+  "P2": 0.3,
+  "P O2.5": 0.44,
+  "P GG": 0.57,
+  "xG casa": 1.27,
+  "xG ospite": 0.99
  },
  {
   "Casa": "Sorrento",
@@ -1377,13 +1685,13 @@
   "Ora": "14:30",
   "Paese": "Italy",
   "Lega": "Serie C Girone C",
-  "P1": 0.42,
+  "P1": 0.4,
   "PX": 0.26,
-  "P2": 0.32,
+  "P2": 0.34,
   "P O2.5": 0.44,
   "P GG": 0.52,
-  "xG casa": 1.37,
-  "xG ospite": 1.05
+  "xG casa": 1.35,
+  "xG ospite": 1.07
  },
  {
   "Casa": "Aigle Royal de Moungo",
@@ -1425,7 +1733,7 @@
   "P O2.5": 0.41,
   "P GG": 0.5,
   "xG casa": 0.89,
-  "xG ospite": 1.25
+  "xG ospite": 1.26
  },
  {
   "Casa": "Morton",
@@ -1433,13 +1741,13 @@
   "Ora": "16:00",
   "Paese": "Scotland",
   "Lega": "Championship",
-  "P1": 0.21,
-  "PX": 0.23,
+  "P1": 0.22,
+  "PX": 0.24,
   "P2": 0.55,
   "P O2.5": 0.53,
   "P GG": 0.49,
   "xG casa": 1.1,
-  "xG ospite": 1.69
+  "xG ospite": 1.68
  },
  {
   "Casa": "Queen's Park",
@@ -1466,8 +1774,8 @@
   "P2": 0.2,
   "P O2.5": 0.46,
   "P GG": 0.53,
-  "xG casa": 1.64,
-  "xG ospite": 0.87
+  "xG casa": 1.63,
+  "xG ospite": 0.88
  },
  {
   "Casa": "Stenhousemuir",
@@ -1481,7 +1789,7 @@
   "P O2.5": 0.52,
   "P GG": 0.53,
   "xG casa": 0.95,
-  "xG ospite": 1.74
+  "xG ospite": 1.73
  },
  {
   "Casa": "Annagh United",
@@ -1490,12 +1798,12 @@
   "Paese": "Northern-Ireland",
   "Lega": "Championship",
   "P1": 0.62,
-  "PX": 0.2,
-  "P2": 0.19,
+  "PX": 0.19,
+  "P2": 0.18,
   "P O2.5": 0.69,
   "P GG": 0.64,
-  "xG casa": 2.35,
-  "xG ospite": 1.42
+  "xG casa": 2.38,
+  "xG ospite": 1.41
  },
  {
   "Casa": "Moyola Park",
@@ -1505,11 +1813,11 @@
   "Lega": "Championship",
   "P1": 0.23,
   "PX": 0.19,
-  "P2": 0.59,
+  "P2": 0.58,
   "P O2.5": 0.6,
   "P GG": 0.6,
-  "xG casa": 1.12,
-  "xG ospite": 2.09
+  "xG casa": 1.13,
+  "xG ospite": 2.08
  },
  {
   "Casa": "Pollok",
@@ -1533,11 +1841,11 @@
   "Lega": "League One",
   "P1": 0.34,
   "PX": 0.23,
-  "P2": 0.42,
-  "P O2.5": 0.54,
-  "P GG": 0.58,
-  "xG casa": 1.23,
-  "xG ospite": 1.56
+  "P2": 0.43,
+  "P O2.5": 0.58,
+  "P GG": 0.6,
+  "xG casa": 1.26,
+  "xG ospite": 1.61
  },
  {
   "Casa": "East Fife",
@@ -1545,13 +1853,13 @@
   "Ora": "16:00",
   "Paese": "Scotland",
   "Lega": "League One",
-  "P1": 0.2,
+  "P1": 0.19,
   "PX": 0.24,
   "P2": 0.56,
-  "P O2.5": 0.44,
+  "P O2.5": 0.45,
   "P GG": 0.45,
   "xG casa": 0.75,
-  "xG ospite": 1.56
+  "xG ospite": 1.57
  },
  {
   "Casa": "Montrose",
@@ -1562,10 +1870,10 @@
   "P1": 0.33,
   "PX": 0.24,
   "P2": 0.43,
-  "P O2.5": 0.54,
-  "P GG": 0.62,
-  "xG casa": 1.29,
-  "xG ospite": 1.55
+  "P O2.5": 0.57,
+  "P GG": 0.64,
+  "xG casa": 1.31,
+  "xG ospite": 1.59
  },
  {
   "Casa": "Peterhead",
@@ -1575,11 +1883,11 @@
   "Lega": "League One",
   "P1": 0.1,
   "PX": 0.17,
-  "P2": 0.72,
-  "P O2.5": 0.61,
+  "P2": 0.73,
+  "P O2.5": 0.63,
   "P GG": 0.53,
-  "xG casa": 0.77,
-  "xG ospite": 2.42
+  "xG casa": 0.78,
+  "xG ospite": 2.45
  },
  {
   "Casa": "Queen of the South",
@@ -1589,11 +1897,11 @@
   "Lega": "League One",
   "P1": 0.36,
   "PX": 0.23,
-  "P2": 0.41,
-  "P O2.5": 0.59,
-  "P GG": 0.65,
-  "xG casa": 1.48,
-  "xG ospite": 1.69
+  "P2": 0.42,
+  "P O2.5": 0.62,
+  "P GG": 0.67,
+  "xG casa": 1.5,
+  "xG ospite": 1.73
  },
  {
   "Casa": "Cambridge United",
@@ -1601,13 +1909,13 @@
   "Ora": "16:00",
   "Paese": "England",
   "Lega": "League One",
-  "P1": 0.46,
+  "P1": 0.45,
   "PX": 0.25,
   "P2": 0.3,
   "P O2.5": 0.51,
   "P GG": 0.58,
-  "xG casa": 1.58,
-  "xG ospite": 1.15
+  "xG casa": 1.56,
+  "xG ospite": 1.17
  },
  {
   "Casa": "Plymouth",
@@ -1617,11 +1925,11 @@
   "Lega": "League One",
   "P1": 0.25,
   "PX": 0.24,
-  "P2": 0.51,
+  "P2": 0.52,
   "P O2.5": 0.6,
   "P GG": 0.65,
-  "xG casa": 1.32,
-  "xG ospite": 1.84
+  "xG casa": 1.31,
+  "xG ospite": 1.85
  },
  {
   "Casa": "Stockport County",
@@ -1630,12 +1938,12 @@
   "Paese": "England",
   "Lega": "League One",
   "P1": 0.71,
-  "PX": 0.17,
-  "P2": 0.11,
+  "PX": 0.18,
+  "P2": 0.12,
   "P O2.5": 0.63,
   "P GG": 0.52,
-  "xG casa": 2.33,
-  "xG ospite": 0.85
+  "xG casa": 2.31,
+  "xG ospite": 0.87
  },
  {
   "Casa": "Annan Athletic",
@@ -1646,10 +1954,10 @@
   "P1": 0.32,
   "PX": 0.22,
   "P2": 0.46,
-  "P O2.5": 0.63,
+  "P O2.5": 0.62,
   "P GG": 0.64,
-  "xG casa": 1.61,
-  "xG ospite": 1.94
+  "xG casa": 1.6,
+  "xG ospite": 1.93
  },
  {
   "Casa": "Clyde",
@@ -1657,13 +1965,13 @@
   "Ora": "16:00",
   "Paese": "Scotland",
   "Lega": "League Two",
-  "P1": 0.39,
-  "PX": 0.22,
-  "P2": 0.38,
+  "P1": 0.37,
+  "PX": 0.23,
+  "P2": 0.4,
   "P O2.5": 0.62,
   "P GG": 0.66,
-  "xG casa": 1.57,
-  "xG ospite": 1.77
+  "xG casa": 1.55,
+  "xG ospite": 1.79
  },
  {
   "Casa": "Edinburgh City",
@@ -1676,8 +1984,8 @@
   "P2": 0.44,
   "P O2.5": 0.61,
   "P GG": 0.63,
-  "xG casa": 1.55,
-  "xG ospite": 1.74
+  "xG casa": 1.54,
+  "xG ospite": 1.73
  },
  {
   "Casa": "Forfar Athletic",
@@ -1685,12 +1993,12 @@
   "Ora": "16:00",
   "Paese": "Scotland",
   "Lega": "League Two",
-  "P1": 0.37,
+  "P1": 0.36,
   "PX": 0.24,
   "P2": 0.39,
-  "P O2.5": 0.55,
+  "P O2.5": 0.53,
   "P GG": 0.61,
-  "xG casa": 1.4,
+  "xG casa": 1.38,
   "xG ospite": 1.47
  },
  {
@@ -1699,12 +2007,12 @@
   "Ora": "16:00",
   "Paese": "Scotland",
   "Lega": "League Two",
-  "P1": 0.39,
+  "P1": 0.4,
   "PX": 0.23,
   "P2": 0.38,
   "P O2.5": 0.61,
   "P GG": 0.67,
-  "xG casa": 1.57,
+  "xG casa": 1.58,
   "xG ospite": 1.67
  },
  {
@@ -1716,9 +2024,9 @@
   "P1": 0.42,
   "PX": 0.27,
   "P2": 0.31,
-  "P O2.5": 0.43,
+  "P O2.5": 0.42,
   "P GG": 0.51,
-  "xG casa": 1.27,
+  "xG casa": 1.26,
   "xG ospite": 1.0
  },
  {
@@ -1744,10 +2052,10 @@
   "P1": 0.5,
   "PX": 0.21,
   "P2": 0.29,
-  "P O2.5": 0.56,
-  "P GG": 0.63,
-  "xG casa": 1.6,
-  "xG ospite": 1.34
+  "P O2.5": 0.57,
+  "P GG": 0.64,
+  "xG casa": 1.61,
+  "xG ospite": 1.36
  },
  {
   "Casa": "Bedford Town",
@@ -1760,7 +2068,7 @@
   "P2": 0.37,
   "P O2.5": 0.57,
   "P GG": 0.64,
-  "xG casa": 1.59,
+  "xG casa": 1.58,
   "xG ospite": 1.46
  },
  {
@@ -1787,7 +2095,7 @@
   "PX": 0.26,
   "P2": 0.24,
   "P O2.5": 0.52,
-  "P GG": 0.58,
+  "P GG": 0.59,
   "xG casa": 1.63,
   "xG ospite": 1.11
  },
@@ -1811,13 +2119,13 @@
   "Ora": "16:00",
   "Paese": "England",
   "Lega": "National League North",
-  "P1": 0.63,
+  "P1": 0.62,
   "PX": 0.22,
   "P2": 0.15,
   "P O2.5": 0.6,
   "P GG": 0.57,
-  "xG casa": 2.11,
-  "xG ospite": 0.98
+  "xG casa": 2.1,
+  "xG ospite": 0.99
  },
  {
   "Casa": "Oxford City",
@@ -1829,7 +2137,7 @@
   "PX": 0.23,
   "P2": 0.23,
   "P O2.5": 0.52,
-  "P GG": 0.56,
+  "P GG": 0.57,
   "xG casa": 1.62,
   "xG ospite": 0.97
  },
@@ -1843,7 +2151,7 @@
   "PX": 0.24,
   "P2": 0.54,
   "P O2.5": 0.51,
-  "P GG": 0.59,
+  "P GG": 0.6,
   "xG casa": 1.02,
   "xG ospite": 1.68
  },
@@ -1853,13 +2161,27 @@
   "Ora": "16:00",
   "Paese": "England",
   "Lega": "National League North",
-  "P1": 0.3,
+  "P1": 0.29,
   "PX": 0.25,
-  "P2": 0.45,
+  "P2": 0.46,
   "P O2.5": 0.5,
   "P GG": 0.57,
-  "xG casa": 1.14,
-  "xG ospite": 1.5
+  "xG casa": 1.13,
+  "xG ospite": 1.51
+ },
+ {
+  "Casa": "South Shields",
+  "Ospite": "Radcliffe",
+  "Ora": "16:00",
+  "Paese": "England",
+  "Lega": "National League North",
+  "P1": 0.7,
+  "PX": 0.18,
+  "P2": 0.12,
+  "P O2.5": 0.69,
+  "P GG": 0.63,
+  "xG casa": 2.53,
+  "xG ospite": 1.07
  },
  {
   "Casa": "Spalding United",
@@ -1870,10 +2192,10 @@
   "P1": 0.34,
   "PX": 0.25,
   "P2": 0.41,
-  "P O2.5": 0.52,
+  "P O2.5": 0.53,
   "P GG": 0.6,
-  "xG casa": 1.24,
-  "xG ospite": 1.41
+  "xG casa": 1.25,
+  "xG ospite": 1.42
  },
  {
   "Casa": "Spennymoor Town",
@@ -1881,13 +2203,13 @@
   "Ora": "16:00",
   "Paese": "England",
   "Lega": "National League North",
-  "P1": 0.22,
-  "PX": 0.22,
-  "P2": 0.56,
-  "P O2.5": 0.6,
-  "P GG": 0.63,
-  "xG casa": 1.1,
-  "xG ospite": 1.97
+  "P1": 0.23,
+  "PX": 0.23,
+  "P2": 0.54,
+  "P O2.5": 0.59,
+  "P GG": 0.64,
+  "xG casa": 1.11,
+  "xG ospite": 1.94
  },
  {
   "Casa": "AFC Totton",
@@ -1898,10 +2220,10 @@
   "P1": 0.16,
   "PX": 0.22,
   "P2": 0.62,
-  "P O2.5": 0.57,
-  "P GG": 0.58,
-  "xG casa": 1.01,
-  "xG ospite": 2.03
+  "P O2.5": 0.59,
+  "P GG": 0.59,
+  "xG casa": 1.02,
+  "xG ospite": 2.05
  },
  {
   "Casa": "Billericay Town",
@@ -1909,13 +2231,13 @@
   "Ora": "16:00",
   "Paese": "England",
   "Lega": "National League South",
-  "P1": 0.61,
-  "PX": 0.21,
-  "P2": 0.18,
+  "P1": 0.63,
+  "PX": 0.2,
+  "P2": 0.17,
   "P O2.5": 0.61,
-  "P GG": 0.61,
-  "xG casa": 2.21,
-  "xG ospite": 0.93
+  "P GG": 0.6,
+  "xG casa": 2.22,
+  "xG ospite": 0.92
  },
  {
   "Casa": "Braintree",
@@ -1923,320 +2245,12 @@
   "Ora": "16:00",
   "Paese": "England",
   "Lega": "National League South",
-  "P1": 0.13,
-  "PX": 0.18,
-  "P2": 0.68,
-  "P O2.5": 0.62,
-  "P GG": 0.56,
-  "xG casa": 0.94,
-  "xG ospite": 2.39
- },
- {
-  "Casa": "Chesham United",
-  "Ospite": "Dorking Wanderers",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "National League South",
-  "P1": 0.3,
-  "PX": 0.22,
-  "P2": 0.49,
-  "P O2.5": 0.65,
-  "P GG": 0.65,
-  "xG casa": 1.47,
-  "xG ospite": 2.01
- },
- {
-  "Casa": "Dagenham & Redbridge",
-  "Ospite": "Chelmsford City",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "National League South",
-  "P1": 0.42,
-  "PX": 0.26,
-  "P2": 0.33,
-  "P O2.5": 0.49,
-  "P GG": 0.59,
-  "xG casa": 1.28,
-  "xG ospite": 1.17
- },
- {
-  "Casa": "Dover",
-  "Ospite": "Maidstone Utd",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "National League South",
-  "P1": 0.29,
-  "PX": 0.24,
-  "P2": 0.47,
-  "P O2.5": 0.57,
-  "P GG": 0.63,
-  "xG casa": 1.39,
-  "xG ospite": 1.5
- },
- {
-  "Casa": "Farnham Town",
-  "Ospite": "Walton & Hersham",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "National League South",
-  "P1": 0.66,
-  "PX": 0.2,
-  "P2": 0.14,
-  "P O2.5": 0.64,
-  "P GG": 0.6,
-  "xG casa": 2.32,
-  "xG ospite": 1.0
- },
- {
-  "Casa": "Hampton & Richmond",
-  "Ospite": "Tonbridge Angels",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "National League South",
-  "P1": 0.26,
-  "PX": 0.23,
-  "P2": 0.51,
-  "P O2.5": 0.58,
-  "P GG": 0.59,
-  "xG casa": 1.22,
-  "xG ospite": 1.9
- },
- {
-  "Casa": "Horsham",
-  "Ospite": "Hemel Hempstead Town",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "National League South",
-  "P1": 0.6,
-  "PX": 0.22,
-  "P2": 0.18,
-  "P O2.5": 0.53,
-  "P GG": 0.56,
-  "xG casa": 1.9,
-  "xG ospite": 0.89
- },
- {
-  "Casa": "Maidenhead",
-  "Ospite": "Salisbury",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "National League South",
-  "P1": 0.3,
-  "PX": 0.23,
-  "P2": 0.47,
-  "P O2.5": 0.56,
-  "P GG": 0.63,
-  "xG casa": 1.17,
-  "xG ospite": 1.69
- },
- {
-  "Casa": "Torquay",
-  "Ospite": "Farnborough",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "National League South",
-  "P1": 0.65,
-  "PX": 0.2,
-  "P2": 0.14,
-  "P O2.5": 0.64,
-  "P GG": 0.59,
-  "xG casa": 2.34,
-  "xG ospite": 0.96
- },
- {
-  "Casa": "Weston-super-Mare",
-  "Ospite": "Slough Town",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "National League South",
-  "P1": 0.57,
-  "PX": 0.23,
-  "P2": 0.2,
-  "P O2.5": 0.57,
-  "P GG": 0.59,
-  "xG casa": 1.94,
-  "xG ospite": 1.1
- },
- {
-  "Casa": "Aveley",
-  "Ospite": "Stanway Rovers",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "Non League Premier Isthmian",
-  "P1": 0.68,
+  "P1": 0.15,
   "PX": 0.19,
-  "P2": 0.13,
+  "P2": 0.66,
   "P O2.5": 0.62,
-  "P GG": 0.58,
-  "xG casa": 2.22,
-  "xG ospite": 0.91
- },
- {
-  "Casa": "Burgess Hill Town",
-  "Ospite": "Whitehawk",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "Non League Premier Isthmian",
-  "P1": 0.68,
-  "PX": 0.21,
-  "P2": 0.12,
-  "P O2.5": 0.62,
-  "P GG": 0.59,
-  "xG casa": 2.24,
-  "xG ospite": 0.89
- },
- {
-  "Casa": "Carshalton Athletic",
-  "Ospite": "Three Bridges",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "Non League Premier Isthmian",
-  "P1": 0.53,
-  "PX": 0.2,
-  "P2": 0.27,
-  "P O2.5": 0.69,
-  "P GG": 0.67,
-  "xG casa": 2.22,
-  "xG ospite": 1.65
- },
- {
-  "Casa": "Chatham Town",
-  "Ospite": "Dartford",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "Non League Premier Isthmian",
-  "P1": 0.34,
-  "PX": 0.23,
-  "P2": 0.43,
-  "P O2.5": 0.57,
-  "P GG": 0.63,
-  "xG casa": 1.45,
-  "xG ospite": 1.52
- },
- {
-  "Casa": "Dulwich Hamlet",
-  "Ospite": "Leatherhead",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "Non League Premier Isthmian",
-  "P1": 0.37,
-  "PX": 0.22,
-  "P2": 0.41,
-  "P O2.5": 0.63,
-  "P GG": 0.64,
-  "xG casa": 1.67,
-  "xG ospite": 1.73
- },
- {
-  "Casa": "Eastbourne Borough",
-  "Ospite": "Lewes",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "Non League Premier Isthmian",
-  "P1": 0.58,
-  "PX": 0.22,
-  "P2": 0.2,
-  "P O2.5": 0.6,
-  "P GG": 0.61,
-  "xG casa": 2.0,
-  "xG ospite": 1.11
- },
- {
-  "Casa": "Enfield Town",
-  "Ospite": "Wingate & Finchley",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "Non League Premier Isthmian",
-  "P1": 0.65,
-  "PX": 0.19,
-  "P2": 0.15,
-  "P O2.5": 0.68,
-  "P GG": 0.63,
-  "xG casa": 2.43,
-  "xG ospite": 1.19
- },
- {
-  "Casa": "Maldon & Tiptree",
-  "Ospite": "Brentwood Town",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "Non League Premier Isthmian",
-  "P1": 0.36,
-  "PX": 0.22,
-  "P2": 0.42,
-  "P O2.5": 0.64,
-  "P GG": 0.66,
-  "xG casa": 1.73,
-  "xG ospite": 1.82
- },
- {
-  "Casa": "St Albans City",
-  "Ospite": "Cheshunt",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "Non League Premier Isthmian",
-  "P1": 0.67,
-  "PX": 0.2,
-  "P2": 0.12,
-  "P O2.5": 0.62,
-  "P GG": 0.61,
-  "xG casa": 2.32,
-  "xG ospite": 0.9
- },
- {
-  "Casa": "Welling United",
-  "Ospite": "Cray Wanderers",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "Non League Premier Isthmian",
-  "P1": 0.56,
-  "PX": 0.22,
-  "P2": 0.22,
-  "P O2.5": 0.58,
-  "P GG": 0.64,
-  "xG casa": 1.98,
-  "xG ospite": 1.1
- },
- {
-  "Casa": "Whyteleafe",
-  "Ospite": "Ramsgate",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "Non League Premier Isthmian",
-  "P1": 0.33,
-  "PX": 0.21,
-  "P2": 0.45,
-  "P O2.5": 0.68,
-  "P GG": 0.67,
-  "xG casa": 1.71,
-  "xG ospite": 1.98
- },
- {
-  "Casa": "Ashton United",
-  "Ospite": "Curzon Ashton",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "Non League Premier Northern",
-  "P1": 0.21,
-  "PX": 0.24,
-  "P2": 0.56,
-  "P O2.5": 0.54,
-  "P GG": 0.59,
+  "P GG": 0.57,
   "xG casa": 0.97,
-  "xG ospite": 1.8
- },
- {
-  "Casa": "Avro",
-  "Ospite": "United of Manchester",
-  "Ora": "16:00",
-  "Paese": "England",
-  "Lega": "Non League Premier Northern",
-  "P1": 0.55,
-  "PX": 0.2,
-  "P2": 0.25,
-  "P O2.5": 0.65,
-  "P GG": 0.67,
-  "xG casa": 2.08,
-  "xG ospite": 1.47
+  "xG ospite": 2.37
  }
 ]
