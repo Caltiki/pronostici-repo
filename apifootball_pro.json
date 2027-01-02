@@ -1,5 +1,5 @@
 {
- "pieno": "2027-01-02 07:07",
+ "pieno": "2027-01-02 13:07",
  "mattino": {
   "data": "2027-01-02",
   "p": {
@@ -1418,6 +1418,60 @@
     30.5,
     37.7,
     "11:07"
+   ],
+   "1635293": [
+    69.7,
+    20.3,
+    10.0,
+    "13:07"
+   ],
+   "1660324": [
+    59.9,
+    22.0,
+    18.2,
+    "13:07"
+   ],
+   "1596617": [
+    50.0,
+    23.5,
+    26.5,
+    "13:07"
+   ],
+   "1578858": [
+    47.6,
+    24.5,
+    27.8,
+    "13:07"
+   ],
+   "1578859": [
+    12.0,
+    14.9,
+    73.1,
+    "13:07"
+   ],
+   "1578862": [
+    49.2,
+    22.5,
+    28.3,
+    "13:07"
+   ],
+   "1661429": [
+    54.4,
+    28.2,
+    17.3,
+    "13:07"
+   ],
+   "1658936": [
+    75.6,
+    15.6,
+    8.7,
+    "13:07"
+   ],
+   "1658937": [
+    55.7,
+    23.4,
+    20.8,
+    "13:07"
    ]
   }
  },
@@ -1425,10 +1479,31 @@
   "data": "2027-01-02",
   "id": [
    "1569500",
-   "1645125"
+   "1645125",
+   "1601182",
+   "1634544",
+   "1643094",
+   "1607507",
+   "1555594",
+   "1603119",
+   "1580602",
+   "1661428",
+   "1596618",
+   "1596146",
+   "1596147",
+   "1557845",
+   "1597082",
+   "1597085",
+   "1597086",
+   "1557108",
+   "1597549",
+   "1557110",
+   "1588003",
+   "1597088",
+   "1588555"
   ]
  },
- "infortuni": "2027-01-02 07:07",
+ "infortuni": "2027-01-02 13:07",
  "mercati_visti": [
   "Asian Handicap",
   "Asian Handicap First Half",
@@ -1451,9 +1526,8 @@
   "Total Corners (1st Half)"
  ],
  "stat_tentativi": {
-  "1632149": 2,
-  "1632150": 1,
-  "1607371": 1
+  "1632150": 2,
+  "1607371": 2
  },
  "statistiche_viste": [
   "Ball Possession",
@@ -1479,53 +1553,53 @@
  "bookmakers": "2027-01-02 07:07",
  "confronto_book": {
   "William Hill": [
-   8277,
-   7859.31714951436,
-   86184.76179522784
+   8299,
+   7876.191631734179,
+   86382.09098494123
   ],
   "Bet365": [
-   8215,
-   9714.574996397678,
-   70809.78306175336
+   8237,
+   9733.427922887173,
+   70968.90344944657
   ],
   "Marathonbet": [
-   8531,
-   7287.456676967277,
-   77266.46991644966
+   8555,
+   7304.144214955322,
+   77408.5381475669
   ],
   "Betfair": [
-   6847,
-   4735.3882431250395,
-   59343.386570754556
+   6869,
+   4747.686805696073,
+   59474.072560948574
   ],
   "BetVictor": [
-   7661,
-   6670.534979976545,
-   76771.53857933341
+   7683,
+   6685.931011440352,
+   76956.64226090738
   ],
   "SBO": [
-   5499,
-   7782.594708502539,
-   74849.32376135174
+   5520,
+   7808.163426807953,
+   75093.1983669503
   ],
   "1xBet": [
-   8508,
-   7213.254529032884,
-   65952.1807921028
+   8532,
+   7230.1568787718925,
+   66055.90210573566
   ],
   "Betano": [
-   7275,
-   7134.6175856875325,
-   50047.17371198666
+   7299,
+   7151.593001126886,
+   50175.83580756144
   ],
   "Dafabet": [
-   5378,
-   5226.838584908017,
-   34138.82251357133
+   5381,
+   5228.194156123509,
+   34150.94102907874
   ],
   "media dei book": [
-   8521,
-   6239.436919063127,
+   8545,
+   6252.989666940641,
    0.0
   ]
  },
@@ -1546,22 +1620,22 @@
  "esempio_giocatore": "{\"player\": {\"id\": 178, \"name\": \"Lucas Moura\", \"firstname\": \"Lucas\", \"lastname\": \"Rodrigues Moura da Silva\", \"age\": 33, \"birth\": {\"date\": \"1992-08-13\", \"place\": \"São Paulo\", \"country\": \"Brazil\"}, \"nationality\": \"Brazil\", \"height\": \"172\", \"weight\": \"72\", \"injured\": false, \"photo\": \"https://media.api-sports.io/football/players/178.png\"}, \"statistics\": [{\"team\": {\"id\": 126, \"name\": \"Sao Paulo\", \"logo\": \"https://media.api-sports.io/football/teams/126.png\"}, \"league\": {\"id\": 475, \"name\": \"Paulista - A1\", \"country\": \"Brazil\", \"logo\": \"https://media.api-sports.io/football/leagues/475.png\", \"flag\": \"https://media.api-sports.io/flags/br.svg\", \"season\": 2026}, \"games\": {\"appearences\": 9, \"lineups\": 7, \"minutes\": 604, \"number\": 7, \"position\": \"Attacker\", \"rating\": \"6.78\", \"captain\": false}, \"substitutes\": {\"in\": 2, \"out\": 7, \"bench\": 2}, \"shots\": {\"total\": 6, \"on\": 5}, \"goals\": {\"total\": 2, \"conceded\": 0, \"assists\": 0, \"saves\": null}, \"passes\": {\"total\": 159, \"key\": 9, \"accuracy\": null}, \"tackles\": {\"total\": 7, \"blocks\": null, \"interceptions\": 2}, \"duels\": {\"total\": 80, \"won\": 34}, \"dribbles\": {\"attempts\": 16, \"success\": 8, \"past\": null}, \"fouls\": {\"drawn\": 11, \"committed\": 4}, \"cards\": {\"yellow\": 1, \"yellowred\": 0, \"red\": 0}, \"penalty\": {\"won\": null, \"commited\": null, \"scored\": 0, \"missed\": 0, \"saved\": null}}, {\"team\": {\"id\": 126, \"name\": \"Sao Paulo\", \"logo\": \"https://media.api-sports.io/football/teams/126.png\"}, \"league\": {\"id\": 71, \"name\": \"Serie A\", \"country\": \"Brazil\", \"logo\": \"https://media.api-sports.io/football/leagues/71.png\", \"flag\": \"https://media.api-sports.io/flags/br.svg\", \"season\": 2026}, \"games\": {\"appearences\": 13, \"lineups\": 6, \"minutes\": 623, \"number\": 7, \"position\": \"Attacker\", \"rating\": \"6.76\", \"captain\": false}, \"substitutes\": {\"in\": 7, \"out\": 5, \"bench\": 7}, \"shots\": {\"total\": 12, \"on\": 7}, \"goals\": {\"total\": 2, \"conceded\": 0, \"assists\": 1, \"saves\": 0}, \"passes\": {\"total\": 220, \"key\": 9, \"accuracy\": 75}, \"tackles\": {\"total\": 9, \"blocks\": 0, \"interceptions\": 1}, \"duels\": {\"total\": 86, \"won\": 39}, \"dribbles\": {\"attempts\": 11, \"success\": 6, \"past\": null}, \"fouls\": {\"drawn\": 14, \"committed\": 9}, \"cards\": {\"yellow\": 1, \"yellowred\": 0, \"red\": 0}, \"penalty\": {\"won\": 0, \"commited\": 0, \"scored\": 1, \"missed\": 0, \"saved\": null}}]}",
  "costo_giro": {
   "data": "2027-01-02",
-  "oggi": 27,
+  "oggi": 28,
   "pieno": 31
  },
  "consumo_altri": {
   "data": "2027-01-02",
-  "per_ora": 91,
-  "fine_restanti": 5991,
-  "fine_ora": "2027-01-02 11:09"
+  "per_ora": 95,
+  "fine_restanti": 5773,
+  "fine_ora": "2027-01-02 13:09"
  },
  "scorta": {
-  "ora": "2027-01-02 11:07",
-  "scorta": 2957,
-  "restanti": 5982,
-  "giri_rimasti": 11,
-  "pieni_rimasti": 3,
-  "restanti_fine": 5977,
-  "margine": 3034
+  "ora": "2027-01-02 13:07",
+  "scorta": 2687,
+  "restanti": 5743,
+  "giri_rimasti": 10,
+  "pieni_rimasti": 1,
+  "restanti_fine": 5689,
+  "margine": 3086
  }
 }

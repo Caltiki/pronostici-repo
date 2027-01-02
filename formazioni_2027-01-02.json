@@ -323,7 +323,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Surgery"
    }
-  ]
+  ],
+  "titolari": {
+   "Cagliari": {
+    "modulo": "4-3-2-1",
+    "titolari": [
+     "E. Caprile",
+     "Zé Pedro",
+     "A. Deiola",
+     "J. Rodríguez",
+     "A. Obert",
+     "A. Romano",
+     "H. Winks",
+     "J. Fazzini",
+     "M. Adopo",
+     "D. Maldini",
+     "A. Sugamele"
+    ]
+   },
+   "Genoa": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "J. Bijlow",
+     "A. Marcandalli",
+     "L. Østigård",
+     "J. Vásquez",
+     "M. Ellertsson",
+     "S. Wiafe",
+     "D. Sow",
+     "H. Traorè",
+     "M. Mitaj",
+     "M. Osmajić",
+     "L. Lucca"
+    ]
+   }
+  },
+  "partita": "Cagliari - Genoa"
  },
  "1557550": {
   "assenti": [
@@ -517,7 +552,42 @@
     "tipo": "Missing Fixture",
     "motivo": "Knee Injury - ACL"
    }
-  ]
+  ],
+  "titolari": {
+   "Brighton": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "B. Verbruggen",
+     "F. Kadıoğlu",
+     "L. Vušković",
+     "P. Struijk",
+     "O. Boscagli",
+     "P. Groß",
+     "José María Andrés Baixauli",
+     "D. Gómez",
+     "J. Hinshelwood",
+     "M. De Cuyper",
+     "C. Kostoulas"
+    ]
+   },
+   "Manchester United": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "S. Lammens",
+     "N. Mazraoui",
+     "H. Maguire",
+     "Lisandro Martínez",
+     "Diogo Dalot",
+     "Y. Tielemans",
+     "K. Mainoo",
+     "B. Mbeumo",
+     "Bruno Fernandes",
+     "P. Dorgu",
+     "M. Rashford"
+    ]
+   }
+  },
+  "partita": "Brighton - Manchester United"
  },
  "1570509": {
   "assenti": [
@@ -896,17 +966,17 @@
   "assenti": [
    "S. Morris (Luton)",
    "W. Harding (Plymouth)",
+   "Julio Pleguezuelo (Plymouth)",
    "J. Edwards (Plymouth)",
    "A. Mitchell (Plymouth)",
-   "Julio Pleguezuelo (Plymouth)",
    "M. Baidoo (Plymouth)",
    "S. Baptiste (Luton)",
    "Joshua Keeley (Luton)",
    "J. Luker (Luton)",
    "B. Benagr (Luton)",
    "G. Kodua (Luton)",
-   "T. Mengi (Luton)",
    "K. Naismith (Luton)",
+   "T. Mengi (Luton)",
    "S. Sandal (Luton)"
   ],
   "assenti_peso": [
@@ -1182,7 +1252,9 @@
    "J. Armer (Burton Albion)",
    "W. Collar (Burton Albion)",
    "B. Hills (Stockport County)",
-   "Adama Sidibeh (Stockport County)"
+   "Adama Sidibeh (Stockport County)",
+   "R. Glover (Stockport County)",
+   "Kyron Silveria Gordon (Stockport County)"
   ],
   "assenti_peso": [
    {
@@ -1199,6 +1271,36 @@
     "gol_squadra": 30,
     "partite_squadra": 24,
     "quota_gol": 7
+   },
+   {
+    "nome": "Kyron Silveria Gordon",
+    "squadra": "Stockport County",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 19,
+    "tit": 19,
+    "min": 1625,
+    "gol": 0,
+    "ass": 0,
+    "voto": 7.03,
+    "gol_squadra": 52,
+    "partite_squadra": 25,
+    "quota_gol": 0
+   },
+   {
+    "nome": "R. Glover",
+    "squadra": "Stockport County",
+    "tipo": "Missing Fixture",
+    "motivo": "Red Card",
+    "pres": 25,
+    "tit": 17,
+    "min": 1521,
+    "gol": 3,
+    "ass": 1,
+    "voto": 7.1,
+    "gol_squadra": 52,
+    "partite_squadra": 25,
+    "quota_gol": 6
    },
    {
     "nome": "C. Webster",
@@ -3434,5 +3536,42 @@
    }
   },
   "partita": "Eastern District - Warriors"
+ },
+ "1556754": {
+  "titolari": {
+   "Dundee": {
+    "modulo": "3-5-2",
+    "titolari": [
+     "O. Goodman",
+     "J. Wright",
+     "R. Astley",
+     "I. Odutayo",
+     "D. Wright",
+     "C. Jones",
+     "R. Finnigan",
+     "E. Hamilton",
+     "I. Samuels",
+     "J. Westley",
+     "A. Hay"
+    ]
+   },
+   "Dundee Utd": {
+    "modulo": "4-2-3-1",
+    "titolari": [
+     "J. Walton",
+     "J. Rawlins",
+     "B. Esselink",
+     "M. Forbes",
+     "K. Ciubotaru",
+     "E. Agyei",
+     "Abdoulaye Yoro",
+     "J. Randall",
+     "D. Tait",
+     "D. Bennie",
+     "Z. Sapsford"
+    ]
+   }
+  },
+  "partita": "Dundee - Dundee Utd"
  }
 }
